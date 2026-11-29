@@ -1,0 +1,17 @@
+# bg: words the keyboard does not offer while the swearing switch is off
+# (owner 261130; off by default for a 13+ rating). One regular expression per
+# line, matched against the lowercase word AS STORED in main_bg.combined.
+# Measured 261130: 0 of 40453 forms.
+# Written in Cyrillic, converted to this list's internal Latin; source line above each.
+# ^(?:за|вы|ви|по|на|от|од|від|до|у|об|раз|роз|про|пере|под|під|при|с|съ|въ|из|із)?еб(?:а|ал|ан|ем|еш)
+^(?:za|wы|wi|po|na|ot|od|wіd|do|u|ob|raz|roz|pro|pere|pod|pіd|pri|s|sy|wy|iz|іz)?eb(?:a|al|an|em|eš)
+# ^путк
+^putk
+# ^курв
+^kurw
+# ^ху[йяе]
+^hu[jqe]
+# ^лайн
+^lajn
+# ^гъз$|^гъза
+^gyz$|^gyza

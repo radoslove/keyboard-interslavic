@@ -1,0 +1,13 @@
+# isc: words the keyboard does not offer while the swearing switch is off
+# (owner 261130; off by default for a 13+ rating). One regular expression per
+# line, matched against the lowercase word AS STORED in main_isc.combined.
+# Measured 261130: 76 of 52773 forms.
+^faen|^fanden|^fan$
+^helvete|^helvede
+^jævl|^jävl
+^fitt[ea]
+^kuk(?:en|ar|er|ene)?$
+^pikk(?:en|er)?$
+^hor(?:e|a|en|er|ene)$|^horunge
+^dritt|^skit(?:en|stövel)$
+^knull

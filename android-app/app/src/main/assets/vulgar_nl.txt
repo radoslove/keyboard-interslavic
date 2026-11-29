@@ -1,0 +1,15 @@
+# nl: words the keyboard does not offer while the swearing switch is off
+# (owner 261130; off by default for a 13+ rating). One regular expression per
+# line, matched against the lowercase word AS STORED in main_nl.combined.
+# Measured 261130: 42 of 41346 forms.
+^kut(?:ten|je|wijf)?$
+^klootzak
+^godverdomme|^godver
+^neuk
+^hoer(?!a)
+^lul(?:len|letje)?$
+^trut
+^slet
+^tering
+^fuck
+^shit$

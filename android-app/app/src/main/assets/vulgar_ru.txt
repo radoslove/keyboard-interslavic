@@ -1,0 +1,29 @@
+# ru: words the keyboard does not offer while the swearing switch is off
+# (owner 261130; off by default for a 13+ rating). One regular expression per
+# line, matched against the lowercase word AS STORED in main_ru.combined.
+# Measured 261130: 28 of 41909 forms.
+# Written in Cyrillic, converted to this list's internal Latin; source line above each.
+# ^(?:за|вы|ви|по|на|от|од|від|до|у|об|раз|роз|про|пере|под|під|при|с|съ|въ|из|із)?ху[йяеёию]
+^(?:za|vy|vi|po|na|ot|od|vіd|do|u|ob|raz|roz|pro|pere|pod|pіd|pri|s|sḅ|vḅ|iz|іz)?xu[jqeëiü]
+# ^(?:за|вы|ви|по|на|от|од|від|до|у|об|раз|роз|про|пере|под|під|при|с|съ|въ|из|із)?пизд
+^(?:za|vy|vi|po|na|ot|od|vіd|do|u|ob|raz|roz|pro|pere|pod|pіd|pri|s|sḅ|vḅ|iz|іz)?pizd
+# ^(?:за|вы|ви|по|на|от|од|від|до|у|об|раз|роз|про|пере|под|під|при|с|съ|въ|из|із)?ъ?[её]б(?:а|у|л|ну|ан|ёт|ет|ис|ы|и|ыр)
+^(?:za|vy|vi|po|na|ot|od|vіd|do|u|ob|raz|roz|pro|pere|pod|pіd|pri|s|sḅ|vḅ|iz|іz)?ḅ?[eë]b(?:a|u|l|nu|an|ët|et|is|y|i|yr)
+# ^бля[дт]
+^blq[dt]
+# ^сук(?:а|и|е|у|ой|ин|ины|ину)$
+^suk(?:a|i|e|u|oj|in|iny|inu)$
+# ^муда[кч]|^мудил|^мудо
+^muda[kh]|^mudil|^mudo
+# ^залуп
+^zalup
+# ^говн
+^govn
+# ^дерьм
+^derḃm
+# ^(?:за|вы|ви|по|на|от|од|від|до|у|об|раз|роз|про|пере|под|під|при|с|съ|въ|из|із)?сра(?:т|л|н)|^сру$|^срёт
+^(?:za|vy|vi|po|na|ot|od|vіd|do|u|ob|raz|roz|pro|pere|pod|pіd|pri|s|sḅ|vḅ|iz|іz)?sra(?:t|l|n)|^sru$|^srët
+# ^пид[оа]р|^педик(?!ю)
+^pid[oa]r|^pedik(?!ü)
+# ^шлюх
+^wlüx

@@ -1,0 +1,14 @@
+# sk: words the keyboard does not offer while the swearing switch is off
+# (owner 261130; off by default for a 13+ rating). One regular expression per
+# line, matched against the lowercase word AS STORED in main_sk.combined.
+# Measured 261130: 18 of 40474 forms.
+^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|pri|ras|is|uz|zaje|sje|odje|poje|naje|izje)?jeb
+^piča|^pič(?:ou|i$|e$|us)
+^kurv|^kurev
+^hovn
+^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|pri|ras|is|uz|zaje|sje|odje|poje|naje|izje)?sr(?:ať|al|ač|aní|ieš|iem)
+^kokot
+^chuj
+^čurák
+^zmrd
+^buzerant|^buzna

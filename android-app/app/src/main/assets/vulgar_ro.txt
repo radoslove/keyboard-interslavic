@@ -1,0 +1,11 @@
+# ro: words the keyboard does not offer while the swearing switch is off
+# (owner 261130; off by default for a 13+ rating). One regular expression per
+# line, matched against the lowercase word AS STORED in main_ro.combined.
+# Measured 261130: 18 of 36708 forms.
+^pul[ăa]$|^pula$|^pulii?$|^pulei$
+^pizd
+^fut(?:e|u|ut|ută|uți|ui|em|eți|ea|ând|aiul|ai)$
+^muie$
+^căcat|^cacat
+^curv
+^cur$|^curul|^curu$

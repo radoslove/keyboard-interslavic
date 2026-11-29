@@ -1,0 +1,10 @@
+# isv: words the keyboard does not offer while the swearing switch is off
+# (owner 261130; off by default for a 13+ rating). One regular expression per
+# line, matched against the lowercase word AS STORED in main_isv.combined.
+# Measured 261130: 235 of 248840 forms.
+^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|pri|ras|is|uz|zaje|sje|odje|poje|naje|izje)?jeb
+^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|pri|ras|is|uz|zaje|sje|odje|poje|naje|izje)?pizd
+^(?:o|po|za|na)?huj
+^kurv
+^govn
+^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|pri|ras|is|uz|zaje|sje|odje|poje|naje|izje)?sra(?:t|nj|l)

@@ -3,7 +3,7 @@
 # Left out on purpose: words with an innocent everyday sense (cock, dick,
 # pussy, bastard, piss, retard, damn, hell).
 fuck
-^(?:bull|horse|dip|chicken|apes|holy)?shit
+^(?:bull|horse|dip|chicken|apes|holy)?shit(?!ake)
 ^cunt
 ^bitch
 ^(?:ass|arse)hole

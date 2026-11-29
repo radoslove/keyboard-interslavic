@@ -1,0 +1,19 @@
+# mk: words the keyboard does not offer while the swearing switch is off
+# (owner 261130; off by default for a 13+ rating). One regular expression per
+# line, matched against the lowercase word AS STORED in main_mk.combined.
+# Measured 261130: 46 of 41394 forms.
+# Written in Cyrillic, converted to this list's internal Latin; source line above each.
+# ^(?:за|вы|ви|по|на|от|од|від|до|у|об|раз|роз|про|пере|под|під|при|с|съ|въ|из|із)?еб(?:а|ам|еш|ал|ан|е$)
+^(?:za|vы|vi|po|na|ot|od|vіd|do|u|ob|raz|roz|pro|pere|pod|pіd|pri|s|sъ|vъ|iz|іz)?eb(?:a|am|eš|al|an|e$)
+# ^пичк
+^pičk
+# ^курв
+^kurv
+# ^гомн
+^gomn
+# ^срањ
+^sraǌ
+# ^педер
+^peder
+# ^курот$|^курец
+^kurot$|^kurec

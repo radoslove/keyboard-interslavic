@@ -71,7 +71,7 @@ object Dictionary {
                             if (fi > 5) {
                                 val w = s.substring(5, fi)
                                 val f = s.substring(fi + 3).toIntOrNull() ?: 0
-                                if (w.isNotEmpty()) list.add(Entry(w, f, vulgar?.containsMatchIn(w) == true))
+                                if (w.isNotEmpty()) list.add(Entry(w, f, vulgar?.containsMatchIn(w.lowercase()) == true))
                             }
                         }
                         line = br.readLine()
