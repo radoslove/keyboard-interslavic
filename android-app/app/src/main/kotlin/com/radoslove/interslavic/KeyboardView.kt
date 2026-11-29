@@ -23,6 +23,7 @@ import android.widget.HorizontalScrollView
 import android.widget.LinearLayout
 import android.widget.TextView
 import kotlin.math.abs
+import kotlin.math.ln
 import kotlin.math.sqrt
 
 /**
@@ -3547,7 +3548,13 @@ class KeyboardView(
         val scores = ArrayList<Double>()
         val words = Dictionary.decodeSwipeGeo(
             starts2, ends2, ks.size + 2, SWIPE_CANDIDATES, coarse, fine,
-            { w -> Usage.count(context, w) * USAGE_W_SWIPE - (rejectedStrikes[w] ?: 0) * REJECT_W },
+            // Usage on a LOG scale (261129). Linear, 8 px per use with no cap,
+            // `to` used 138 times carried +1104 px against `tylko`'s +256, and
+            // the shape - ~100 px in favour of `tylko` on every one of eleven
+            // real glides - could never win; `dziękuję` (16) beat `świetnie`
+            // (4) the same way. ln(1 + n) keeps the habit as a tie-breaker:
+            // 39 px against 28 for those two.
+            { w -> ln(1.0 + Usage.count(context, w)) * USAGE_W_SWIPE - (rejectedStrikes[w] ?: 0) * REJECT_W },
             softEnds - ends2, END_SOFT, wOverV, scores,
         )
         return words.mapIndexed { i, w -> w to (scores.getOrNull(i) ?: Double.NEGATIVE_INFINITY) }
