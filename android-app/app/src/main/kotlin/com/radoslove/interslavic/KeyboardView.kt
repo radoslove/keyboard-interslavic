@@ -631,6 +631,8 @@ class KeyboardView(
     private var popupBottom = 0f
     private var popupCell = 0f
     private var popupSel = 0
+    /** The finger has left the key since the strip opened (see [movePopup]). */
+    private var popupLeftKey = false
     /** The strip shows the items mirrored: first one on the right, over a key
      *  on the right half (iOS 0.5.1). */
     private var popupMirrored = false
@@ -705,6 +707,7 @@ class KeyboardView(
         popupTop = popupBottom - dp(52)
         if (popupTop < 0f) { popupTop = 0f; popupBottom = dp(52).toFloat() }   // top row: overlap, stay visible
         popupItems = items
+        popupLeftKey = false
         popupSel = popupIndex(keyLeft + fingerX)
         (tv.parent as? android.view.ViewGroup)?.requestDisallowInterceptTouchEvent(true)
         invalidate()
@@ -717,10 +720,32 @@ class KeyboardView(
         return popupOrder[slot]
     }
 
-    /** Finger moved while the popup is up; [x] in the key's coordinates. */
-    private fun movePopup(tv: TextView, x: Float) {
+    /** Finger moved while the popup is up; [x] in the key's coordinates.
+     *  With [y] the strip can be LEFT: a finger that slides off the icons -
+     *  past either end, above the strip, or below the key it started on -
+     *  selects nothing, and lifting there cancels (owner 261129: the globe's
+     *  hold had no way out but the picker or the app). Used by the globe and
+     *  `123`; letter strips keep picking the nearest item. */
+    private fun movePopup(tv: TextView, x: Float, y: Float? = null) {
         val row = tv.parent as? android.view.View ?: return
-        val i = popupIndex(row.left + tv.left + x)
+        val kx = row.left + tv.left + x
+        var i = popupIndex(kx)
+        if (y != null) {
+            // Two places select: the strip itself, and the key the finger
+            // started on - but the key only until the finger first leaves it.
+            // Sliding off and back down onto the globe used to open the
+            // keyboard picker anyway (owner 261129); now that is a cancel.
+            val ky = row.top + tv.top + y
+            val kl = (row.left + tv.left).toFloat()
+            val kt = (row.top + tv.top).toFloat()
+            val w = popupCell * popupOrder.size
+            val half = popupCell / 2f
+            val inKey = kx >= kl && kx <= kl + tv.width && ky >= kt && ky <= kt + tv.height + touchSlop
+            val inStrip = kx >= popupLeft - half && kx <= popupLeft + w + half &&
+                ky >= popupTop - half && ky <= popupBottom + dp(4)
+            if (!inKey) popupLeftKey = true
+            if (!inStrip && (popupLeftKey || !inKey)) i = -1
+        }
         if (i != popupSel) { popupSel = i; invalidate() }
     }
 
@@ -1106,7 +1131,7 @@ class KeyboardView(
                     true
                 }
                 MotionEvent.ACTION_MOVE -> {
-                    if (popupItems != null) movePopup(tv, e.x)
+                    if (popupItems != null) movePopup(tv, e.x, e.y)
                     else if (abs(e.x - downX) > touchSlop * 2 || abs(e.y - downY) > touchSlop * 2) {
                         flickHandler.removeCallbacks(longPress)
                     }
@@ -1115,7 +1140,10 @@ class KeyboardView(
                 MotionEvent.ACTION_UP -> {
                     flickHandler.removeCallbacks(longPress)
                     tv.isPressed = false
+                    val stripWasUp = popupItems != null
                     val picked = closePopup()
+                    // Lifted off the icons: cancelled, the letters stay.
+                    if (stripWasUp && picked == null) return@setOnTouchListener true
                     if (picked == APP_ITEM) {
                         logEvent("settings", "app"); service.openApp()
                         return@setOnTouchListener true
@@ -1553,7 +1581,7 @@ class KeyboardView(
                     true
                 }
                 MotionEvent.ACTION_MOVE -> {
-                    if (popupItems != null) movePopup(tv, e.x)
+                    if (popupItems != null) movePopup(tv, e.x, e.y)
                     else if (abs(e.x - downX) > touchSlop * 2 || abs(e.y - downY) > touchSlop * 2) {
                         flickHandler.removeCallbacks(longPress)
                     }
@@ -1564,10 +1592,14 @@ class KeyboardView(
                     tv.isPressed = false
                     // The system rotates the languages (subtypes) and tells the
                     // service, which rebuilds the keyboard for the new one.
+                    val stripWasUp = popupItems != null
                     when (closePopup()) {
                         gear -> { logEvent("settings", "app"); service.openApp() }
                         picker -> { logEvent("globe", "picker"); service.switchIme() }
-                        else -> { logEvent("globe", "next"); if (!service.nextLanguage()) service.switchIme() }
+                        // Lifted off the icons: cancelled, nothing happens.
+                        null -> if (stripWasUp) logEvent("globe", "cancel")
+                                else { logEvent("globe", "next"); if (!service.nextLanguage()) service.switchIme() }
+                        else -> {}
                     }
                     true
                 }
