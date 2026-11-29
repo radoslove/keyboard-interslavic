@@ -156,6 +156,12 @@ class ImeService : InputMethodService() {
     /** Rebuild the input view in place. A theme chosen inside the keyboard can
      *  take effect no other way: [KeyboardView] reads every colour at build
      *  time, on purpose, so that drawing a key costs nothing. */
+    /** Where the keyboard's settings panel was scrolled: a language ticked
+     *  there rebuilds the whole view, and the new panel opened at the TOP, so
+     *  ticking several languages meant scrolling back down after each one
+     *  (owner 261129). Reset when the panel is opened anew. */
+    var settingsScrollY = 0
+
     fun rebuildView(keepSettings: Boolean) {
         reopenSettings = keepSettings
         setInputView(onCreateInputView())

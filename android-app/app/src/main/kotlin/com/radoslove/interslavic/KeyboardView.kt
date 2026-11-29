@@ -511,7 +511,8 @@ class KeyboardView(
                         continue
                     }
                 }
-                val label = (if (items[i] == APP_ITEM) "⚙" else Script.label(context, items[i])).replace('\n', ' ')
+                val label = (if (items[i] == APP_ITEM) "⚙" else if (popupRaw) items[i]
+                    else Script.label(context, items[i])).replace('\n', ' ')
                 // Shrink a label that does not fit its cell instead of letting it
                 // spill over (down to 0.4, as on iOS).
                 previewTxt.textSize = fullSize
@@ -631,6 +632,8 @@ class KeyboardView(
     private var popupBottom = 0f
     private var popupCell = 0f
     private var popupSel = 0
+    /** The strip shows its items as they are (emoticons), not through the script. */
+    private var popupRaw = false
     /** The finger has left the key since the strip opened (see [movePopup]). */
     private var popupLeftKey = false
     /** The strip shows the items mirrored: first one on the right, over a key
@@ -649,7 +652,8 @@ class KeyboardView(
      *  mark keys ask for it, so holding a LETTER still lays every variant out on
      *  one side, the way the thumb learned it. */
     private fun showPopup(tv: TextView, items: List<String>, fingerX: Float,
-                          mayOverhang: Boolean = false) {
+                          mayOverhang: Boolean = false, raw: Boolean = false) {
+        popupRaw = raw
         val row = tv.parent as? android.view.View ?: return
         hideKeyPreview()
         val keyLeft = (row.left + tv.left).toFloat()
@@ -731,20 +735,22 @@ class KeyboardView(
         val kx = row.left + tv.left + x
         var i = popupIndex(kx)
         if (y != null) {
-            // Two places select: the strip itself, and the key the finger
-            // started on - but the key only until the finger first leaves it.
-            // Sliding off and back down onto the globe used to open the
-            // keyboard picker anyway (owner 261129); now that is a cancel.
+            // The band selects: from above the strip down to the bottom of
+            // the key's row, as wide as the strip - so a slide sideways along
+            // the row still picks, as on the letter strips. The key itself
+            // selects only until the finger first leaves it: sliding off and
+            // back down onto the globe used to open the keyboard picker anyway
+            // (owner 261129); now that is a cancel.
             val ky = row.top + tv.top + y
             val kl = (row.left + tv.left).toFloat()
             val kt = (row.top + tv.top).toFloat()
             val w = popupCell * popupOrder.size
             val half = popupCell / 2f
             val inKey = kx >= kl && kx <= kl + tv.width && ky >= kt && ky <= kt + tv.height + touchSlop
-            val inStrip = kx >= popupLeft - half && kx <= popupLeft + w + half &&
-                ky >= popupTop - half && ky <= popupBottom + dp(4)
+            val inBand = kx >= popupLeft - half && kx <= popupLeft + w + half &&
+                ky >= popupTop - half && ky <= kt + tv.height + touchSlop
             if (!inKey) popupLeftKey = true
-            if (!inStrip && (popupLeftKey || !inKey)) i = -1
+            if (!inBand || (inKey && popupLeftKey)) i = -1
         }
         if (i != popupSel) { popupSel = i; invalidate() }
     }
@@ -1098,11 +1104,56 @@ class KeyboardView(
             // A drawn face instead of the colour 😀 (iOS d8538ba).
             it.foreground = SmileyIcon(context, dark, cText)
             it.contentDescription = "Emoji"
+            holdStrip(it, EMOTICONS) { e -> tapEmoji(e, remember = false) }
         })
         b.addView(spaceKey(if (scripts) 3.45f else 4.65f))
         b.addView(symbolKey('.', 0.9f, Layout.periodHold(Lang.current(context))))
         b.addView(functionKey("⏎", 1.4f) { enter() })
         addView(b)
+    }
+
+    /** Gives a function key a hold strip of plain-text items (drawn as they
+     *  are, never through the script): tap keeps the key's own action, a hold
+     *  opens the strip, lifting on an item types it, lifting off the strip
+     *  cancels. Used by the emoji key (owner 261129: text emoticons and signs). */
+    private fun holdStrip(tv: TextView, items: List<String>, type: (String) -> Unit) {
+        val tap = { tv.performClick() }
+        tv.isLongClickable = false
+        var downX = 0f
+        var downY = 0f
+        var held = false
+        val longPress = Runnable { held = true; showPopup(tv, items, downX, raw = true); tv.isPressed = false }
+        tv.setOnTouchListener { _, e ->
+            when (e.actionMasked) {
+                MotionEvent.ACTION_DOWN -> {
+                    downX = e.x; downY = e.y; held = false
+                    tv.isPressed = true
+                    flickHandler.postDelayed(longPress, longPressMs)
+                    true
+                }
+                MotionEvent.ACTION_MOVE -> {
+                    if (popupItems != null) movePopup(tv, e.x, e.y)
+                    else if (abs(e.x - downX) > touchSlop * 2 || abs(e.y - downY) > touchSlop * 2) {
+                        flickHandler.removeCallbacks(longPress)
+                    }
+                    true
+                }
+                MotionEvent.ACTION_UP -> {
+                    flickHandler.removeCallbacks(longPress)
+                    tv.isPressed = false
+                    val picked = closePopup()
+                    if (picked != null) type(picked) else if (!held) tap()
+                    true
+                }
+                MotionEvent.ACTION_CANCEL -> {
+                    flickHandler.removeCallbacks(longPress)
+                    tv.isPressed = false
+                    closePopup()
+                    true
+                }
+                else -> false
+            }
+        }
     }
 
     /** `123`: tap = the symbol page. HOLD opens a one-item strip with the gear,
@@ -1149,7 +1200,7 @@ class KeyboardView(
                         return@setOnTouchListener true
                     }
                     if (picked == gear) {
-                        settingsOpen = true; symbols = false; emoji = false
+                        settingsOpen = true; symbols = false; emoji = false; service.settingsScrollY = 0
                     } else {
                         symbols = true; symbolsPage2 = false
                     }
@@ -1237,6 +1288,18 @@ class KeyboardView(
                 { Theme.set(context, Theme.DARK); service.rebuildView(true) }),
         ))
 
+        // Keyboard height (owner 261129). Numbers, not words: nothing to
+        // translate, and the arrow reads the same in every language.
+        header("↕")
+        val pct = sizePct()
+        choices(SIZES.map { s ->
+            Triple("$s %", s == pct, {
+                context.getSharedPreferences("isv_collector", Context.MODE_PRIVATE)
+                    .edit().putInt(SIZE_KEY, s).apply()
+                service.rebuildView(true)
+            })
+        })
+
         if (KeyRows.offered(lang)) {
             header(pt("layout_head"))
             val z = KeyRows.isQwertz(context, lang)
@@ -1305,7 +1368,11 @@ class KeyboardView(
         scroll.addView(column)
         // Exactly the three letter rows it replaces, as the emoji panel does:
         // the keyboard must not jump in height when the panel opens.
-        addView(scroll, LayoutParams(LayoutParams.MATCH_PARENT, dp(52) * 3))
+        addView(scroll, LayoutParams(LayoutParams.MATCH_PARENT, keyH * 3))
+        // Same place after a rebuild (a language ticked, the theme): see ImeService.settingsScrollY.
+        scroll.setOnScrollChangeListener { _, _, y, _, _ -> service.settingsScrollY = y }
+        val keepY = service.settingsScrollY
+        scroll.post { scroll.scrollTo(0, keepY) }
         val b = makeRow()
         b.addView(functionKey("ABC", 1.6f) { settingsOpen = false; render() })
         b.addView(globeKey(1.2f))
@@ -1362,7 +1429,7 @@ class KeyboardView(
         // Exactly the three letter rows it replaces: the keyboard must not jump
         // in height when the panel opens, and a weighted height would collapse
         // in an input view that sizes itself to its content.
-        addView(scroll, LayoutParams(LayoutParams.MATCH_PARENT, dp(52) * 3))
+        addView(scroll, LayoutParams(LayoutParams.MATCH_PARENT, keyH * 3))
         val b = makeRow()
         b.addView(functionKey("ABC", 1.6f) { emoji = false; render() })
         b.addView(globeKey(1.2f))
@@ -1372,7 +1439,7 @@ class KeyboardView(
     }
 
     /** After a glide the owed space comes first: `pisem 😀`, not `pisem😀`. */
-    private fun tapEmoji(e: String) {
+    private fun tapEmoji(e: String, remember: Boolean = true) {
         glagWord = null
         feedback()
         val ic = conn ?: return
@@ -1388,7 +1455,7 @@ class KeyboardView(
         ic.commitText(e, 1)
         afterSelfEdit(e.length)
         currentWord = ""
-        Emoji.used(context, e)
+        if (remember) Emoji.used(context, e)
         clearSlots()
     }
 
@@ -1514,7 +1581,7 @@ class KeyboardView(
                         listed && pick == LANG_GEAR -> {
                             logEvent("settings", "panel")
                             // The keyboard's own panel, as from 123's hold (iOS openSettings).
-                            settingsOpen = true; symbols = false; emoji = false
+                            settingsOpen = true; symbols = false; emoji = false; service.settingsScrollY = 0
                             render()
                         }
                         listed -> if (pick != null && pick != now) switchLanguage(pick)
@@ -1915,7 +1982,7 @@ class KeyboardView(
      *  script has no letter for a key (Cyrillic, Glagolitic: no `q w x`). */
     private fun spacer(weight: Float): android.view.View {
         val v = android.view.View(context)
-        val lp = LayoutParams(0, dp(52), weight)
+        val lp = LayoutParams(0, keyH, weight)
         lp.setMargins(dp(1), dp(1), dp(1), dp(1))
         v.layoutParams = lp
         return v
@@ -1936,7 +2003,7 @@ class KeyboardView(
         }
         tv.setTextColor(cText)
         tv.setBackgroundColor(cKey)
-        val lp = LayoutParams(0, dp(52), weight)
+        val lp = LayoutParams(0, keyH, weight)
         lp.setMargins(dp(1), dp(1), dp(1), dp(1))   // bigger touch area, fewer dead gaps
         tv.layoutParams = lp
         tv.isClickable = true
@@ -4218,4 +4285,16 @@ class KeyboardView(
     }
 
     private fun dp(v: Int): Int = (v * resources.displayMetrics.density).toInt()
+
+    /** Key height: 52 dp at 100 %, smaller at the sizes chosen in the panel
+     *  (owner 261129: the keyboard covered half of the learning tab; other
+     *  keyboards are lower). Every row and the emoji/settings panels follow it. */
+    private val keyH: Int get() = dp(52) * sizePct() / 100
+    private val SIZE_KEY: String get() = "kb_size"   // getters: these are read while the view is built in init, before property initialisers below run (see APP_ITEM)
+    private val SIZES: List<Int> get() = listOf(100, 90, 80)
+    /** Held on the emoji key (owner 261129): text emoticons, then signs. */
+    private val EMOTICONS: List<String> get() = listOf(":)", ";)", ":D", ":(", ":P", "<3", "✓", "★", "♥")
+
+    private fun sizePct(): Int =
+        context.getSharedPreferences("isv_collector", Context.MODE_PRIVATE).getInt(SIZE_KEY, 100)
 }
