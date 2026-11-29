@@ -187,6 +187,12 @@ class KeyboardView(
     private val REJECT_W = 12.0        // px-equivalent, per strike
     private val REJECT_MEMORY = 16     // words remembered, oldest dropped
     private var lastPreviewMs = 0L            // throttle the live in-glide preview
+    /** The words the live preview shows now, and the chip the glide has slid
+     *  onto (-1: none). Owner 261129: the strip showed `tylko` during the
+     *  glide while the decoder kept committing `to` - sliding the thumb up onto
+     *  a chip and lifting there types that chip. */
+    private var previewWords: List<String> = emptyList()
+    private var stripPick = -1
     private var backspaceInterval = 200L      // backspace-hold repeat, accelerates
     private var swipeJustCommitted = false   // true right after a glide, until any other key
     /**
@@ -3306,6 +3312,11 @@ class KeyboardView(
                 // mid-glide must not teleport the trail.
                 val pi = e.findPointerIndex(swipePointerId)
                 if (pi < 0) return true
+                // Up on the suggestion strip: the chip under the thumb is
+                // chosen, the trail and the preview stand still meanwhile.
+                val chip = chipAt(e.getX(pi), e.getY(pi))
+                if (chip != stripPick) { stripPick = chip; showPreview(previewWords) }
+                if (chip >= 0) return true
                 addTrailPoint(e.getX(pi), e.getY(pi), (e.eventTime - swipeT0).toFloat())
                 val k = keyAt(e.getX(pi), e.getY(pi))
                 if (k != null && (swipePath.isEmpty() || swipePath.last() != k)) {
@@ -3327,6 +3338,18 @@ class KeyboardView(
                 swipeStartKey = null
                 trailPts.clear()
                 invalidate()
+                val picked = stripPick.takeIf { it >= 0 }?.let { previewWords.getOrNull(it) }
+                stripPick = -1
+                if (picked != null && pts.size >= 9) {
+                    // Lifted on a chip: that word, first, the rest of the
+                    // preview after it - through the normal commit, so the
+                    // log, the owed space and the strip behave as for a glide.
+                    decodeHandler.removeCallbacksAndMessages(null)
+                    val words = listOf(picked) + previewWords.filter { it != picked }
+                    commitSwipeResult(words, pts, computeCenters(), 0, emptyList())
+                    logEvent("strip_glide", picked)
+                    return true
+                }
                 // The glide fires the moment the finger enters a neighbouring key,
                 // so a tap that rolls a few pixels over a key edge became a "glide"
                 // and the decoder committed a whole unrelated word (`opreděl`,
@@ -3543,11 +3566,25 @@ class KeyboardView(
         decodeHandler.removeCallbacksAndMessages(null)   // drop stale previews
         decodeHandler.post {
             val words = decodeCandidates(rawPts, centers)
-            post { if (swiping) showPreview(words) }      // ignore if the glide already ended
+            post { if (swiping && stripPick < 0) showPreview(words) }   // ignore if ended or on a chip
         }
     }
 
+    /** The suggestion chip at ([x], [y]) in this view's coordinates, if it
+     *  shows a word; -1 otherwise. */
+    private fun chipAt(x: Float, y: Float): Int {
+        val r = android.graphics.Rect()
+        for ((i, v) in suggestionViews.withIndex()) {
+            if (v.text.isNullOrEmpty() || v.width == 0) continue
+            v.getDrawingRect(r)
+            try { offsetDescendantRectToMyCoords(v, r) } catch (_: IllegalArgumentException) { continue }
+            if (x >= r.left && x <= r.right && y >= r.top - dp(6) && y <= r.bottom) return i
+        }
+        return -1
+    }
+
     private fun showPreview(words: List<String>) {
+        previewWords = words
         for (i in suggestionViews.indices) {
             // Cased the way it will actually be inserted. Showing the decoder's
             // raw lowercase here is a lie about the outcome, and it is the half
@@ -3556,8 +3593,9 @@ class KeyboardView(
             val w = words.getOrNull(i)?.let { caseSwipe(it, swipeShift, swipeCaps) }
             suggestionViews[i].text = w?.let { Script.out(context, it) }.orEmpty()
             suggestionViews[i].setTextColor(cText)
+            val on = if (stripPick >= 0) i == stripPick else i == 0
             suggestionViews[i].setBackgroundColor(
-                if (i == 0 && w != null) cChipOn else Color.TRANSPARENT
+                if (on && w != null) cChipOn else Color.TRANSPARENT
             )
         }
     }
