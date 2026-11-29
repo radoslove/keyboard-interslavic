@@ -390,7 +390,11 @@ class KeyboardView(
     private val W_PIVOT = 0.30        // weight: every pivot wants a letter near it
     // Adaptive-ranking weights: how hard one prior use lifts a word.
     private val USAGE_W_SUGGEST = 8000       // in freq*64 units (max freq term ~16k)
-    private val USAGE_W_SWIPE = 8.0          // in px-equivalent of the shape score
+    // px-equivalent of the shape score, times ln(1 + uses). Fitted 261129 on
+    // the owner's 214 labelled Polish glides of the day: 20 -> 90.2 % picked
+    // the wanted word (linear 8/use: 87.9 %, 8 * ln: 84.6 %, none: 63.1 %),
+    // and 17/17 on the hand-labelled `tylko`/`świetnie` glides (linear: 4/17).
+    private val USAGE_W_SWIPE = 20.0
 
     /** Shortest real glide, in key widths. A tap that rolls over a key edge
      *  travels a fraction of a key; the shortest real word glide, between two
@@ -3552,8 +3556,9 @@ class KeyboardView(
             // `to` used 138 times carried +1104 px against `tylko`'s +256, and
             // the shape - ~100 px in favour of `tylko` on every one of eleven
             // real glides - could never win; `dziękuję` (16) beat `świetnie`
-            // (4) the same way. ln(1 + n) keeps the habit as a tie-breaker:
-            // 39 px against 28 for those two.
+            // (4) the same way. ln(1 + n) * 20: 99 px against 70 for those two,
+            // while a word used 9 times still leads an unused one by 46 px
+            // (`sprawy` over `sprawę`; 8 * ln left it 18 and it lost).
             { w -> ln(1.0 + Usage.count(context, w)) * USAGE_W_SWIPE - (rejectedStrikes[w] ?: 0) * REJECT_W },
             softEnds - ends2, END_SOFT, wOverV, scores,
         )
