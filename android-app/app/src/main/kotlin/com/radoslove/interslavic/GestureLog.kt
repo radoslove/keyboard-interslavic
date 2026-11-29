@@ -92,9 +92,15 @@ object GestureLog {
             """"contributor":${quote(contributor)},"rows":[""" +
             lines(context).joinToString(",") + "]}"
 
+    /** Lines written so far: the keyboard's lost-touch net (KeyboardView
+     *  dispatchTouchEvent) checks that a touch left at least one. */
+    @Volatile var seq = 0
+        private set
+
     private fun appendLine(line: String) {
         val ctx = appContext ?: return
         if (!fileOn(ctx)) return
+        seq++
         writer.execute {
             try {
                 val f = file(ctx)

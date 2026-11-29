@@ -185,6 +185,18 @@ object Layout {
         // ¿ ¡ used to wait behind the letter-layer `?`, which is gone.
         '?' to listOf("¿"),
         '!' to listOf("¡"),
+        // `#+=` page, logic and sets (owner 261129, "for the logic exam"):
+        // each symbol holds its stronger or bigger relative - the quantifier
+        // that generalises it, its set-theory twin, the double arrow.
+        '¬' to listOf("⊥", "⊤"),
+        '∧' to listOf("∀", "∩"),
+        '∨' to listOf("∃", "⊕", "∪"),
+        '→' to listOf("⇒", "⊢", "⊨"),
+        '↔' to listOf("⇔", "≡"),
+        '=' to listOf("≠", "≈", "≡"),
+        '<' to listOf("≤", "∈", "⊂", "⊆"),
+        '>' to listOf("≥", "∋", "⊃", "⊇"),
+        '$' to listOf("€", "¢"),
     )
 
     private val latinRows: List<String> = listOf(
@@ -462,17 +474,25 @@ object Layout {
     /** `123` page - rows 1-2 as on the iOS system keyboard. Row 3 sits between
      *  `#+=` and backspace and runs from the rarest mark to the most used, so `?`
      *  and `!` are right next to backspace, nearest the thumb. */
+    /** Third row: `,` sits at the right end, over the space bar's right
+     *  half where the thumb already is after a held `.` (owner 261129:
+     *  "przecinek blisko kciuka"); the other four moved one step left. */
     val numericRows: List<String> = listOf(
         "1234567890",
         "-/:;()€&@\"",
-        ".,'!?",
+        ".'!?,",
     )
 
-    /** `#+=` page, second symbol page as on iOS. */
+    /** `#+=` page, second symbol page as on iOS. The third row used to
+     *  repeat `. , ' ! ?` from the `123` page; since 261129 (owner: the most
+     *  important logic symbols, for the exam) it carries negation, and, or,
+     *  implication and equivalence, each holding its relatives (see
+     *  [numericHold]). The second row's `€` repeated the `123` page too, so it
+     *  became `$`, which before was only held on `€`. */
     val symbolRows: List<String> = listOf(
         "[]{}#%^*+=",
-        "_\\|~<>€£¥•",
-        ".,'!?",
+        "_\\|~<>\$£¥•",
+        "¬∧∨→↔",
     )
 
     private fun own(lang: String): Map<Char, List<String>> = when (lang) {

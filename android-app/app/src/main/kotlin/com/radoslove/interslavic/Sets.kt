@@ -99,7 +99,10 @@ object Alphabets {
         val letters = LETTERS[lang] ?: return emptyList()
         val out = Script.choices(lang).toMutableList()
         val latin = letters.any { it in 'a'..'z' }
-        if (latin && Script.Mode.RUNES_E !in out) {
+        // All four rune rows, oldest first, before Morse - also for English
+        // and Norwegian, which type in only some of them (two and three).
+        if (latin) {
+            out.removeAll(Script.RUNE_MODES)
             val at = out.indexOf(Script.Mode.MORSE).let { if (it < 0) out.size else it }
             out.addAll(at, Script.RUNE_MODES)
         }

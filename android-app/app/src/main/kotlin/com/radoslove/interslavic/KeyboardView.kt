@@ -787,8 +787,57 @@ class KeyboardView(
      * editor's first selection report re-arms shift and rebuilds the view).
      * So a rebuild asked for mid-touch waits until the finger lifts.
      */
+    // The lost-touch net (261129): a touch that STARTS on a letter key and
+    // travels like a glide must leave something - a letter, a word, a line in
+    // the gesture log. `ściągania` and `można` each needed a second go with
+    // no trace of the first, although every known exit logs; so instead of
+    // guessing the next exit, every touch is checked at its end.
+    private val netPts = ArrayList<Float>()
+    private var netOn = false
+    private var netT0 = 0L
+    private var netLog = 0
+    private var netInput = 0
+    /** Bumped by [commit]: something reached the text. */
+    private var inputSeq = 0
+
+    private fun netAdd(e: MotionEvent) {
+        netPts.add(e.x); netPts.add(e.y); netPts.add((e.eventTime - netT0).toFloat())
+    }
+
+    private fun netEnd(e: MotionEvent) {
+        if (!netOn) return
+        netOn = false
+        netAdd(e)
+        val pts = ArrayList(netPts)
+        val centers = computeCenters()
+        if (pts.size < 9 || trailLength(pts) <= keyWidth(centers) * MIN_GLIDE_KEYS) return
+        val why = if (e.actionMasked == MotionEvent.ACTION_CANCEL) "lost_cancel" else "lost_up"
+        val log0 = netLog
+        val in0 = netInput
+        // The glide decodes off the UI thread and commits later: judge once
+        // that has had time to land.
+        postDelayed({
+            if (GestureLog.seq == log0 && inputSeq == in0) {
+                GestureLog.committed(pts, centers, emptyList(), "", -1,
+                    Lang.current(context), Script.mode(context).name.lowercase())
+                GestureLog.resolve(why, null)
+            }
+        }, 1200)
+    }
+
     override fun dispatchTouchEvent(e: MotionEvent): Boolean {
         val end = e.actionMasked == MotionEvent.ACTION_UP || e.actionMasked == MotionEvent.ACTION_CANCEL
+        if (e.actionMasked == MotionEvent.ACTION_DOWN) {
+            netOn = !symbols && !emoji && !settingsOpen && keyAt(e.x, e.y) != null
+            netT0 = e.eventTime
+            netPts.clear()
+            netLog = GestureLog.seq
+            netInput = inputSeq
+            if (netOn) netAdd(e)
+        } else if (e.actionMasked == MotionEvent.ACTION_MOVE && netOn) {
+            netAdd(e)
+        }
+        if (end) netEnd(e)
         if (e.actionMasked == MotionEvent.ACTION_DOWN) touchActive = true
         // On the lift the touch is over: what a key does on UP (shift, a capital
         // spent, the script key) re-builds at once, as before.
@@ -803,6 +852,29 @@ class KeyboardView(
         return r
     }
 
+    /** The shift key of the letters page now on screen, or null on any other page. */
+    private var shiftKeyView: TextView? = null
+
+    /**
+     * Shift changed and nothing else did: re-label the keys in place instead of
+     * [render]. Shift only ever changes LABELS (keyText) and the shift key's own
+     * glyph and colour; rebuilding ~40 views for that ran after every one-shot
+     * capital and on every re-arm, and a rebuild mid-touch is what loses a glide
+     * (261129, szlif poprawka 1). The views, their sizes and the centres the
+     * glide hit-tests stay exactly as they were. Off the letters page: [render].
+     */
+    private fun refreshShift() {
+        val sk = shiftKeyView
+        if (sk == null || renderPending) { render(); return }
+        for ((ch, tv) in letterKeyViews) tv.text = Script.label(context, keyText(ch))
+        sk.text = if (capsLocked) "⇪" else "⇧"
+        sk.setBackgroundColor(when {
+            capsLocked -> cShiftLock
+            shift -> cShiftOne
+            else -> cKey
+        })
+    }
+
     private fun render() {
         if (touchActive) {
             renderPending = true
@@ -810,6 +882,7 @@ class KeyboardView(
             return
         }
         face = GlagFont.forScript(context)
+        shiftKeyView = null
         removeAllViews()
         addView(suggestionStrip)
         when {
@@ -847,7 +920,7 @@ class KeyboardView(
         // [rearmShift] keeps out of the way while this is true.
         shiftByHand = shift
         lastShiftTapMs = now
-        render()
+        refreshShift()
     }
 
     /**
@@ -916,7 +989,7 @@ class KeyboardView(
         // The capital is spent, so the hand that asked for it has had its way
         // and the text may arm shift again (iOS: `shift` didSet).
         shiftByHand = false
-        if (shift && !capsLocked) { shift = false; render() }
+        if (shift && !capsLocked) { shift = false; refreshShift() }
     }
 
     /** Polish Glagolitic is on; read by the glide decoder off the UI thread. */
@@ -956,6 +1029,7 @@ class KeyboardView(
             if (index == 2) {
                 val glyph = if (capsLocked) "⇪" else "⇧"
                 val sk = functionKey(glyph, Layout.row3Side(lang, qwertz) + pad) { onShiftTap() }
+                shiftKeyView = sk
                 when {
                     capsLocked -> sk.setBackgroundColor(cShiftLock)  // locked: stronger
                     shift -> sk.setBackgroundColor(cShiftOne)         // one-shot: light
@@ -1020,7 +1094,9 @@ class KeyboardView(
         tv.isLongClickable = false
         var downX = 0f
         var downY = 0f
-        val longPress = Runnable { showPopup(tv, listOf(gear), downX); tv.isPressed = false }
+        // Beside the gear, the app's own icon - the same shortcut the globe's
+        // hold has (owner 261129).
+        val longPress = Runnable { showPopup(tv, listOf(gear, APP_ITEM), downX); tv.isPressed = false }
         tv.setOnTouchListener { _, e ->
             when (e.actionMasked) {
                 MotionEvent.ACTION_DOWN -> {
@@ -1039,7 +1115,12 @@ class KeyboardView(
                 MotionEvent.ACTION_UP -> {
                     flickHandler.removeCallbacks(longPress)
                     tv.isPressed = false
-                    if (closePopup() == gear) {
+                    val picked = closePopup()
+                    if (picked == APP_ITEM) {
+                        logEvent("settings", "app"); service.openApp()
+                        return@setOnTouchListener true
+                    }
+                    if (picked == gear) {
                         settingsOpen = true; symbols = false; emoji = false
                     } else {
                         symbols = true; symbolsPage2 = false
@@ -1213,24 +1294,43 @@ class KeyboardView(
      */
     private fun renderEmoji() {
         letterKeyViews.clear()        // nothing here is a letter key: no glide can start
-        val scroll = android.widget.ScrollView(context)
-        scroll.isFillViewport = true
-        val column = LinearLayout(context)
-        column.orientation = VERTICAL
+        // Recycled ROWS (szlif poprawka 2, 261129): it used to be a ScrollView
+        // with one TextView per emoji, all 168 built on every opening. A
+        // ListView (framework, no new dependency - see the class comment) keeps
+        // only the rows on screen. Each row is built exactly as before
+        // (makeRow + EMOJI_PER_ROW weighted keys, blanks filling the last), so
+        // the panel is the same to the pixel: a GridView was tried first and
+        // its integer column width left the grid 6 px narrower (measured on the test phone).
         val all = Emoji.panel(context)
-        for (start in all.indices step EMOJI_PER_ROW) {
-            val rv = makeRow()
-            for (i in start until start + EMOJI_PER_ROW) {
-                val e = all.getOrNull(i)
-                if (e == null) {
-                    rv.addView(functionKey("", 1f) {})
-                } else {
-                    rv.addView(functionKey(e, 1f) { tapEmoji(e) })
+        val rowCount = (all.size + EMOJI_PER_ROW - 1) / EMOJI_PER_ROW
+        val scroll = android.widget.ListView(context)
+        scroll.divider = null
+        scroll.dividerHeight = 0
+        scroll.selector = android.graphics.drawable.ColorDrawable(Color.TRANSPARENT)
+        scroll.adapter = object : android.widget.BaseAdapter() {
+            override fun getCount() = rowCount
+            override fun getItem(position: Int) = position
+            override fun getItemId(position: Int) = position.toLong()
+            override fun getView(position: Int, convertView: android.view.View?,
+                                 parent: android.view.ViewGroup): android.view.View {
+                val rv = (convertView as? LinearLayout) ?: makeRow().also { r ->
+                    r.layoutParams = android.widget.AbsListView.LayoutParams(
+                        android.widget.AbsListView.LayoutParams.MATCH_PARENT,
+                        android.widget.AbsListView.LayoutParams.WRAP_CONTENT)
+                    repeat(EMOJI_PER_ROW) { r.addView(functionKey("", 1f) {}) }
                 }
+                // Every key re-bound on EVERY use: a recycled row keeps the
+                // emoji of the row it was before, and the classic recycling bug
+                // is a tap that writes the old one.
+                for (k in 0 until EMOJI_PER_ROW) {
+                    val tv = rv.getChildAt(k) as TextView
+                    val e = all.getOrNull(position * EMOJI_PER_ROW + k)
+                    tv.text = e ?: ""
+                    tv.setOnClickListener { if (e != null) tapEmoji(e) }
+                }
+                return rv
             }
-            column.addView(rv)
         }
-        scroll.addView(column)
         // Exactly the three letter rows it replaces: the keyboard must not jump
         // in height when the panel opens, and a weighted height would collapse
         // in an input view that sizes itself to its content.
@@ -1550,6 +1650,15 @@ class KeyboardView(
         var downX = 0f
         var downY = 0f
         var handled = false
+        // The finger's path in KeyboardView coordinates (x, y, ms triples), for
+        // logHoldTravel: a glide swallowed by the hold strip (261129).
+        val holdPts = ArrayList<Float>()
+        val here = IntArray(2)
+        var holdT0 = 0L
+        fun holdPoint(e: MotionEvent) {
+            holdPts.add(e.rawX - here[0]); holdPts.add(e.rawY - here[1])
+            holdPts.add((e.eventTime - holdT0).toFloat())
+        }
         val longPress = Runnable {
             val items = Layout.variants(ch, shift, lang, latin, titlo)
             if (items.isNotEmpty()) {
@@ -1563,12 +1672,15 @@ class KeyboardView(
             when (e.actionMasked) {
                 MotionEvent.ACTION_DOWN -> {
                     downX = e.x; downY = e.y; handled = false
+                    getLocationOnScreen(here); holdT0 = e.eventTime
+                    holdPts.clear(); holdPoint(e)
                     tv.isPressed = true
                     showKeyPreview(tv)
                     if (holds) flickHandler.postDelayed(longPress, longPressMs)
                     true
                 }
                 MotionEvent.ACTION_MOVE -> {
+                    holdPoint(e)
                     if (popupItems != null) { movePopup(tv, e.x); return@setOnTouchListener true }
                     if (abs(e.x - downX) > touchSlop || abs(e.y - downY) > touchSlop) {
                         flickHandler.removeCallbacks(longPress)
@@ -1580,7 +1692,11 @@ class KeyboardView(
                     flickHandler.removeCallbacks(longPress)
                     tv.isPressed = false
                     hideKeyPreview()
-                    closePopup()?.let { item ->
+                    holdPoint(e)
+                    val stripWasUp = popupItems != null
+                    val chosen = closePopup()
+                    if (stripWasUp) logHoldTravel(ArrayList(holdPts), chosen)
+                    chosen?.let { item ->
                         val t = Titlo.split(item)
                         if (t != null) putTitlo(t.first, t.second) else commit(Script.out(context, item), item)
                     }
@@ -1799,6 +1915,7 @@ class KeyboardView(
     /** [s] as shown; [latin] = the same in the keyboard's Latin, given by the
      *  letter keys so Polish Glagolitic can re-write the word (iOS 0.6.12). */
     private fun commit(s: String, latin: String? = null) {
+        inputSeq++
         // Interslavic Glagolitic: the v key writes the soft yer ⱐ. After l or n
         // that IS lj/nj (ⰾⱐ ⱀⱐ), and ⱐ already reads back as j, so the wordlist
         // and the glide see plain Interslavic. Deliberately NOT re-typed as "j"
@@ -2282,7 +2399,7 @@ class KeyboardView(
         // Only act on a real transition, or every keystroke rebuilds the view.
         if (wanted != shift) {
             shift = wanted
-            render()
+            refreshShift()
         }
     }
 
@@ -2947,6 +3064,40 @@ class KeyboardView(
         refusedPts.clear()
     }
 
+    /** A glide that had started (start key set, trail drawn) and is given up
+     *  mid-way: keep its trail as a refused touch, so the lift logs it as
+     *  `refused_<why>` when it travelled like a glide. */
+    private fun dropGlide(why: String) {
+        if (swipeStartKey != null && refused == null) {
+            refused = why
+            refusedT0 = swipeT0
+            refusedPts.clear(); refusedPts.addAll(trailPts)
+        }
+        swipeStartKey = null
+    }
+
+    /** A hold strip opened under a finger that then travelled like a glide
+     *  (rested on `m` past the hold time, then went on to `o` `ż` `n` `a`):
+     *  the strip cut the keyboard off the move with
+     *  requestDisallowInterceptTouchEvent, so the glide never reached the
+     *  decoder and left no line (261129). Logged as `dropped_hold` with the
+     *  finger's whole path and whatever the strip committed. Sliding ALONG the
+     *  strip to pick a letter stays unlogged: it is sideways and stays near
+     *  the key's row. */
+    private fun logHoldTravel(pts: ArrayList<Float>, chosen: String?) {
+        if (pts.size < 9) return
+        val centers = computeCenters()
+        val kw = keyWidth(centers)
+        var maxDy = 0f
+        var i = 0
+        while (i + 1 < pts.size) { maxDy = maxOf(maxDy, abs(pts[i + 1] - pts[1])); i += 3 }
+        if (trailLength(pts) > kw * MIN_GLIDE_KEYS && maxDy > kw * 0.6f) {
+            GestureLog.committed(pts, centers, emptyList(), chosen ?: "", -1,
+                Lang.current(context), Script.mode(context).name.lowercase())
+            GestureLog.resolve("dropped_hold", chosen)
+        }
+    }
+
     private fun refuse(why: String, e: MotionEvent) {
         refused = why
         refusedT0 = e.eventTime
@@ -3014,16 +3165,18 @@ class KeyboardView(
             }
             // A second finger before any glide began = two-thumb typing, never a
             // glide: give this whole touch sequence to the keys.
-            MotionEvent.ACTION_POINTER_DOWN -> { swipeStartKey = null; return false }
+            // 261129: these three exits dropped a travelling touch WITHOUT a line
+            // (owner: `można` in only on the 4th try, three tries left nothing).
+            MotionEvent.ACTION_POINTER_DOWN -> { dropGlide("finger2"); return false }
             MotionEvent.ACTION_UP -> logRefused()
             MotionEvent.ACTION_MOVE -> {
                 if (refused != null) {
                     refusedPts.add(e.x); refusedPts.add(e.y); refusedPts.add((e.eventTime - refusedT0).toFloat())
                 }
                 val start = swipeStartKey ?: return false
-                if (e.pointerCount > 1) { swipeStartKey = null; return false }
+                if (e.pointerCount > 1) { dropGlide("finger2"); return false }
                 val pi = e.findPointerIndex(swipePointerId)
-                if (pi < 0) { swipeStartKey = null; return false }
+                if (pi < 0) { dropGlide("pointer_lost"); return false }
                 val x = e.getX(pi)
                 val y = e.getY(pi)
                 addTrailPoint(x, y, (e.eventTime - swipeT0).toFloat())

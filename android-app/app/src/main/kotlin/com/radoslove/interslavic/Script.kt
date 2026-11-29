@@ -31,7 +31,7 @@ object Script {
     /** MORSE is chosen like the others but is never what [mode] returns: in
      *  Morse the keyboard works in the language's own first script and
      *  [Morse.Conn] turns the text into dots and dashes at the editor. */
-    enum class Mode { LATIN, CYRILLIC, GLAGOLITIC, RUNES_E, RUNES_B, RUNES_A, MORSE }
+    enum class Mode { LATIN, CYRILLIC, GLAGOLITIC, RUNES_E, RUNES_B, RUNES_A, RUNES_F, MORSE }
 
     /** The rune row of a choice, or null. Runes (Norwegian only, 261118) work
      *  like Morse: never what [mode] returns, [Runes.Conn] writes them. */
@@ -39,12 +39,22 @@ object Script {
         Mode.RUNES_E -> Runes.Row.ELDER
         Mode.RUNES_B -> Runes.Row.YOUNG
         Mode.RUNES_A -> Runes.Row.MEDIEVAL
+        Mode.RUNES_F -> Runes.Row.FUTHORC
         else -> null
     }
 
-    /** The rune rows, oldest first (owner 261127): elder futhark, younger
-     *  futhark, medieval runes. */
-    val RUNE_MODES = listOf(Mode.RUNES_E, Mode.RUNES_B, Mode.RUNES_A)
+    /** The choice that writes rune row [r]. */
+    fun runeMode(r: Runes.Row): Mode = when (r) {
+        Runes.Row.ELDER -> Mode.RUNES_E
+        Runes.Row.YOUNG -> Mode.RUNES_B
+        Runes.Row.MEDIEVAL -> Mode.RUNES_A
+        Runes.Row.FUTHORC -> Mode.RUNES_F
+    }
+
+    /** All rune rows, oldest first (owner 261127, futhorc 261129): elder
+     *  futhark, younger futhark, medieval runes, Anglo-Saxon futhorc. Which of
+     *  them a language types in is [Runes.rows]. */
+    val RUNE_MODES = Runes.Row.values().map { runeMode(it) }
 
     /** The rune row the keyboard writes now, or null. */
     fun runes(context: Context): Runes.Row? = runeRow(chosen(context))
@@ -84,7 +94,7 @@ object Script {
      *  for every language that has a Morse table. */
     fun choices(lang: String): List<Mode> =
         offered(lang) +
-            (if (Runes.has(lang)) RUNE_MODES else emptyList()) +
+            Runes.rows(lang).map { runeMode(it) } +
             (if (Morse.has(lang)) listOf(Mode.MORSE) else emptyList())
 
     /** Each language remembers its own script. Interslavic keeps the old key, so
@@ -115,6 +125,7 @@ object Script {
             "runes_e" -> Mode.RUNES_E
             "runes_a" -> Mode.RUNES_A
             "runes_b" -> Mode.RUNES_B
+            "runes_f" -> Mode.RUNES_F
             else -> Mode.LATIN
         }
         return if (m in can) m else can.first()
@@ -163,6 +174,7 @@ object Script {
         Mode.RUNES_E -> Runes.label(Runes.Row.ELDER)
         Mode.RUNES_B -> Runes.label(Runes.Row.YOUNG)
         Mode.RUNES_A -> Runes.label(Runes.Row.MEDIEVAL)
+        Mode.RUNES_F -> Runes.label(Runes.Row.FUTHORC)
         Mode.MORSE -> "·−"
     }
 

@@ -469,7 +469,7 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
                 .filter { p -> p.second.split(" / ").none { it in known } }
         }
         val morse = to == Script.Mode.MORSE
-        val runes = to == Script.Mode.RUNES_A || to == Script.Mode.RUNES_B || to == Script.Mode.RUNES_E
+        val runes = Script.runeRow(to) != null
         // Five columns for every script but Morse, so the sheets look alike
         // (owner 261127); Morse codes are wider, four fit.
         val cols = if (morse) 4 else 5

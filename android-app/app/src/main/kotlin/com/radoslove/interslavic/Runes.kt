@@ -34,15 +34,30 @@ import java.text.Normalizer
  */
 object Runes {
 
-    enum class Row(val key: String) { ELDER("runes_e"), YOUNG("runes_b"), MEDIEVAL("runes_a") }
+    enum class Row(val key: String) { ELDER("runes_e"), YOUNG("runes_b"), MEDIEVAL("runes_a"), FUTHORC("runes_f") }
 
+    /** ᚣᛠᛡ for the futhorc (owner 261129): `yr` `ear` `ior`, three runes only
+     *  English had. "The first three runes of the row" would give ᚠᚢᚦ, the
+     *  younger futhark's label. */
     fun label(r: Row) = when (r) {
         Row.ELDER -> "ᚨᛒᚲ"
         Row.YOUNG -> "ᚠᚢᚦ"
         Row.MEDIEVAL -> "ᛆᛒᛍ"
+        Row.FUTHORC -> "ᚣᛠᛡ"
     }
 
-    fun has(lang: String) = lang == Lang.NB
+    /** The rune rows a language writes on the keyboard, oldest first (owner
+     *  261129): Norwegian the three Scandinavian rows, English the elder
+     *  futhark (the root both branches grew from) and the Anglo-Saxon futhorc.
+     *  Canon: docs/runic-table-nb.md, docs/runic-table-en.md; gate:
+     *  tools/test_runes.py. */
+    fun rows(lang: String): List<Row> = when (lang) {
+        Lang.NB -> listOf(Row.ELDER, Row.YOUNG, Row.MEDIEVAL)
+        Lang.EN -> listOf(Row.ELDER, Row.FUTHORC)
+        else -> emptyList()
+    }
+
+    fun has(lang: String) = rows(lang).isNotEmpty()
 
     private val ELDER = mapOf(
         'a' to "ᚨ", 'b' to "ᛒ", 'c' to "ᚲ", 'd' to "ᛞ", 'e' to "ᛖ", 'f' to "ᚠ", 'g' to "ᚷ", 'h' to "ᚺ",
@@ -65,10 +80,25 @@ object Runes {
         'y' to "ᛦ", 'z' to "ᛎ", 'æ' to "ᛅ", 'ø' to "ᚯ", 'å' to "ᚬ", 'ä' to "ᛅ", 'ö' to "ᚯ",
     )
 
+    /** The Anglo-Saxon futhorc, c. 400-1100, for English (owner 261129): a
+     *  transliteration of modern English, not Old English spelling. One rune
+     *  per letter, 29 runes, no letter shares one (only ä = æ, ö = ø); `å` is
+     *  two. Six letters stand on runes from outside the futhorc so that no rune
+     *  means something here that it does not mean in the other three rows:
+     *  s ᛊ (elder), v ᚹ and w ᚥ, x ᛪ, z ᛎ, ø ᚯ (medieval). j = ᛃ jeran, as in
+     *  the elder row. */
+    private val FUTHORC = mapOf(
+        'a' to "ᚪ", 'b' to "ᛒ", 'c' to "ᚳ", 'd' to "ᛞ", 'e' to "ᛖ", 'f' to "ᚠ", 'g' to "ᚷ", 'h' to "ᚻ",
+        'i' to "ᛁ", 'j' to "ᛃ", 'k' to "ᛣ", 'l' to "ᛚ", 'm' to "ᛗ", 'n' to "ᚾ", 'o' to "ᚩ", 'p' to "ᛈ",
+        'q' to "ᛢ", 'r' to "ᚱ", 's' to "ᛊ", 't' to "ᛏ", 'u' to "ᚢ", 'v' to "ᚹ", 'w' to "ᚥ", 'x' to "ᛪ",
+        'y' to "ᚣ", 'z' to "ᛎ", 'æ' to "ᚫ", 'ø' to "ᚯ", 'å' to "ᚪᚪ", 'ä' to "ᚫ", 'ö' to "ᚯ",
+    )
+
     private fun table(r: Row) = when (r) {
         Row.ELDER -> ELDER
         Row.YOUNG -> YOUNG
         Row.MEDIEVAL -> MEDIEVAL
+        Row.FUTHORC -> FUTHORC
     }
 
     /** Rune -> the letter it is read back as when the keyboard has no record
@@ -79,6 +109,7 @@ object Runes {
         Row.ELDER to "abdefghiklmnoprstuvzcjqwy",
         Row.YOUNG to "aiukbtsofhlmnræøåcdegjpqvwxyz",
         Row.MEDIEVAL to "abcdefghiklmnopqrstuvwxyzæøåj",
+        Row.FUTHORC to "abcdefghijklmnopqrstuvwxyzæø",
     )
     private val BACK: Map<Row, Map<Char, Char>> = Row.values().associateWith { r ->
         val b = HashMap<Char, Char>()
