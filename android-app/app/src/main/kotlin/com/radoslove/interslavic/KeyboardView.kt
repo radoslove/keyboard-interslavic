@@ -4340,8 +4340,10 @@ class KeyboardView(
     private val SIZES: List<Int> get() = listOf(100, 90, 80)
     /** Owner 261129: words, not per cent. */
     private val SIZE_NAMES: Map<Int, String> get() = mapOf(100 to "max", 90 to "med", 80 to "min")
-    /** Held on the emoji key (owner 261129): text emoticons, then signs. */
-    private val EMOTICONS: List<String> get() = listOf(":)", ";)", ":D", ":(", ":P", "<3", "✓", "★", "♥")
+    /** Held on the emoji key (owner 261129, variant A widened): from glad to
+     *  sad, the ones people bring from other phones, then hearts and signs. */
+    private val EMOTICONS: List<String> get() =
+        listOf(":)", ":D", "xD", ";)", ":P", ":*", ":O", ":/", ":(", ":'(", "<3", "♥", "★", "✓")
 
     private fun sizePct(): Int =
         context.getSharedPreferences("isv_collector", Context.MODE_PRIVATE).getInt(SIZE_KEY, 100)
