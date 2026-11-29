@@ -19,7 +19,10 @@ import java.io.InputStreamReader
  */
 object Dictionary {
 
-    private class Entry(val word: String, val freq: Int)
+    private class Entry(val word: String, val freq: Int, val vulgar: Boolean = false)
+
+    /** Swearing offered and glided (see [Vulgar]); off by default. */
+    @Volatile var vulgarOn = false
 
     /** Asset per language; see [Lang]. */
     private fun asset(lang: String) = "main_$lang.combined"
@@ -35,7 +38,10 @@ object Dictionary {
 
     /** Idempotent; makes the keyboard's current language the active list and
      *  kicks off its background load the first time. */
-    fun ensureLoaded(context: Context) = use(context, Lang.current(context))
+    fun ensureLoaded(context: Context) {
+        vulgarOn = Vulgar.on(context)
+        use(context, Lang.current(context))
+    }
 
     /** Switch the active list to [lang]; until it has loaded, [suggest] is empty. */
     @Synchronized
@@ -54,6 +60,7 @@ object Dictionary {
         var arr: Array<Entry>? = null
         try {
             val list = ArrayList<Entry>(if (lang == Lang.PL) 410_000 else 250_000)
+            val vulgar = Vulgar.regex(context, lang)
             context.assets.open(asset(lang)).use { stream ->
                 BufferedReader(InputStreamReader(stream, Charsets.UTF_8)).use { br ->
                     var line = br.readLine()
@@ -64,7 +71,7 @@ object Dictionary {
                             if (fi > 5) {
                                 val w = s.substring(5, fi)
                                 val f = s.substring(fi + 3).toIntOrNull() ?: 0
-                                if (w.isNotEmpty()) list.add(Entry(w, f))
+                                if (w.isNotEmpty()) list.add(Entry(w, f, vulgar?.containsMatchIn(w) == true))
                             }
                         }
                         line = br.readLine()
@@ -134,6 +141,7 @@ object Dictionary {
                 if (!e.word.startsWith(start)) break
                 i++
                 budget--
+                if (e.vulgar && !vulgarOn) continue
                 val exact = form == 0 && foldedStartsWith(e.word, typed)
                 if (!exact && !(german && umlautBlindStartsWith(e.word, typed))) continue
                 if (!exact && topWords.contains(e.word)) continue
@@ -610,6 +618,7 @@ object Dictionary {
             val e = arr[ix]
             val w = e.word
             if (w.length < 2 || w.length > maxLen) continue
+            if (e.vulgar && !vulgarOn) continue
             // Both gates admit EITHER route of a Cyrillic digraph word: the
             // glide may have started on `љ` or on `l`. Still allocation free -
             // these two lines run over every entry on every decode.

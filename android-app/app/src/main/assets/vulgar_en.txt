@@ -1,0 +1,16 @@
+# English words the keyboard does not offer while the swearing switch is off
+# (owner 261130). One regular expression per line, whole lowercase word.
+# Left out on purpose: words with an innocent everyday sense (cock, dick,
+# pussy, bastard, piss, retard, damn, hell).
+fuck
+^(?:bull|horse|dip|chicken|apes|holy)?shit
+^cunt
+^bitch
+^(?:ass|arse)hole
+^dickhead
+^twat
+^wank
+^slut
+^whore
+^fag(?:s|got|gots)?$
+^nigg(?:er|ers|a|as)$

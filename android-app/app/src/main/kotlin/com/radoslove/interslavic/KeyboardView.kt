@@ -1349,6 +1349,15 @@ class KeyboardView(
                 { Theme.set(context, Theme.DARK); service.rebuildView(true) }),
         ))
 
+        // Swearing (owner 261130): off by default for a 13+ rating; the
+        // words stay in the dictionary and come back when this is on.
+        header("🤬")
+        val sw = Vulgar.on(context)
+        choices(listOf(
+            Triple("✕", !sw, { Vulgar.set(context, false); service.rebuildView(true) }),
+            Triple("✓", sw, { Vulgar.set(context, true); service.rebuildView(true) }),
+        ))
+
         // Keyboard height (owner 261129). Numbers, not words: nothing to
         // translate, and the arrow reads the same in every language.
         header("↕")

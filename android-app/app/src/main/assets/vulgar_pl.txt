@@ -1,0 +1,19 @@
+# Polish words the keyboard does not offer while the swearing switch is off
+# (owner 261130: kept for those who want them, off by default for a 13+
+# rating). One regular expression per line, matched against the whole
+# lowercase word; the dictionary keeps the words, so they can still be typed
+# letter by letter. Checked against main_pl.combined: ~2300 forms, and the
+# innocent look-alikes stay out (zakochuje, dowcip, ciotka, ciotunia, obcuje,
+# dupleks, pedał).
+^(?:za|wy|po|z|s|roz|prze|od|na|do|u|o|w|ob|nad|pod|przy|we|ze|wz|ws|powy|pona|wpier|wypier|zapier|popier|spier|rozpier|odpier|napier|opier|przepier|dopier|upier)?(?:jeb|pierdol|pierdal|chuj|huj|pizd|piźd)
+^(?:za|wy|po|o|ob|na|ze|do|u|prze|przy)?sr(?:a[ćłjmnlcsjąś]|ań|aj|ał|am|asz|ają|ali|ała|ało|any|ane|ana|anie|ani|ajcie|ac|aluch)
+^(?:s|wy|o|ze|do|po|na|za)?kurw
+^skurw
+^cip(?!ł|i[ae]$)
+^kutas
+^fiut
+^dup(?!l|ont)
+^gówn
+^ciot(?!k|ecz|uch|un|ce)
+^cwel
+^dziwk
