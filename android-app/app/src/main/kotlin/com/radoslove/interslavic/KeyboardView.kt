@@ -583,7 +583,8 @@ class KeyboardView(
     private var langRows = 1
     private var langSel = 0
 
-    private fun showLangList(tv: TextView, langs: List<String>, selected: String? = null) {
+    private fun showLangList(tv: TextView, langs: List<String>, selected: String? = null,
+                             fixedRows: Int? = null) {
         langLabel = { Lang.label(it) }
         val row = tv.parent as? android.view.View ?: return
         hideKeyPreview()
@@ -591,7 +592,7 @@ class KeyboardView(
         val centre = row.left + tv.left + tv.width / 2f
         val n = langs.size
         langRowH = dp(40).toFloat()
-        val maxRows = maxOf(1, ((keyTop - dp(6)) / langRowH).toInt())
+        val maxRows = fixedRows ?: maxOf(1, ((keyTop - dp(6)) / langRowH).toInt())
         val cols = (n + maxRows - 1) / maxRows
         langRows = (n + cols - 1) / cols
         langColW = minOf(dp(170).toFloat(), (width - dp(4)).toFloat() / cols)
@@ -599,7 +600,10 @@ class KeyboardView(
         langLeft = (centre - w / 2f).coerceAtMost(width - w - dp(2)).coerceAtLeast(dp(2).toFloat())
         langTop = (keyTop - dp(4) - langRowH * langRows).coerceAtLeast(0f)
         langItems = langs
-        langSel = langs.indexOf(selected ?: Lang.current(context)).coerceAtLeast(0)
+        // A grid of rows (the emoji key) opens with nothing chosen: only the
+        // grid itself selects, like the other function-key strips.
+        langSel = if (fixedRows != null) -1
+            else langs.indexOf(selected ?: Lang.current(context)).coerceAtLeast(0)
         invalidate()
     }
 
@@ -1108,7 +1112,10 @@ class KeyboardView(
             // A drawn face instead of the colour 😀 (iOS d8538ba).
             it.foreground = SmileyIcon(context, dark, cText)
             it.contentDescription = "Emoji"
-            holdStrip(it, EMOTICONS) { e -> tapEmoji(e, remember = false, raw = true) }
+            holdGrid(it, EMOTICON_ROWS) { e ->
+                // Picture emoji join the recents of the emoji panel, text ones do not.
+                tapEmoji(e, remember = e.any { c -> Character.isSurrogate(c) }, raw = true)
+            }
         })
         b.addView(spaceKey(if (scripts) 3.45f else 4.65f))
         b.addView(symbolKey('.', 0.9f, Layout.periodHold(Lang.current(context))))
@@ -1153,6 +1160,56 @@ class KeyboardView(
                     flickHandler.removeCallbacks(longPress)
                     tv.isPressed = false
                     closePopup()
+                    true
+                }
+                else -> false
+            }
+        }
+    }
+
+    /** Like [holdStrip], but the hold opens a GRID, one group per row
+     *  ([rows], top row first): tap keeps the key's action, lifting on a cell
+     *  types it, lifting anywhere else does nothing. */
+    private fun holdGrid(tv: TextView, rows: List<List<String>>, type: (String) -> Unit) {
+        val nRows = rows.size
+        val nCols = rows.maxOf { it.size }
+        // The list is filled column by column: item (col, row) sits at col * rows + row.
+        val items = ArrayList<String>(nRows * nCols)
+        for (c in 0 until nCols) for (r in 0 until nRows) items.add(rows[r].getOrElse(c) { "" })
+        val tap = { tv.performClick() }
+        tv.isLongClickable = false
+        var held = false
+        val hold = Runnable {
+            held = true
+            showLangList(tv, items, fixedRows = nRows)
+            langLabel = { it }
+            tv.isPressed = false
+        }
+        tv.setOnTouchListener { _, e ->
+            when (e.actionMasked) {
+                MotionEvent.ACTION_DOWN -> {
+                    held = false
+                    tv.isPressed = true
+                    (tv.parent as? android.view.ViewGroup)?.requestDisallowInterceptTouchEvent(true)
+                    flickHandler.postDelayed(hold, longPressMs)
+                    true
+                }
+                MotionEvent.ACTION_MOVE -> {
+                    if (langItems != null) moveLangList(tv, e.x, e.y)
+                    true
+                }
+                MotionEvent.ACTION_UP -> {
+                    flickHandler.removeCallbacks(hold)
+                    tv.isPressed = false
+                    (tv.parent as? android.view.ViewGroup)?.requestDisallowInterceptTouchEvent(false)
+                    val pick = closeLangList()
+                    if (pick != null && pick.isNotEmpty()) type(pick) else if (!held) tap()
+                    true
+                }
+                MotionEvent.ACTION_CANCEL -> {
+                    flickHandler.removeCallbacks(hold)
+                    tv.isPressed = false
+                    closeLangList()
                     true
                 }
                 else -> false
@@ -4340,10 +4397,16 @@ class KeyboardView(
     private val SIZES: List<Int> get() = listOf(100, 90, 80)
     /** Owner 261129: words, not per cent. */
     private val SIZE_NAMES: Map<Int, String> get() = mapOf(100 to "max", 90 to "med", 80 to "min")
-    /** Held on the emoji key (owner 261129, variant A widened): from glad to
-     *  sad, the ones people bring from other phones, then hearts and signs. */
-    private val EMOTICONS: List<String> get() =
-        listOf(":)", ":D", "xD", ";)", ":P", ":*", ":O", ":/", ":(", ":'(", "<3", "♥", "★", "✓")
+    /** Held on the emoji key (owner 261129): a grid of four groups, one per
+     *  row, the text ones nearest the thumb - glad to sad, then hearts and
+     *  signs, then the picture faces and the hands and hearts people reach for
+     *  on other phones. Top row first. */
+    private val EMOTICON_ROWS: List<List<String>> get() = listOf(
+        listOf("👍", "👌", "🙏", "👏", "💪", "❤️", "🔥", "🎉"),
+        listOf("😂", "😊", "😍", "😘", "😉", "😎", "🤔", "😢"),
+        listOf(":(", ":'(", "<3", "♡", "★", "✓", "^^", ":-)"),
+        listOf(":)", ":D", "xD", ";)", ":P", ":*", ":O", ":/"),
+    )
 
     private fun sizePct(): Int =
         context.getSharedPreferences("isv_collector", Context.MODE_PRIVATE).getInt(SIZE_KEY, 100)
