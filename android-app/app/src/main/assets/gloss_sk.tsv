@@ -317,6 +317,7 @@ domino	domino
 autor	autor
 mucha	mucha
 banka	bank
+troska	żużel
 nos	nos
 alkohol	alkohol
 hokej	hokej
@@ -924,7 +925,7 @@ sa	się
 filip	rozum
 kúpiť	kupić
 mačka	kot
-kočka	o dziewczynie
+kočka	cizia
 sova	Strix
 chlieb	chleb
 krysa	szczur
@@ -991,7 +992,7 @@ kuku	kuku – odgłos kukułki
 kamera	kamera
 kana	paciorecznik
 karibu	renifer
-ryby	od
+ryby	ryba
 denne	dziennie
 fara	plebania
 centimeter	centymetr – setna część metra
@@ -1759,8 +1760,8 @@ analista	rocznikarz
 anekdota	anegdota
 antidotum	odtrutka
 ara	ara
-blíženci	od
-váhy	od
+blíženci	Bliźniak
+váhy	waga
 akvadukt	akwedukt
 akvárium	akwarium - zbiornik z wodą
 bod	punkt
@@ -2137,7 +2138,7 @@ axón	akson
 neutrum	rodzaj nijaki
 historik	historyk
 nohavice	spodnie
-nohavice	od
+nohavice	nogawka
 strnisko	ściernisko
 diplomacia	dyplomacja
 meteorit	meteoryt
@@ -2676,7 +2677,7 @@ kinematický	kinematyczny
 kyvadlo	wahadło
 látka	substancja
 molekula	molekuła
-nabitý	o broni palnej
+nabitý	nabity - całkowicie wypełniony
 objem	objętość
 plazma	osocze
 pól	biegun – punkt na powierzchni Ziemi
@@ -2922,7 +2923,6 @@ sekáč	przecinak
 semiš	zamsz
 spodky	kalesony
 šaty	suknia
-šaty	od
 trend	trend
 tričko	koszulka
 župan	żupan
@@ -3013,11 +3013,11 @@ gól	bramka
 hradba	mur
 konečný	końcowy
 odveta	odwet
-penalta	w piłce nożnej
+penalta	rzut karny
 robinzonáda	robinsonada
 roh	róg
 útočník	napastnik
-červená	od
+červená	czerwony
 červená	czerwone
 helma	hełm
 hokejista	hokeista
@@ -3182,7 +3182,7 @@ smog	smog
 drobné	drobne
 balík	paczka
 chuj	chuj
-chuj	o osobie
+chuj	chuj
 pizda	pizda – żeński narząd płciowy
 telegram	telegram
 roaming	roaming
@@ -4900,11 +4900,10 @@ prvý	pierwszy
 ateistický	ateistyczny
 glejt	glejt
 archa	zob. Noemova archa
-mufti	w islamie
+mufti	mufti
 hmota	materia
 čakať	czekać
 noviny	gazeta
-noviny	od
 obloha	niebo
 domov	dom rodzinny
 domov	do kraju
@@ -4928,7 +4927,6 @@ lotos	Nelumbo
 fric	szkop
 letieť	lecieć
 peniaze	pieniądze
-peniaze	od
 počet	ilość
 poznať	znać
 mnohý	wiele
@@ -4981,7 +4979,7 @@ marabut	marabut
 marabut	marabut
 individualista	indywidualista
 sedemsto	siedemset
-má	od
+má	mieć
 slnce	słońce
 ovocie	owoc
 hôrka	od hora
@@ -5788,7 +5786,7 @@ milimeter	milimetr
 milimetrový	milimetrowy
 reťaz	łańcuch
 rezance	kluski
-rezance	od
+rezance	makaron krajanka
 rezať	ciąć
 rezervovať	rezerwować / zarezerwować
 riskovať	ryzykować / zaryzykować
@@ -7641,7 +7639,7 @@ túžba	żądza
 zvieratko	zwierzątko
 morálnosť	moralność
 morálne	moralnie
-morálne	od
+morálne	moralny
 rôzny	różny
 problematika	problematyka
 laboratórny	laboratoryjny
@@ -8473,7 +8471,7 @@ vizionár	wizjoner
 vizionárka	wizjonerka
 dážďovník	jerzyk
 hlaholka	Bucephala
-poddajný	o materiale
+poddajný	uległy
 vizionársky	wizjonerski
 vizionárstvo	wizjonerstwo
 návšteva	wizyta
@@ -9307,7 +9305,7 @@ korupcia	korupcja
 korupčný	korupcyjny
 leukocyt	leukocyt
 južnoslovanský	południowosłowiański
-baktérie	od
+baktérie	bakteria
 motocykel	motocykl
 motocyklový	motocyklowy
 prasiatko	prosiątko
@@ -9768,7 +9766,7 @@ mestic	Metys
 otepľovanie	ocieplenie
 globálny	globalny
 globálne	globalnie
-globálne	od
+globálne	globalny
 kultivácia	kultywacja
 kultivovať	kultywować
 kulturista	kulturysta
@@ -10348,7 +10346,6 @@ trvalosť	trwałość
 ondulácia	ondulacja
 natrvalo	na stałe
 trvalá	trwała
-trvalá	od
 tunelový	tunelowy
 typizácia	typizacja
 typizovať	typizować
@@ -11054,7 +11051,7 @@ luteínový	luteinowy
 novoročný	noworoczny
 mikulášsky	mikołajowy
 dušičkový	zaduszny
-dušičkový	o nastroju
+dušičkový	dżdżysty
 rejda	reda
 legíny	leginsy
 svätomartinský	świętomarciński
@@ -11445,7 +11442,7 @@ baránok	baranek
 pasívny	pasywny
 pasívnosť	pasywność
 pasívne	pasywnie
-pasívne	od
+pasívne	pasywny
 oranžovohlavý	pomarańczowogłowy
 hnedohlavý	brązowogłowy
 ružovohlavý	różowogłowy
@@ -13324,6 +13321,7 @@ demokratizačný	demokratyzacyjny
 egoistický	egoistyczny
 egoisticky	egoistycznie
 trenčiansky	trenczyński
+báťuška	ojciec albo starszy
 bzukot	brzęczenie
 zvukovo	dźwiękowo
 revať	ryczeć
@@ -14549,7 +14547,7 @@ hlasový	głosowy
 hlasovo	głosowo
 hlucho	głucho
 hluchá	głucha
-hluchá	od
+hluchá	głuchy
 ohlušovať	ogłuszać
 škapuliar	szkaplerz
 plutokratický	plutokratyczny
@@ -16899,7 +16897,7 @@ príbuzenstvo	pokrewieństwo
 rodinne	rodzinnie
 rodinka	rodzinka
 rodičia	rodzice
-rodičia	od
+rodičia	rodzic
 podpísať	podpisać
 podpisovať	podpisywać
 zapisovať	zapisywać
@@ -17027,7 +17025,7 @@ generálsky	generalski
 baziliánsky	bazyliański
 neurónový	neuronowy
 nezamestnaná	bezrobotna
-nezamestnaná	od
+nezamestnaná	bezrobotny
 helvétsky	helwecki
 guvernérsky	gubernatorski
 baktericídny	bakteriobójczy
@@ -18242,7 +18240,7 @@ ampérometria	amperometria
 ampérometrický	amperometryczny
 ampérsekunda	amperosekunda
 alchymický	alchemiczny - związany z alchemią
-dedinka	wioska
+dedinka	dedina
 antislovenský	antysłowacki
 provensalčina	dialekt prowansalski
 atlantský	atlancki - dot. Atlanty w St. Zj
@@ -18582,7 +18580,7 @@ anhydrid	bezwodnik
 anizotropia	anizotropia
 anizotropný	anizotropowy
 kruhy	kółka
-kruhy	od
+kruhy	koło
 poliš	policjant
 obohatiť	wzbogacić
 obohatiť	wzbogacić się
@@ -19789,7 +19787,7 @@ harpunár	harpunnik
 harpúnový	harpunowy
 harpunársky	harpunniczy
 harpúnovať	polować harpunem
-harpúnka	od
+harpúnka	harpúna → harpun
 herbár	zielnik
 herbárový	zielnikowy
 herbicíd	herbicyd
@@ -21839,8 +21837,8 @@ kosákovite	sierpowato
 kosáčikovitý	sierpikowy
 kosáčikový	sierpikowy
 kočiš	woźnica
-kŕkať	o żabie
-zakŕkať	o żabie
+kŕkať	rechotać
+zakŕkať	zarechotać
 kŕk	dźwięk wydawany przez żabę
 kŕŕ	dźwięk wydawany przez żabę
 kŕ	dźwięk wydawany przez żabę
@@ -21873,7 +21871,7 @@ zúžiť	zwęzić
 zúžiť	zwęzić się
 zužovať	zwężać
 zužovať	zwężać się
-presiaknuť	o cieczy
+presiaknuť	przesiąknąć
 piest	tłok
 pevnosť	twierdza
 afektovať	afektować
@@ -22085,7 +22083,7 @@ rudo	imię męskie Rudolf
 maťo	imię męskie Marcin
 hlupaňa	głupia albo bezmyślna kobieta
 acidofilný	kwasolubny
-gajdošík	od
+gajdošík	gajdoš → dudziarz
 generózny	hojny
 grátis	gratis
 grátis	gratisowy
@@ -22852,7 +22850,7 @@ bleskozvodový	piorunochronowy
 hromozvodný	piorunochronowy
 exitovať	umrzeć
 ofsajdový	ofsajdowy
-cimpr-campr	tylko we frazie
+cimpr-campr	na cimpr-campr
 kardamómový	kardamonowy
 alofán	allofan
 fosfán	fosfowodór
@@ -23502,7 +23500,7 @@ duralumíniový	duraluminiowy
 durák	dureń
 harmónium	fisharmonia
 kondomínium	kondominium
-trívium	trywium
+trívium	gramatyka
 trícium	tryt
 prócium	prot
 vádium	wadium
@@ -24223,7 +24221,7 @@ antiluetikum	lek przeciwkiłowy
 lauda	lauda
 myšací	mysi – związany z myszą
 sejfový	sejfowy
-blížny	bliźni – w chrześcijaństwie
+blížny	każdy człowiek względem drugiego
 biliardista	bilardzista
 biliardistka	bilardzistka
 masírovať	masować
@@ -24706,7 +24704,7 @@ darca	darczyńca
 dedinôčka	wioseczka
 dejinotvorný	dziejotwórczy
 demikát	zupa z bryndzy
-demikátový	od
+demikátový	demikát
 dereš	ława
 deväťsil	Petasites
 diftín	dewetyna
@@ -25324,7 +25322,7 @@ pudovo	instynktownie
 akrový	akrowy
 terabajt	terabajt
 prepona	przeciwprostokątna
-karantén	od
+karantén	kwarantanna – odosobnienie chorych
 tetivový	cięciwy
 enzymopatia	enzymopatia
 samizdat	samizdat
@@ -25408,6 +25406,7 @@ karburátorový	gaźnikowy
 vlhkomer	wilgotnościomierz
 vetromer	wiatromierz
 katapultový	katapultowy
+gabo	imię męskie Gabriel
 desaťtisícina	jedna dziesięciotysięczna
 dlhonohý	długonogi
 krokodílí	krokodyli
@@ -25563,7 +25562,7 @@ smena	zmiana – określony czas
 starnutie	starzenie
 antitrustový	antytrustowy
 antitrastový	antytrustowy
-chobotnatý	o zwierzęciu
+chobotnatý	mający trąbę
 cicina	chuj – prącie
 desiata	dziesiąta
 dohľadnosť	widoczność
@@ -25799,7 +25798,7 @@ krčah	dzban
 krókus	krokus
 konfliktný	konfliktowy
 holopysk	gołowąs
-neoperený	o ptakach
+neoperený	nieopierzony
 podlhovastý	podłużny
 harfovitý	harfowaty – podobny harfie
 harfový	harfowy
@@ -26581,9 +26580,8 @@ vzorný	wzorowy – taki
 panovať	panować
 dámsky	damski – przeznaczony dla kobiet
 dámsky	jak dama
-generálmajor	generał major – w wojsku słowackim
-generálplukovník	generał pułkownik – w wojsku słowackim
-generálporučík	generał porucznik – w wojsku słowackim
+generálmajor	drugi stopień generalski
+generálporučík	trzeci stopień generalski
 genmjr.	generálmajor → generał major
 gaučo	gauczo
 gaučovský	gauczański
@@ -27362,8 +27360,8 @@ velocipedista	rowerzysta
 utrakvista	utrakwista
 utrakvizmus	utrakwizm
 utrakvistický	utrakwistyczny
-kališník	kalikstyn
-kališnícky	utrakwistyczny
+kališník	husyta
+kališnícky	husycki
 ultranacionalizmus	skrajny nacjonalizm
 ultranacionalista	skrajny nacjonalista
 ultranacionalistka	skrajna nacjonalistka
@@ -28312,7 +28310,7 @@ malomocenstvo	trąd
 malomocný	trędowaty
 malomocný	trędowaty
 malomocná	trędowata
-malomocná	ż od
+malomocná	malomocný
 pelagra	pelagra
 hemisférický	półkulowy
 lokňa	lok
@@ -28617,8 +28615,8 @@ paľo	imię męskie Paweł
 dračka	bijatyka
 doparoma	do diabła
 doparoma	do diabła
-husárik	od
-husáriček	od
+husárik	husár → huzar
+husáriček	husár → huzar
 husárčiť	służyć u huzarów
 hotovizeň	gotówka
 hotové	gotówka
@@ -28924,7 +28922,7 @@ ocieľka	ostrzałka
 odchýlka	odchylenie
 hrebienka	Cynosurus
 seldžucký	seldżucki
-upomienka	poprawnie
+upomienka	zob. spomienka
 škôlka	przedszkole
 plienkový	pieluchowy
 mechatronický	mechatroniczny
@@ -29920,7 +29918,7 @@ nešpory	nieszpory
 nešpor	nieszpory
 nešporový	nieszporny
 nešporný	nieszporny
-vešpery	w tekstach katolickich
+vešpery	nieszpory
 kompletórium	kompleta
 mozarabský	mozarabski
 katechumenát	katechumenat
@@ -30005,7 +30003,7 @@ bergsonovský	bergsonowski
 bergmanovský	bergmanowski
 bergmanovsky	jak u Bergmana
 bergénia	bergenia
-krátkosrstý	o zwierzętach
+krátkosrstý	krótkowłosy
 sánsky	saaneński
 čiernokrký	czarnoszyi
 lipican	koń lipicański
@@ -30596,7 +30594,7 @@ multicyklónový	multicykonowy
 ľubovníkový	dziurawcowy
 kalíškatý	kielichowaty
 pivonkový	piwoniowy
-mohykán	tylko w związku
+mohykán	posledný mohykán
 voľnosť	swoboda
 aeromechanický	aeromechaniczny
 aerosólový	aerozolowy – związany z aerozolami
@@ -30768,7 +30766,7 @@ spodnica	halka
 spodnička	halka
 prstienok	pierścionek
 protuberancia	protuberancja
-náušnička	od
+náušnička	náušnica → kolczyk
 countryový	country
 bielizniarsky	bieliźniarski
 bielizňový	bieliźniany
@@ -31719,7 +31717,7 @@ uhličitý	węglowy
 statív	statyw
 lanový	linowy
 podošvový	podeszwowy
-podošvička	od
+podošvička	podeszwa
 sprejovať	sprejować
 sprejový	sprejowy
 obliečka	pościel
@@ -32032,7 +32030,7 @@ krstná	chrzestna
 krstný	chrzestny
 diviačica	samica dzika
 diviačik	dziczek
-modlitbička	od
+modlitbička	modlitwa
 medvedík	niedźwiadek
 ideálčiť	idealizować
 nakvapkať	nakapać
@@ -32179,7 +32177,7 @@ kontaminácia	kontaminacja
 nezvyčajný	niezwyczajny
 formikárium	formikarium
 eukalyptol	eukaliptol
-krvička	od
+krvička	krew
 infektológ	infekcjolog
 kamarátstvo	kamractwo
 znalkyňa	znawczyni
@@ -32198,7 +32196,7 @@ transvestita	transwestyta
 aromatáza	aromataza
 minipivovar	minibrowar
 reštauračný	restauracyjny
-pivovarček	od
+pivovarček	browar
 kozmetický	kosmetyczny
 strúhanka	bułka tarta
 syrár	serowar
@@ -34135,6 +34133,7 @@ novokuzneck	Nowokuźnieck
 lipeck	Lipieck
 iravadi	Irawadi
 hodiny	Zegar
+zuzanka	Zuzana
 helén	Hellen
 ofélia	Ofelia – księżyc Urana
 triglav	Trzygłów
@@ -35308,6 +35307,8 @@ mordviansko	Mordowia
 mordva	Mordwa - współcz. Mordowia
 evenkyňa	Ewenka
 evenk	Ewenk
+evenkia	Ewenkia - zastąpiona przez nazwę Evensko
+evensko	Ewenkia - zastąpiła nazwę Evenkia
 evenka	Ewenijka
 even	Ewen
 tunguz	Tunguz

@@ -26,11 +26,12 @@ via	ulica
 via	przez
 via	stąd
 te	ciebie
+tempi	czas
 tra	wśród
 a	pierwsza litera włoskiego alfabetu
-a	… służący do określenia…
 ad	zob. a
 al	przyimek a + rodzajnik określony il
+ali	skrzydło
 alt	stój!
 alt	rozkaz zatrzymania się
 ananas	ananas
@@ -44,10 +45,11 @@ boa	boa
 boa	boja
 ci	nas
 col	przyimek con + rodzajnik określony il
-da	określający kierunek
+da	z
 do	do
 e	piąta litera włoskiego alfabetu
 e	i
+far	robić
 flirt	flirt
 gas	gaz
 golf	golf
@@ -63,6 +65,7 @@ lek	lek
 lev	lew
 li	używany do określenia dat
 li	ich
+mar	morze
 nenia	pieśń żałobna
 net	net
 nome	imię
@@ -71,9 +74,12 @@ nord	północny
 o	trzynasta litera włoskiego alfabetu
 o	lub
 o	o
+parti	poród
+parti	poród
 pel	zob. per + il
 per	przez
 pera	gruszka
+pere	gruszka
 persona	osoba
 pus	ropa
 rap	rap
@@ -108,6 +114,7 @@ omega	omega
 bimba	dziewczynka
 mela	jabłko
 mora	Murzynka
+mora	ciemnoskóry
 night	klub nocny
 ode	oda
 okay	okay
@@ -127,6 +134,7 @@ tank	cysterna
 gloria	chwała
 gloria	Gloria
 formica	mrówka
+formica	mrówkowy
 pecunia	pieniądze
 mare	morze
 terra	świat
@@ -187,12 +195,14 @@ abaco	abak
 abat-jour	abażur
 abbate	zob. abate
 abbatessa	przeorysza
+abbreviato	streszczać
 abbreviatura	skrócenie
 ablativo	ablatyw
 abrasivo	ścierny
 abrasivo	materiał ścierny
 acacia	akacja
 accelerando	accelerando
+accelerando	przyśpieszać
 accendibile	zapalny
 accensibile	zob. accendibile
 accento	akcent
@@ -217,6 +227,7 @@ acrobata	akrobatka
 acrobaticamente	akrobatycznie
 aculeo	cierń
 acustica	akustyka
+acustica	akustyczny
 acusticamente	akustycznie
 adagio	sentencja
 adagio	z wolna
@@ -244,9 +255,11 @@ aerometro	aerometr
 aeronauta	pilot aerostatu
 aeronauta	pilotka aerostatu
 aeronautica	żegluga powietrzna
+aeronautica	lotniczy
 aeronave	sterowiec
 aeroporto	port lotniczy
 aerostatica	aerostatyka
+aerostatica	aerostatyczny
 aerostato	aerostat
 affabile	uprzejmy
 affollamento	tłok
@@ -289,6 +302,7 @@ alibi	alibi
 alienabile	zbywalny
 alienista	psychiatra
 alimentari	artykuły spożywcze
+alimentari	żywnościowy
 alimento	pożywienie
 alizarina	alizaryna
 allegoria	alegoria
@@ -302,6 +316,7 @@ alpinismo	alpinizm
 alpinista	alpinista
 alpinista	alpinistka
 alternativa	następowanie po sobie
+alternativa	przemienny
 altimetro	wysokościomierz
 altisonante	głośny
 alto	wysoki
@@ -317,9 +332,11 @@ amalgama	amalgamat
 amante	kochanek
 amante	kochanka
 amante	kochający
+amate	kochany
 ambiente	okolica
 ambito	poszukiwany
 ambito	krąg
+ambito	starać się
 ambivalente	ambiwalentny
 ambra	bursztyn
 ambrosia	ambrozja
@@ -353,6 +370,7 @@ anemometro	anemometr
 anemone	anemon
 anemoscopio	anemoskop
 angelica	dzięgiel
+angelica	anielski
 angiologia	angiologia
 anglicanismo	zob. anglicanesimo
 anglicano	anglikański
@@ -407,6 +425,7 @@ apologo	apolog
 apostasia	apostazja
 apostolato	apostolat
 apparato	aparat
+apparato	przygotować
 apparentemente	pozornie
 appartamento	mieszkanie
 appendice	dodatek
@@ -486,6 +505,7 @@ astrologo	astrolog
 astronauta	astronauta
 astronauta	astronautka
 astronautica	astronautyka
+astronautica	astronautyczny
 astronave	statek kosmiczny
 astronomia	astronomia
 astronomo	astronom
@@ -500,6 +520,7 @@ atomo	atom
 atroce	straszny
 attaccamento	przywiązanie
 attendente	ordynans
+attendente	czekać
 attentato	zamach
 attributo	cecha
 audace	śmiały
@@ -541,6 +562,7 @@ acre	cierpki
 adolescente	nastoletni
 adolescente	młodzieniec
 adolescente	nastolatka
+affluente	napływać
 affluente	dopływający
 affluente	dopływ
 albanese	albański
@@ -564,7 +586,9 @@ baionetta	bagnet
 balalaika	bałałajka
 balena	wieloryb
 baleniera	statek wielorybniczy
+baleniera	wielorybniczy
 ballerina	tancerka
+ballerina	tancerz
 ballo	taniec
 balsamo	balsam
 banana	banan
@@ -574,6 +598,7 @@ bandiera	chorągiew
 banditismo	bandytyzm
 bandito	skazany na wygnanie
 bandito	banita
+bandito	ogłaszać
 barba	broda
 barbaricamente	barbarzyńsko
 barbarismo	barbaryzm
@@ -639,6 +664,8 @@ biliardo	stół bilardowy
 bilingue	dwujęzyczny
 bimestre	okres dwóch miesięcy
 bimetallismo	bimetalizm
+binari	tor kolejowy
+binari	tor kolejowy
 binomio	dwumian
 biologia	biologia
 biologo	biolog
@@ -666,6 +693,7 @@ bosco	las
 bosniaco	bośniacki
 bosniaco	Bośniak
 botanica	botanika
+botanica	botaniczny
 botanista	botanik
 botanista	botanik
 botta	uderzenie
@@ -674,6 +702,7 @@ bove	wół
 branca	pazur
 brasiliano	brazylijski
 brasiliano	Brazylijczyk
+brave	dobry
 bravo	dobry
 bravo	brawo!
 bravo	najemny bandyta
@@ -683,6 +712,7 @@ bridge	brydż
 brigante	bandyta
 brillantina	brylantyna
 britannico	brytyjski
+broccoli	brokuł
 bromato	bromian
 bromato	zawierający brom
 bromo	brom
@@ -760,6 +790,7 @@ canoa	kanoe
 canonicamente	kanonicznie
 canonico	kanoniczny
 canonico	kanonik
+cantar	śpiewać
 cantata	kantata
 cantilena	kantylena
 cantina	piwnica
@@ -786,6 +817,7 @@ carambola	karambol
 caramello	karmel
 carbonato	węglan
 carboniera	węglarnia
+carboniera	węglowy
 carburante	paliwo
 carcere	więzienie
 carcinoma	rak
@@ -832,6 +864,7 @@ cava	kamieniołom
 cavalla	klacz
 cavalleria	kawaleria
 cavalletto	sztaluga
+cave	kamieniołom
 caverna	jaskinia
 cavia	świnka morska
 cavo	wklęsły
@@ -841,11 +874,14 @@ ceco	Czech
 cedro	cedr
 celebrante	świętujący
 celebrante	celebrans
+celebrante	sławić
 celebre	sławny
 celesta	czelesta
 celeste	niebieski
 celeste	lazur
+celeste	czelesta
 celestina	celestyn
+celestina	bladoniebieski
 celestite	celestyn
 celibato	celibat
 celibe	nieżonaty
@@ -855,6 +891,7 @@ cella	cela
 cellula	komórka
 celluloide	celuloid
 cellulosa	celuloza
+cellulosa	komórkowy
 celta	Celt
 celta	Celt
 cemento	cement
@@ -889,10 +926,12 @@ centumvirato	centumwirat
 centumviro	członek centumwiratu
 cera	wosk
 ceramica	ceramika
+ceramica	ceramiczny
 ceramista	ceramik
 ceramista	ceramik
 cerca	poszukiwanie
 cerebello	móżdżek
+ceree	woskowy
 cereo	woskowy
 certificato	zaświadczenie
 certo	pewny
@@ -926,11 +965,13 @@ cicerone	cicerone
 cimice	pluskwa
 cine	kino
 cinematica	kinematyka
+cinematica	kinematyczny
 cinemobile	kinobus
 cinese	Chińczyk
 cinese	Chinka
 cinese	chiński
 cinetica	kinetyka
+cinetica	kinetyczny
 cinquantenario	pięćdziesiąta rocznica
 circo	cyrk
 circuito	obwód
@@ -969,13 +1010,17 @@ coda	ogon
 coefficiente	współczynnik
 coercibile	dający się przymusić
 cognac	koniak
+cognate	szwagierka
+cognate	szwagier
 cognato	szwagier
 coke	koks
 colica	kolka
+colica	okrężniczy
 colla	klej
 colla	przyimek con + rodzajnik określony la
 colle	pagórek
 colle	przyimek con + rodzajnik określony le
+colle	klej
 collega	kolega
 collega	koleżanka
 collegio	kolegium
@@ -993,10 +1038,12 @@ colonnello	pułkownik
 colono	dzierżawca gruntu
 colorante	barwiący
 colorante	barwnik
+colorante	kolorować
 colorito	kolorowany
 colorito	koloryt skóry
 colosso	kolos
 coma	koma
+combattente	walczyć
 combattente	walczący
 combattente	bojownik
 combattente	bojowniczka
@@ -1010,6 +1057,7 @@ commerciante	handlowy
 commerciante	handlowiec
 commissario	komisarz
 comparabile	porównywalny
+comparative	porównawczy
 comparativo	porównawczy
 comparativo	komparatyw
 compasso	cyrkiel
@@ -1057,6 +1105,7 @@ conservativo	konserwujący
 conservativo	środek konserwujący
 considerabile	wart uwagi
 consolante	pocieszający
+consolante	pocieszyć
 consolatrice	pocieszycielka
 consulente	doradczy
 consulente	konsultant
@@ -1089,6 +1138,7 @@ convalescente	rekonwalescentka
 convento	konwent
 convincimento	przekonanie
 cooperativa	spółdzielnia
+cooperativa	współdziałający
 coperto	przykryty
 coperto	miejsce osłonięte
 copertura	pokrywanie
@@ -1097,6 +1147,7 @@ coprofagia	koprofagia
 copula	połączenie
 corallo	koral
 corda	powróz
+corde	powróz
 coreano	Koreańczyk
 coreano	koreański
 cornamusa	dudy
@@ -1126,6 +1177,7 @@ cosmopolita	kosmopolityczny
 cosmopolitismo	kosmopolityzm
 costa	żebro
 costo	koszt
+costose	drogi
 cotangente	kotangens
 cotta	komża
 crac	krach
@@ -1167,7 +1219,7 @@ cruciforme	w kształcie krzyża
 cubano	kubański
 cubano	Kubańczyk
 cubatura	kubatura
-cubiculo	w starożytności
+cubiculo	cela w ciężkim więzieniu
 cubismo	kubizm
 cubista	kubistyczny
 cubista	kubista
@@ -1188,9 +1240,11 @@ cuprite	kupryt
 cura	opieka
 curatela	kuratela
 curato	proboszcz
+curato	leczyć
 curdo	kurdyjski
 curdo	Kurd
 curvetta	od curva
+curvilinee	krzywoliniowy
 cuspide	wierzchołek
 custode	strażnik
 custode	strażniczka
@@ -1213,6 +1267,7 @@ carne	cielisty
 carro	wóz
 caso	przypadek
 cassa	skrzynia
+casse	skrzynia
 casa	dom
 daga	daga
 daltonismo	daltonizm
@@ -1220,6 +1275,7 @@ dama	dama
 darsena	basen portowy
 darwinismo	darwinizm
 data	data
+date	data
 dativo	celownikowy
 dattilo	daktyl
 dea	bogini
@@ -1242,6 +1298,7 @@ decilitro	decylitr
 decima	decyma
 decimetro	decymetr
 declino	schyłek
+decorato	dekorować
 decreto	nakaz
 deferente	odprowadzający
 deferente	nasieniowód
@@ -1316,6 +1373,7 @@ diastole	rozkurcz
 didascalia	didaskalia
 dieta	dieta
 dietetica	dietetyka
+dietetica	dietetyczny
 differente	różny
 difficile	trudny
 dignitario	dygnitarz
@@ -1326,6 +1384,7 @@ dilettante	amatorski
 diligente	pilny
 diluvio	potop
 diminuendo	odjemna
+diminuendo	zmniejszać
 diminutivo	zdrobniały
 diminutivo	zdrobnienie
 dinosauro	dinozaur
@@ -1334,6 +1393,7 @@ diocesano	diecezjanin
 diorama	diorama
 diploma	dyplom
 diplomatica	dyplomatka
+diplomatica	dyplomatyczny
 diplomatico	dyplomatyczny
 diplomatico	dyplomata
 diplomato	dyplomowany
@@ -1343,12 +1403,14 @@ dipsomania	dipsomania
 dirigente	kierujący
 dirigente	kierownik
 dirigente	kierowniczka
+dirigente	skierować
 disaccordo	dysharmonia
 disastro	kataklizm
 discanto	najwyższy głos w zespole
 discernibile	dostrzegalny
 disciplina	dyscyplina
 discordante	niezgodny
+discordante	nie zgadzać się
 discorde	niezgodny
 discutibile	dyskusyjny
 disgusto	niesmak
@@ -1368,6 +1430,7 @@ divertente	zabawny
 divertimento	rozrywka
 dividendo	dzielna
 dividendo	od dividere
+divinatori	wróżbiarski
 divino	boży
 divisibile	podzielny
 docente	wykładający
@@ -1404,6 +1467,7 @@ dubitabile	niepewny
 ducato	tytuł książęcy
 duce	wódz
 duchessa	księżna
+pani	chleb
 durabile	trwały
 duumviro	duumwir
 porca	świnia
@@ -1470,6 +1534,7 @@ eremo	pustelnia
 ergonomia	ergonomia
 ergonomicamente	ergonomicznie
 erica	wrzosiec
+erosive	erozyjny
 erudito	erudyta
 erudito	uczony
 estate	lato
@@ -1515,6 +1580,7 @@ feltro	filc
 femore	kość udowa
 feretro	przystrojona trumna
 ferma	okres służby wojskowej
+ferma	nieruchomy
 fermentabile	zdolny do fermentacji
 feroce	dziki
 ferro	żelazo
@@ -1564,6 +1630,7 @@ franco	frank
 frangia	frędzla
 frequente	częsty
 frequentemente	często
+frigorifere	oziębiający
 frumento	pszenica
 fulmine	piorun
 fumo	dym
@@ -1584,6 +1651,7 @@ filo	nić
 folle	szalony
 folle	szaleniec
 folle	szalona
+folle	rzesza
 fortuna	los
 francese	francuski
 francese	Francuz
@@ -1605,6 +1673,7 @@ gastronomia	gastronomia
 gastroscopia	gastroskopia
 gastroscopio	gastroskop
 gelatina	żelatyna
+gelato	zamrozić
 gelato	zamrożony
 gelato	lody
 gemma	klejnot
@@ -1755,14 +1824,15 @@ impressionismo	impresjonizm
 impressionista	impresjonista
 impressionista	impresjonistka
 impressionista	impresjonistyczny
-imprudente	o osobach
+imprudente	nieostrożny
 impudente	bezczelny
 impudente	osoba bezczelna
 impudente	osoba bezczelna
 impulso	pchnięcie
-inaccessibile	o miejscu
+inaccessibile	nieprzystępny
 inalienabile	niezbywalny
 inalterabile	trwały
+inalterate	niezmienny
 inamovibile	nieusuwalny
 inappellabile	bezapelacyjny
 inaudibile	niedosłyszalny
@@ -1784,6 +1854,7 @@ infanticidio	dzieciobójstwo
 influente	wpływowy
 influenza	wpływ
 informe	nieforemny
+ingrate	niewdzięczny
 ingrediente	składnik
 ingresso	wejście
 inintelligente	nieinteligentny
@@ -1803,7 +1874,10 @@ insuccesso	niepowodzenie
 insufficiente	niedostateczny
 insulto	zniewaga
 intelligente	inteligentny
+intensive	intensywny
+interessante	dotyczyć
 interessante	ciekawy
+interessato	dotyczyć
 interessato	zainteresowany
 interessato	zainteresowany
 interesse	zainteresowanie
@@ -1875,6 +1949,8 @@ latino	łacina
 laudabile	chwalebny
 laureato	uwieńczony wawrzynem
 laureato	licencjat
+laureato	uwieńczyć wawrzynem
+lauree	dyplom
 lava	lawa
 lavabile	dający się prać
 lavanda	mycie
@@ -1895,6 +1971,7 @@ leopardo	Panthera pardus
 leucemia	białaczka
 levata	podnoszenie
 libello	pamflet
+libere	wolny
 libertate	wolność
 libido	libido
 libreria	księgarnia
@@ -1904,6 +1981,7 @@ lineetta	kreska
 linguista	lingwista
 linguista	lingwistka
 linguistica	lingwistyka
+linguistica	językowy
 linguisticamente	lingwistycznie
 linimento	płyn do wcierania
 lira	lir
@@ -1916,6 +1994,7 @@ liturgia	liturgia
 locatario	lokator
 locativo	najemczy
 logica	logika
+logica	logiczny
 logicamente	logicznie
 logico	logiczny
 logico	logik
@@ -1982,6 +2061,7 @@ materia	materia
 matrice	macierz
 matrimonio	małżeństwo
 matrona	matrona
+matta	szalony
 medicabile	uleczalny
 medicamento	lekarstwo
 medicina	medycyna
@@ -2008,7 +2088,7 @@ mento	podbródek
 menu	menu
 merce	towar
 meretrice	prostytutka
-meridiano	o czasie
+meridiano	południowy
 meridiano	południk
 merito	zasługa
 metallo	metal
@@ -2054,7 +2134,7 @@ mitra	mitra
 mitra	karabin maszynowy
 moda	moda
 modello	wzór
-modernismo	w literaturze
+modernismo	modernizm
 modestia	skromność
 modulo	moduł
 molibdeno	molibden
@@ -2071,6 +2151,7 @@ monotonia	monotonia
 monovalente	jednowartościowy
 monte	góra
 montrealese	montrealski
+montuose	górzysty
 monumento	pomnik
 morbo	choroba
 mordace	gryzący
@@ -2078,8 +2159,10 @@ moro	ciemnoskóry
 moro	Maur
 morsello	kęs
 morso	ugryzienie
+morso	gryźć
 morto	martwy
 morto	zmarły
+morto	umrzeć
 mosaico	mozaika
 mosaico	mojżeszowy
 motel	motel
@@ -2105,6 +2188,7 @@ muto	niemowa
 revolver	rewolwer
 nano	karłowaty
 nano	karzeł
+native	rodzinny
 nativo	rodzinny
 naturalismo	naturalizm
 naturalmente	naturalnie
@@ -2154,13 +2238,16 @@ nube	chmura
 nubile	niezamężna
 nubile	niezamężna
 nucleo	jądro
+nude	nagi
 nudista	nudysta
 nudista	nudystka
 nudista	nudystyczny
 numerabile	dający się ponumerować
 numero	liczba
 nutriente	pożywny
+nutriente	karmić
 nutrimento	karmienie
+nutritive	odżywczy
 obelisco	obelisk
 obito	śmierć
 oboe	obój
@@ -2187,6 +2274,7 @@ oratorio	oratorium
 orbita	orbita
 orchestra	orkiestra
 orchidea	orchidea
+ore	godzina
 organismo	organizm
 organista	organista
 organista	organistka
@@ -2198,12 +2286,14 @@ ornamento	dekorowanie
 osso	kość
 ostensibile	jawny
 osteologo	osteolog
+ovipare	jajorodny
 ozono	ozon
 pacchetto	paczka
 pacifismo	pacyfizm
 pacifista	pacyfista
 pacifista	pacyfistka
 pacifista	pacyfistyczny
+guerre	wojna
 pagaia	pagaj
 pagoda	pagoda
 pala	łopata
@@ -2211,6 +2301,7 @@ pala	Aepyceros melampus
 palato	podniebienie
 paleontologo	paleontolog
 palladio	pallad
+pallide	blady
 palo	słup
 palpebra	powieka
 palude	bagno
@@ -2269,6 +2360,7 @@ pausa	przerwa
 pavimento	podłoga
 peccabile	grzeszny
 pectina	pektyna
+pecuniari	pieniężny
 pedagogia	pedagogia
 pedagogo	pedagog
 pedante	pedantyczny
@@ -2284,6 +2376,7 @@ pensionario	emeryt
 pentagono	pięciokąt
 peonia	peonia
 percento	procent
+perdite	strata
 pergamena	pergamin
 perimetro	obwód
 perineo	krocze
@@ -2292,6 +2385,7 @@ periodico	czasopismo
 periodo	okres
 periscopio	peryskop
 perla	perła
+permanente	trwać
 permanente	stały
 permanente	trwała ondulacja
 permanentemente	stale
@@ -2324,6 +2418,7 @@ pista	ślad
 pistillo	słupek
 pistola	pistolet
 pizza	pizza
+placente	łożysko
 plaga	strefa
 plagio	plagiat
 plaid	pled
@@ -2354,6 +2449,7 @@ pomo	jabłko
 pompa	wystawna uroczystość
 ponte	most
 ponte	tymczasowy
+pontificato	celebrować mszę pontyfikalną
 pontificato	pontyfikat
 porcellana	porcelana
 porco	wieprz
@@ -2368,6 +2464,7 @@ cesta	kosz
 giraffa	żyrafa
 falco	sokół
 posto	miejsce
+posto	położyć
 potabile	pitny
 potente	potężny
 pragmaticamente	pragmatycznie
@@ -2392,6 +2489,8 @@ principalmente	głównie
 principato	tytuł książęcy
 principe	władca
 principe	główny
+prioritari	priorytetowy
+private	prywatny
 probabile	prawdopodobny
 problema	sprawa
 procedimento	postępowanie
@@ -2408,7 +2507,9 @@ vipera	żmija
 propagandista	propagandysta
 propagandista	propagandystka
 propedeutica	propedeutyka
+propedeutica	propedeutyczny
 proposito	postanowienie
+proprietari	właściciel
 proprietario	właściciel
 proprietario	posiadający
 prosa	proza
@@ -2458,6 +2559,7 @@ qui	tu
 autobiografia	autobiografia
 questionario	kwestionariusz
 quiete	bezruch
+quiete	nieruchomy
 quintetto	kwintet
 quiz	quiz
 racchetta	rakieta
@@ -2510,6 +2612,7 @@ reticente	powściągliwy
 reversibile	odwracalny
 ricco	bogaty
 rima	rym
+riso	śmiać się
 riso	śmiech
 riso	zob. punto riso
 rito	rytuał
@@ -2537,6 +2640,7 @@ russo	Rosjanin
 sacco	wór
 sacerdote	kapłan
 sacramento	sakrament
+sacre	sakralny
 sacrilegio	świętokradztwo
 sacrista	zakrystian
 sacristia	zob. sagrestia
@@ -2596,6 +2700,7 @@ sedia	krzesło
 sedimento	osad
 sella	siodło
 semantica	semantyka
+semantica	semantyczny
 semanticamente	semantycznie
 semestre	półrocze
 seminario	seminarium
@@ -2614,6 +2719,8 @@ serbo	serbski
 serbo	Serb
 serpente	wąż
 serra	cieplarnia
+serve	sługa
+serve	służąca
 servitrice	sługa
 servo	sługa
 sete	pragnienie
@@ -2621,6 +2728,7 @@ sibilo	gwizd
 siderurgia	hutnictwo żelaza
 siesta	sjesta
 sigillo	pieczątka
+significato	znaczyć
 significato	oznaczający
 significato	znaczenie
 silente	milczący
@@ -2684,10 +2792,12 @@ specie	szczególnie
 specificamente	szczególnie
 sperma	sperma
 spia	szpieg
+spinose	kolczasty
 spirito	umysł
 spiritualmente	duchowo
 spora	zarodnik
 sport	sport
+sportive	sportowy
 sposa	panna młoda
 sposo	pan młody
 squalo	rekin
@@ -2720,6 +2830,7 @@ stupefacente	zdumiewający
 stupefacente	środek odurzający
 subcultura	subkultura
 suburbio	przedmieście
+successive	kolejny
 succo	sok
 sufficiente	wystarczający
 sufficientemente	wystarczająco
@@ -2729,8 +2840,10 @@ superficie	powierzchnia
 supermercato	supermarket
 supplemento	uzupełnienie
 suppurante	ropny
+suppurante	ropieć
 surplus	nadwyżka
 araba	Arabka
+araba	arabski
 svedese	szwedzki
 svedese	szwedzki
 svedese	Szwedka
@@ -2743,6 +2856,7 @@ tangente	styczny
 tangente	styczna
 tannino	tanina
 tappo	korek
+tardigrade	powolny
 tasca	kieszeń
 tassa	opłata
 tauromachia	tauromachia
@@ -2751,6 +2865,7 @@ taxon	takson
 tedio	nuda
 telegramma	telegram
 telescopio	teleskop
+televisive	telewizyjny
 temere	obawiać się
 temperamento	temperament
 tenace	wytrwały
@@ -2774,6 +2889,7 @@ test	test
 testa	głowa
 testamento	testament
 teste	świadek
+teste	głowa
 testimonio	świadectwo
 testosterone	testosteron
 tetano	tężec
@@ -2782,6 +2898,7 @@ tetragono	tetragon
 tiara	tiara
 tibia	piszczel
 tigre	tygrys
+timorose	bojaźliwy
 tomo	część
 tonsillectomia	tonsillektomia
 tonsura	tonsura
@@ -2803,9 +2920,11 @@ transito	tranzyt
 trapezio	trapez
 tratta	pociągnięcie
 trave	belka
+tremende	straszny
 tribuna	trybuna
 trigonometria	trygonometria
 trilingue	trójjęzyczny
+trinomie	trójmian
 trinomio	trójmian
 trireme	tryrema
 tromba	trąba
@@ -2963,6 +3082,7 @@ chi	ktoś
 chi	kto?
 mane	poranek
 creazione	stworzenie
+ani	odbyt
 artista	artysta
 artista	artystka
 baro	szuler
@@ -2997,6 +3117,7 @@ minuta	brulion
 dare	dać
 come	jak
 come	jak
+bombe	bomba
 sandwich	kanapka
 make-up	makijaż
 supermarket	supermarket
@@ -3035,6 +3156,7 @@ cane	zły
 cagnolino	szczeniak
 inverno	zima
 sole	słońce
+sole	sam
 tazza	filiżanka
 forchetta	widelec
 criceto	chomik
@@ -3051,6 +3173,7 @@ viola	fiolet
 viola	fioletowy
 coltre	kołdra
 cuscino	poduszka
+letto	czytać
 letto	czytany
 letto	łóżko
 balcone	balkon
@@ -3245,6 +3368,7 @@ rado	radon
 mentire	kłamać
 yoghurt	zob. yogurt
 slava	Słowianka
+slava	słowiański
 croissant	rogalik
 sfera	kula
 casciubico	kaszubski
@@ -3255,6 +3379,7 @@ sincero	szczery
 testo	tekst
 negozio	sklep
 volpe	lis
+giraffe	żyrafa
 leone	lew
 libero	wolny
 acqua	woda
@@ -3294,15 +3419,17 @@ bruno	kolor brunatny
 bruno	brunatny
 ragazza	dziewczyna
 distillazione	destylacja
+affilato	ustawiać w rzędzie
 affilato	ostry
 smussato	nieostry
 dolce	słodki
 dolce	ciastko
 amaro	gorzki
 amaro	gorycz
+salato	solić
 salato	słony
 salato	słony smak
-aspro	o smaku
+aspro	kwaśny
 umami	umami
 bitter	gorzki aperitif
 carpa	karp
@@ -3339,6 +3466,7 @@ pederasta	pederasta
 rato	ratyfikowany
 sorcio	szczur
 parola	słowo
+parole	słowo
 termine	słowo
 vocabolo	słowo
 latte	mleko
@@ -3347,8 +3475,10 @@ bovino	wołowy
 birra	piwo
 bistrot	bistro
 pena	kara
+porte	drzwi
 condom	prezerwatywa
 bang	pif-paf!
+api	pszczoła
 senile	starczy
 virile	męski
 ovario	zalążnia
@@ -3370,6 +3500,7 @@ gallina	kura
 lobo	płat
 ischemia	niedokrwienie
 bombero	głupiec
+patate	ziemniak
 brutto	brzydki
 brutto	brzydota
 lince	ryś
@@ -3404,6 +3535,7 @@ piano	płaski
 piano	powoli
 aiuto	pomoc
 aiuto	pomocy!
+contenuto	zawierać
 contenuto	zawarty
 contenuto	zawartość
 banda	bok
@@ -3413,6 +3545,7 @@ bomba	bombowy
 bora	bora
 fa	fa
 mamba	mamba
+meli	jabłoń
 moto	ruch
 moto	motor
 pesa	ważenie
@@ -3428,10 +3561,12 @@ animale	zwierzę
 lume	lampa
 pari	równy
 ca.	circa → około
+mari	morze
 tela	tkanina
 ateista	ateista
 ateista	ateistka
 ortografia	ortografia
+dispute	dysputa
 amoroso	miłosny
 conciso	zwięzły
 analfabeta	analfabeta
@@ -3454,6 +3589,7 @@ evocare	wywoływać
 provocare	prowokować
 strada	ulica
 peggiorativo	pejoratywny
+stampante	drukować
 stampante	drukarka
 bicchiere	szklanka
 differenza	różnica
@@ -3508,12 +3644,14 @@ euro	euro
 nei	przyimek in + rodzajnik określony i
 abecedario	zob. abbecedario
 abecedario	zob. abbecedario
+vere	prawdziwy
 abuso	nadużycie
 accidente	wydarzenie
 aire	rozpęd
 medio	środkowy
 medio	palec środkowy
 dal	przyimek da + rodzajnik określony il
+dato	dać
 dato	dany
 dato	podstawa
 cinema	kino
@@ -3523,6 +3661,7 @@ renna	Rangifer tarandus
 uniforme	jednolity
 uniforme	uniform
 turbante	turban
+vera	prawdziwy
 ciclamino	Cyclamen
 ciclamino	cyklamenowy
 ciclista	kolarz
@@ -3541,6 +3680,7 @@ anatomia	anatomia
 agente	agent
 anticipo	przyspieszenie terminu
 nota	notatka
+nota	znany
 cast	obsada
 era	era
 parte	część
@@ -3553,6 +3693,7 @@ asfalto	asfalt
 basso	dół
 basso	niski
 basso	nisko
+dollari	dolar
 suo	jego
 suo	jego
 legge	prawo
@@ -3572,11 +3713,13 @@ bis	dodatkowy
 vegetarianismo	wegetarianizm
 serie	seria
 pagina	strona
+nonne	babcia
 boyfriend	chłopak
 tell	tell
 paprica	papryka
 italo	italski
 alma	dusza
+scale	schody
 scale	schody
 rock	rockowy
 rock	rock
@@ -3596,14 +3739,16 @@ zoofilia	miłość do zwierząt
 -fobia	fobia
 jeans	dżinsy
 denim	teksas
+case	dom
 su	w górze
-su	określający miejsce
+su	na
 su	no!
 kiwi	Actinidia chinensis
 halibut	Hippoglossus hippoglossus
+olive	oliwka
 di	de
 di	… pełniący funkcję dopełniacza
-di	… wprowadzający zdanie podrzędne…
+di	by
 colibrí	koliber
 armadillo	pancernik
 ago	igła
@@ -3617,11 +3762,13 @@ pizzeria	pizzeria
 eyeliner	eyeliner
 espresso	wyraźny
 espresso	espresso
+espresso	wyrażać
 cappuccino	kapucyn
 halva	chałwa
 celadon	seledyn
 crepuscolo	zmierzch
 polpo	ośmiornica
+fate	dobra wróżka
 iceberg	góra lodowa
 orangutan	orangutan
 puma	Puma concolor
@@ -3644,6 +3791,7 @@ glicerolo	glicerol
 nomo	nom
 dindo	zob. dindio
 aneto	Anethum graveolens
+acida	kwaśny
 puttana	kurwa
 merda	gówno
 merda	cholera
@@ -3655,6 +3803,7 @@ coyote	Canis latrans
 iguana	iguana
 caldera	kaldera
 writer	grafficiarz
+cause	powód
 alone	halo
 perpetuo	wieczny
 happening	happening
@@ -3669,6 +3818,8 @@ placenta	łożysko
 rubber	rober
 ella	ona
 resa	kapitulacja
+belle	piękny
+belle	piękność
 boutique	butik
 poco	mało
 poco	mało
@@ -3677,6 +3828,7 @@ poco	mała ilość
 cantante	śpiewający
 cantante	śpiewak
 cantante	śpiewaczka
+cantante	śpiewać
 importante	ważny
 tipo	matryca
 tipo	typowy
@@ -3769,6 +3921,7 @@ tabe	wiąd
 vaffanculo	odpierdol się!
 tabloid	tabloid
 waterproof	wodoodporny
+astronomie	astronomia
 radio-	radio
 urea	mocznik
 airbag	poduszka powietrzna
@@ -3786,6 +3939,7 @@ oh	ach!
 online	online
 enorme	potężny
 nuvola	chmura
+nuvola	pochmurny
 uomo	Homo sapiens
 largo	szerokość
 largo	szeroki
@@ -3830,6 +3984,7 @@ speranza	nadzieja
 signora	pani
 biglietto	bilecik
 gradevole	miły
+ottimo	doskonały
 ottimo	optimum
 coperta	nakrycie
 valore	wartość
@@ -4003,6 +4158,7 @@ beneducato	dobrze wychowany
 cattivo	zły
 cattivo	zły człowiek
 educato	wychowany
+educato	edukować
 impulsivo	impulsywny
 coraggioso	odważny
 orgoglioso	dumny
@@ -4017,6 +4173,7 @@ crudele	okrutny
 immorale	niemoralny
 impaziente	niecierpliwy
 irriflessivo	bezmyślny
+perduto	tracić
 perduto	utracony
 sgarbato	niemiły
 laborioso	pracochłonny
@@ -4067,6 +4224,7 @@ vedere	zobaczyć
 udire	usłyszeć
 marino	morski
 marina	morze
+marina	morski
 mariano	maryjny
 mariano	marianin
 liliale	czysty
@@ -4102,6 +4260,7 @@ anziano	osoba starsza
 goloso	łakomy
 panino	bułka
 lampada	lampa
+accurate	dokładny
 amministrativo	administracyjny
 ammiccare	mrugać
 scarico	rozładowany/wyładowany
@@ -4121,6 +4280,7 @@ febbrifugo	przeciwgorączkowy
 febbricola	stan podgorączkowy
 centrale	centralny
 centrale	centrala
+nuda	nagi
 serafico	seraficzny
 nudo	nagi
 severo	surowy
@@ -4162,6 +4322,7 @@ neutrale	bezstronny
 neutralizzazione	neutralizacja
 pago	rad
 paga	płaca
+paga	rad
 foglio	arkusz papieru
 foglia	liść
 vigliacco	tchórzliwy
@@ -4170,7 +4331,7 @@ focoso	wybuchowy
 riconciliatore	rozjemca
 riconciliatore	pojednawczy
 crepatura	pęknięcie
-scaleno	o trójkącie
+scaleno	nierównoboczny
 precipizio	urwisko
 sgravio	zwolnienie
 nebbia	mgła
@@ -4186,6 +4347,7 @@ suola	podeszwa
 prebellico	przedwojenny
 magnetico	magnetyczny
 controffensiva	kontrofensywa
+controffensiva	kontrofensywny
 controllare	sprawdzać
 ombra	cień
 fermezza	stabilność
@@ -4336,6 +4498,7 @@ folto	gęsty
 folla	rzesza
 fiume	rzeka
 floridezza	rozkwit
+esagerato	wyolbrzymiać
 esagerato	przesadzony
 esagerato	człowiek przesadny
 esagerare	wyolbrzymiać
@@ -4391,6 +4554,7 @@ tundra	tundra
 aspetto	wygląd
 fiato	wydech
 fidanzata	narzeczona
+fidanzata	zaręczony
 alunno	uczeń
 salire	wchodzić
 rimanere	zostawać
@@ -4499,8 +4663,10 @@ deliberativo	uchwalający
 deliberazione	obrady
 deliberato	celowy
 deliberato	postanowienie
+deliberato	uchwalić
 deliberamente	celowo
 deliberante	uchwalający
+deliberante	uchwalić
 divertire	rozweselać
 ematologia	hematologia
 ematologo	hematolog
@@ -4649,6 +4815,7 @@ estatico	ekstatyczny
 ospedale	szpital
 riferire	relacjonować
 messaggio	wiadomość
+lire	lir
 comprare	kupować
 famoso	sławny
 restare	zostać
@@ -4713,6 +4880,7 @@ esteta	estetyk
 ferrovia	droga kolejowa
 vestito	ubrany
 vestito	ubranie
+vestito	ubierać
 calore	ciepło
 torba	torf
 opinione	mniemanie
@@ -4722,6 +4890,8 @@ squadra	drużyna
 finta	udawanie
 fioritura	kwitnienie
 polso	puls
+dementi	szaleniec
+dementi	szaleniec
 fé	wiara
 sicurezza	bezpieczeństwo
 quadro	obraz
@@ -4805,6 +4975,7 @@ sussistenza	istnienie
 insieme	razem
 architettonico	architektoniczny
 idoneità	zdolność
+sorriso	uśmiechać się
 sorriso	uśmiech
 semplicemente	prosto
 semplice	naiwniak
@@ -4838,6 +5009,7 @@ oreficeria	złotnictwo
 orefice	złotnik
 fotofobia	światłowstręt
 congiuntiva	spojówka
+congiuntiva	łączący
 congiuntivite	zapalenie spojówek
 infiammazione	zapalenie
 stazione	dworzec
@@ -4902,6 +5074,7 @@ interiore	wewnętrzny
 esteriore	zewnętrzny
 esteriore	wygląd zewnętrzny
 progetto	projekt
+perso	tracić
 perso	stracony
 perdita	strata
 fuga	ucieczka
@@ -4927,6 +5100,7 @@ partenza	wyjazd
 bottega	sklep
 libellula	ważka
 ipersensibilità	przeczulica
+distinto	odróżniać
 distinto	osobny
 distinto	jasno
 interpretativo	interpretacyjny
@@ -5085,7 +5259,7 @@ oltre	za
 altro	inny
 altro	ktoś inny
 tavolo	stół
-maturo	o owocach
+maturo	odpowiedzialny
 saggio	esej
 saggio	rozumny
 pranzo	obiad
@@ -5190,6 +5364,7 @@ prospero	prosperujący
 prosperare	prosperować
 prosperità	dobrobyt
 fiorente	kwitnący
+fiorente	kwitnąć
 fiorire	kwitnąć
 fiorentino	florencki
 fiorentino	florentczyk
@@ -5227,6 +5402,7 @@ metabolico	metaboliczny
 metabolismo	metabolizm
 metacarpo	śródręcze
 metafisica	metafizyka
+metafisica	metafizyczny
 metafisico	metafizyczny
 metafisico	metafizyk
 olimpiade	olimpiada
@@ -5255,7 +5431,9 @@ fregare	pocierać
 rubinetto	kran
 sopracciglio	brew
 munizione	amunicja
+cara	drogi
 occhiali	okulary
+occhiali	oczny
 bisognare	potrzebować
 ferramenta	żelazne narzędzia
 cucina	kuchnia
@@ -5342,6 +5520,8 @@ comandante	dowodzący
 comandante	komendant
 isterico	histeryczny
 isterico	histeryk
+cosi	to
+fotografie	fotografia
 lampa	lampa
 velluto	aksamit
 cervello	mózg
@@ -5392,6 +5572,7 @@ empirismo	empiryzm
 filosofico	filozoficzny
 esistenzialismo	egzystencjalizm
 numismatica	numizmatyka
+numismatica	numizmatyczny
 zinco	cynk
 abadia	zob. abbazia
 muscolo	mięsień
@@ -5465,6 +5646,7 @@ vetro	szkło
 attacco	atak
 fidanzato	zaręczony
 fidanzato	narzeczony
+fidanzato	zaręczyć
 dichiarazione	deklaracja
 frutto	owoc
 gioco	gra
@@ -5479,6 +5661,7 @@ gustoso	smaczny
 amato	kochany
 amato	ukochany
 barda	zbroja na konia
+care	drogi
 geloso	zazdrosny
 gelosia	zazdrość
 ciclone	cyklon
@@ -5537,6 +5720,7 @@ levatrice	akuszerka
 partorire	urodzić
 età	wiek
 etica	etyka
+etica	dotyczący etyki
 eticamente	etycznie
 curiosità	ciekawość
 draconiano	drakoński
@@ -5595,6 +5779,7 @@ scappare	uciekać
 doppio	podwójny
 doppio	podwojenie
 croata	Chorwatka
+croata	chorwacki
 accompagnamento	orszak
 fisarmonica	akordeon
 relativo	odnoszący się
@@ -5656,8 +5841,10 @@ corsa	bieg
 andorrano	andorski
 andorrano	Andorczyk
 andorrana	Andorka
+andorrana	andorski
 nato	urodzony
 nato	syn
+nato	urodzić się
 ficcare	wbić
 infatti	rzeczywiście
 bonbon	cukierek
@@ -5678,21 +5865,27 @@ cetriolo	ogórek
 broccolo	brokuł
 campagna	wieś
 chimica	chemia
+chimica	chemiczny
 progettare	projektować
 avvocato	adwokat
 tratto	kreska
 internazionale	międzynarodowy
 scrittore	pisarz
+cori	chór
 almeno	choćby
 presuntuoso	zarozumiały
 turca	Turczynka
+turca	turecki
 astrofisica	astrofizyka
+astrofisica	astrofizyczny
 ricognizione	rekonesans
 improvvisamente	nagle
+appassionante	pasjonować
 appassionante	pasjonujący
 soluzione	rozwiązanie
 dotare	wyposażać
 dotazione	dotacja
+percorso	przebyć
 percorso	przebyty
 percorso	przejazd
 infermiere	pielęgniarz
@@ -5706,9 +5899,11 @@ compensare	rekompensować
 commettere	zamawiać
 commesso	sprzedawca
 parrucchiere	fryzjer
+parrucchiere	fryzjerka
 colpire	uderzać
 turbare	mącić
 armonia	harmonia
+complicato	komplikować
 complicato	skomplikowany
 aggrappare	chwycić
 aggrappare	złapać się
@@ -5720,8 +5915,10 @@ punto	punkt
 montenegrino	czarnogórski
 montenegrino	Czarnogórzanin
 montenegrina	Czarnogórzanka
+montenegrina	czarnogórski
 saltare	skoczyć
 saltare	przeskoczyć
+amari	gorzki
 dromedario	Camelus dromedarius
 condividere	dzielić
 staccare	oderwać
@@ -5751,6 +5948,7 @@ obiettivo	obiektywny
 ottico	wzrokowy
 ottico	optyk
 ottica	optyka
+ottica	wzrokowy
 attore	aktor
 fotografico	fotograficzny
 animazione	animacja
@@ -5805,6 +6003,7 @@ analcolico	napój bezalkoholowy
 bietola	buraczek
 barbabietola	burak
 zuppa	zupa
+zuppa	przemoczony
 retromarcia	bieg wsteczny
 accumulatore	zbieracz
 motorizzazione	motoryzacja
@@ -5841,6 +6040,7 @@ farabutto	łobuz
 scemo	durny
 scemo	dureń
 cosmonautica	kosmonautyka
+cosmonautica	kosmonautyczny
 cosmonautico	kosmonautyczny
 traduttore	tłumacz
 tradimento	zdrada
@@ -5865,6 +6065,7 @@ indicazione	wskazówka
 grandezza	wielkość
 fortezza	męstwo
 balsamico	balsamiczny
+limitato	ograniczać
 limitato	ograniczony
 faro	latarnia morska
 vaniglia	wanilia
@@ -5894,6 +6095,7 @@ diciassettesimo	siedemnasta część
 cicala	cykada
 abitante	mieszkaniec
 abitante	mieszkanka
+abitante	zamieszkiwać
 milione	milion
 carrozzeria	karoseria
 menta	mięta
@@ -5903,6 +6105,7 @@ produrre	produkować
 cioccolata	czekolada
 cioccolata	czekoladowy
 fumatrice	palaczka
+fumatrice	palacz
 creare	tworzyć
 operare	działać
 gengiva	dziąsło
@@ -5940,6 +6143,7 @@ generalità	powszechność
 berretto	czapka
 vista	widok
 valle	dolina
+sola	sam
 islandese	islandzki
 islandese	Islandczyk
 islandese	Islandka
@@ -5956,6 +6160,7 @@ ambulanza	ambulans
 autoambulanza	ambulans
 telegrafista	telegrafista
 telegrafista	telegrafistka
+disperato	tracić nadzieję
 disperato	zdesperowany
 disperato	desperat
 contrabbando	kontrabanda
@@ -5981,8 +6186,9 @@ abilità	zdatność
 incazzarsi	wkurwiać się
 annaffiatoio	konewka
 ottimismo	optymizm
-asso	w grach karcianych
+asso	as
 fisica	fizyka
+fisica	fizyczny
 spuntino	przekąska
 trama	wątek
 tranquillizzare	uspokoić
@@ -6040,8 +6246,11 @@ giapponese	Japonka
 giapponese	japoński
 biblioteca	biblioteka
 oratore	mówca
+promesse	obiecywać
+promesse	obietnica
 dipendere	zależeć
 indebitato	zadłużony
+indebitato	pogrążyć w długach
 assenza	nieobecność
 pantera	pantera
 osservatore	obserwator
@@ -6052,6 +6261,7 @@ momentaneamente	chwilowo
 prenotazione	rezerwacja
 aerodinamico	aerodynamiczny
 aerodinamica	aerodynamika
+aerodinamica	aerodynamiczny
 fluidodinamica	dynamika płynów
 dinamica	dynamika
 dinamica	dynamiczny
@@ -6117,6 +6327,7 @@ delle	przyimek di + rodzajnik określony le
 bauxite	boksyt
 giornalista	dziennikarz
 giornalista	dziennikarka
+luci	światło
 stele	stela
 ovest	zachód
 ovest	zachodni
@@ -6133,6 +6344,7 @@ signore	pan
 sguardo	spojrzenie
 selenio	selen
 sforzo	wysiłek
+situato	postawić
 situato	umieszczony
 nel	przyimek in + rodzajnik określony il
 somigliante	podobny
@@ -6198,6 +6410,7 @@ futurista	futurystyczny
 anfiteatro	amfiteatr
 combattere	walczyć
 anagogico	anagogiczny
+mosso	ruszać
 mosso	poruszony
 artistico	artystyczny
 pugliese	apulijski
@@ -6253,6 +6466,7 @@ sosta	postój
 degli	przyimek di + rodzajnik określony gli
 abbagliante	oślepiający
 abbagliante	światła drogowe
+abbagliante	oślepiać
 spingere	pchać
 spegnere	zgasić
 moderare	powściągać
@@ -6281,6 +6495,7 @@ rapidamente	szybko
 senz'altro	bez wątpienia
 malgrado	pomimo
 pessimo	bardzo zły
+pessimo	zły
 assaggiare	spróbować potrawy
 ridurre	zmniejszać
 dattero	daktyl
@@ -6455,9 +6670,11 @@ responsabilità	odpowiedzialność
 narrativa	proza
 narrativa	narracyjny
 termodinamica	termodynamika
+termodinamica	termodynamiczny
 narrare	opowiadać
 messe	żniwo
 semaforo	semafor
+mutande	majtki
 mutande	majtki
 mutandine	majteczki
 cintura	pasek
@@ -6554,7 +6771,7 @@ contraffatto	naśladowany
 sveglio	obudzony
 coprire	przykryć
 cobalto	kobalt
-cobalto	o kolorze
+cobalto	intensywny błękit
 rientro	powrót
 tirolese	tyrolski
 tirolese	Tyrolczyk
@@ -6568,6 +6785,7 @@ ovunque	gdziekolwiek
 dovunque	gdziekolwiek
 digitale	palcowy
 digitale	naparstnica
+dimissioni	dymisja
 dimissioni	dymisja
 dimensione	rozmiar
 diligenza	pilność
@@ -6630,6 +6848,7 @@ ligio	związany ściśle z kimś
 biblico	biblijny
 lineamento	linia
 lineamenti	rysy twarzy
+lineamenti	linia
 bionda	blondynka
 boicottaggio	bojkot
 boicottare	bojkotować
@@ -6641,6 +6860,7 @@ buddista	buddyjski
 calcolo	rachunek
 calcolatrice	kalkulator
 mite	łagodny
+montagne	góra
 maestro	nauczyciel
 maestro	główny
 fraternità	braterstwo
@@ -6668,6 +6888,7 @@ uterino	maciczny
 capezzolo	sutek
 sorpasso	wyprzedzanie
 gemella	bliźniaczka
+sorpassato	przekraczać
 sorpassato	nieaktualny
 sorpassato	człowiek o przestarzałych poglądach
 generalizzare	uogólniać
@@ -6749,6 +6970,7 @@ ressa	tłum
 abusare	nadużywać
 accorciare	skracać
 accordare	pogodzić
+accusato	obwiniać
 accusato	oskarżony
 accusato	oskarżony
 accusare	obwiniać
@@ -6787,6 +7009,7 @@ connazionale	tej samej narodowości
 connazionale	rodak
 connazionale	rodaczka
 adeguato	stosowny
+adeguato	dostosować
 adulazione	pochlebianie
 adulare	pochlebiać
 aguzzare	ostrzyć
@@ -6806,7 +7029,7 @@ cafone	cham
 crespa	zmarszczka
 yprite	zob. iprite
 zaffiro	szafir
-zaffiro	o kolorze
+zaffiro	szafirowy
 zolfo	siarka
 xeno	ksenon
 verniero	noniusz
@@ -6832,7 +7055,7 @@ annettere	dołączyć
 annotare	zapisać
 anormale	anormalny
 apocalisse	apokalipsa
-medaglietta	od
+medaglietta	medalik
 benigno	łagodny
 benedire	błogosławić
 battibecco	kłótnia
@@ -6850,6 +7073,7 @@ azzardoso	ryzykowny
 illegale	nielegalny
 precedente	poprzedni
 precedente	precedens
+precedente	iść przed
 razzismo	rasizm
 razzista	rasista
 razzista	rasistka
@@ -6860,6 +7084,7 @@ anteprima	prapremiera
 letteralmente	dosłownie
 blasonatura	blazonowanie
 araldica	heraldyka
+araldica	heraldyczny
 adempiere	dokonać
 adempiere	spełnić się
 alterno	przemienny
@@ -6867,6 +7092,7 @@ ambiguo	dwuznaczny
 malfido	niegodny zaufania
 accordarsi	uzgodnić
 accordato	uzgodniony
+accordato	pogodzić
 anatomico	anatomiczny
 anatomico	anatom
 anatroccolo	kaczątko
@@ -6929,6 +7155,7 @@ multicolore	wielobarwny
 motoscafo	motorówka
 imbarcazione	mały statek
 mucosa	śluzówka
+mucosa	śluzowaty
 museruola	kaganiec
 mozzicone	niedopałek
 mutua	ubezpieczalnia
@@ -6983,7 +7210,7 @@ terrorista	terrorystyczny
 terrorizzare	straszyć
 diffondere	rozsiewać
 difensiva	defensywa
-difensiva	obronna
+difensiva	difensivo
 difensivo	obronny
 terzino	obrońca
 cottura	pieczenie
@@ -7010,6 +7237,7 @@ medicamentoso	leczniczy
 debolezza	słabość
 dattiloscritto	napisany na maszynie
 dattiloscritto	maszynopis
+dattiloscritto	pisać na maszynie
 decodificatore	dekoder
 depilare	depilować
 depilazione	depilacja
@@ -7071,10 +7299,12 @@ circostante	bliski
 climatizzazione	klimatyzacja
 cocco	kokos
 ferita	rana
+ferita	ranny
 madrepatria	kraj ojczysty
 madrelingua	język ojczysty
 dei	wyraz nietłumaczony
 dei	przyimek di + rodzajnik określony i
+dei	bóg
 diffusamente	szeroko
 diffuso	rozproszony
 diffusione	rozprzestrzenianie
@@ -7097,10 +7327,12 @@ buggerare	oszukać
 avvertire	uprzedzić
 vedersi	widzieć się
 americana	Amerykanka
+americana	amerykański
 primaverile	wiosenny
 rimembranza	wspomnienie
 ricordo	wspomnienie
 serba	Serbka
+serba	serbski
 intonazione	intonacja
 impressionare	imponować
 intensità	intensywność
@@ -7222,7 +7454,7 @@ rimproverare	ganić
 rimprovero	nagana
 rinfresco	poczęstunek
 rimboccare	podwijać
-mignotta	regionalizm ze środkowych Włoch
+mignotta	prostytutka
 riscatto	okup
 risoluzione	rezolucja
 rischio	ryzyko
@@ -7416,15 +7648,18 @@ intesa	porozumienie
 gregge	stado
 gruccia	wieszak
 greca	Greczynka
+greca	grecki
 gridare	krzyczeć
 granturco	kukurydza
 offesa	obraza
 offensiva	ofensywa
+offensiva	ofensywny
 obliquo	pochyły
 oppio	opium
 onorificenza	odznaczenie
 operatore	operator
 pastore	pasterz
+pastore	pasterka
 pendenza	nachylenie
 pendere	wisieć
 pediatra	pediatra
@@ -7451,8 +7686,9 @@ sgradevole	nieprzyjemny
 sgridata	reprymenda
 sintesi	synteza
 simbolica	symbologia
+simbolica	symboliczny
 singolo	osobny
-singolo	o człowieku
+singolo	tel. simplex
 sincronizzare	synchronizować
 reattore	reaktor
 rassomiglianza	podobieństwo
@@ -7480,6 +7716,7 @@ curioso	ciekawy
 habanera	habanera
 ascensore	winda
 argenteo	srebrny
+geometrie	geometria
 tuttavia	nadal
 tuttavia	jednak
 pazzo	szaleniec
@@ -7494,8 +7731,10 @@ gay	homoseksualistka
 aula	sala posiedzeń
 fatalismo	fatalizm
 concezione	koncepcja
+paci	pokój
 scaffale	regał
 incazzato	wkurwiony
+incazzato	wkurwiać się
 esasperazione	oburzenie
 danzatore	tancerz
 danzatrice	tancerka
@@ -7649,7 +7888,9 @@ schiena	grzbiet
 schietto	prosty
 foto	fotografia
 uzbeka	Uzbeczka
+uzbeka	uzbecki
 afgana	Afganka
+afgana	afgański
 deludere	rozczarować
 nebulosa	mgławica
 zefiro	zefir
@@ -7678,6 +7919,7 @@ baleno	błyskawica
 lontano	daleki
 lontano	daleko
 bokeh	bokeh
+energie	energia
 afrikaans	język afrykanerski
 duna	wydma
 endocitosi	endocytoza
@@ -7701,6 +7943,7 @@ lega	liga
 lentigginoso	piegowaty
 gigantesco	gigantyczny
 diffamazione	oszczerstwo
+deluso	rozczarować
 deluso	rozczarowany
 cicogna	bocian
 vanagloria	pycha
@@ -7738,7 +7981,7 @@ trionfare	triumfować
 trionfale	triumfalny
 maternità	macierzyństwo
 congenito	wrodzony
-ululare	o psie
+ululare	wyć
 uguale	identyczny
 uguale	tak samo
 uguale	równy
@@ -7796,6 +8039,7 @@ scordare	zapomnieć
 scoppio	wybuch
 parapetto	parapet
 israeliana	Izraelka
+israeliana	izraelski
 hascisc	haszysz
 gulasch	gulasz
 guaritore	uzdrowiciel
@@ -7876,6 +8120,7 @@ lepre	zając
 ucraino	ukraiński
 ucraino	Ukrainiec
 ucraina	Ukrainka
+ucraina	ukraiński
 incombenza	obowiązek
 segreto	tajemnica
 segreto	tajny
@@ -7910,6 +8155,7 @@ insomma	słowem
 insomma	wyrażający zniecierpliwienie
 dispregiativo	pogardliwy
 finocchio	koper włoski
+finto	wyobrażać sobie
 finto	obłudny
 finto	obłudnik
 fino	do
@@ -7996,6 +8242,7 @@ alcole	zob. alcol
 afasia	afazja
 abietto	nikczemny
 bosniaca	Bośniaczka
+bosniaca	bośniacki
 fiaba	bajka
 edometro	edometr
 flogosi	zapalenie
@@ -8035,13 +8282,14 @@ granato	ziarnisty
 zampa	łapa
 zampillo	strumień
 zafferano	Crocus sativus
-zafferano	o kolorze
+zafferano	szafranowy
 zangola	maślnica
 zappa	motyka
 zattera	tratwa
 zavorra	balast
 zecca	kleszcz
 zecchino	cekin
+zelante	być nadgorliwym
 zelante	gorliwy
 zelante	gorliwiec
 zeppa	klin
@@ -8086,8 +8334,10 @@ abbinare	łączyć
 abbondante	bogaty
 milza	śledziona
 austriaca	Austriaczka
+austriaca	austriacki
 zanca	śruba fundamentowa z ostrogami
 boliviana	Boliwijka
+boliviana	boliwijski
 geodeta	geodeta
 geodeta	geodetka
 flit	flit
@@ -8130,6 +8380,7 @@ abitabile	mieszkalny
 lasciare	pozwolić
 torcicollo	Jynx torquilla
 bidet	bidet
+doni	podarunek
 nafta	nafta
 sorgo	sorgo
 abito	habit
@@ -8187,6 +8438,7 @@ tofu	tofu
 soia	soja
 feta	feta
 orma	ślad
+muse	muza
 accaduto	zdarzenie
 accaduto	zaistniały
 accadere	wydarzać się
@@ -8254,6 +8506,7 @@ mercurio	rtęć
 odio	nienawiść
 gondoliera	gondoliera
 kirundi	rundi
+trilogie	trylogia
 jeep	dżip
 accettazione	akceptacja
 accidentato	nierówny
@@ -8274,6 +8527,7 @@ swahili	suahili
 zambiano	zambijski
 zambiano	Zambijczyk
 zambiana	Zambijka
+zambiana	zambijski
 accordo	zgodność
 accreditare	w dyplomacji akredytować
 attuale	aktualny
@@ -8288,6 +8542,7 @@ hacker	włamywacz komputerowy
 nigeriano	nigeryjski
 nigeriano	Nigeryjczyk
 nigeriana	Nigeryjka
+nigeriana	nigeryjski
 agenzia	agencja
 accontentare	usatysfakcjonować
 accorto	roztropny
@@ -8325,6 +8580,7 @@ maori	Maoryska
 maori	maoryski
 bislama	bislama
 mele	tyłek
+mele	jabłko
 trend	trend
 autoradio	radioodtwarzacz samochodowy
 semifinalista	półfinalista
@@ -8335,6 +8591,7 @@ lente	soczewka
 batiscafo	batyskaf
 glicolisi	glikoliza
 biochimica	biochemia
+biochimica	biochemiczny
 biomolecola	biocząsteczka
 glucosio	glukoza
 enantiomero	enancjomer
@@ -8348,6 +8605,9 @@ radiografia	radiografia
 papero	młody gąsior
 ionizzazione	jonizacja
 suono	dźwięk
+alta	wysoki
+morti	martwy
+morti	martwy
 recidiva	recydywa
 obbedire	być posłusznym
 obbligare	zobowiązywać
@@ -8402,6 +8662,9 @@ dire	mówić
 indri	indris
 tarpan	tarpan
 nutria	Myocastor coypus
+feline	koci
+canine	psi
+aborti	aborcja
 linoleum	linoleum
 sperare	mieć nadzieję
 sperare	pokładać nadzieję
@@ -8422,6 +8685,7 @@ alternativo	przemienny
 dingo	Canis lupus dingo
 pronto	szybki
 mani	dusze zmarłych
+mani	ręka
 mossa	ruch
 muta	zmiana
 manchevolezza	brak
@@ -8434,7 +8698,7 @@ amaranto	szarłat
 amaranto	amarantowy
 amento	kotka
 omelia	homilia
-gamberetto	od
+gamberetto	krewetka
 testardo	uparty
 amo	haczyk
 anapesto	anapest
@@ -8443,11 +8707,15 @@ jogging	jogging
 maestra	mistrzyni
 lavabo	umywalka
 argentina	Argentynka
+argentina	argentyński
+risoluto	rozstrzygać
 risoluto	zdecydowany
 australiana	Australijka
+australiana	Australijczyk
 amarezza	gorzkość
 ferito	ranny
 ferito	ranny
+ferito	ranić
 complicità	współudział
 incoloro	zob. incolore
 serenata	serenada
@@ -8456,14 +8724,16 @@ variabile	zmienny
 variabile	zmienna
 variabilità	zmienność
 invariabilità	niezmienność
-innanzi	o czasie
+innanzi	naprzód
 comino	kminek
 tenero	miękki
 tenero	miękka część
 tenerezza	miękkość
 filologia	filologia
 colombiana	Kolumbijka
+colombiana	kolumbijski
 cubana	Kubanka
+cubana	kubański
 etimo	źródłosłów
 dentario	zębowy
 lontra	Lutrinae
@@ -8476,11 +8746,14 @@ pronunzia	wymowa
 pronunciare	wymawiać
 incerto	niepewny
 incerto	rzecz niepewna
+vitamine	witamina
 eritreo	erytrejski
 eritreo	Erytrejczyk
 eritrea	Erytrejka
+eritrea	erytrejski
 banano	Musa
 fontaniere	osoba obsługująca fontanny miejskie
+dolori	ból fizyczny
 pula	plewa
 recinto	ogrodzenie
 recinzione	ogrodzenie
@@ -8489,21 +8762,27 @@ eco	echo
 gambiano	gambijski
 gambiano	Gambijczyk
 gambiana	Gambijka
+gambiana	gambijski
 georgiana	mieszkanka stanu Georgia
+georgiana	dotyczący stanu Georgia
 guatemalteca	Gwatemalka
+guatemalteca	gwatemalski
 guineano	gwinejski
 guineano	Gwinejczyk
 guineana	Gwinejka
+guineana	gwinejski
 haitiano	haitański
 haitiano	Haitańczyk
 haitiana	Haitanka
+haitiana	haitański
 ha	ha
 fratino	mnisi
-fratino	od
+fratino	braciszek
 israelita	Izraelita
 israelita	Izraelitka
 israelita	izraelicki
 italiana	Włoszka
+italiana	włoski
 italianismo	italianizm
 harem	harem
 uzbeko	uzbecki
@@ -8511,6 +8790,7 @@ uzbeko	Uzbek
 comunista	komunista
 comunista	komunistka
 comunista	komunistyczny
+ce	nas
 ce	tutaj
 merletto	koronka
 certamente	na pewno
@@ -8519,6 +8799,9 @@ funzionare	działać
 filosofo	filozof
 visitare	odwiedzać
 coreana	Koreanka
+coreana	Koreańczyk
+resti	reszta
+tisane	herbata ziołowa
 claustrofobia	klaustrofobia
 cloro	chlor
 omaggio	hołd
@@ -8527,11 +8810,13 @@ insurrezionale	powstańczy
 duetto	duet
 metodologia	metodologia
 conosciuto	znany
+conosciuto	znać
 amputazione	amputacja
 canadese	kanadyjski
 canadese	Kanadyjczyk
 canadese	Kanadyjka
 eutanasia	eutanazja
+anime	dusza
 malachite	malachit
 apatite	apatyt
 vitto	pożywienie
@@ -8547,6 +8832,7 @@ sistemazione	urządzenie
 sistemico	systemowy
 sistola	wąż do podlewania
 sistole	skurcz
+sistole	wąż do podlewania
 sitibondo	spragniony
 slalom	slalom
 siviera	kadź
@@ -8562,18 +8848,23 @@ sillabo	spis
 sinagoga	synagoga
 rasare	golić
 prosodia	prozodia
+corroborate	wzmacniać
 carisma	charyzma
 keniano	kenijski
 keniano	Kenijczyk
 keniana	Kenijka
+keniana	kenijski
 liberiano	liberyjski
 liberiano	Liberyjczyk
 liberiana	Liberyjka
+liberiana	liberyjski
 figa	zob. fica
 liechtensteiniana	Liechtensteinka
+liechtensteiniana	liechtensteiński
 liechtensteiniano	liechtensteiński
 liechtensteiniano	Liechtensteińczyk
 lituana	Litwinka
+lituana	litewski
 macedonia	surówka z mieszanych owoców
 inane	daremny
 ablutofobia	ablutofobia
@@ -8585,11 +8876,14 @@ astrafobia	astrafobia
 mauritano	mauretański
 mauritano	Mauretańczyk
 mauritana	Mauretanka
+mauritana	mauretański
 moldavo	mołdawski
 moldavo	Mołdawianin
 moldava	Mołdawianka
+moldava	mołdawski
 cardamomo	Elettaria cardamomum
 curva	zakręt
+curva	krzywy
 ogni	każdy
 ricevuta	pokwitowanie
 vasca	wanna
@@ -8609,12 +8903,15 @@ egocentrismo	egocentryzm
 monegasco	monakijski
 monegasco	Monakijczyk
 monegasca	Monakijka
+monegasca	monakijski
 mongola	Mongołka
+mongola	mongolski
 isobara	izobara
 ortopedia	ortopedia
 nigerino	nigerski
 nigerino	Nigerczyk
 nigerina	Nigerka
+nigerina	nigerski
 diligere	kochać
 ipocrita	hipokryta
 ipocrita	hipokrytka
@@ -8625,6 +8922,7 @@ pipa	fajka
 colofonia	kalafonia
 giurato	przysięgły
 giurato	przysięgły
+giurato	przysięgać
 diaframma	przegroda
 giammai	przenigdy
 melassa	melasa
@@ -8674,6 +8972,7 @@ pieno	wypełniona przestrzeń
 provare	próbować
 alieno	obcy
 alieno	obcy
+dentiste	dentysta
 estraneo	cudzoziemiec
 estraneo	obcy
 abbagliare	oślepiać
@@ -8685,6 +8984,7 @@ guidatore	kierowca
 passera	wróbel
 villeggiatura	wczasy
 veterinaria	weterynaria
+veterinaria	weterynaryjny
 violaceo	fioletowy
 visto	wiza
 uscita	wyjście
@@ -8775,6 +9075,7 @@ fosfatasi	fosfataza
 fotogramma	klatka filmowa
 interpolazione	interpolacja
 cinematografico	kinematograficzny
+acide	kwaśny
 episodico	epizodyczny
 bagaglio	bagaż
 gravido	ciężarna
@@ -8782,6 +9083,7 @@ arcata	przęsło
 spazio	obszar
 vanità	marność
 bulgara	Bułgarka
+bulgara	bułgarski
 frittelle	placki
 nigella	czarnuszka
 santoreggia	cząber
@@ -8803,6 +9105,7 @@ causare	powodować
 cessazione	zaprzestanie
 ciaramella	szałamaja
 finalità	celowość
+gare	zawody
 diabetologia	diabetologia
 serologia	zob. sierologia
 stomatologia	stomatologia
@@ -8849,8 +9152,10 @@ mondiale	światowy
 mondina	kasztan jadalny
 mondana	nieużywany prostytutka
 autismo	autyzm
+divine	boży
 probiotico	probiotyk
 batofobia	batofobia
+lane	wełna
 godere	cieszyć się
 andro-	andro
 antropo-	antropo
@@ -8864,6 +9169,7 @@ speleologia	speleologia
 agrume	cytrus
 ozonoterapia	ozonoterapia
 allume	ałun
+alpiniste	alpinista
 atrofia	atrofia
 won	won
 vaticano	watykański
@@ -8872,8 +9178,9 @@ marciapiede	chodnik
 estremista	ekstremista
 estremista	ekstremistka
 romana	Rzymianka
+romana	rzymski
 bulimia	bulimia
--ista	tworzy rzeczowniki oznaczające zawody
+-ista	ysta
 chemioterapia	chemioterapia
 chemoterapia	zob. chemioterapia
 clero	kler
@@ -8902,6 +9209,8 @@ narratrice	narratorka
 metaforico	metaforyczny
 miserevole	nieszczęsny
 vaccinazione	szczepienie
+diplomati	dyplomowany
+diplomati	dyplomowany
 litio	lit
 mendelevio	mendelew
 niobio	niob
@@ -8931,6 +9240,7 @@ wolframio	wolfram
 santuario	sanktuarium
 sarcasmo	sarkazm
 insistere	nalegać
+porti	port
 aeronomia	aeronomia
 veganismo	weganizm
 separare	separować
@@ -8959,8 +9269,10 @@ dragare	dragować
 pinacoteca	pinakoteka
 innamorato	zakochany
 innamorato	zakochany
+innamorato	rozkochać
 oftalmologia	oftalmologia
 farfalle	farfalle
+farfalle	motyl
 lasagne	lasagne
 folacina	folacyna
 principiare	zaczynać
@@ -8989,10 +9301,13 @@ nutrizione	żywienie
 nutricare	żywić
 nutritivo	odżywczy
 nutrito	odżywiony
+nutrito	karmić
 nuvolaglia	chmury
 sor	pan
 -ismo	izm
 disturbare	przeszkadzać
+cabale	kabała
+cellule	komórka
 euro-	euro
 avocado	Persea americana
 morena	morena
@@ -9003,15 +9318,24 @@ specismo	szowinizm gatunkowy
 fresia	frezja
 grog	grog
 zen	zen
+sonde	sonda
+somme	suma
+serre	cieplarnia
 dalia	dalia
 valicare	przekraczać
 e-book	e-book
+terminologie	słownictwo
+estati	lato
 week-end	weekend
 bibliotecario	bibliotekarz
 bibliotecaria	bibliotekarka
+stomatologie	stomatologia
 cero	duża woskowa świeca
 decatleta	dziesięcioboista
 decatleta	dziesięcioboistka
+carpe	karp
+terroriste	terrorysta
+terroriste	terrorysta
 tzatziki	cacyki
 roulotte	przyczepa campingowa
 anticorpo	przeciwciało
@@ -9025,7 +9349,11 @@ guerriero	wojownik
 impulsività	impulsywność
 butano	butan
 perigeo	perygeum
+internaute	internauta
 foyer	foyer
+organiste	organista
+nostalgie	nostalgia
+monarchie	monarchia
 operazione	operacja
 felicità	radość
 prossimo	bliski
@@ -9040,6 +9368,7 @@ oscuro	ciemny
 oscuro	ciemność
 cuscus	kuskus
 materialismo	materializm
+chiuso	zamykać
 chiuso	zamknięty
 chiuso	w sposób mało zrozumiały
 tattica	taktyka
@@ -9055,6 +9384,8 @@ tafano	giez
 purga	środek przeczyszczający
 astato	astat
 astato	uzbrojony w dzidę
+seconde	drugi
+seconde	drugi bieg
 assemblage	montaż
 kolchoz	kołchoz
 compare	ojciec chrzestny
@@ -9126,6 +9457,7 @@ macroglossia	makroglosja
 mezuzah	mezuza
 millibar	milibar
 kazoo	mirliton
+mitre	mitra
 sarcoma	mięsak
 mortadella	mortadela
 muezzin	muezin
@@ -9162,14 +9494,17 @@ infortunio	nieszczęście
 ocarina	okaryna
 oligonucleotide	oligonukleotyd
 oncogene	onkogen
+oncogene	rakotwórczy
 oolite	oolit
 ozonide	ozonek
+astronaute	astronauta
 limonare	całować się namiętnie i intensywnie
 biosfera	biosfera
 alpino	alpejski
 alpino	strzelec alpejski
 ferroviario	kolejowy
 mascarpone	mascarpone
+farmacie	farmacja
 neutrino	neutrino
 nazionalizzazione	nacjonalizacja
 magnifico	wspaniały
@@ -9191,7 +9526,7 @@ museale	muzealny
 monumentale	monumentalny
 miracoloso	cudowny
 maiestatico	majestatyczny
-medaglione	od
+medaglione	medalion
 odiosità	nienawiść
 muscoloso	umięśniony
 materialistico	materialistyczny
@@ -9216,6 +9551,7 @@ algo-	algo
 confederazione	konfederacja
 comunicativo	komunikatywny
 bastante	dostateczny
+bastante	wystarczyć
 sorprendente	niespodziewany
 mercato	targ
 poi	później
@@ -9345,6 +9681,7 @@ seguire	iść
 onestà	uczciwość
 lavoratore	pracownik
 lavoratore	pracujący
+lavoratore	pracownica
 assistere	być obecnym
 assistere	pomagać
 fiamma	płomień
@@ -9369,7 +9706,7 @@ pazzoide	wariacki
 peana	pean
 pecari	pekari
 pecca	skaza
-pazzariello	w Neapolu
+pazzariello	uliczny sprzedawca wina
 pazzamente	szaleńczo
 pazzeggiare	szaleć
 contraccettivo	antykoncepcyjny
@@ -9515,6 +9852,8 @@ zizzania	kąkol
 zuppiera	waza na zupę
 zuccata	główka
 ciclismo	kolarstwo
+strategie	strategia
+mandarine	mandarynka
 revisionare	sprawdzać
 revisione	kontrola
 revisore	kontroler
@@ -9593,6 +9932,7 @@ mascella	szczęka
 omaro	homar
 orata	dorada prawdziwa
 oratoria	sztuka krasomówcza
+oratoria	oratorski
 oratoriale	oratoryjny
 opuscolo	broszura
 optometro	optometr
@@ -9642,6 +9982,7 @@ neutralità	neutralność
 noioso	nudny
 miglioramento	polepszenie
 polacca	Polka
+polacca	polski
 perfetto	perfekcyjny
 personalismo	personalizm
 personalità	osobliwość
@@ -9657,6 +9998,7 @@ poetico	element poetycki
 pregio	wartość
 ozioso	leniwy
 stato	państwo
+stato	stać
 tropicale	tropikalny
 trauma	trauma
 eccezionalmente	wyjątkowo
@@ -9674,6 +10016,7 @@ petrolio	ropa naftowa
 patriottico	patriotyczny
 giornalmente	codziennie
 controllo	kontrola
+appassionato	pasjonować
 appassionato	namiętny
 appassionato	miłośnik
 durare	trwać
@@ -9796,9 +10139,11 @@ premio	stanowiący nagrodę
 truismo	truizm
 nocciola	orzech laskowy
 componente	składnik
+anni	rok
 senape	gorczyca
 ginepro	jałowiec
 aritmetica	arytmetyka
+aritmetica	arytmetyczny
 trono	tron
 azionista	akcjonista
 genitore	rodzic
@@ -9812,6 +10157,7 @@ motore	silnik
 motocicletta	motocykl
 cruscotto	deska rozdzielcza
 ossessione	obsesja
+serpenti	wąż
 magio	mędrzec
 magia	magia
 balneario	kąpielowy
@@ -9822,6 +10168,7 @@ locusta	szarańcza
 piovere	padać
 ingannare	oszukiwać
 fiorito	kwitnący
+fiorito	kwitnąć
 arrivo	przyjazd
 legale	prawny
 legale	prawnik
@@ -9841,6 +10188,7 @@ scettico	sceptyk
 scetticismo	sceptycyzm
 minorenne	młodociany
 biofisica	biofizyka
+biofisica	biofizyczny
 embriologia	embriologia
 edera	Hedera
 buttare	rzucać
@@ -9893,6 +10241,7 @@ tubero	bulwa
 innesto	szczepienie
 vivaismo	szkółka
 endoderma	endoderma
+orbite	orbita
 ultramoderno	ultranowoczesny
 pirenaico	pirenejski
 legione	legion
@@ -9916,8 +10265,10 @@ anseatico	hanzeatycki
 arpista	harfista
 arpista	harfistka
 incolore	bezbarwny
+incolore	zob. incolore
 retorico	retoryczny
 retorica	retoryka
+retorica	retoryczny
 aposiopesi	zamilknięcie
 allitterazione	aliteracja
 epifora	epifora
@@ -9930,12 +10281,21 @@ infiammare	podpalić
 moravo	morawski
 moravo	Morawianin
 morava	Morawianka
+morava	morawski
 investigativo	śledczy
 q	piętnasta litera włoskiego alfabetu
 gaffe	gafa
+gaffe	bosak
+artiste	artysta
+conformiste	konformista
+conformiste	konformista
+opportuniste	oportunista
 sumo	sumo
 marine	marine
+marine	morski
+marine	morze
 commodoro	komodor
+manie	mania
 margay	Leopardus wiedii Schinz
 kulak	kułak
 rally	rajd samochodowy
@@ -9948,14 +10308,20 @@ pullover	sweter
 cannibale	kanibal
 cannibale	kanibalka
 cannibale	kanibalski
+linguiste	lingwista
 c'	ci
 c'	ci
+concubine	konkubina
+postmoderniste	postmodernista
+postmoderniste	postmodernista
 postmodernista	postmodernista
 postmodernista	postmodernistka
 postmodernista	postmodernistyczny
 invisibilità	niewidzialność
 gattopardo	serwal
 gattuccio	Scyliorhinus canicula
+capitaliste	kapitalista
+capitaliste	kapitalista
 d'	da
 perfidioso	perfidny
 toponimia	toponimia
@@ -10048,6 +10414,7 @@ attitudine	zdolność
 autoctono	tubylczy
 autoctono	autochton
 cristiana	chrześcijanka
+cristiana	chrześcijański
 crisalide	poczwarka
 criminalità	przestępczość
 cromosfera	chromosfera
@@ -10099,12 +10466,14 @@ prebenda	prebenda
 caoticamente	chaotycznie
 negativamente	negatywnie
 positivamente	pozytywnie
+barbe	broda
 crostata	crostata
 collant	rajstopy
 perfezionista	perfekcjonista
 perfezionista	perfekcjonistka
 sud-est	południowy wschód
 zuccheriera	cukiernica
+zuccheriera	cukrowniczy
 epistolografia	epistolografia
 unicolore	jednokolorowy
 slalomista	slalomista
@@ -10117,6 +10486,7 @@ finito	skończony
 neonazista	neonazista
 neonazista	neonazistka
 neonazista	neonazistowski
+patriote	patriota
 indonesiano	indonezyjski
 scout	zwiadowca
 scout	skautka
@@ -10124,9 +10494,12 @@ scout	zwiadowczy
 identikit	portret pamięciowy
 ah	ach!
 take-away	sposób serwowania potraw
+zucchini	kabaczek
 precipitoso	stromy
 redigere	spisać
 p.	pagina → strona
+agitate	chory pobudzony
+arabica	arabski
 multi-	multi
 rugby	rugby
 teoretico	teoretyk
@@ -10135,6 +10508,7 @@ luncheon	lunch
 lobby	lobby
 media	przeciętna
 macchiato	poplamiony
+macchiato	plamić
 steward	steward
 ristretto	streszczenie
 ristretto	ściśnięty
@@ -10154,6 +10528,7 @@ costruttivo	konstrukcyjny
 arabico	arabski
 asturiano	asturyjski
 asturiano	Asturyjczyk
+lune	księżyc
 brioche	brioszka
 fautore	zwolennik
 forzare	zmuszać
@@ -10212,10 +10587,14 @@ ubbidientemente	posłusznie
 ubbidienza	posłuszeństwo
 utopistico	utopijny
 toga	toga
+legato	związać
 legato	związany
 legato	legato
 baobab	Adansonia digitata
+futuriste	futurysta
+futuriste	futurysta
 sudoku	sudoku
+apostasie	apostazja
 termico	termiczny
 biomassa	biomasa
 trigenerazione	trójgeneracja
@@ -10254,6 +10633,7 @@ biathlon	biatlon
 grazia	powab
 vano	próżny
 vano	pusta przestrzeń
+offeso	obrażać
 offeso	urażony
 concessione	przyznanie
 graziosità	wdzięk
@@ -10468,6 +10848,7 @@ oliveto	gaj oliwny
 omileta	homiletyk
 omero	kość ramienna
 omiletica	homiletyka
+omiletica	homiletyczny
 oppiomania	narkomania opiumowa
 opinionista	komentator
 opinionista	komentatorka
@@ -10484,6 +10865,9 @@ ornello	jesion mannowy
 arcaismo	archaizm
 arabescare	ozdobić arabeską
 arativo	orny
+sunnite	sunnita
+sunnite	sunnita
+burri	masło
 ospite	gospodarz
 ospite	gospodyni
 nord-est	północny wschód
@@ -10501,6 +10885,7 @@ presidenziale	prezydencki
 elezione	wybór
 ventriloquo	brzuchomówczy
 ventriloquo	brzuchomówca
+banane	banan
 blinda	blindaż
 dipartimento	departament
 suddivisione	pododdział
@@ -10510,6 +10895,7 @@ direttamente	prosto
 iracheno	iracki
 iracheno	Irakijczyk
 irachena	Irakijka
+irachena	iracki
 funzionale	funkcyjny
 competenza	znajomość rzeczy
 governatore	gubernator
@@ -10548,6 +10934,7 @@ fondamentalismo	fundamentalizm
 proselitismo	prozelityzm
 cattolicità	katolickość
 sciatica	rwa kulszowa
+sciatica	kulszowy
 cremare	kremować
 crepuscolarismo	poezja zmierzchu
 crescenza	rośnięcie
@@ -10577,6 +10964,7 @@ sdegnosità	wyniosłość
 sdentare	wyłamać zęby
 sdentato	bezzębny
 sdentato	osoba bezzębna
+sdentato	wyłamać zęby
 sdilinquimento	osłabnięcie
 sdoganare	uwolnić towar od cła
 privatizzare	prywatyzować
@@ -10594,6 +10982,7 @@ monoteistico	monoteistyczny
 economico	ekonomiczny
 emisfero	półkula
 geopolitica	geopolityka
+geopolitica	geopolityczny
 tecnologia	technologia
 tecnologico	technologiczny
 caribico	karaibski
@@ -10679,6 +11068,7 @@ legalità	prawomocność
 legalitario	legalny
 legalizzazione	poświadczenie
 legamento	związanie
+legante	związać
 legante	dotyczący legatora
 legante	legator
 legante	legator
@@ -10693,6 +11083,7 @@ dantesco	dantejski
 diavolo	diabeł
 diavolo	do diabła
 danzante	tańczący
+danzante	tańczyć
 dappertutto	wszędzie
 dappocaggine	nieudolność
 deliziare	sprawiać rozkosz
@@ -10727,7 +11118,7 @@ depredare	łupić
 gestante	ciężarna
 leonessa	lwica
 leopolitano	lwowski
-lenone	w starożytnym Rzymie
+lenone	stręczyciel
 lenocinio	stręczycielstwo
 malizia	złośliwość
 malmesso	zaniedbany
@@ -10926,7 +11317,9 @@ psicologa	psycholog
 sorgere	wschodzić
 sorgere	pojawienie się
 sorgiva	źródło
+sorgiva	źródlany
 sorgivo	źródlany
+aver	mieć
 tronco	pień
 tronco	ucięty
 suburbano	podmiejski
@@ -11051,13 +11444,13 @@ nivale	śnieżny
 niuno	żaden
 niveo	śnieżnobiały
 ninfea	lilia wodna
-ninfeo	w starożytnym Rzymie
+ninfeo	nimfeum
 bestiame	bydło
 bestialità	bestialstwo
 bestiario	stróż dzikich zwierząt
 nobildonna	kobieta szlachetnie urodzona
 nobiliare	szlachecki
-ninna	w języku dziecięcym
+ninna	lulu
 ninfomane	nimfomanka
 ninfomania	nimfomania
 ninnananna	kołysanka
@@ -11136,6 +11529,7 @@ oncotomia	nacięcie nowotworu
 onniscienza	wszechwiedza
 opalino	opalowy
 opalina	szkło opalizujące
+opalina	opalowy
 omonimia	jednobrzmienność
 opalescenza	opalescencja
 opale	opal
@@ -11203,6 +11597,7 @@ eufonico	eufoniczny
 euforia	med euforia
 eugenetico	eugeniczny
 eugenetica	eugenika
+eugenetica	eugeniczny
 eugenia	goździkowiec
 evoluzionismo	ewolucjonizm
 evoluzionista	ewolucjonista
@@ -11260,6 +11655,7 @@ festuca	źdźbło
 ferroso	żelazawy
 fibula	strzałka
 fica	srom
+fica	figowiec
 figuro	typ
 filodendro	filodendron
 filodiffusione	radiofonia przewodowa
@@ -11296,10 +11692,12 @@ lattaiolo	mleczny ząb
 lattaiolo	mleczny
 lattante	karmiony piersią
 lattante	niemowlę
+lattante	karmić piersią
 lattare	karmić piersią
 lattare	ssać
 lattato	mleczny
 lattato	mleczan
+lattato	karmić piersią
 lattatrice	mamka
 lattazione	laktacja
 lattemiele	bita śmietana
@@ -11313,6 +11711,7 @@ lattivendolo	mleczarz
 lattosio	laktoza
 grazie	dziękuję
 grazie	podziękowanie
+grazie	powab
 osteoporosi	osteoporoza
 un'	zob. una
 un'	zob. uno
@@ -11359,44 +11758,55 @@ immobile	nieruchomość
 crine	włos koński
 scolaro	uczeń
 scolaresca	uczniowie
+scolaresca	uczniowski
 scolaresco	uczniowski
 scolastico	szkolny
 scolastico	scholastyk
 scolastica	scholastyka
+scolastica	szkolny
 scolasticamente	po szkolarsku
 tacheometria	tachymetria
 tachicardia	częstoskurcz
 tachigrafo	obrotomierz piszący
 tachimetro	obrotomierz
 russa	Rosjanka
+russa	rosyjski
 asiatica	Azjatka
+asiatica	azjatycki
 berlinese	berliński
 berlinese	berlińczyk
 berlinese	berlinianka
 cileno	chilijski
 cileno	Chilijczyk
 cilena	Chilijka
+cilena	chilijski
 peruviano	peruwiański
 peruviano	Peruwiańczyk
 peruviana	Peruwianka
+peruviana	peruwiański
 pidocchieria	sknerstwo
 risalito	wzbogacony
 austriacante	zwolennik panowania Austrii
 austriacante	zwolenniczka panowania Austrii
 bielorussa	Białorusinka
+bielorussa	białoruski
 ceca	narybek węgorza
+ceca	czeski
 cipriota	cypryjski
 cipriota	Cypryjczyk
 cipriota	Cypryjka
 rosone	rozeta
 elettroacustica	elektroakustyka
+elettroacustica	elektroakustyczny
 elettrocalamita	elektromagnes
 elettrocardiografo	elektrokardiograf
 elettrocardiogramma	elektrokardiogram
 elettrochimica	elektrochemia
+elettrochimica	elektrochemiczny
 elettrochimico	elektrochemiczny
 elettrochimico	elektrochemik
 elettrodinamica	elektrodynamika
+elettrodinamica	elektrodynamiczny
 elettrolito	elektrolit
 elettrolizzatore	elektrolizer
 elettrolizzare	elektrolizować
@@ -11426,6 +11836,7 @@ psicastenico	psychastenik
 psichico	psychiczny
 psicochirurgia	psychochirurgia
 psicofisica	psychofizyka
+psicofisica	psychofizyczny
 psicofisico	psychofizyczny
 psicometria	psychometria
 psicomotorio	psychomotoryczny
@@ -11439,6 +11850,7 @@ psicosomatico	psychosomatyczny
 psicotecnico	psychotechniczny
 psicotecnico	psychotechnik
 psicotecnica	psychotechnika
+psicotecnica	psychotechniczny
 psicoterapico	psychoterapeutyczny
 psicotropo	psychotropowy
 psicotropo	psychotrop
@@ -11480,13 +11892,16 @@ elettromagnetico	elektromagnetyczny
 elettromeccanico	elektromechaniczny
 elettromeccanico	elektromechanik
 elettromeccanica	elektromechanika
+elettromeccanica	elektromechaniczny
 elettrometro	elektrometr
 elettrometallurgia	elektrometalurgia
 nubecola	mała mgławica
 elettromotore	elektromotoryczny
 elettromotore	silnik elektryczny
 elettromotrice	wagon silnikowy elektryczny
+elettromotrice	elektromotoryczny
 elettronica	elektronika
+elettronica	elektronowy
 elettronegatività	elektroujemność
 elettronegativo	elektroujemny
 elettropositivo	elektrododatni
@@ -11494,8 +11909,10 @@ elettropositività	elektrododatniość
 elettroscopio	elektroskop
 elettroshock	wstrząs elektryczny
 elettrostatica	elektrostatyka
+elettrostatica	elektrostatyczny
 elettrostrizione	elektrostrykcja
 elettrotecnica	elektrotechnika
+elettrotecnica	elektrotechniczny
 elettrotecnico	elektrotechniczny
 elettrotecnico	elektrotechnik
 elettroterapia	elektroterapia
@@ -11518,6 +11935,7 @@ abbacchiarsi	być przygnębionym
 abbachista	rachmistrz
 abbachista	rachmistrz
 abbacone	marzyciel
+abbacone	marzycielka
 abbacinato	oślepiony
 abbacinamento	oślepienie
 abbadessa	zob. badessa
@@ -11535,6 +11953,7 @@ macedone	macedoński
 macedone	Macedończyk
 macedone	Macedonka
 magiara	Węgierka
+magiara	węgierski
 magiaro	węgierski
 magiaro	Węgier
 aringa	Clupea harengus
@@ -11548,6 +11967,7 @@ palazzo	pałac
 spagnolo	hiszpański
 spagnolo	Hiszpan
 spagnola	Hiszpanka
+spagnola	hiszpański
 iberico	iberyjski
 polvere	pył
 polveraccio	nawóz owczy
@@ -11574,9 +11994,11 @@ siluripedio	przedział torpedowy
 silurare	torpedować
 merluzzo	dorsz
 svizzera	Szwajcarka
+svizzera	szwajcarski
 elvetico	szwajcarski
 elvetico	Szwajcar
 elvetica	Szwajcarka
+elvetica	szwajcarski
 fiammiferaio	robotnik fabryki zapałek
 fiammifero	zapałka
 acetabolo	flasza na ocet
@@ -11592,6 +12014,7 @@ acetoso	octowy
 acetume	marynata
 acetosità	kwaśny smak
 slovacca	Słowaczka
+slovacca	słowacki
 mandibola	żuchwa
 costolato	polędwica
 costolato	żebrowaty
@@ -12167,7 +12590,7 @@ bombato	wypukły
 bombetta	melonik
 bombola	butla
 bomboniera	bombonierka
-bombolone	od
+bombolone	bombola
 bonaccia	cisza morska
 bonaccione	poczciwiec
 bonaccione	dobroduszny
@@ -12270,6 +12693,7 @@ lavico	lawowy
 corrente	płynący
 corrente	prąd
 corrente	tok
+corrente	biec
 calorico	kaloryczny
 cadaverico	trupi
 eremitaggio	pustelnia
@@ -12302,10 +12726,10 @@ acetosella	Oxalis acetosella
 carciofo	karczoch
 lenticchia	soczewica
 candelaio	fabrykant lub sprzedawca świec
-candeletta	od
+candeletta	świeczka
 candeliere	świecznik
 candelora	święto Matki Boskiej Gromnicznej
-candelotto	od
+candelotto	gruba
 sego	łój
 segoso	zawierający łój
 macellare	bić
@@ -12316,6 +12740,7 @@ macelleria	sklep mięsny
 baltico	bałtycki
 ventilazione	wietrzenie
 ebanisteria	ebenisteria
+aporie	aporia
 aporia	aporia
 fermo	nieruchomy
 fermo	zamek
@@ -12382,6 +12807,7 @@ affittanza	wynajęcie
 affittatore	wynajemca
 affitto	najem
 affittuario	lokator
+diatribe	diatryba
 monomania	monomania
 affrontare	stawić czoło
 affronto	zniewaga
@@ -12409,6 +12835,7 @@ carnefice	kat
 carneficina	rzeź
 carniera	kieszeń kurtki myśliwskiej
 carniere	torba myśliwska
+carniere	kieszeń kurtki myśliwskiej
 carnosità	otyłość
 carnale	cielesny
 carnicino	lekko różowy
@@ -12421,7 +12848,7 @@ familiarmente	bezceremonialnie
 familiarizzarsi	zżyć się
 familiarizzare	zżyć się
 canarino	Serinus canaria
-canarino	o kolorze
+canarino	kanarkowy
 cardiovascolare	dotyczący serca i naczyń krwionośnych
 anemico	anemik
 anemico	anemiczny
@@ -12452,6 +12879,7 @@ coniugazione	koniugacja
 coniugio	małżeństwo
 coniugare	odmieniać
 coniugarsi	odmieniać się
+partito	odjechać
 partito	podzielony
 partito	partia
 maritaggio	małżeństwo
@@ -12492,6 +12920,7 @@ catione	kation
 catilinaria	gwałtowna mowa
 catorbia	więzienie
 caffettiere	właściciel kawiarni
+caffettiere	maszynka do kawy
 biografo	biograf
 biografico	biograficzny
 santa	święta
@@ -12542,6 +12971,7 @@ ebraista	hebraista
 ebraista	hebraistka
 ebraismo	judaizm
 ebrea	Żydówka
+ebrea	żydowski
 latifoglio	szerokolistny
 latifondista	latyfundysta
 latifondista	latyfundystka
@@ -12579,6 +13009,7 @@ abbandonatamente	bezwolnie
 abbandonarsi	przewracać się
 abbandonato	porzucony
 abbandonato	dziecko porzucone
+abbandonato	opuścić
 abbarbagliare	oślepiać
 abbarbicare	zapuszczać korzenie
 abbarbicarsi	zakorzeniać się
@@ -12758,8 +13189,10 @@ facchinata	ciężka praca
 facchinesco	ordynarny
 fabbrile	kowalski
 fabbricato	budynek
+fabbricato	budować
 fabbricante	wytwórca
 fabbricante	wytwórczyni
+fabbricante	budować
 fabbricabile	dający się wybudować
 falconeria	sokolnictwo
 falconetto	mały sokół
@@ -12782,6 +13215,7 @@ diaframmare	regulować przysłonę
 diagnosi	diagnoza
 diagnosticare	diagnozować
 diagnostica	diagnostyka
+diagnostica	diagnostyczny
 diagonale	strzał po przekątnej
 diagonale	przekątna
 diagonale	diagonalny
@@ -12844,6 +13278,7 @@ semplificarsi	stawać się prostym
 sempliciotto	naiwniak
 sempliciotto	bardzo naiwny
 interdire	zabronić
+ombre	cień
 sementa	siew
 semenza	ziarno siewne
 semenzaio	szkółka
@@ -12900,7 +13335,7 @@ abboccarsi	spotkać się
 abbisognare	potrzebować
 sufi	sufi
 abbocconare	połykać kęsami
-bocconcino	od boccone
+bocconcino	smakowity kąsek
 abbuonare	udzielić rabatu
 denaro	pieniądz
 danaroso	majętny
@@ -13020,7 +13455,7 @@ dimessamente	pokornie
 donnaccia	baba
 donnaiolo	kobieciarz
 donnesco	kobiecy
-donnina	od donna
+donnina	kobietka
 umiliazione	upokorzenie
 umiltà	pokora
 umiliativo	upokarzający
@@ -13155,10 +13590,13 @@ zuccone	głupi
 zuccotto	piuska
 zucconaggine	upór
 zuccheriere	cukrownik
+zuccheriere	cukiernica
+zuccheriere	cukrowniczy
 zuccherificio	cukrownia
 acupuntura	akupunktura
 zuccherino	cukrowy
 zuccherino	kostka cukru
+zuccherato	słodzić
 zuccherato	osłodzony
 zuccheriero	cukrowniczy
 zuccheroso	cukrowy
@@ -13176,6 +13614,7 @@ tavolame	deski na budowę
 tavolata	grono współbiesiadników
 tavolato	podłoga z desek
 tavoleggiante	kelner
+tavoleggiante	podawać do stołu
 tavoleggiare	podawać do stołu
 tavoliere	szachownica
 tavolone	bal
@@ -13212,6 +13651,7 @@ atomizzatore	rozpylacz
 atomizzazione	rozpylanie
 atomizzare	rozpylać
 atomistica	fizyka atomowa
+atomistica	atomistyczny
 atomico	atomowy
 tigrotto	tygrysiątko
 tigrato	pręgowany
@@ -13230,6 +13670,7 @@ tabacco	tytoń
 tabaccaio	sprzedawca wyrobów tytoniowych
 tabaccheria	sklep z wyrobami tytoniowymi
 tabaccare	zażywać tabakę
+tabaccato	zażywać tabakę
 tabaccato	tabaczkowy
 tabaccoso	zabrudzony tabaką
 tabaccone	osoba namiętnie zażywająca tabakę
@@ -13237,6 +13678,7 @@ tabacchiera	tabakiera
 tabacchicoltura	uprawa tytoniu
 tabacchino	robotnik w fabryce tytoniu
 studentesca	studenteria
+studentesca	studencki
 studioso	uczony
 studioso	studiujący
 studiarsi	przyglądać się sobie uważnie
@@ -13263,6 +13705,7 @@ porcellino	prosiaczek
 cameriere	kelner
 vendetta	wendeta
 europea	Europejka
+europea	europejski
 europeizzare	europeizować
 europeizzarsi	europeizować się
 moderato	umiarkowany polityk
@@ -13276,6 +13719,7 @@ frullatore	mikser
 frullino	trzepaczka
 frullo	trzepot
 frullone	pytel
+vibrato	rzucać
 vibrato	ciśnięty
 vibrato	vibrato
 vibratore	wibrator
@@ -13334,6 +13778,7 @@ pescatore	rybak
 pescecane	rekin
 orzo	jęczmień
 angolana	Angolka
+angolana	angolski
 angolano	angolski
 angolano	Angolczyk
 astrologare	wróżyć z gwiazd
@@ -13343,6 +13788,7 @@ slitta	sanie
 slittare	jechać sankami
 slittamento	zarzucanie
 destra	prawa ręka
+destra	sposobność
 inno	hymn
 pioppo	topola
 pioppeto	las topolowy
@@ -13368,10 +13814,12 @@ vezzoso	pełen wdzięku
 lapis	ołówek
 urina	mocz
 latrina	ubikacja
+firme	podpis
 superbia	pycha
 m.	miglio → mila
 n.	numero → numer
 pizzicato	pizzicato
+staccato	oderwać
 staccato	oderwany
 staccato	staccato
 clientelismo	wzajemne popieranie się
@@ -13424,6 +13872,7 @@ occhione	Burhinus oedicnemus
 tortora	Streptopelia turtur
 tortore	turkawka
 tortore	samiec turkawki
+tortore	Streptopelia turtur
 pellicano	pelikan
 svasso	perkoz
 peppola	Fringilla montifringilla
@@ -13467,6 +13916,7 @@ agitazione	wzburzenie
 agitarsi	burzyć się
 impala	Aepyceros melampus
 sisal	Agave sisalana
+topi	mysz
 henna	Lawsonia inermis
 numbat	Myrmecobius Waterhouse
 sitatunga	Tragelaphus spekii
@@ -13478,15 +13928,18 @@ lavatrice	płuczka
 maratona	maraton
 tempio	świątynia
 sfumino	fiszorek
+fosse	dół
 neuro-	neuro
 ritirare	cofać
 consonante	harmonijny
 consonante	spółgłoska
 seta	jedwab
 ritirarsi	wycofywać się
+rasato	golić
 rasato	ogolony
 formalista	formalista
 formalista	formalistka
+colonne	kolumna
 hippy	hipis
 hippy	hipiska
 hippy	hipisowski
@@ -13521,6 +13974,7 @@ climatico	klimatyczny
 citazione	cytowanie
 pallacanestro	koszykówka
 sinistra	lewa ręka
+sinistra	lewy
 sega	piła
 segatura	piłowanie
 segantino	tracz
@@ -13599,6 +14053,7 @@ radioscopia	radioskopia
 radiosegnale	sygnał radiowy
 abitato	zaludniony
 abitato	miejsce gęsto zamieszkałe
+abitato	zamieszkiwać
 abitatore	mieszkaniec
 abitativo	mieszkaniowy
 fiera	jarmark
@@ -13617,6 +14072,7 @@ balestraio	wytwórca lub sprzedawca kusz
 balestrare	strzelać z kuszy
 balestriera	strzelnica
 balestriere	kusznik
+balestriere	strzelnica
 bambola	lalka
 bamboleggiare	zachowywać się jak dziecko
 basilico	Ocimum basilicum
@@ -13748,6 +14204,7 @@ termistore	termistor
 termobarometro	termobarometr
 termocauterio	termokauter
 termochimica	termochemia
+termochimica	termochemiczny
 teobromina	teobromina
 teodicea	teodycea
 teodolite	teodolit
@@ -13795,6 +14252,7 @@ totem	totem
 fratellastro	przyrodni brat
 fraternamente	po bratersku
 fratina	stół refektarzowy
+fratina	mnisi
 fratellevole	braterski
 fratesco	mnisi
 fraternizzare	bratać się
@@ -13820,7 +14278,7 @@ participiale	imiesłowowy
 pronominale	zaimkowy
 tampoco	też
 sostantivamente	rzeczownikowo
-cupolino	od
+cupolino	budka suflera
 scopare	zamiatać
 scopatore	zamiatacz
 scopata	zamiatanie
@@ -13858,7 +14316,9 @@ arcaistico	archaizujący
 arcaizzare	archaizować
 arcaicizzare	zob. arcaizzare
 tibetana	Tybetanka
+tibetana	tybetański
 costaricana	Kostarykanka
+costaricana	kostarykański
 omiletico	homiletyczny
 incensamento	kadzenie
 incensare	kadzić
@@ -13868,7 +14328,7 @@ incensatore	okadzający
 incensatura	pochlebstwo
 incensiere	kadzielnica
 ebano	Diospyros ebenum J.Koenig ex Retz
-ebano	o kolorze
+ebano	hebanowy
 ebbene	więc
 ebbio	Sambucus ebulus L
 ebbrezza	zamroczenie alkoholowe
@@ -13901,6 +14361,7 @@ sabbione	gruby piasek zmieszany z ziemią
 sabbioso	piaszczysty
 sabbiare	piaskować
 sabina	Juniperus sabina
+sabina	sabiński
 sabino	sabiński
 sabino	Sabińczyk
 sabotaggio	sabotaż
@@ -13908,6 +14369,7 @@ sabotare	sabotować
 sabotatore	sabotażysta
 sabotatore	sabotażowy
 sabotatrice	sabotażystka
+sabotatrice	sabotażysta
 bantam	bantamka
 bulbul	bilbil
 biotite	biotyt
@@ -13988,9 +14450,12 @@ stufa	piec
 fidanza	zaufanie
 forfora	łupież
 forforoso	pełny łupieżu
+canne	trzcina
 grigiore	szarość
 armena	Ormianka
+armena	ormiański
 tedesca	Niemka
+tedesca	niemiecki
 tedescheggiare	naśladować Niemców
 chiacchierona	plotkara
 ramaiolo	łyżka wazowa
@@ -14076,6 +14541,7 @@ fisioterapia	fizjoterapia
 forca	widły
 decalcomania	dekalkomania
 decidua	doczesna
+decidua	nietrwały
 ectropion	ektropion
 correre	biec
 correre	przebiec
@@ -14143,10 +14609,12 @@ bhutanese	Bhutańczyk
 bhutanese	Bhutanka
 bhutanese	bhutański
 birmana	Birmanka
+birmana	Birmańczyk
 clou	główna atrakcja
 mozzare	odciąć
 pina	szyszka sosnowa
 siciliana	siciliana
+siciliana	sycylijski
 eschimese	Eskimos
 eschimese	Eskimoska
 eschimese	eskimoski
@@ -14160,15 +14628,19 @@ ceramico	ceramiczny
 filippino	filipiński
 filippino	Filipińczyk
 filippina	Filipinka
+filippina	filipiński
 giordano	jordański
 giordano	Jordańczyk
 giordana	Jordanka
+giordana	jordański
 pachistana	Pakistanka
+pachistana	Pakistańczyk
 pakistana	zob. pachistana
 pachistano	Pakistańczyk
 pachistano	pakistański
 poetastro	wierszokleta
 poetica	poetyka
+poetica	poetycki
 poetare	pisać poezje
 poetizzare	pisać poezje
 poetizzare	poetyzować
@@ -14176,7 +14648,11 @@ estraparlamentare	zob. extraparlamentare
 estraparlamentare	zob. extraparlamentare
 estraparlamentare	zob. extraparlamentare
 veneta	mieszkanka Wenecji Euganejskiej
+veneta	wenecki
 lombarda	Lombardka
+lombarda	lombardzki
+nudiste	nudysta
+nudiste	nudysta
 laziale	dotyczący Lacjum
 laziale	mieszkaniec Lacjum
 laziale	mieszkanka Lacjum
@@ -14187,10 +14663,12 @@ latineggiare	używać latynizmów
 valdostano	dotyczący Doliny Aosty
 valdostano	mieszkaniec Doliny Aosty
 valdostana	mieszkanka Doliny Aosty
+valdostana	dotyczący Doliny Aosty
 dérapage	ślizg
 marchigiano	dotyczący Marche
 marchigiano	mieszkaniec Marche
 marchigiana	mieszkanka Marche
+marchigiana	dotyczący Marche
 abruzzese	abruzyjski
 abruzzese	Abruzyjczyk
 abruzzese	Abruzyjka
@@ -14198,6 +14676,7 @@ basilicatese	dotyczący Basilicaty
 basilicatese	mieszkaniec Basilicaty
 basilicatese	mieszkanka Basilicaty
 toscana	Toskanka
+toscana	toskański
 amministrativamente	administracyjnie
 vogare	wiosłować
 vogata	wiosłowanie
@@ -14207,11 +14686,13 @@ tonsillare	migdałkowy
 anoressico	anorektyczny
 anoressico	anorektyk
 anoressica	anorektyczka
+anoressica	anorektyczny
 bronchiale	oskrzelowy
 bronco	oskrzele
 coleroso	mający związek z cholerą
 coleroso	choleryk
 diabetica	diabetyczka
+diabetica	cukrzycowy
 cancrena	zgorzel
 cancrenoso	zgorzelowy
 influenzale	grypowy
@@ -14223,12 +14704,15 @@ morbilloso	mający związek z odrą
 morbilloso	chory na odrę
 framboesia	malinica
 orecchioni	świnka
+orecchioni	duże ucho
 meningite	zapalenie opon mózgowo-rdzeniowych
 lebbra	trąd
 legionellosi	legioneloza
 piccolissimo	maleńki
 torbidi	zamieszki
+torbidi	mętny
 arresti	areszt
+arresti	wstrzymanie
 cameraman	kamerzysta
 poppa	sutek
 transitivo	przechodni
@@ -14240,14 +14724,19 @@ pomellato	jabłkowity
 pomellatura	plamy w maści konia
 orecchione	duże ucho
 erbe	warzywa
+erbe	zioło
 pomodorata	uderzenie pomidorem
 vetrocromia	obraz malowany na szkle
+trame	wątek
 adenocarcinoma	gruczolakorak
 fibroadenoma	gruczolakowłókniak
 ori	wyroby ze złota
+ori	złoto
 bastoni	trefle
+bastoni	kij
 abasiofilia	abasiofilia
 forbici	nożyczki
+forbici	nożyce
 colomba	gołębica
 constatare	stwierdzić
 constatazione	stwierdzenie
@@ -14260,6 +14749,7 @@ corbelleria	głupstwo
 inezia	błahostka
 nilotico	nilowy
 tanzaniana	Tanzanka
+tanzaniana	tanzański
 tanzaniano	tanzański
 tanzaniano	Tanzańczyk
 telefonata	rozmowa telefoniczna
@@ -14267,6 +14757,7 @@ telefonia	telefonia
 telefonista	telefonista
 telefonista	telefonistka
 iraniana	Iranka
+iraniana	irański
 iraniano	irański
 iraniano	Irańczyk
 taiwanese	tajwański
@@ -14276,6 +14767,7 @@ palestinese	palestyński
 palestinese	Palestyńczyk
 palestinese	Palestynka
 madrilena	madrytka
+madrilena	madrycki
 madrileno	madrycki
 madrileno	madrytczyk
 nordica	mieszkanka krajów północnych
@@ -14287,21 +14779,25 @@ sanmarinese	zob. sammarinese
 sanmarinese	zob. sammarinese
 sanmarinese	zob. sammarinese
 profumato	pachnący
+profumato	perfumować
 tardi	późno
 togolese	togijski
 togolese	Togijczyk
 togolese	Togijka
 africana	Afrykanka
+africana	afrykański
 sudafricano	południowoafrykański
 sudafricano	Południowoafrykańczyk
 sudafricana	Południowoafrykanka
 algerina	Algierka
+algerina	algierski
 beninese	beniński
 beninese	Benińczyk
 beninese	Beninka
 botswano	botswański
 botswano	Botswańczyk
 botswana	Botswanka
+botswana	botswański
 burkinabé	burkiński
 burkinabé	Burkińczyk
 burkinabé	Burkinka
@@ -14331,10 +14827,13 @@ amburghese	hamburka
 barbadiano	barbadoski
 barbadiano	Barbadoszczyk
 barbadiana	Barbadoska
+barbadiana	barbadoski
 beliziano	belizeński
 beliziano	Belizeńczyk
 beliziana	Belizenka
+beliziana	belizeński
 brasiliana	Brazylijka
+brasiliana	brazylijski
 portaritratti	ramka na fotografie
 portariviste	stojak na gazety
 portasciugamano	wieszak na ręczniki
@@ -14382,15 +14881,18 @@ spazzaneve	pług odśnieżny
 venezuelano	wenezuelski
 venezuelano	Wenezuelczyk
 venezuelana	Wenezuelka
+venezuelana	wenezuelski
 uruguaiano	urugwajski
 uruguaiano	Urugwajczyk
 uruguaiana	Urugwajka
+uruguaiana	urugwajski
 surinamese	surinamski
 surinamese	Surinamczyk
 surinamese	Surinamka
 paraguaiano	paragwajski
 paraguaiano	Paragwajczyk
 paraguaiana	Paragwajka
+paraguaiana	paragwajski
 panamense	panamski
 panamense	Panamczyk
 panamense	Panamka
@@ -14400,9 +14902,11 @@ nicaraguense	Nikaraguanka
 messicano	meksykański
 messicano	Meksykanin
 messicana	Meksykanka
+messicana	meksykański
 honduregno	honduraski
 honduregno	Honduranin
 honduregna	Honduranka
+honduregna	honduraski
 guianese	gujański
 guianese	Gujańczyk
 guianese	Gujanka
@@ -14432,6 +14936,7 @@ lavamano	umywalka z miednicą
 lavapiatti	pomywacz
 lavapiatti	pomywaczka
 dominicana	Dominikanka
+dominicana	dominikański
 aita	pomoc
 mero	czysty
 mascotte	maskotka
@@ -14506,8 +15011,10 @@ tignola	mól
 diurno	dzienny
 diurno	diurnał
 doveri	ukłony
+doveri	musieć
 famotidina	famotydyna
 arubana	Arubanka
+arubana	arubański
 arubano	arubański
 arubano	Arubańczyk
 denasalizzazione	denazalizacja
@@ -14690,12 +15197,15 @@ tailandese	zob. thailandese
 tailandese	zob. thailandese
 tailandese	zob. thailandese
 siriana	Syryjka
+siriana	syryjski
 siriano	syryjski
 siriano	Syryjczyk
 singaporiana	Singapurka
+singaporiana	singapurski
 singaporiano	singapurski
 singaporiano	Singapurczyk
 qatariana	Katarka
+qatariana	katarski
 qatariano	katarski
 qatariano	Katarczyk
 madreforma	matryca
@@ -14716,9 +15226,11 @@ afosità	parność
 afoso	parny
 feci	odchody
 varsaviana	warszawianka
+varsaviana	warszawski
 cracoviano	krakowski
 cracoviano	krakowianin
 cracoviana	krakowianka
+cracoviana	krakowski
 deistico	deistyczny
 dunoso	wydmowy
 dumping	dumping
@@ -14739,14 +15251,18 @@ mediano	środkowy
 namibiano	namibijski
 namibiano	Namibijczyk
 namibiana	Namibijka
+namibiana	namibijski
 napoleonica	napoleonistka
+napoleonica	napoleoński
 napoleone	napoleondor
 napoletana	neapolitanka
+napoletana	neapolitański
 narcoanalisi	narkoanaliza
 narcomania	narkomania
 narcomane	narkomański
 narcomane	narkoman
 narcomane	narkomanka
+auxine	auksyna
 cotoletta	kotlet
 lipide	lipid
 cotonaceo	bawełnopodobny
@@ -14761,6 +15277,7 @@ fibbia	sprzączka
 fermentazione	fermentacja
 estratto	wyciągnięty
 estratto	wyciąg
+estratto	wyciągać
 esigenza	potrzeba
 orecchino	kolczyk
 orecchiare	nasłuchiwać
@@ -14820,6 +15337,7 @@ monografia	monografia
 monogamo	monogamiczny
 monogamo	monogamista
 monogama	monogamistka
+monogama	monogamiczny
 monogamico	monogamiczny
 monofase	jednofazowy
 monodia	monodia
@@ -14850,6 +15368,7 @@ scenografo	scenograf
 scenografa	scenografka
 saturatore	saturator
 sarta	krawcowa
+fataliste	fatalista
 parrucca	peruka
 calembour	kalambur
 cercopiteco	Cercopithecus
@@ -14857,6 +15376,7 @@ citello	Spermophilus
 gibutiano	dżibucki
 gibutiano	Dżibutczyk
 gibutiana	Dżibutka
+gibutiana	dżibucki
 ghanese	ghański
 ghanese	Ghańczyk
 ghanese	Ghanka
@@ -14891,6 +15411,7 @@ moschea	meczet
 lingotto	wlewek
 lesione	szkoda
 lenti	okulary
+lenti	soczewka
 lealtà	lojalność
 isonomia	izonomia
 yottabyte	jottabajt
@@ -14910,12 +15431,15 @@ biochimico	biochemiczny
 biochimico	biochemik
 bisezione	podział na dwie równe części
 asessualità	aseksualizm
+denti	ząb
 fideista	fideista
 fideista	fideistka
 fiaschetteria	sklep z winami
 pentatleta	pięcioboista
 pentatleta	pięcioboistka
 bonsai	bonsai
+pessimiste	pesymista
+pessimiste	pesymista
 pericardio	osierdzie
 pericardico	osierdziowy
 pericardite	zapalenie osierdzia
@@ -14925,6 +15449,8 @@ casella	przegródka
 tris	kółko i krzyżyk
 fenicio	fenicki
 fenicio	Fenicjanin
+pilote	pilot
+archiviste	archiwista
 etno-	etno
 cartello	afisz
 capitolo	rozdział
@@ -14935,14 +15461,17 @@ bizzarro	dziwaczny
 binocolo	lornetka
 benzinaio	pracownik stacji benzynowej
 bambù	bambus
+ceci	Cicer arietinum L
 gaufre	gofr
 barbacane	barbakan
 parigino	paryski
 parigino	paryżanin
 parigina	paryżanka
+parigina	paryski
 corruzione	psucie się
 diarrea	biegunka
 divieto	zakaz
+mandoliniste	mandolinista
 canapa	Cannabis sativa
 canapè	kanapa
 elettroacustico	elektroakustyczny
@@ -14951,8 +15480,10 @@ elettrocardiografia	elektrokardiografia
 salvadoregno	salwadorski
 salvadoregno	Salwadorczyk
 salvadoregna	Salwadorka
+salvadoregna	salwadorski
 bancarottiera	bankrutka
 bancarottiere	bankrut
+bancarottiere	bankrutka
 bancarotta	bankructwo
 bancogiro	przelew
 cardiografo	kardiograf
@@ -14968,6 +15499,7 @@ senegalese	Senegalka
 faggio	Fagus sylvatica L
 gesso	gips
 religiosa	zakonnica
+religiosa	religijny
 isteresi	histereza
 genesi	powstanie
 orogenetico	orogeniczny
@@ -14975,14 +15507,18 @@ anamnesi	anamneza
 conicità	stożkowatość
 conico	stożkowy
 conica	stożkowa
+conica	stożkowy
 abalienazione	abalienacja
+batterie	bateria
 fata	dobra wróżka
 abcaso	abchaski
 abcaso	Abchaz
 abcasa	Abchazka
+abcasa	abchaski
 abkhaso	abchaski
 abkhaso	Abchaz
 abkhasa	Abchazka
+abkhasa	abchaski
 abciximab	abcyksymab
 addominoplastica	abdominoplastyka
 allopurinolo	allopurinol
@@ -15026,6 +15562,7 @@ ulano	ułan
 ultracentenario	mający ponad sto lat
 ultracentenario	mężczyzna mający ponad sto lat
 ultracentenaria	kobieta mająca ponad sto lat
+ultracentenaria	mający ponad sto lat
 ultracorto	ultrakrótki
 ultramicroscopio	ultramikroskop
 ultrarapido	superszybki
@@ -15059,27 +15596,36 @@ erzegovese	hercegowiński
 erzegovese	Hercegowińczyk
 erzegovese	Hercegowinka
 romena	Rumunka
+romena	rumuński
 slovena	Słowenka
+slovena	słoweński
 gallese	walijski
 gallese	Walijczyk
 gallese	Walijka
 gibilterriano	gibraltarski
 gibilterriano	Gibraltarczyk
 gibilterriana	Gibraltarka
+gibilterriana	gibraltarski
 azerbaigiano	azerbejdżański
 azerbaigiano	Azerbejdżanin
 azerbaigiana	Azerbejdżanka
+azerbaigiana	azerbejdżański
 cecoslovacca	Czechosłowaczka
+cecoslovacca	czechosłowacki
 cecoslovacco	czechosłowacki
 cecoslovacco	Czechosłowak
 jugoslava	Jugosłowianka
+jugoslava	jugosłowiański
 jugoslavo	jugosłowiański
 jugoslavo	Jugosłowianin
 cecena	Czeczenka
+cecena	czeczeński
 ceceno	czeczeński
 ceceno	Czeczen
 kosovara	Kosowianka
+kosovara	kosowski
 abkhaza	Abchazka
+abkhaza	abchaski
 abkhazo	abchaski
 abkhazo	Abchaz
 vibrafono	wibrafon
@@ -15121,6 +15667,7 @@ galattico	galaktyczny
 planetoide	planetoida
 eclittico	ekliptyczny
 eclittica	ekliptyka
+eclittica	ekliptyczny
 bonasera	zob. buonasera
 bonanotte	zob. buonanotte
 bretone	bretoński
@@ -15137,6 +15684,7 @@ aristocratico	arystokratyczny
 aristocratico	arystokrata
 aristocraticamente	arystokratycznie
 aristocratica	arystokratka
+aristocratica	arystokratyczny
 aristocraticità	arystokratyczność
 arenaria	piaskowiec
 apostrofare	umieścić apostrof
@@ -15164,12 +15712,14 @@ cardinale	główny
 cardinale	kardynał
 civetta	Athene noctua Scopoli
 palle	jądra
+palle	kula
 pallanuoto	piłka wodna
 alpeggio	pastwisko górskie
 alpe	wysoka góra
 alpigiano	góralski
 alpigiano	mieszkaniec Alp
 alpigiana	mieszkanka Alp
+alpigiana	góralski
 alpinistico	alpinistyczny
 alpeggiare	prowadzić stado owiec na górską halę
 pattinatrice	łyżwiarka
@@ -15177,9 +15727,11 @@ pattinare	jeździć na łyżwach
 pattino	łyżwa
 pattinatoio	lodowisko
 zoofila	miłośniczka zwierząt
+zoofila	lubiący zwierzęta
 zoogeografico	zoogeograficzny
 zooiatria	weterynaria
 zootecnica	zootechnik
+zootecnica	zootechniczny
 zoologa	zoolog
 tennista	tenisista
 tennista	tenisistka
@@ -15196,6 +15748,7 @@ pallamano	piłka ręczna
 afroamericano	afroamerykański
 afroamericano	Afroamerykanin
 afroamericana	Afroamerykanka
+afroamericana	afroamerykański
 afroasiatico	afroazjatycki
 ambivalenza	ambiwalencja
 ambigramma	ambigram
@@ -15208,6 +15761,7 @@ radiobiologia	radiobiologia
 geografa	geograf
 biologa	biolożka
 bassifondi	męty społeczne
+bassifondi	płycizna
 astro-	astro
 fornirsi	zaopatrzyć się
 polipo	polip
@@ -15261,9 +15815,11 @@ londinese	londynka
 budapestiano	budapesztański
 budapestiano	budapeszteńczyk
 budapestiana	budapesztenka
+budapestiana	budapesztański
 kievano	kijowski
 kievano	kijowianin
 kievana	kijowianka
+kievana	kijowski
 megavolt	megawolt
 pedicure	pedikiurzysta
 pedicure	pedikiurzystka
@@ -15293,6 +15849,7 @@ anonimo	nieznany autor
 stretto	ściśnięty
 stretto	silnie
 stretto	cieśnina
+stretto	ścisnąć
 nazionalità	narodowość
 nazionalizzare	upaństwowić
 smorzando	smorzando
@@ -15312,6 +15869,7 @@ pranzare	jeść obiad
 cerchio	koło
 pizzaiolo	piekarz w pizzerii
 agnostica	agnostyczka
+agnostica	agnostyczny
 socialistico	socjalistyczny
 socializzare	uspołecznić
 -are	…czasowników pierwszej koniugacji
@@ -15342,8 +15900,8 @@ idrobiologa	hydrobiolog
 idrobiologo	hydrobiolog
 idrocarburico	węglowodorowy
 idrocarburo	węglowodór
-gavettino	od
-gavettone	od
+gavettino	kubek blaszany
+gavettone	kocioł
 tagliaborse	kieszonkowiec
 tagliaborse	kieszonkowiec
 tagliaboschi	drwal
@@ -15394,6 +15952,7 @@ bastanza	dostateczna
 bastevole	dostateczny
 anfora	amfora
 spiga	kłos
+tessuto	tkać
 tessuto	tkanina
 frassino	jesion
 frassineto	las jesionowy
@@ -15442,17 +16001,20 @@ ugandese	Ugandyjka
 tunisino	tunezyjski
 tunisino	Tunezyjczyk
 tunisina	Tunezyjka
+tunisina	tunezyjski
 sudanese	sudański
 sudanese	Sudańczyk
 sudanese	Sudanka
 somalo	somalijski
 somalo	Somalijczyk
 somala	Somalijka
+somala	somalijski
 complicanza	komplikacja
 complicatezza	skomplikowanie
 nizzardo	nicejski
 nizzardo	nicejczyk
 nizzarda	nicejka
+nizzarda	nicejski
 grattugiare	trzeć
 centigrammo	centygram
 centopiedi	wij
@@ -15478,6 +16040,7 @@ mortella	mirt
 mostravento	wiatrowskaz
 autostello	motel
 selenografia	selenografia
+arabi	arabski
 acchiappacani	hycel
 accalappiacani	hycel
 chiappacani	hycel
@@ -15494,6 +16057,7 @@ cinemascope	kino panoramiczne
 fototropico	fototropiczny
 fossore	grabarz
 fotochimica	fotochemia
+fotochimica	fotochemiczny
 fotochimico	fotochemiczny
 fotocopia	fotokopia
 fotocronaca	fotoreportaż
@@ -15519,9 +16083,11 @@ trisavolo	prapradziadek
 trisnonno	prapradziadek
 triregno	tiara
 mezzi	środki
+mezzi	pół
 californiano	kalifornijski
 californiano	Kalifornijczyk
 californiana	Kalifornijka
+californiana	kalifornijski
 babbuasso	głupi
 babbuasso	głupiec
 babbuassaggine	głupota
@@ -15537,6 +16103,7 @@ baccalà	suszony dorsz
 baccano	wrzask
 tri-	trój
 trentina	trzydziestka
+trentina	trydencki
 milliampere	miliamper
 millicurie	milikiur
 millilitro	mililitr
@@ -15594,6 +16161,7 @@ osare	ośmielić się
 indiano	indyjski
 indiano	Hindus
 indiana	Hinduska
+indiana	indyjski
 cauzione	kaucja
 paglia	słoma
 paglia	słomkowy
@@ -15608,6 +16176,7 @@ eguale	zob. uguale
 sibarita	mieszkaniec starożytnego miasta Sybaris
 sibarita	mieszkanka starożytnego miasta Sybaris
 siberiana	Sybiraczka
+siberiana	syberyjski
 sicano	mający związek z Sykanami
 sicano	członek plemienia Sykanów
 sicario	najemny morderca
@@ -15659,6 +16228,7 @@ filippica	filipika
 catafratto	opancerzony
 catafratto	żołnierz opancerzony
 catafratta	pancerz
+catafratta	opancerzony
 catacresi	katachreza
 culturista	kulturysta
 culturista	kulturystka
@@ -15667,6 +16237,7 @@ scattista	sprinter
 scattista	sprinterka
 scattare	odskoczyć
 scattare	pstryknąć
+scattante	odskoczyć
 scattante	szybki
 dongiovannesco	donżuański
 dongiovanni	donżuan
@@ -15721,6 +16292,7 @@ pugnale	sztylet
 immortalità	nieśmiertelność
 impunità	bezkarność
 curda	Kurdyjka
+curda	kurdyjski
 curiosaggine	ciekawość
 curiosamente	z ciekawością
 curiosare	być ciekawym
@@ -15754,6 +16326,7 @@ dislessia	dysleksja
 dislessico	dyslektyczny
 dislessico	dyslektyk
 dislessica	dyslektyczka
+dislessica	dyslektyczny
 declinazione	deklinacja
 decimale	dziesiętny
 cronobiologia	chronobiologia
@@ -15764,6 +16337,7 @@ telefotografia	telefotografia
 teleobiettivo	teleobiektyw
 telegiornale	dziennik telewizyjny
 telemeccanica	telemechanika
+telemeccanica	telemechaniczny
 telemeccanico	telemechaniczny
 duttile	ciągliwy
 dì	dzień
@@ -15809,8 +16383,10 @@ lucciola	świetlik
 etera	hetera
 marea	pływ
 soldi	pieniądze
+soldi	pieniądz
 egli	on
 vapori	wyziew
+vapori	para
 vapore	para
 ammazzare	zabić
 ammazzare	zabić się
@@ -15851,6 +16427,7 @@ campione	mistrz
 ridda	rond
 tappeto	dywan
 peccato	grzech
+peccato	grzeszyć
 puntofranco	zob. punto franco
 laparatomia	laparotomia
 laparoscopia	laparoskopia
@@ -15859,6 +16436,7 @@ rotondo	okrągła część
 nulla	nic
 nulla	nic
 nulla	nic
+nulla	nieważny
 nullo	nieważny
 nullo	żaden
 gazzella	gazela
@@ -15901,10 +16479,12 @@ lanciare	rzucać
 maschera	maska
 ovino	owczy
 capelli	włosy
+capelli	włos
 paleogenico	paleogeński
 paleoantropologia	paleoantropologia
 giaciglio	nędzne posłanie
 giardiniere	ogrodnik
+giardiniere	ogrodniczka
 giardinetta	furgonetka
 giavellotto	dzida
 giavellottista	oszczepnik
@@ -15922,6 +16502,7 @@ italofilo	italofil
 lombrico	Lumbricus terrestris
 lombricale	glistowaty
 scacchi	szachy
+scacchi	szach
 manica	rękaw
 massaggio	masaż
 massaggiatore	masażysta
@@ -16000,6 +16581,7 @@ paracolpi	zderzak
 mozambicano	mozambicki
 mozambicano	Mozambijczyk
 mozambicana	Mozambijka
+mozambicana	mozambicki
 prego	modlitwa
 prego	proszę
 muflone	Ovis aries musimon Pallas
@@ -16014,6 +16596,7 @@ avviso	zawiadomienie
 autenticamente	autentycznie
 bagnato	mokry
 bagnato	mokry teren
+bagnato	moczyć
 golfista	golfista
 golfista	golfistka
 mammaloga	mammolog
@@ -16029,8 +16612,10 @@ breviloquio	zwięzły sposób mówienia lub pisania
 breviloquenza	zwięzłość
 breviloquente	zwięzły
 farmaceutica	farmaceutyka
+farmaceutica	farmaceutyczny
 farmacocinetico	farmakokinetyczny
 farmacocinetica	farmakokinetyka
+farmacocinetica	farmakokinetyczny
 farmacopola	farmaceuta
 farmacoterapia	farmakoterapia
 farmacologico	farmakologiczny
@@ -16039,11 +16624,13 @@ ecologa	ekolog
 ecologo	ekolog
 ginecologicamente	ginekologicznie
 psicopatica	psychopatka
+psicopatica	psychopatyczny
 lamiera	blacha
 grifone	Gyps fulvus
 vetturale	woźnica
 vetturino	dorożkarz
 vettura	pojazd
+tenente	trzymać
 tenente	odporny
 tenente	porucznik
 luogotenente	namiestnik
@@ -16053,6 +16640,7 @@ messa	msza
 meteorologico	meteorologiczny
 meteorologa	meteorolog
 vacillare	chwiać się
+vacillante	chwiać się
 vacillante	chwiejący się
 vacillazione	chwianie się
 vacillamento	chwianie się
@@ -16157,6 +16745,7 @@ veronese	weronka
 asmatico	astmatyczny
 asmatico	astmatyk
 asmatica	astmatyczka
+asmatica	astmatyczny
 astronoma	astronom
 lagrimogeno	zob. lacrimogeno
 lagrimabile	zob. lacrimabile
@@ -16195,6 +16784,7 @@ auricoloterapia	aurikuloterapia
 ippoterapia	hipoterapia
 aerosolterapia	aerozoloterapia
 entusiasticamente	entuzjastycznie
+entusiasmante	wzbudzać entuzjazm
 entusiasmante	ekscytujący
 logaritmico	logarytmiczny
 microbiologa	mikrobiolog
@@ -16236,6 +16826,7 @@ poliuretano	poliuretan
 poliuretanico	poliuretanowy
 ritmare	nadawać rytm
 ritmica	rytmika
+ritmica	rytmiczny
 ritmicamente	rytmicznie
 ritmicità	rytmiczność
 ritmico	rytmiczny
@@ -16278,6 +16869,7 @@ partitamente	oddzielnie
 fatalisticamente	fatalistycznie
 fatalistico	fatalistyczny
 fatalone	uwodziciel
+fatalone	uwodzicielka
 fatalona	uwodzicielka
 fatalità	nieuniknioność
 passionale	namiętny
@@ -16287,6 +16879,7 @@ passionalmente	namiętnie
 neokantiano	neokantowski
 neokantiano	neokantysta
 neokantiana	neokantystka
+neokantiana	neokantowski
 situare	postawić
 emblematico	emblematyczny
 fagiolata	objadanie się fasolą
@@ -16310,6 +16903,7 @@ ottocentesco	dziewiętnastowieczny
 omologia	homologia
 omogramma	homogram
 omonima	imienniczka
+omonima	jednoimienny
 oceanografa	oceanograf
 vulcanologia	wulkanologia
 vulcanologico	wulkanologiczny
@@ -16324,6 +16918,7 @@ speleologo	speleolog
 speleologa	speleolog
 inzaccherare	zachlapać
 inzaccherarsi	zachlapać się
+inzaccherato	zachlapać
 inzaccherato	zachlapany
 zagabrese	zagrzebski
 zagabrese	zagrzebianin
@@ -16334,24 +16929,30 @@ ruandese	Rwandyjka
 mauriziano	maurytyjski
 mauriziano	Maurytyjczyk
 mauriziana	Maurytyjka
+mauriziana	maurytyjski
 maliano	malijski
 maliano	Malijczyk
 maliana	Malijka
+maliana	malijski
 malawiano	malawijski
 malawiano	Malawijczyk
 malawiana	Malawijka
+malawiana	malawijski
 libico	libijski
 libico	Libijczyk
 libica	Libijka
+libica	libijski
 lesothiano	lesotyjski
 lesothiano	Lesotyjczyk
 lesothiana	Lesotyjka
+lesothiana	lesotyjski
 congolese	kongijski
 congolese	Kongijczyk
 congolese	Kongijka
 comoriano	komoryjski
 comoriano	Komoryjczyk
 comoriana	Komoryjka
+comoriana	komoryjski
 keniota	kenijski
 keniota	Kenijczyk
 keniota	Kenijka
@@ -16367,8 +16968,11 @@ camerunese	Kamerunka
 ciadiano	czadyjski
 ciadiano	Czadyjczyk
 ciadiana	Czadyjka
+ciadiana	czadyjski
 egiziana	Egipcjanka
+egiziana	egipski
 etiopica	Etiopka
+etiopica	etiopski
 aplologia	haplologia
 fosforescenza	fosforescencja
 fosforescente	fosforescencyjny
@@ -16389,6 +16993,7 @@ qualche	jakiś
 qualche	około
 pregare	prosić
 guai	biada!
+guai	nieszczęście
 serva	służąca
 serva	1
 comunque	tak
@@ -16419,6 +17024,7 @@ cibare	żywić
 preistoria	prehistoria
 vetrina	witryna
 vetrine	okulary
+vetrine	witryna
 vendicare	pomścić
 uvetta	winogronko
 unicorno	jednorogi
@@ -16486,6 +17092,8 @@ esplodere	oddać
 flemmonoso	ropowiczy
 melata	uderzenie jabłkiem
 meleto	sad jabłoniowy
+arti	wąski
+arti	wąski
 sintenico	synteniczny
 creatinina	kreatynina
 zebre	zebra
@@ -16494,12 +17102,14 @@ sovietico	obywatel Związku Radzieckiego
 esatto	dokładny
 esatto	właśnie
 sovietica	obywatelka Związku Radzieckiego
+sovietica	radziecki
 accaparrare	zadatkować
 alloggiare	ulokować
 alloggiare	mieszkać
 annusare	wdychać
 ansimare	dyszeć
 ansima	ciężki oddech
+ansimante	dyszeć
 ansimante	dyszący
 appartenere	należeć
 aragonese	aragoński
@@ -16512,7 +17122,7 @@ slavistica	slawistyka
 basilare	podstawowy
 prioritario	priorytetowy
 staliniano	stalinowski
-topato	o kolorze
+topato	myszaty
 blasfemia	blasfemia
 culturismo	kulturystyka
 culturistico	kulturystyczny
@@ -16522,6 +17132,7 @@ assorbire	pochłaniać
 abilitare	uczynić zdolnym
 abilmente	zręcznie
 pisolino	drzemka
+stampato	drukować
 stampato	drukowany
 stampato	druk
 picchiare	bić
@@ -16536,10 +17147,13 @@ palese	jasny
 cicatrizzare	zabliźniać
 cicatriziale	bliznowaty
 cicatrizzazione	zabliźnianie
+cicatrizzante	zabliźniać
 cicatrizzante	gojący
 cicatrizzante	środek gojący
 cicatrizzarsi	zabliźniać się
 olivo	Olea europaea L
+edifici	budynek
+abilitato	uczynić zdolnym
 abilitarsi	uzyskać prawo wykonywania danego zawodu
 iniezione	zastrzyk
 cacciare	polować
@@ -16551,15 +17165,18 @@ contadinesco	chłopski
 contadiname	chłopstwo
 contadinanza	chłopstwo
 contadina	rolnik
+contadina	chłop
 contadinescamente	po chłopsku
 contadinata	chamstwo
 dirigere	skierować
 caduta	upadek
+caduta	poległy
 gratuito	darmowy
 transiberiano	transsyberyjski
 transalpino	zaalpejski
 deficitario	deficytowy
 lunapark	lunapark
+bretelle	szelka
 significativamente	znacząco
 gaio	wesoły
 talora	czasem
@@ -16568,6 +17185,7 @@ sopraccennato	wyżej wymieniony
 suddetto	wyżej wymieniony
 sopraindicato	wyżej wymieniony
 suindicato	wyżej wymieniony
+predetto	przepowiedzieć
 predetto	poprzednio wspomniany
 soprabito	lekki płaszcz
 floema	łyko
@@ -16585,6 +17203,7 @@ soprammobile	bibelot
 soprariscaldamento	przegrzanie
 soprattutto	przede wszystkim
 sora	pani
+crocifisso	ukrzyżować
 crocifisso	ukrzyżowany
 crocifisso	krucyfiks
 crocifiggere	ukrzyżować
@@ -16606,6 +17225,7 @@ inadeguatamente	nieadekwatnie
 inadempibile	niewykonalny
 inamabile	niemiły
 disoccupata	bezrobotna
+disoccupata	bezrobotny
 disinfettare	dezynfekować
 discepolo	uczeń
 spadice	kolba
@@ -16635,6 +17255,7 @@ infrastrutturale	infrastrukturalny
 universitario	uniwersytecki
 universitario	student uniwersytetu
 misantropa	mizantropka
+misantropa	mizantropijny
 analfabetismo	analfabetyzm
 diabetologo	diabetolog
 diabetologa	diabetolog
@@ -16906,6 +17527,7 @@ archeologa	archeolożka
 archeologico	archeologiczny
 archeologicamente	archeologicznie
 carpologia	karpologia
+urne	urna
 raucedine	chrypa
 raucamente	ochryple
 bilirubina	bilirubina
@@ -16913,6 +17535,7 @@ bitume	bitum
 tripolitano	trypolitański
 tripolitano	Trypolitańczyk
 tripolitana	Trypolitanka
+tripolitana	trypolitański
 tautologico	tautologiczny
 tautologicamente	tautologicznie
 cristologico	chrystologiczny
@@ -16955,19 +17578,23 @@ rifiutare	odrzucać
 scavare	drążyć
 sviluppare	rozwijać
 tremare	drżeć
+filosofie	filozofia
 cimento	próba
 assassina	zabójczyni
 rododendro	Rhododendron
 anglicana	anglikanka
+anglicana	anglikański
 anglicanesimo	anglikanizm
 istigare	podżegać
 istigatore	podżegacz
 istigatore	podżegający
 istigatrice	podżegaczka
+istigatrice	podżegacz
 istigamento	podżeganie
 romanticamente	romantycznie
 danubiano	dunajski
 maomettana	mahometanka
+maomettana	mahometański
 maomettano	mahometański
 maomettano	mahometanin
 maomettanismo	zob. maomettanesimo
@@ -16980,6 +17607,7 @@ coltellino	nożyk
 coltellata	pchnięcie nożem
 coltella	duży nóż
 marziana	Marsjanka
+marziana	marsjański
 marzialità	marsowość
 marziale	wojenny
 marzeggiare	zmieniać się
@@ -17000,9 +17628,11 @@ autobiografismo	autobiografizm
 autobiografa	autobiografka
 gonorrea	rzeżączka
 andalusa	Andaluzyjka
+andalusa	andaluzyjski
 abissino	abisyński
 abissino	Abisyńczyk
 abissina	Abisynka
+abissina	abisyński
 trimestrale	trzymiesięczny
 autistico	autystyczny
 mortifero	śmiercionośny
@@ -17033,6 +17663,7 @@ idroaeroporto	wodny port lotniczy
 idrocefalia	hydrocefalia
 idrocefalo	wodogłowie
 idrodinamica	hydrodynamika
+idrodinamica	hydrodynamiczny
 idrofono	hydrofon
 idrofonico	hydrofonowy
 idroforo	doprowadzający wodę
@@ -17054,8 +17685,10 @@ congiuntura	połączenie
 congiuntivale	spojówkowy
 congiuntamente	wspólnie
 congiunta	krewna
+congiunta	złączony
 congiunto	złączony
 congiunto	krewny
+congiunto	łączyć
 congiungersi	połączyć się
 telegraficamente	telegraficznie
 telegrafia	telegrafia
@@ -17064,6 +17697,7 @@ occupare	zajmować
 esternamente	zewnętrznie
 sessualmente	seksualnie
 enciclopedicamente	encyklopedycznie
+dia	bóg
 territorio	obszar
 etnicamente	etnicznie
 immoralismo	immoralizm
@@ -17090,6 +17724,7 @@ cu	ku
 confermare	potwierdzać
 confiscare	konfiskować
 schizofrenica	schizofreniczka
+schizofrenica	schizofreniczny
 fortuitamente	przypadkowo
 involontariamente	nieumyślnie
 simulare	udawać
@@ -17143,6 +17778,7 @@ rottamare	złomować
 sindaco	burmistrz
 elastico	elastyczny
 minima	półnuta
+minima	minimalny
 sospendere	zawiesić
 testimone	świadek
 testimone	świadek
@@ -17178,6 +17814,7 @@ canterellare	nucić
 canzonare	drwić
 capeggiare	stać na czele
 kaiser	członek męski
+enciclopedie	encyklopedia
 corrompere	psuć
 coordinare	koordynować
 consultare	radzić się
@@ -17188,6 +17825,7 @@ confidare	zaufać
 confidare	wyznać w zaufaniu
 condensare	zagęszczać
 concepire	począć
+veri	prawdziwy
 concedere	udzielić
 comportare	tolerować
 compilare	opracowywać
@@ -17379,6 +18017,7 @@ negligere	lekceważyć
 mungere	doić
 mescere	nalać
 ledere	urazić
+tragedie	tragedia
 invertire	odwrócić
 inspirare	wdychać
 inquinare	skazić
@@ -17483,6 +18122,7 @@ lessico	leksykon
 legittimità	prawowitość
 legislazione	ustawodawstwo
 laurea	dyplom
+laurea	wawrzynowy
 indovinello	zagadka
 indigeno	miejscowy
 indigeno	tubylec
@@ -17598,6 +18238,7 @@ meridionale	południowiec
 meridionale	kobieta z południa
 scontrare	spotykać
 marcia	marsz
+marcia	zgniły
 mandorlo	migdałowiec
 lancio	rzut
 istinto	instynkt
@@ -17766,6 +18407,7 @@ limonene	limonen
 capriola	sarna
 ghiottone	żarłok
 ninfe	wargi sromowe mniejsze
+ninfe	nimfa
 otocione	otocjon
 bardotto	osłomuł
 cuon	cyjon
@@ -17775,6 +18417,7 @@ facocero	fakoszer
 formichiere	mrówkojad
 metaplasia	metaplazja
 marocchina	Marokanka
+marocchina	marokański
 angiosarcoma	naczyniakomięsak
 alternare	czynić coś na przemian
 allevare	wychowywać
@@ -18037,6 +18680,7 @@ apoplessia	udar mózgu
 antisettico	antyseptyczny
 antisettico	środek antyseptyczny
 germana	rodzona siostra
+germana	rodzony
 anticamente	dawniej
 anglosassone	anglosaski
 anglosassone	Anglosas
@@ -18046,6 +18690,7 @@ sfortunato	nieszczęśliwy
 sfacciataggine	bezczelność
 settentrione	północ
 setta	sekta
+setta	przegroda
 sergente	sierżant
 serata	wieczór
 sensazione	uczucie
@@ -18066,6 +18711,7 @@ livido	siniak
 liquirizia	lukrecja
 latitudine	szerokość geograficzna
 ippica	hippika
+ippica	hippiczny
 intimità	bliskość
 interferenza	interferencja
 insetticida	owadobójczy
@@ -18151,6 +18797,7 @@ artigiano	rzemieślnik
 assimilazione	asymilacja
 astinenza	abstynencja
 atletica	atletyka
+atletica	atletyczny
 atrio	atrium
 atrocità	okrucieństwo
 attraente	ujmujący
@@ -18198,6 +18845,7 @@ cloruro	chlorek
 collettivo	kolektywny
 collettivo	kolektyw
 commovente	wzruszający
+commovente	poruszyć
 composta	kompot
 confronto	porównanie
 congelatore	zamrażający
@@ -18230,6 +18878,7 @@ universalista	uniwersalista
 universalista	uniwersalistka
 universalistico	uniwersalistyczny
 unificabile	dający się połączyć
+unificato	łączyć
 unificato	połączony w jedno
 imboscata	zasadzka
 imbarcare	załadować
@@ -18266,6 +18915,7 @@ flebite	zapalenie żyły
 filantropo	filantrop
 fetore	smród
 faraone	faraon
+faraone	Numida meleagris
 falò	ognisko
 evaporare	ulatniać się
 eunuco	eunuch
@@ -18469,6 +19119,7 @@ mentale	umysłowy
 matriarcato	matriarchat
 mastino	mastif
 mascalzone	łajdak
+mascalzone	łajdaczka
 mareografo	mareograf
 maialino	prosiątko
 maggiolino	Melolontha melolontha
@@ -18510,6 +19161,7 @@ grilletto	świerszczyk
 caricatore	ładowacz
 filarmonica	filharmonia
 chiostro	krużganek klasztorny
+isolato	ilozować
 isolato	odizolowany
 isolato	człowiek wyizolowany
 avvenente	przystojny
@@ -18537,6 +19189,7 @@ paracadutismo	spadochroniarstwo
 stizza	gniew
 magistero	nauczanie
 variato	urozmaicony
+variato	zmieniać
 prossimità	bliskość
 pronipote	prawnuk
 pronipote	prawnuczka
@@ -18656,6 +19309,7 @@ rossore	czerwień
 protestantico	protestancki
 protetto	chroniony
 protetto	protegowany
+protetto	osłaniać
 protonico	protonowy
 provento	dochód
 provetta	probówka
@@ -18796,6 +19450,7 @@ sottrazione	kradzież
 sostanziale	zasadniczy
 sostanziale	rzecz zasadnicza
 solfato	siarczan
+solfato	siarkować
 ruolo	spis
 guardia	ochrona
 guardia	strażnik
@@ -18804,6 +19459,7 @@ sciolta	biegunka
 scioperante	strajkujący
 scioperante	strajkujący
 scioperante	strajkująca
+scioperante	strajkować
 sciovinista	szowinista
 sciovinista	szowinistka
 scirocco	sirocco
@@ -18848,6 +19504,7 @@ attestato	poświadczenie
 assistente	towarzyszący
 assistente	asystent
 assistente	asystentka
+assistente	być obecnym
 asserire	twierdzić
 assaltare	napaść
 ascolto	słuchanie
@@ -18890,6 +19547,7 @@ adsorbimento	adsorpcja
 adulatore	pochlebny
 adulatore	pochlebca
 adulatrice	pochlebczyni
+adulatrice	pochlebny
 adulteramento	sfałszowanie
 adunamento	zebranie
 adunco	zakrzywiony
@@ -18932,6 +19590,7 @@ utilizzazione	użytkowanie
 unanimità	jednomyślność
 applicazione	stosowanie
 abbottonato	zapięty
+abbottonato	zapinać na guziki
 abbordaggio	abordaż
 voracità	żarłoczność
 vitalità	żywotność
@@ -18994,6 +19653,7 @@ appunto	notatka
 appunto	właśnie
 arare	orać
 asportare	wynieść
+accelerato	przyśpieszać
 accelerato	przyśpieszony
 accelerato	pociąg osobowy
 acclimazione	aklimatyzowanie
@@ -19003,6 +19663,7 @@ acetilcolina	acetylocholina
 acidulo	kwaskowaty
 additivo	addytywny
 additivo	dodatek
+adottato	adoptować
 adottato	adoptowany
 adottato	osoba adoptowana
 aggregazione	połączenie
@@ -19099,6 +19760,7 @@ fonografo	fonograf
 fonomontaggio	montaż dźwiękowy
 orto	ogród warzywny
 orfana	sierota
+orfana	osierocony
 ordigno	narzędzie
 obsoleto	przestarzały
 notevole	ważny
@@ -19130,6 +19792,7 @@ equipaggio	załoga
 fanciulla	dziewczynka
 feticcio	fetysz
 fiori	trefl
+fiori	kwiat
 foce	ujście rzeki
 fogna	kanał ściekowy
 frusta	bat
@@ -19239,6 +19902,7 @@ tetraciclina	tetracyklina
 tibiale	piszczelowy
 tipicamente	typowo
 ceneri	popioły
+ceneri	popiół
 coincidenza	koincydencja
 gommosità	gumowatość
 gradatamente	powoli
@@ -19326,6 +19990,7 @@ dattiloscopico	daktyloskopijny
 dattiloscrivere	pisać na maszynie
 davidico	Dawidowy
 daziere	urzędnik celny
+daziere	urzędniczka celna
 deambulare	przechadzać się
 debbiare	wypalać łąkę
 debbio	wypalanie łąki
@@ -19433,6 +20098,7 @@ idrometria	hydrometria
 idrometrico	hydrometryczny
 topazio	topaz
 celebrato	sławny
+celebrato	sławić
 cavallino	koński
 cavallino	konik
 cavalcavia	wiadukt
@@ -19449,9 +20115,11 @@ carbonizzare	karbonizować
 coincidere	zbiegać się
 coesistere	współistnieć
 coesistente	współistniejący
+coesistente	współistnieć
 codardia	bojaźliwość
 cinesi	kineza
 chierico	duchowny
+chiavi	klucz
 chiavare	pieprzyć
 chiarificazione	klarowanie
 chela	szczypce
@@ -19542,6 +20210,7 @@ connivenza	ciche przyzwolenie
 congratulazione	gratulacja
 congestionato	przekrwiony
 congelato	zamarznięty
+congelato	zamrażać
 conformità	zgodność
 conflagrazione	pożar
 concatenare	połączyć łańcuchowo
@@ -19554,6 +20223,7 @@ cooperare	współdziałać
 convoglio	konwój
 convocare	zwołać
 convincente	przekonujący
+convincente	przekonać
 convenzionale	umowny
 convenzionale	członek Konwentu
 convegno	spotkanie
@@ -19659,6 +20329,7 @@ creta	glina
 cren	Armoracia rusticana
 cotogno	pigwa
 zii	wujostwo
+zii	wujek
 volgere	odwrócić
 volgere	skręcać
 volgere	upływ
@@ -19724,6 +20395,7 @@ decantare	opiewać
 decantare	być dekantowanym
 decina	dziesiątka
 deciso	ustalony
+deciso	rozstrzygnąć
 declamare	deklamować
 declamare	przemawiać z emfazą
 decretare	dekretować
@@ -19857,6 +20529,7 @@ individualistico	indywidualistyczny
 indiziario	poszlakowy
 indiziato	podejrzany
 indiziato	podejrzany
+indiziato	rzucać podejrzenie
 indocinese	indochiński
 indocinese	mieszkaniec Indochin
 indocinese	mieszkanka Indochin
@@ -19870,6 +20543,7 @@ indottrinamento	indoktrynowanie
 indovinabile	łatwy do odgadnięcia
 indovinato	trafny
 inducente	indukcyjny
+inducente	powodować
 induista	hinduista
 induista	hinduistka
 induistico	hinduistyczny
@@ -19882,6 +20556,7 @@ paralizzare	sparaliżować
 partecipante	uczestniczący
 partecipante	uczestnik
 partecipante	uczestniczka
+partecipante	uczestniczyć
 particolarità	osobliwość
 pascolare	paść
 pascolare	paść się
@@ -19942,6 +20617,7 @@ consacrare	wyświęcić
 contraddire	zaprzeczać
 equivalente	równoważny
 equivalente	równowartość
+acque	woda
 bino	podwójny
 frac	frak
 teofania	teofania
@@ -19980,6 +20656,7 @@ rupe	skała
 ruggito	ryk lwa
 lavorante	robotnik
 lavorante	robotnica
+lavorante	pracować
 legame	wiązadło
 leggio	pulpit
 lilla	liliowy
@@ -20011,7 +20688,7 @@ esibizionismo	ekshibicjonizm
 esegesi	egzegeza
 esclusione	wykluczenie
 ca'	dom
-figliola	od
+figliola	córka
 mona	małpa
 mona	głupek
 regio	królewski
@@ -20021,6 +20698,8 @@ schei	pieniądze
 didatta	dydaktyk
 didatta	dydaktyk
 eloquio	mowa
+domande	pytanie
+gambe	noga
 fotocopiare	robić fotokopie
 fossato	rów
 forzato	przymusowy
@@ -20034,6 +20713,7 @@ fluttuazione	falowanie
 finestrino	okno
 finanziere	finansista
 fattucchiere	czarownik
+fattucchiere	czarownica
 fauvismo	fowizm
 favoreggiatore	wspólnik
 fedecommesso	fideikomis
@@ -20151,6 +20831,7 @@ torto	krzywy
 torto	krzywo
 torto	krzywda
 tollerante	tolerujący
+tollerante	tolerować
 tifone	tajfun
 tifo	tyfus
 testimonianza	zeznanie
@@ -20207,6 +20888,7 @@ cianidrico	cyjanowodorowy
 cianico	cyjanowy
 ciancione	gaduła
 cibernetica	cybernetyka
+cibernetica	cybernetyczny
 cibernetico	cybernetyczny
 cibernetico	cybernetyk
 cicalare	paplać
@@ -20272,6 +20954,7 @@ cotale	taki
 veracemente	naprawdę
 tirella	pas pociągowy
 militaresco	żołnierski
+allegra	allegro
 onorabilità	honor
 rincrescimento	żal
 espugnare	zdobyć w walce
@@ -20335,6 +21018,7 @@ durazione	czas trwania
 sbirciatina	rzut oka
 armento	trzoda
 separatamente	osobno
+telefoni	telefon
 irreprensibile	nienaganny
 ironicamente	ironicznie
 ipostasi	hipostaza
@@ -20424,8 +21108,10 @@ erma	herma
 perlomeno	przynajmniej
 inusuale	niezwykły
 levatura	intelekt
+balene	wieloryb
 bano	ban
 goliardata	żart
+ferri	żelazo
 tepore	ciepło
 calduccio	ciepło
 calorosità	ciepło
@@ -20488,6 +21174,7 @@ eccettuazione	wyłączenie
 fischiatina	gwizdek
 tranello	pułapka
 innecessario	niepotrzebny
+innecessari	niepotrzebny
 linguetta	języczek
 linciaggio	lincz
 limetta	pilniczek
@@ -20517,6 +21204,7 @@ irridere	szydzić
 iodare	jodować
 iodato	jodowy
 iodato	jodan
+iodato	jodować
 iodico	jodowy
 iodidrico	jodowodorowy
 iodismo	zatrucie jodem
@@ -20539,7 +21227,7 @@ ipofisario	przysadkowy
 ipofunzione	niedoczynność
 ipogastrio	podbrzusze
 liberalità	hojność
-inabbordabile	o człowieku
+inabbordabile	nieprzystępny
 inabile	niezdolny
 inabitabile	nie nadający się do zamieszkania
 inabitato	niezamieszkały
@@ -20641,6 +21329,7 @@ teatrante	aktorka teatralna
 pupattola	lalka
 eccessivo	nadmierny
 peccatore	grzesznik
+peccatore	grzesznica
 accusazione	oskarżenie
 podestà	podesta
 coadiutore	pomocnik
@@ -20819,6 +21508,7 @@ onnipresente	wszechobecny
 onnisciente	wszechwiedzący
 onniveggente	wszystkowidzący
 onomastica	onomastyka
+onomastica	imieninowy
 onomatopeico	onomatopeiczny
 onorabilmente	zaszczytnie
 fratta	zarośla
@@ -20921,6 +21611,7 @@ battaglione	batalion
 scempiaggine	głupota
 interinalmente	tymczasowo
 meridiana	zegar słoneczny
+meridiana	południowy
 mentore	mentor
 mentolo	mentol
 meninge	opona
@@ -21042,7 +21733,7 @@ efelide	pieg
 simmetricità	symetria
 biosistema	ekosystem
 macchinatore	krętacz
-macchinetta	od
+macchinetta	maszynka do kawy
 vertebrale	kręgowy
 pelvi	miednica
 frazionabile	podzielny
@@ -21053,6 +21744,7 @@ dividuo	podzielny
 giallognolo	jasnożółty
 attraversamento	skrzyżowanie
 saettiere	łucznik
+anodi	anoda
 soffietto	miech
 bigatto	jedwabnik
 bombice	jedwabnik
@@ -21111,6 +21803,7 @@ frumentone	kukurydza
 minchione	idiotyczny
 minchione	idiota
 sonnambula	somnambuliczka
+sonnambula	somnambuliczny
 ciclope	cyklop
 burattino	pacynka
 pupazzo	marionetka
@@ -21188,6 +21881,7 @@ parassitario	pasożytniczy
 parassitico	pasożytniczy
 toracico	piersiowy
 cervicale	szyjny
+queste	ciebie
 marangone	kormoran
 ignudo	nagi
 flessibilità	giętkość
@@ -21212,7 +21906,7 @@ montanello	makolągwa
 diatomea	okrzemka
 infame	zhańbiony
 fegatello	smażona wątróbka wieprzowa
-forbicina	od
+forbicina	małe nożyczki
 forficula	skorek
 cetorino	Cetorhinus maximus
 giocolatore	żongler
@@ -21257,6 +21951,7 @@ intrinseco	istota
 concernere	dotyczyć
 connotare	konotować
 obbediente	posłuszny
+obbediente	być posłusznym
 fiaccare	wyczerpać
 desiare	pragnąć
 diletto	przyjemność
@@ -21327,6 +22022,7 @@ cairota	kairka
 tuvaluano	tuwalski
 tuvaluano	Tuwalczyk
 tuvaluana	Tuwalka
+tuvaluana	tuwalski
 robaccia	śmieci
 finanza	finanse
 sessagesimo	sześćdziesiąty
@@ -21354,10 +22050,12 @@ demenziale	obłąkany
 viscoso	lepki
 vischioso	lepki
 azzurra	reprezentantka włoskiej kadry narodowej
+azzurra	lazurowy
 azzurreggiare	wpadać w kolor błękitny
 azzurrità	błękitność
 azzurrabile	kandydujący do włoskiej kadry narodowej
 azzurrino	jasnoniebieski
+azzurrato	barwić na niebiesko
 azzurrato	w kolorze niebieskim
 azzurrare	barwić na niebiesko
 azzurrognolo	niebieskawy
@@ -21381,6 +22079,7 @@ reincarnazione	reinkarnacja
 egemonizzazione	dominacja
 contrabbandiere	kontrabandowy
 contrabbandiere	kontrabandzista
+contrabbandiere	przemytniczka
 attempato	podeszły w latach
 dritto	przebiegły
 dritto	cwaniak
@@ -21410,10 +22109,11 @@ veemenza	gwałtowność
 vegetaliano	wegański
 vegetaliano	weganin
 vegetaliana	weganka
+vegetaliana	wegański
 vegetalismo	weganizm
 vegetare	rosnąć
 vegetativo	wegetatywny
-vegeto	o roślinie
+vegeto	zdrowy
 veggente	jasnowidz
 veggente	wróżka
 veggenza	jasnowidztwo
@@ -21454,7 +22154,9 @@ carceramento	uwięzienie
 galateo	etykieta
 isterismo	histeria
 amicale	przyjazny
+assassine	zabójczyni
 atonale	atonalny
+brune	kolor brunatny
 descrittivo	opisowy
 rovesciabile	odwracalny
 minareto	minaret
@@ -21593,9 +22295,11 @@ autocratico	autokratyczny
 polinesiano	polinezyjski
 polinesiano	Polinezyjczyk
 polinesiana	Polinezyjka
+polinesiana	polinezyjski
 maldiviano	malediwski
 maldiviano	Malediwczyk
 maldiviana	Malediwka
+maldiviana	malediwski
 salubrità	zdrowotność
 salubremente	zdrowotnie
 sbirciare	przyglądać się
@@ -21622,6 +22326,7 @@ porciglione	Rallus aquaticus
 pagliarolo	Acrocephalus paludicola
 umbretta	Scopus umbretta
 basettino	Panurus biarmicus
+peni	prącie
 succiacapre	Caprimulgus europaeus
 codibugnolo	Aegithalos caudatus
 salciaiola	Locustella luscinioides
@@ -21722,6 +22427,7 @@ centomillesimo	stutysięczna część
 centometrista	stumetrowiec
 centometrista	stumetrowiec
 miliardaria	miliarderka
+miliardaria	miliarder
 milionaria	milionerka
 dumeto	cierniste zarośla
 duopolio	duopol
@@ -21760,9 +22466,11 @@ bachicoltura	hodowla jedwabników
 pirogeno	wywołujący gorączkę
 pirogeno	lek wywołujący gorączkę
 pirofila	naczynie ze szkła żaroodpornego
+pirofila	żaroodporny
 pirossenite	piroksenit
 pirosfera	pirosfera
 ferroviere	kolejarz
+ferroviere	kolejarka
 deragliare	wykoleić się
 ferroviera	kolejarka
 chitarronata	utwór na gitarę
@@ -21785,6 +22493,7 @@ marnatura	marglowanie
 marnazione	marglowanie
 marnoso	marglowy
 marnato	marglowy
+marnato	marglować
 toracoplastica	torakoplastyka
 toracoscopia	torakoskopia
 toracotomia	torakotomia
@@ -21861,12 +22570,15 @@ litoraneo	nadbrzeżny
 litorale	litoralny
 litorale	litoral
 litoranea	nadmorska droga lub kolej
+litoranea	nadbrzeżny
 abulica	abuliczka
+abulica	abuliczny
 abulicamente	abulicznie
 abulico	abuliczny
 abulico	abulik
 acagiù	mahoniowiec
 acattolica	niekatoliczka
+acattolica	niekatolicki
 accattabrighe	kłótnik
 accattabrighe	kłótnica
 acchiappafarfalle	siatka na motyle
@@ -21910,9 +22622,11 @@ ebullioscopio	ebulioskop
 ebullioscopico	ebulioskopowy
 ebulliometrico	ebuliometryczny
 ebefrenica	hebefreniczka
+ebefrenica	hebefreniczny
 edochiano	tokijski
 edochiano	tokijczyk
 edochiana	tokijka
+edochiana	tokijski
 edonista	hedonista
 edonista	hedonistka
 edonistico	hedonistyczny
@@ -21948,6 +22662,7 @@ metacentro	metacentrum
 meticcio	Metys
 meticcio	metyski
 meticcia	Metyska
+meticcia	Metys
 micidiale	zabójczy
 monodico	monodyczny
 monoplegia	monoplegia
@@ -21973,9 +22688,11 @@ coabitare	mieszkać wspólnie
 coabitatrice	współmieszkanka
 coabitazione	wspólne zamieszkiwanie
 coaccusata	współoskarżona
+coaccusata	współoskarżony
 coacervare	gromadzić
 coacervo	zbiór
 claustrofoba	klaustrofobiczka
+claustrofoba	klaustrofobiczny
 proscenio	proscenium
 avanscena	awanscena
 avifauna	awifauna
@@ -22079,6 +22796,7 @@ amilasi	amylaza
 peninsulare	półwyspowy
 isolazionistico	izolacjonistyczny
 isolana	wyspiarka
+isolana	wyspiarski
 isolarsi	izolować się
 insulare	wyspiarski
 fotocompositrice	fotosetter
@@ -22109,6 +22827,7 @@ sinodale	synodalny
 sinonimia	synonimia
 sinonimico	synonimiczny
 sottospecie	podgatunek
+sottostante	być położonym niżej
 sottostante	położony pod
 sottostare	być położonym niżej
 sottostazione	podstacja
@@ -22142,8 +22861,10 @@ ortofrutticolo	warzywno-owocowy
 vaginite	zapalenie pochwy
 virosi	choroba wywołana przez wirusy
 viscosa	wiskoza
+viscosa	lepki
 zootomico	zootomiczny
 psicosomatica	psychosomatyka
+psicosomatica	psychosomatyczny
 psicrometria	psychrometria
 psicrometrico	psychrometryczny
 pterodattilo	pterodaktyl
@@ -22206,13 +22927,14 @@ semivivo	półżywy
 sincopare	synkopować
 sincope	synkopa
 sincopato	synkopowy
+sincopato	synkopować
 sincrasi	synkrazja
 sinagogale	synagogalny
 sinecura	synekura
 singalese	cejloński
 singalese	Cejlończyk
 singalese	Cejlonka
-sistolico	o sercu
+sistolico	skurczowy
 sistino	sykstyński
 astenosfera	astenosfera
 ossario	kostnica
@@ -22237,6 +22959,9 @@ laringologia	laryngologia
 laringologico	laryngologiczny
 laringologo	laryngolog
 laringologa	laryngolog
+autopsie	autopsja
+clarinettiste	klarnecista
+masochiste	masochista
 termoterapico	termoterapeutyczny
 teratologico	teratologiczny
 balneoterapico	balneoterapeutyczny
@@ -22248,6 +22973,7 @@ audiometria	audiometria
 audiovisivo	audiowizualny
 autocritico	samokrytyczny
 autocritica	samokrytyka
+autocritica	samokrytyczny
 autodafé	autodafe
 ekranoplano	ekranoplan
 arseniuro	arsenek
@@ -22294,19 +23020,26 @@ trisillabo	trzyzgłoskowy
 trisillabo	wyraz trzysylabowy
 trisillabico	trzyzgłoskowy
 tripudiare	cieszyć się
+animiste	animista
+animiste	animista
 tripolino	trypolitański
 tripolino	trypolitańczyk
 tripolina	trypolitanka
+tripolina	trypolitański
 capofabbrica	kierownik warsztatu
 capofabbrica	kierowniczka warsztatu
 cattolicamente	po katolicku
 cattolica	katoliczka
+cattolica	katolicki
+pianiste	pianista
 cinica	cyniczka
+cinica	cynicki
 cinodromo	stadion do wyścigów psów
 cinofilo	miłośnik psów
 circasso	czerkieski
 circasso	Czerkies
 circassa	Czerkieska
+circassa	czerkieski
 cianato	cyjanian
 cianotipia	cyjanotypia
 cianografia	cyjanotypia
@@ -22325,6 +23058,17 @@ sunnita	sunnicki
 lipasi	lipaza
 lipemia	lipemia
 lipotimia	lipotymia
+caricaturiste	karykaturzysta
+corniste	grający na rogu
+monopoliste	monopolista
+individualiste	indywidualista
+puriste	purysta
+puriste	purysta
+militariste	militarysta
+militariste	militarysta
+sioniste	syjonista
+sioniste	syjonista
+arabiste	arabista
 asservito	podporządkowany
 aerologico	aerologiczny
 esorcista	egzorcysta
@@ -22350,6 +23094,7 @@ osmometro	osmometr
 ottomano	otomański
 ottomano	Turek
 ottomana	otomana
+ottomana	otomański
 ottimale	optymalny
 ottimalizzazione	optymalizacja
 ottimamente	doskonale
@@ -22362,8 +23107,9 @@ saffismo	safizm
 salesiano	salezjański
 salesiano	salezjanin
 salesiana	salezjanka
+salesiana	salezjański
 perdiana	do licha!
-perdifiato	tylko w wyrażeniu przysłówkowym
+perdifiato	a perdifiato
 perdigiorno	bumelant
 perdigiorno	bumelantka
 perdio	na Boga!
@@ -22372,6 +23118,7 @@ eurasiatico	eurazjatycki
 eurasiatico	Eurazjata
 euripideo	Eurypidesowy
 euristica	heurystyka
+euristica	heurystyczny
 euristico	heurystyczny
 eurovisione	Eurowizja
 eustatico	eustatyczny
@@ -22380,6 +23127,7 @@ eudemonia	eudajmonia
 etrusco	etruski
 etrusco	Etrusk
 etrusca	Etruska
+etrusca	etruski
 eteromane	dotknięty eteromanią
 etilico	etylowy
 etilene	etylen
@@ -22391,6 +23139,7 @@ aggeggio	drobiazg
 bibliobus	bibliobus
 bifocale	dwuogniskowy
 bigama	bigamistka
+bigama	bigamista
 bigodino	lokówka
 bicorno	bikorn
 bicromato	dwuchromian
@@ -22414,6 +23163,7 @@ ammainabandiera	uroczyste opuszczenie flagi
 ampelografia	ampelografia
 artesiano	artezyjski
 diocesana	diecezjanka
+diocesana	diecezjalny
 duumvirato	duumwirat
 duralluminio	duraluminium
 gastroduodenoscopia	gastroduodenoskopia
@@ -22433,6 +23183,8 @@ panteisticamente	panteistycznie
 cacosmia	kakosmia
 lama	ostrze
 lama	lama
+fondi	dno
+fondi	dno
 membranofono	membranofon
 megaohm	megaom
 merendare	jeść podwieczorek
@@ -22474,6 +23226,7 @@ multiplano	wielopłatowiec
 multimilionario	multimilioner
 perimetrale	obwodowy
 partenopea	neapolitanka
+partenopea	neapolitański
 partenogeneticamente	partenogenetycznie
 partenogenetico	partenogenetyczny
 lolla	plewa
@@ -22529,6 +23282,7 @@ concimatura	nawożenie
 encefalite	zapalenie mózgu
 enciclico	encykliczny
 enciclica	encyklika
+enciclica	encykliczny
 criminologa	kryminolog
 criminologico	kryminologiczny
 paramezzale	nadstępka
@@ -22536,6 +23290,7 @@ paramilitare	paramilitarny
 paralalia	paralalia
 paraldeide	paraldehyd
 paraguayana	Paragwajka
+paraguayana	paragwajski
 paraluce	osłona przeciwsłoneczna
 paramagnetico	paramagnetyczny
 paramagnetismo	paramagnetyzm
@@ -22599,6 +23354,7 @@ cavastivali	pachołek do ściągania obuwia
 coetaneo	równy wiekiem
 coetaneo	rówieśnik
 coetanea	rówieśniczka
+coetanea	równy wiekiem
 coesivo	spajający
 azoturo	azydek
 avvocata	orędowniczka
@@ -22608,6 +23364,7 @@ sperauovo	aparat do prześwietlania jaj
 telescopico	teleskopowy
 telescopicamente	teleskopowo
 telepaticamente	telepatycznie
+campanule	dzwonek
 teatino	z Chieti
 teatino	mieszkaniec Chieti
 tebaina	tebaina
@@ -22626,6 +23383,7 @@ concordanza	zgodność
 ecatombe	hekatomba
 usato	używany
 usato	zwyczaj
+usato	używać
 tormentare	torturować
 tana	nora
 isobarico	izobaryczny
@@ -22683,6 +23441,7 @@ soffocazione	uduszenie
 aggiramento	okrążenie
 guardarobiera	szatniarka
 guardarobiere	szatniarz
+guardarobiere	szatniarka
 guardascambi	zwrotniczy
 guardascambi	zwrotniczy
 subaccollare	zlecić podwykonawcy
@@ -22693,6 +23452,7 @@ anidride	bezwodnik
 giardineria	ogrodnictwo
 giaurro	giaur
 genziana	goryczka
+mesi	miesiąc
 abigeatario	złodziej bydła
 abigeo	złodziej bydła
 caseoso	serowaty
@@ -22707,10 +23467,12 @@ attinicità	aktyniczność
 attinide	aktynowiec
 attinite	fotodermatoza
 attinon	aktynon
+cime	wierzchołek
 ariano	ariański
 ariano	arianin
 aristolochia	Aristolochia
 aristotelica	arystoteliczka
+aristotelica	arystotelesowski
 autotrasporto	transport samochodowy
 autotrasformatore	autotransformator
 autotelaio	podwozie samochodu
@@ -22732,6 +23494,7 @@ cartamodello	wykrój z papieru
 catatonico	katatoniczny
 catatonico	katatonik
 catatonica	katatoniczka
+catatonica	katatoniczny
 catodico	katodowy
 catamarano	katamaran
 catapecchia	rudera
@@ -22748,6 +23511,7 @@ algebricamente	algebraicznie
 indizio	oznaka
 indiziare	rzucać podejrzenie
 indiziata	podejrzana
+indiziata	podejrzany
 arrendersi	poddać się
 fervore	żarliwość
 incoraggiare	dodać otuchy
@@ -22787,6 +23551,7 @@ pluviale	deszczowy
 plutocrazia	plutokracja
 plutocratico	plutokratyczny
 oligoemica	anemiczka
+oligoemica	niedokrwisty
 onanistico	onanistyczny
 onagro	Equus hemionus
 burocratico	biurokratyczny
@@ -22806,6 +23571,7 @@ epigrafico	epigraficzny
 legittimo	prawny
 legittimismo	legitymizm
 legittima	zachowek
+legittima	prawny
 ammiratore	wielbiciel
 ammiratrice	wielbicielka
 ammirativo	wyrażający podziw
@@ -22814,6 +23580,7 @@ angelicamente	anielsko
 detrattore	oszczerca
 duchessina	księżniczka
 contrabbandiera	przemytniczka
+contrabbandiera	kontrabandowy
 ergometro	ergometr
 ergotina	ergotyna
 extrasensoriale	pozazmysłowy
@@ -22827,7 +23594,7 @@ cuccuma	dzbanek do kawy
 vicentino	mieszkaniec Vicenzy
 vicentino	wicentyński
 vicentina	mieszkanka Vicenzy
-vicentina	ż od
+vicentina	vicentino
 uralico	uralski
 scalogno	szalotka
 catalogna	cykoria catalogna
@@ -22837,6 +23604,7 @@ etnonimo	etnonim
 etnopsichiatria	etnopsychiatria
 etnomusicologia	etnomuzykologia
 etnolinguistica	etnolingwistyka
+etnolinguistica	etnolingwistyczny
 etnolinguistico	etnolingwistyczny
 etnolinguista	etnolingwista
 etnolinguista	etnolingwistka
@@ -22894,6 +23662,7 @@ spogliarello	striptiz
 verosimile	prawdopodobny
 ependimoma	wyściółczak
 barbara	barbarzynka
+barbara	barbarzyński
 quadrifogliato	czterolistny
 quadrimestrale	czteromiesięczny
 quadriennale	czteroletni
@@ -22927,6 +23696,7 @@ saccarasi	sacharaza
 eccì	apsik!
 etciù	apsik!
 ricoprire	ponownie okryć
+treni	pociąg
 selvatico	dziki
 selvatico	zapach
 selvaggina	zwierzyna łowna
@@ -22959,6 +23729,7 @@ biossido	dwutlenek
 binoculare	dwuoczny
 caucasico	kaukaski
 freudiana	freudystka
+freudiana	freudowski
 frugifero	owocodajny
 frugivoro	owocożerny
 fucsia	fuksja
@@ -23008,7 +23779,9 @@ ateroma	kaszak
 atematico	atematyczny
 idratante	nawadniający
 idratante	kosmetyk nawilżający
+idratante	nawadniać
 diretto	bezpośredni
+diretto	skierować
 mascherare	maskować
 rappresentazione	przedstawienie
 sanscritista	badacz sanskrytu
@@ -23019,6 +23792,7 @@ contrarre	napinać
 estensione	rozszerzenie
 riscaldamento	ogrzewanie
 rotto	popsuty
+rotto	łamać
 tolleranza	tolerancja
 altrettanto	tyle samo
 assunzione	zatrudnienie
@@ -23027,7 +23801,7 @@ trattamento	leczenie
 ceppo	pień
 protettore	obrońca
 protettore	ochronny
-fatwa	w islamie
+fatwa	fatwa
 sanità	zdrowie
 rivolgere	zwracać
 sagrestano	zakrystian
@@ -23081,6 +23855,7 @@ nefropatia	nefropatia
 cazzola	zob. cazzuola
 cufico	kuficki
 daltonica	daltonistka
+daltonica	daltonistyczny
 cutaneo	skórny
 soppalco	poddasze
 sopore	półsen
@@ -23130,6 +23905,7 @@ magnetofono	magnetofon
 magnetometria	magnetometria
 tardigrado	powolny
 seducente	czarujący
+seducente	uwieść
 scimmiottare	małpować
 schiaccianoci	dziadek do orzechów
 sfigmografia	sfigmografia
@@ -23149,6 +23925,7 @@ amplificare	rozszerzać
 elaborare	opracowywać
 eleggere	wybrać
 elezioni	wybory
+elezioni	wybór
 elettrice	wyborczyni
 elettorato	prawo wyborcze
 eleggibilità	wybieralność
@@ -23157,8 +23934,10 @@ eletta	wybór
 conoscente	świadomy
 conoscente	znajomy
 conoscente	znajoma
+conoscente	znać
 impersonale	bezosobowy
 conoscenze	znajomości
+conoscenze	znajomość
 impalcatura	rusztowanie
 impatto	uderzenie
 incisione	nacięcie
@@ -23185,6 +23964,7 @@ fonditrice	odlewarka
 fonderia	odlewnia
 fonendoscopio	fonendoskop
 fonetica	fonetyka
+fonetica	fonetyczny
 foneticamente	fonetycznie
 fonetista	fonetyk
 fonetista	fonetyczka
@@ -23239,6 +24019,7 @@ retroscritto	napisany na odwrocie
 texano	teksański
 texano	Teksańczyk
 texana	Teksanka
+texana	teksański
 tiberino	tybrzański
 tipologia	typologia
 tipologico	typologiczny
@@ -23252,6 +24033,7 @@ sotterraneo	podziemny
 sotterraneo	podziemie
 sotterra	pod ziemią
 sotterranea	kolej podziemna
+sotterranea	podziemny
 sottabito	halka
 sottacere	przemilczeć
 gambo	trzon
@@ -23265,14 +24047,18 @@ germanofobo	germanofob
 geotropismo	geotropizm
 geodinamico	geodynamiczny
 geodinamica	geodynamika
+geodinamica	geodynamiczny
 geofisico	geofizyczny
 geofisico	geofizyk
 geofisica	geofizyka
+geofisica	geofizyczny
 tartrazina	tartrazyna
 pianto	płacz
+pianto	płakać
 piallone	wielki strug
 piallatrice	strugarka
 piallato	heblowany
+piallato	heblować
 piallatura	heblowanie
 piamente	pobożnie
 piantacarote	blagier
@@ -23301,6 +24087,7 @@ eleatismo	eleatyzm
 pomerano	pomorski
 pomerano	Pomorzanin
 pomerana	Pomorzanka
+pomerana	pomorski
 pomeridiano	popołudniowy
 pomologia	pomologia
 pomologico	pomologiczny
@@ -23321,6 +24108,7 @@ servilismo	służalstwo
 sessagenario	sześćdziesięcioletni
 sessagenario	sześćdziesięciolatek
 sessagenaria	sześćdziesięciolatka
+sessagenaria	sześćdziesięcioletni
 sessione	sesja
 fermamente	mocno
 discrezionalità	władza dyskrecjonalna
@@ -23360,6 +24148,7 @@ bracco	pies gończy
 bracconare	kłusować
 bracconaggio	kłusownictwo
 bracconiere	kłusownik
+bracconiere	kłusowniczka
 bracconiera	kłusowniczka
 diroccare	zburzyć
 balcanico	bałkański
@@ -23389,6 +24178,8 @@ ematite	hematyt
 embriogenesi	embriogeneza
 emiciclo	półkole
 ballettare	podrygiwać
+neri	kolor czarny
+neri	kolor czarny
 defungere	umrzeć
 decedere	umrzeć
 respiramento	oddech
@@ -23410,9 +24201,11 @@ linfocitosi	limfocytoza
 ludimagistro	nauczyciel
 indilazionabile	ostateczny
 nencio	głupi
+misteri	tajemnica
 creolo	Kreol
 creolo	kreolski
 creola	Kreolka
+creola	Kreol
 bau	hau!
 pitoccare	błagać
 babbalocco	głupi
@@ -23470,6 +24263,7 @@ copto	Kopt
 cofto	zob. copto
 cofto	zob. copto
 copta	Koptyjka
+copta	koptyjski
 cofta	zob. copta
 eliporto	heliport
 elisabettiano	elżbietański
@@ -23489,6 +24283,7 @@ deglutizione	łykanie
 inghiottimento	łykanie
 ceneriera	popielniczka
 cannibalesco	ludożerczy
+antologie	antologia
 serraturiere	ślusarz
 nullismo	nihilizm
 graffettatrice	zszywacz
@@ -23521,11 +24316,13 @@ vendicativo	mściwy
 vendicatore	mściciel
 vendicatore	mścicielski
 vendicatrice	mścicielka
+vendicatrice	mściciel
 vendifumo	blagier
 vendifumo	blagierka
 veneficio	otrucie
 peracottaro	sprzedawca gotowanych gruszek
 narcolessia	narkolepsja
+unghie	paznokieć
 seder	seder
 favoreggiare	faworyzować
 fiutare	wyczuwać
@@ -23533,6 +24330,7 @@ frenetico	szaleńczy
 frugalità	oszczędność
 emissione	emisja
 colerosa	choleryczka
+colerosa	mający związek z cholerą
 eccesso	nadmiar
 dispetto	złośliwość
 direttrice	dyrektorka
@@ -23548,6 +24346,7 @@ reazionarismo	reakcjonizm
 reazionario	reakcyjny
 reazionario	reakcjonista
 reazionaria	reakcjonistka
+reazionaria	reakcyjny
 redentorista	redemptorysta
 proibizionismo	prohibicjonizm
 decollo	start
@@ -23580,6 +24379,7 @@ insaponare	namydlić
 saponetta	mydełko
 saponeria	fabryka mydła
 saponiera	mydelniczka
+saponiera	mydlarski
 saponaceo	mydlany
 saponiero	mydlarski
 saponata	mydliny
@@ -23589,6 +24389,8 @@ saponaio	mydlarz
 saponina	saponina
 saponaria	Saponaria
 saponiere	mydlarz
+saponiere	mydlarski
+saponiere	mydelniczka
 nettario	miodnik
 nettatore	czyściciel
 ghisa	żeliwo
@@ -23606,6 +24408,7 @@ orchestrale	orkiestrowy
 orchestrale	członek orkiestry
 orchestrale	członkini orkiestry
 paleobotanica	paleobotanika
+paleobotanica	paleobotaniczny
 polinomiale	wielomianowy
 pompaggio	pompowanie
 pompetta	pompka
@@ -23655,6 +24458,7 @@ militarmente	po wojskowemu
 militante	wojujący
 militante	działacz
 militante	działaczka
+militante	wojskowy
 nictalopia	nyktalopia
 panasiatico	panazjatycki
 svastica	swastyka
@@ -23737,6 +24541,7 @@ paratiroide	przytarczyca
 paratifo	paratyfus
 paratifico	paratyfusowy
 paradentosi	paradontoza
+arterie	tętnica
 d'altronde	zresztą
 carbonata	stos węgla
 carboncino	węgiel
@@ -23760,7 +24565,7 @@ circoscrizione	okręg
 circonvicino	sąsiedni
 cisalpino	cysalpiński
 canonizzazione	kanonizacja
-lametta	od
+lametta	żyletka
 isomorfismo	izomorfizm
 canonizzare	kanonizować
 nosologia	nozologia
@@ -23778,6 +24583,7 @@ nulladimeno	niemniej
 lapidare	ukamienować
 lapidabile	godny ukamienowania
 laotiana	Laotanka
+laotiana	laotański
 conciliarismo	koncyliaryzm
 astrattismo	abstrakcjonizm
 protezionista	protekcjonista
@@ -23816,6 +24622,7 @@ mensola	konsola
 losco	zezowaty
 liquefazione	topienie
 lignaggio	rodowód
+economie	oszczędność
 grugno	ryj świni
 galvanoplastica	galwanoplastyka
 galvanotropismo	galwanotropizm
@@ -23839,6 +24646,7 @@ aeroplancton	aeroplankton
 afasico	afatyczny
 afasico	afatyk
 afasica	afatyczka
+afasica	afatyczny
 micrometrico	mikrometryczny
 teosofia	teozofia
 termoregolatore	termoregulator
@@ -23855,6 +24663,7 @@ alessifarmaco	odtrutka
 cambogiano	kambodżański
 cambogiano	Kambodżanin
 cambogiana	Kambodżanka
+cambogiana	kambodżański
 cancerogeno	rakotwórczy
 cancerogeno	substancja rakotwórcza
 avanscoperta	rozpoznanie
@@ -23891,6 +24700,7 @@ negus	negus
 macerare	moczyć
 endovenoso	dożylny
 endovenosa	zastrzyk dożylny
+endovenosa	dożylny
 endoreattore	silnik rakietowy
 ennagono	dziewięciokąt
 magnificenza	hojność
@@ -23909,6 +24719,7 @@ consuocero	ojciec zięcia
 consuocera	matka zięcia
 carcerario	więzienny
 carcerato	więzień
+carcerato	uwięzić
 carcame	szkielet zwierzęcia
 carcarodonte	Carcharodon carcharias
 cardano	kardan
@@ -23921,6 +24732,7 @@ galeone	galeon
 galiziano	galicyjski
 galiziano	Galicjanin
 galiziana	Galicjanka
+galiziana	galicyjski
 fusoliera	kadłub
 fulvo	płowy
 fruscio	szelest
@@ -23933,6 +24745,7 @@ proboscide	trąba
 ivoriano	z Wybrzeża Kości Słoniowej
 ivoriano	mieszkaniec Wybrzeża Kości Słoniowej
 ivoriana	mieszkanka Wybrzeża Kości Słoniowej
+ivoriana	z Wybrzeża Kości Słoniowej
 iutificio	fabryka wyrobów jutowych
 iugero	jugerum
 ittiolo	ichtiol
@@ -23973,6 +24786,7 @@ giurisdizionale	jurysdykcyjny
 giurisdizionalmente	jurysdykcyjnie
 giuridicità	prawność
 ecuadoriana	Ekwadorka
+ecuadoriana	ekwadorski
 inopportuno	niestosowny
 inoculare	wstrzykiwać
 inimmaginabile	nie do pomyślenia
@@ -24028,6 +24842,7 @@ paciere	rozjemca
 contutore	współopiekun
 conurbazione	konurbacja
 oberato	obciążony
+oberato	obciążyć
 oberare	obciążyć
 oblazione	ofiara
 optometria	optometria
@@ -24047,6 +24862,7 @@ neurologicamente	neurologicznie
 neuropatico	neuropatyczny
 neuropatico	neuropata
 neuropatica	neuropatka
+neuropatica	neuropatyczny
 neurotomia	neurotomia
 neurotossina	neurotoksyna
 neurotropo	neurotropowy
@@ -24056,6 +24872,7 @@ nevrastenia	neurastenia
 nevrastenico	neurasteniczny
 nevrastenico	neurastenik
 nevrastenica	neurasteniczka
+nevrastenica	neurasteniczny
 nordeuropeo	północnoeuropejski
 nordeuropeo	mieszkaniec północnej Europy
 pianificare	planować
@@ -24065,6 +24882,7 @@ petrografo	petrograf
 petrografa	petrograf
 petrolchimico	petrochemiczny
 petrolchimica	petrochemia
+petrolchimica	petrochemiczny
 patrologia	patrologia
 censire	spisywać
 cenobitico	cenobicki
@@ -24127,6 +24945,7 @@ ripremiare	ponownie nagrodzić
 sbevucchiare	popijać
 sbraitare	krzyczeć
 sbraitone	krzykacz
+sbraitone	krzykaczka
 sbraitona	krzykaczka
 schematico	schematyczny
 liposolubile	rozpuszczalny w tłuszczach
@@ -24166,12 +24985,14 @@ salificazione	powstawanie soli
 salsamentario	właściciel wędliniarni
 salsamenteria	wędliniarnia
 sanguigna	sangwina
+sanguigna	związany z krwią
 sanguifero	krwionośny
 sanculotto	sankiulota
 sandracca	sandarak
 sanforizzazione	sanforyzacja
 aeraggio	przewietrzanie
 aerato	przewietrzony
+aerato	wietrzyć
 adiabatico	adiabatyczny
 adinamia	osłabienie
 piriforme	gruszkowaty
@@ -24267,6 +25088,7 @@ idrocinesiterapia	hydrokinezyterapia
 stereoscopia	stereoskopia
 stereotipare	stereotypować
 stereotipato	stereotypowy
+stereotipato	stereotypować
 trascendentalismo	transcendentalizm
 tassidermia	taksydermia
 gratulatorio	gratulacyjny
@@ -24295,6 +25117,7 @@ carrierismo	karierowiczostwo
 carrierista	karierowicz
 carrierista	karierowiczka
 carrieristico	karierowiczowski
+stati	państwo
 jacquard	żakard
 jacquard	żakardowy
 jais	gagat
@@ -24320,19 +25143,23 @@ teogonico	teogoniczny
 univoco	jednoznaczny
 univocità	jednoznaczność
 urbanistica	urbanistyka
+urbanistica	urbanistyczny
 urrà	hura!
 ursone	Erethizon dorsatum
 uxoricidio	żonobójstwo
 rieleggere	ponownie wybrać
 sfirena	Sphyraena sphyraena
 sfragistica	sfragistyka
+sfragistica	sfragistyczny
 sfragistico	sfragistyczny
 sieroso	surowiczy
 sierosa	błona surowicza
+sierosa	surowiczy
 simo	spłaszczony
 crumiro	łamistrajk
 daziera	urzędniczka celna
 compadrone	współwłaściciel
+compadrone	współwłaścicielka
 compadrona	współwłaścicielka
 decompressione	dekompresja
 decubito	pozycja leżąca
@@ -24367,6 +25194,7 @@ intasare	zatkać
 isocrono	izochroniczny
 isocronismo	izochronizm
 isocora	przemiana izochoryczna
+isocora	izochoryczny
 isocoro	izochoryczny
 isocromatico	izochromatyczny
 intumescenza	obrzmienie
@@ -24424,6 +25252,7 @@ bimotore	dwusilnikowy
 bimotore	samolot dwusilnikowy
 burrificio	wytwórnia masła
 cretina	kretynka
+cretina	dotknięty kretynizmem
 unipolare	jednobiegunowy
 unigenito	jedyny
 unicamerale	jednoizbowy
@@ -24439,12 +25268,14 @@ anticristiano	antychrześcijański
 ottemperare	być posłusznym
 ottemperanza	posłuszeństwo
 ottemperante	posłuszny
+ottemperante	być posłusznym
 oviforme	jajowaty
 oviparo	jajorodny
 oviparità	jajorodność
 polisenso	wieloznaczny
 polireme	łódź wielowiosłowa
 balistica	balistyka
+balistica	balistyczny
 balistite	balistyt
 balistico	balistyczny
 balneare	kąpielowy
@@ -24452,6 +25283,7 @@ bagnolo	kompres
 bagnante	kąpiący się
 bagnante	kąpiący się
 bagnante	kąpiąca się
+bagnante	moczyć
 comparatista	komparatysta
 comparatista	komparatystka
 comparativismo	komparatywizm
@@ -24539,6 +25371,7 @@ nestoriano	nestorianin
 nestoriano	nestoriański
 onicolisi	onycholiza
 nestoriana	nestorianka
+nestoriana	nestorianin
 autoconsapevole	samoświadomy
 cessione	odstąpienie
 cesareo	cezarowy
@@ -24578,6 +25411,7 @@ noumenico	noumenalny
 nubiano	nubijski
 nubiano	Nubijczyk
 nubiana	Nubijka
+nubiana	nubijski
 nucleina	nukleina
 nucleico	nukleinowy
 nucleoproteide	nukleoproteid
@@ -24629,6 +25463,7 @@ rampognare	udzielać reprymendy
 savoiardo	sabaudzki
 savoiardo	Sabaudczyk
 savoiarda	Sabaudka
+savoiarda	sabaudzki
 satrapia	satrapia
 satolla	obfity posiłek
 nuncupativo	ustny
@@ -24656,6 +25491,7 @@ iperacusia	przeczulica słuchowa
 ipercritico	przesadnie krytyczny
 ipercritico	przesadny krytyk
 ipercritica	przesadna krytyka
+ipercritica	przesadnie krytyczny
 ipercriticismo	przesadny krytycyzm
 ipertermia	hipertermia
 canzonetta	piosenka
@@ -24712,11 +25548,13 @@ depolarizzazione	depolaryzacja
 depolarizzatore	depolaryzator
 depolarizzante	depolaryzujący
 depolarizzante	depolaryzator
+depolarizzante	depolaryzować
 depolimerizzare	depolimeryzować
 depolimerizzazione	depolimeryzacja
 svilire	obniżać
 barcamenarsi	lawirować
 basca	Baskijka
+basca	baskijski
 bradicardia	bradykardia
 brado	dziki
 brindisi	toast
@@ -24745,6 +25583,7 @@ pianificazione	planowanie
 piccardo	pikardyjski
 piccardo	Pikardyjczyk
 piccarda	Pikardyjka
+piccarda	pikardyjski
 picnometro	piknometr
 picofarad	pikofarad
 piezoelettrico	piezoelektryczny
@@ -24792,6 +25631,7 @@ derattizzazione	deratyzacja
 deretano	tylny
 deretano	zadek
 digerente	trawienny
+digerente	trawić
 pisco	pisco
 rivierasco	nadbrzeżny
 deverbale	odczasownikowy
@@ -24833,9 +25673,12 @@ commentatore	komentator
 protesi	proteza
 quintadecima	środek pełni
 quintultimo	piąty od końca
+liberi	wolny
+liberi	wolny
 quinquagenario	pięćdziesięcioletni
 quinquagenario	pięćdziesięciolatek
 quinquagenaria	pięćdziesięciolatka
+quinquagenaria	pięćdziesięcioletni
 quattrocchi	okularnik
 quattrocchi	okularnica
 quasiché	jak gdyby
@@ -24849,6 +25692,7 @@ centellare	popijać łykami
 cerimoniere	ceremoniarz
 filatelia	filatelistyka
 filatelica	filatelistka
+filatelica	filatelistyczny
 fiociniere	harpunnik
 fiocinatore	harpunnik
 incompressibilità	nieściśliwość
@@ -24880,7 +25724,7 @@ francescano	franciszkański
 francescano	franciszkanin
 pratico	praktyczny
 pratico	człowiek praktyczny
-minore	mniejszy
+minore	mniej istotny
 minore	niepełnoletni
 scaglia	łuska
 scagliare	rzucać
@@ -24899,12 +25743,14 @@ lucidare	wypolerować
 lucido	błyszczący
 insediare	wprowadzać na urząd
 embriotomia	embriotomia
+crani	czaszka
 indi	stamtąd
 insediarsi	objąć urząd
 salopette	ogrodniczki
 candeggina	wybielacz
 candeggiante	wybielający
 candeggiante	środek wybielający
+candeggiante	wybielać
 cooptazione	kooptacja
 codimozzo	z uciętym ogonem
 coerede	współspadkobierca
@@ -24932,6 +25778,7 @@ incomparabilità	nieporównywalność
 idrogenazione	uwodornianie
 idrografia	hydrografia
 bianca	kokaina
+bianca	biały
 denunciare	zgłosić
 formare	formować
 formare	formować się
@@ -24982,12 +25829,14 @@ melanogenesi	melanogeneza
 slesiano	śląski
 slesiano	Ślązak
 slesiana	Ślązaczka
+slesiana	śląski
 arteriosclerosi	miażdżyca
 zooplancton	zooplankton
 bambagioso	miękki jak bawełna
 bambagino	bawełniany
 bambagino	płótno bawełniane
 bambagina	płótno bawełniane
+bambagina	bawełniany
 bambagia	surowa bawełna
 colloide	koloid
 colloidale	koloidalny
@@ -25016,6 +25865,7 @@ tettonico	tektoniczny
 telecinesi	telekineza
 telecinetico	telekinetyczny
 telecomandato	zdalnie sterowany
+telecomandato	sterować zdalnie
 teosofico	teozoficzny
 sublunare	podksiężycowy
 abnegare	wyrzekać się
@@ -25024,6 +25874,7 @@ controriforma	kontrreformacja
 controrivoluzionario	kontrrewolucyjny
 controrivoluzionario	kontrrewolucjonista
 controrivoluzionaria	kontrrewolucjonistka
+controrivoluzionaria	kontrrewolucyjny
 controscarpa	przeciwskarpa
 controscritta	kopia dokumentu
 controfirmare	kontrasygnować
@@ -25041,6 +25892,7 @@ fondibile	topliwy
 questuare	kwestować
 questuare	żebrać
 questua	kwesta
+saturnine	ołowiany
 eucaristia	eucharystia
 xilitolo	ksylitol
 superuomo	nadczłowiek
@@ -25062,6 +25914,7 @@ tiretto	szuflada
 tiratore	strzelec
 atomistico	atomistyczny
 colerica	choleryczka
+colerica	choleryczny
 autoscuola	szkoła nauki jazdy
 all'ingrosso	hurtowo
 ipersonnia	hipersomnia
@@ -25104,6 +25957,7 @@ solfatazione	sulfatacja
 giordaniano	jordański
 giordaniano	Jordańczyk
 giordaniana	Jordanka
+giordaniana	jordański
 radiogiornale	dziennik radiowy
 radiogiornalista	dziennikarz radiowy
 radiogiornalista	dziennikarka radiowa
@@ -25127,6 +25981,7 @@ concubino	konkubent
 padovano	padewski
 padovano	padewczyk
 padovana	padewka
+padovana	padewski
 mesoterapia	mezoterapia
 buffoneggiare	błaznować
 buffonesco	błazeński
@@ -25137,6 +25992,7 @@ pedagogicamente	pedagogicznie
 pediatricamente	pediatrycznie
 intravascolare	śródnaczyniowy
 mirmecologia	myrmekologia
+ossature	szkielet
 partecipe	uczestniczący
 resezione	resekcja
 confortevole	pocieszający
@@ -25162,6 +26018,8 @@ mentalistico	mentalistyczny
 mentalmente	mentalnie
 mentalismo	mentalizm
 sottomento	podwójny podbródek
+mentaliste	mentalista
+poter	moc
 sultanina	sułtanka
 sultanina	zob. uva sultanina
 alberghiero	hotelarski
@@ -25202,6 +26060,7 @@ intellettualizzazione	intelektualizacja
 intellettivo	umysłowy
 intellettualismo	intelektualizm
 carmelitana	karmelitanka
+carmelitana	karmelitański
 acetalico	acetalowy
 acetilico	acetylowy
 acetilenico	acetylenowy
@@ -25212,6 +26071,7 @@ detonare	detonować
 detonazione	detonacja
 detonante	wybuchowy
 detonante	materiał wybuchowy
+detonante	detonować
 dermatomiosite	zapalenie skórno-mięśniowe
 dermatoplastica	dermoplastyka
 dermatoglifo	dermatoglif
@@ -25226,12 +26086,14 @@ putacaso	ewentualnie
 retrovendita	odsprzedanie
 retrovendere	odsprzedać
 ventriloqua	brzuchomówczyni
+ventriloqua	brzuchomówczy
 ventriloquio	brzuchomówstwo
 ventriloquismo	brzuchomówstwo
 parmense	parmeński
 parmense	parmeńczyk
 parmense	parmenka
 parmigiana	parmenka
+parmigiana	parmeński
 motocarrozzetta	motocykl z bocznym wózkiem
 motocarrozzino	motocykl z bocznym wózkiem
 mucoso	śluzowaty
@@ -25252,6 +26114,7 @@ induttivo	indukcyjny
 astenico	asteniczny
 astenico	astenik
 astenica	asteniczka
+astenica	asteniczny
 clorotetraciclina	chlorotetracyklina
 aureomicina	aureomycyna
 indipendentismo	independentyzm
@@ -25264,6 +26127,7 @@ radioastronoma	radioastronom
 radioastronomo	radioastronom
 radiotelecomando	sterowanie radiowe
 nonpertanto	mimo to
+occultiste	okultysta
 recordman	rekordzista
 recensore	recenzent
 anaforesi	anaforeza
@@ -25282,6 +26146,7 @@ presbiterianesimo	prezbiterianizm
 presbiteriano	prezbiteriański
 presbiteriano	prezbiterianin
 presbiteriana	prezbiterianka
+presbiteriana	prezbiteriański
 presbiterale	kapłański
 prepositivo	przyimkowy
 preriscaldatore	podgrzewacz
@@ -25312,6 +26177,7 @@ coibenza	nieprzewodzenie
 coimputato	współoskarżony
 coimputato	współoskarżony
 coimputata	współoskarżona
+coimputata	współoskarżony
 coinquilina	współlokatorka
 inequivocabile	niedwuznaczny
 inescusabile	niewybaczalny
@@ -25323,9 +26189,11 @@ poliuria	poliuria
 pascià	pasza
 giacché	skoro
 scaduto	przedawniony
+scaduto	tracić wartość
 gerosolimitano	jerozolimski
 gerosolimitano	jerozolimczyk
 gerosolimitana	jerozolimka
+gerosolimitana	jerozolimski
 scadere	tracić wartość
 cromatico	chromatyczny
 cromaticamente	chromatycznie
@@ -25333,6 +26201,7 @@ cromite	chromit
 cromico	chromowy
 cromato	chromowany
 cromato	chromian
+cromato	chromować
 cromoforo	chromofor
 lacchè	lokaj
 rapsodia	rapsod
@@ -25375,14 +26244,17 @@ cistoma	nowotwór torbielowaty
 disinformazione	dezinformacja
 neurocibernetico	neurocybernetyczny
 neurocibernetica	neurocybernetyka
+neurocibernetica	neurocybernetyczny
 afflitto	zasmucony
 afflitto	strapiony
+afflitto	martwić
 neoliberismo	neoliberalizm
 clariano	klariański
 irace	góralek
 carmelitano	karmelitański
 carmelitano	karmelita
 didattica	dydaktyka
+didattica	dydaktyczny
 viceparroco	wikary
 viceré	wicekról
 vicedirettore	wicedyrektor
@@ -25448,10 +26320,12 @@ evangelicamente	ewangelicznie
 evangelizzatore	ewangelizator
 evangelizzatrice	ewangelizatorka
 antiaerea	obrona przeciwlotnicza
+antiaerea	przeciwlotniczy
 evangelistario	ewangelistarz
 evangelico	ewangeliczny
 evangelico	ewangelik
 evangelica	ewangeliczka
+evangelica	ewangeliczny
 ottimate	arystokrata
 ostrogoto	ostrogocki
 ostrogoto	Ostrogot
@@ -25465,6 +26339,7 @@ pescoso	obfitujący w ryby
 pesalatte	laktometr
 pesabambini	waga dla niemowląt
 pianificato	zaplanowany
+pianificato	planować
 solubilità	rozpuszczalność
 solvatazione	solwatacja
 solvato	solwat
@@ -25480,6 +26355,7 @@ fioriera	żardiniera
 fiorone	pierwszy owoc figowca
 grafene	grafen
 lirica	liryka
+lirica	liryczny
 lirismo	liryzm
 cordialità	serdeczność
 affettuosità	serdeczność
@@ -25488,6 +26364,7 @@ liricamente	lirycznie
 anastrofe	anastrofa
 anasarca	puchlina
 gioielliere	jubiler
+gioielliere	jubilerka
 gioielliera	jubilerka
 ferula	ferula
 direttoriale	dyrektorski
@@ -25497,6 +26374,7 @@ leucocitosi	leukocytoza
 concelebrazione	koncelebra
 concelebrare	koncelebrować
 concelebrante	koncelebrans
+concelebrante	koncelebrować
 unzione	namaszczenie
 giuda	judasz
 crisma	krzyżmo
@@ -25555,6 +26433,7 @@ assisiate	asyski
 assisiate	asyżanin
 assisiate	asyżanka
 assisana	asyżanka
+assisana	asyski
 frammentarietà	fragmentaryczność
 frammentare	dzielić na fragmenty
 passiflora	Passiflora L
@@ -25575,6 +26454,7 @@ russificazione	rusyfikacja
 filorusso	rusofil
 russicismo	rusycyzm
 rutena	Rusinka
+rutena	rusiński
 ruteno	rusiński
 ruteno	Rusin
 pubblicistica	publicystyka
@@ -25600,6 +26480,7 @@ bifolco	osoba zajmująca się wołami
 elettroscopico	elektroskopowy
 petrino	Piotrowy
 montanara	góralka
+montanara	góral
 cristologo	chrystolog
 ancella	służebnica
 immacolato	niepokalany
@@ -25633,11 +26514,13 @@ misogino	mizogin
 monolitico	monolityczny
 carrettiere	woźnica
 vegana	weganka
+vegana	wegański
 animatore	animator
 animatrice	animatorka
 s.p.	sul ponticello → przy podstawku
 albertinismo	albertynizm
 francescana	franciszkanka
+francescana	franciszkański
 duellare	pojedynkować się
 effettuare	przeprowadzić
 emendare	nowelizować
@@ -25652,7 +26535,9 @@ annuire	przytaknąć
 ardire	śmieć
 bucato	dziurawy
 bucato	pranie
+bucato	dziurawić
 carica	funkcja
+telescopi	teleskop
 riferimento	odniesienie
 comando	rozkaz
 conferire	dostarczać
@@ -25660,7 +26545,7 @@ conferimento	przyznanie
 detestare	nienawidzić
 fallire	nie powieść się
 ghiacciare	zamrażać
-incinta	o kobiecie
+incinta	ciężarna
 inferire	zadawać cios
 lacerazione	rozdarcie
 mirare	mierzyć
@@ -25675,6 +26560,7 @@ abominare	czuć odrazę
 appiccicare	przyklejać
 aspirare	wdychać
 aspiratore	wywietrznik
+laparoscopie	laparoskopia
 confidente	ufny
 confidente	powiernik
 confidente	powiernica
@@ -25754,7 +26640,7 @@ cruscherello	mąka razowa
 cruscoso	otrębiany
 cubebe	pieprz kubeba
 cubia	kluza kotwiczna
-cubicolo	w starożytności
+cubicolo	cela w ciężkim więzieniu
 cuboide	kość sześcienna
 cuboide	sześcienny
 cuccagna	kraina szczęścia
@@ -25772,8 +26658,11 @@ madonnella	biedronka
 purificatorio	puryfikaterz
 lobotomia	lobotomia
 laringectomia	laryngektomia
+donne	kobieta
 anconetano	ankonitański
 anconitano	ankoński
+altre	inny
+altre	inny
 elisione	elizja
 fonazione	fonacja
 presepio	stajenka betlejemska
@@ -25782,6 +26671,7 @@ domenicano	dominikański
 domenicano	dominikanin
 beatificare	beatyfikować
 kuwaitiana	Kuwejtka
+kuwaitiana	kuwejcki
 giudeo	judejski
 giudeo	Judejczyk
 provinciale	prowincjalny
@@ -25789,9 +26679,11 @@ provinciale	prowincjusz
 provinciale	prowincjuszka
 provincialato	prowincjałat
 giudea	Judejka
+giudea	judejski
 messinscena	inscenizacja
 sceneggiatura	inscenizacja
 luterana	luteranka
+luterana	luterański
 ittita	Hetyta
 ittita	Hetytka
 ittita	hetycki
@@ -25809,7 +26701,7 @@ tiberiense	tyberiadzki
 seggiovia	kolejka krzesełkowa
 seggiola	krzesło
 luteina	luteina
-passeggiatina	spacerek
+passeggiatina	spacer
 anosmia	anosmia
 massonico	masoński
 massoneria	masoneria
@@ -25845,6 +26737,8 @@ riattivazione	reaktywacja
 adipico	adypinowy
 bilateralmente	dwustronnie
 antidepressivo	lek przeciwdepresyjny
+ballerine	tancerz
+ballerine	tancerka
 meritocrazia	merytokracja
 siclo	szekel
 polistrumentista	multiinstrumentalista
@@ -25855,6 +26749,7 @@ strumentista	instrumentalista
 strumentista	instrumentalistka
 rubellite	rubellit
 windsurf	windsurfer
+preso	brać
 distinzione	rozróżnienie
 podologo	podolog
 ergofobia	ergofobia
@@ -25862,6 +26757,7 @@ ergofobia	ergofobia
 aspermia	aspermia
 eptathlon	siedmiobój
 fermento	ferment
+protagoniste	protagonista
 monomane	monoman
 monomane	monomanka
 monomane	dotknięty monomanią
@@ -25884,6 +26780,7 @@ fattoriale	silnia
 dispotismo	despotyzm
 naia	wojsko
 antiochena	antiochenka
+antiochena	antiocheński
 parafrasi	parafraza
 magnitudo	magnituda
 ecumenico	ekumeniczny
@@ -25896,6 +26793,7 @@ patos	patos
 tisi	gruźlica
 graffito	napisany
 graffito	graffiti
+graffito	wydrapywać
 metionina	metionina
 cupio	pedał
 bacillofobia	bacillofobia
@@ -26001,6 +26899,7 @@ sollecitare	naciskać
 consumato	zużyty
 aggiudicare	przyznawać
 alternato	zmienny
+alternato	czynić coś na przemian
 alberato	zadrzewiony
 allestire	przygotowywać
 additare	wskazywać palcem
@@ -26092,6 +26991,7 @@ totemismo	totemizm
 pirotecnico	pirotechniczny
 pirotecnico	pirotechnik
 pirotecnica	pirotechnika
+pirotecnica	pirotechniczny
 serraglio	menażeria
 arem	harem
 bimbino	dzidziuś
@@ -26102,6 +27002,7 @@ boy-friend	chłopak
 carismatico	charyzmatyczny
 carismatico	charyzmatyk
 carismatica	charyzmatyczka
+carismatica	charyzmatyczny
 graduatoria	kolejność
 cantore	śpiewak
 cantorino	chłopiec chórzysta
@@ -26116,6 +27017,7 @@ deuteronomio	Księga Powtórzonego Prawa
 mono-	mono
 detto	mówienie
 detto	zwany
+detto	mówić
 provvidenza	opatrzność
 providenza	opatrzność
 provvidenzia	opatrzność
@@ -26139,6 +27041,7 @@ romitorio	eremitorium
 eremitoro	eremitorium
 remitorio	eremitorium
 pagana	poganka
+pagana	poganin
 volgarmente	wulgarnie
 beceramente	niegrzecznie
 cafonescamente	chamsko
@@ -26163,14 +27066,18 @@ simulacro	symulakr
 inositolo	inozytol
 nominale	rzeczownikowy
 napolitana	neapolitanka
+napolitana	neapolitański
 traducibilità	przetłumaczalność
 polifagia	polifagia
 iperfagia	hiperfagia
 pneumatologico	pneumatologiczny
+crocefisso	ukrzyżować
 crocefisso	ukrzyżowany
 crocefisso	krucyfiks
+mandorle	migdał
 corruccio	gniew
 corrucciare	rozwścieczyć
+autonomiste	autonomista
 nazaretano	nazaretański
 nazareno	nazarejski
 nazareno	nazarejczyk
@@ -26227,12 +27134,14 @@ adronico	hadronowy
 adrone	hadron
 supramolecolare	nadcząsteczkowy
 imparentato	spokrewniony
+imparentato	spokrewnić
 imperiale	cesarski
 imperiale	imperiał
 sovrappopolato	przeludniony
 traboccante	przepełniony
 lanario	Falco biarmicus
 nera	czarnoskóra
+nera	kolor czarny
 festeggiamento	obchody
 premostratense	norbertański
 premostratense	premonstratens
@@ -26383,6 +27292,7 @@ antinatalismo	antynatalizm
 intralciare	utrudniać / utrudnić
 prerivoluzionario	przedrewolucyjny
 epigenetica	epigenetyka
+epigenetica	epigenetyczny
 clorammina	chloroamina
 sibutramina	sibutramina
 esumazione	ekshumacja
@@ -26400,6 +27310,7 @@ tassonomia	taksonomia
 zwingliano	zwingliański
 zwingliano	zwinglianin
 zwingliana	zwinglianka
+zwingliana	zwingliański
 zwinglista	zwinglianin
 zwinglista	zwinglianka
 zwinglista	zwingliański
@@ -26461,6 +27372,7 @@ splendido	błyszczący
 sfruttamento	eksploatacja
 rotolare	obracać
 poiché	ponieważ
+maccheroni	makaron
 basare	bazować
 consorzio	konsorcjum
 palizzata	palisada
@@ -26489,6 +27401,7 @@ contracettivo	antykoncepcyjny
 concepimento	poczęcie
 pigiapigia	tłum
 ammannimento	przygotowanie
+formaliste	formalista
 votaborse	drogi
 repertazione	produkcja
 tragetto	podróż
@@ -26532,6 +27445,7 @@ nubecolare	pochmurny
 abiatica	wnuczka
 adiutore	pomocnik
 aiutatore	pomocnik
+locuste	szarańcza
 bolivano	boliwijski
 annoiamento	nuda
 arpone	harpun
@@ -26617,7 +27531,9 @@ istopatologo	histopatolog
 istopatologa	histopatolog
 istopatologicamente	histopatologicznie
 istochimica	histochemia
+istochimica	histochemiczny
 istochimico	histochemiczny
+quella	ten
 americanizzare	amerykanizować
 americanista	amerykanista
 americanista	amerykanistka
@@ -26649,6 +27565,7 @@ antracosi	pylica węglowa
 antidata	data wcześniejsza
 antidatare	antydatować
 anticonoscere	przewidzieć
+antiveggente	przewidzieć
 antitubercolosi	przeciwgruźliczy
 antiuomo	przeciwpiechotny
 antitumorale	przeciwnowotworowy
@@ -26672,6 +27589,7 @@ maresciallato	marszałkostwo
 marinaresco	marynarski
 maretta	lekko wzburzone morze
 colcosiana	kołchoźnica
+colcosiana	kołchozowy
 confucianesimo	konfucjanizm
 astutamente	przebiegle
 trisnonna	praprababcia
@@ -26695,6 +27613,7 @@ narcotico	środek wywołujący narkozę
 pelare	skubać
 depenalizzazione	depenalizacja
 psicastenica	psychasteniczka
+psicastenica	psychasteniczny
 psicobiologia	psychobiologia
 psicobiologico	psychobiologiczny
 psicocinesi	psychokineza
@@ -26713,6 +27632,7 @@ emocoltura	posiew krwi
 emocromo	morfologia krwi
 emodialisi	hemodializa
 emodinamica	hemodynamika
+emodinamica	hemodynamiczny
 emodinamico	hemodynamiczny
 emodinamometro	hemodynamometr
 emoglobinuria	hemoglobinuria
@@ -26738,6 +27658,7 @@ dattilico	daktyliczny
 reumatico	reumatyczny
 reumatico	reumatyk
 reumatica	reumatyczka
+reumatica	reumatyczny
 reumatizzare	powodować reumatyzm
 reumatoide	reumatoidalny
 pennivendolo	sprzedajny pismak
@@ -26805,6 +27726,7 @@ isterectomia	histerektomia
 autotomia	autotomia
 enteropatia	enteropatia
 yamatologia	japonistyka
+fobie	fobia
 schistosomiasi	schistosomatoza
 sudeuropeo	południowoeuropejski
 sudeuropeo	mieszkaniec południowej Europy
@@ -26817,7 +27739,7 @@ gondoliere	gondolier
 mohel	mohel
 pseudoefedrina	pseudoefedryna
 metanfetamina	metamfetamina
-stazioncina	od
+stazioncina	stacyjka
 stazionale	stacyjny
 incitare	nakłaniać
 capillare	kapilarny
@@ -26864,6 +27786,7 @@ affondamento	tonięcie
 ufficialmente	oficjalnie
 tosare	naciąć
 stravaganza	zrządzenie
+galvanometri	galwanometr
 abbronzarsi	opalać się
 matroneo	empora
 cogenerazione	kogeneracja
@@ -26947,35 +27870,124 @@ rundi	rundi
 urundi	rundi
 litanico	litanijny
 signor	pan
+uomini	Homo sapiens
+avuto	mieć
+sentito	słuchać
+ragazzi	chłopiec
+capito	rozumieć
+facendo	robić
+trovato	znaleźć
+amici	przyjaciel
+giorni	dzień
+persone	osoba
+minuti	minuta
+minuti	minuta
+bambini	dziecko
+bambini	dziecko
+figli	syn
+problemi	sprawa
+tutti	cały
+tutti	cały
 all'	zob. allo
+cose	rzecz
 dell'	zob. dello
+tutta	cały
+tutte	cały
+altri	inny
+altri	inny
+buona	dobry
+altra	inny
+altra	inny
+parlando	mówić
+affari	interes
 piccola	dziewczynka
+piccola	mały
+chiamato	nazywać
+occhi	oko
 dall'	zob. dallo
+soli	sam
+notizie	wiadomość
+pensando	myśleć
+mangiando	jeść
 scoperto	nieosłonięty
 scoperto	teren na wolnym powietrzu
+scoperto	odkryć
 genitori	rodzice
+genitori	rodzic
+peggio	zło
+peggio	zło
 peggio	coś gorszego
+quante	ile
+quante	ile
+alcune	jakiś
+alcune	jakiś
+vestiti	ubrany
+succedendo	dziać się
+milioni	milion
+dimenticato	zapomnieć
+provato	próbować
+cambiato	zamieniać
+cercato	szukać
+saputo	wiedzieć
+pronta	szybki
+quali	jaki
+ricevuto	dostać
+tanti	taki
+volte	twarz
+volte	wolt
+quelle	ten
+quei	ten
+ricordi	wspomnienie
+quelli	ten
+dovuto	musieć
+venuto	przyjść
+stessa	ten sam
+stessa	ten sam
 nessun	żaden
 nessun	zob. nessuno
+pensato	myśleć
+cercando	szukać
 quell'	ten
 quest'	zob. questo
 quest'	zob. questa
+chiesto	pytać
+piedi	stopa
 com'	zob. come
 com'	zob. come
+ultima	ostatni
 ultima	ostatnia
 intolleranza	nietolerancja
 predominio	przewaga
 messo	posłaniec
+messo	kłaść
+lasciato	pozwolić
 lasciato	to co zostawione
+signori	pan
+nessuna	nikt
+nessuna	nikt
+molti	wiele
+molti	wiele
+molte	wiele
 dottor	zob. dottore
+ragazze	dziewczyna
+andando	iść
+alcuni	jakiś
+dicendo	mówić
+fatti	zdarzenie
+fatti	zdarzenie
 arrivato	udany
+arrivato	przyjeżdżać
 scelto	wybrany
+scelto	dokonywać wyboru
 salmonellosi	salmonelloza
+mangiate	zjedzony
 mangiato	zjedzony
+mangiato	jeść
 urbanistico	urbanistyczny
 tocofobia	tokofobia
 gattamorta	cicha woda
 mandato	mandat
+mandato	wysyłać
 nuotatrice	pływaczka
 abbacona	marzycielka
 buoncostume	obyczajność
@@ -26985,6 +27997,7 @@ collaborazionistico	kolaboracjonistyczny
 pelargonico	pelargonowy
 cronologista	naukowiec zajmujący się chronologią
 hawaiana	Hawajka
+hawaiana	hawajski
 avaiano	zob. hawaiano
 avaiano	zob. hawaiano
 euromagistrato	władze europejskie
@@ -27018,11 +28031,12 @@ euroentusiasta	euroentuzjastka
 euroscettico	eurosceptyczny
 euroscettico	eurosceptyk
 euroscettica	eurosceptyczka
+euroscettica	eurosceptyczny
 euroscetticismo	eurosceptycyzm
 sfingeo	w formie sfinksa
-nottatina	od
-nottataccia	od
-giornataccia	od
+nottatina	nocka
+nottataccia	ciężka noc
+giornataccia	ciężki
 antropocentrico	antropocentryczny
 antropofagico	antropofagiczny
 salpingectomia	salpingektomia
@@ -27034,6 +28048,7 @@ d'accordo	zgoda
 daccordo	dobrze
 daccordo	zgoda
 accidempoli	do licha!
+capperi	kapar
 capperi	do licha!
 enterotossina	enterotoksyna
 enterostomia	enterostomia
@@ -27049,12 +28064,13 @@ salterio	psałterz
 oniomaniaco	zakupoholiczny
 oniomaniaco	zakupoholik
 oniomaniaca	zakupoholiczka
+oniomaniaca	zakupoholiczny
 gerontofilo	gerontofil
 gerontofilo	gerontofilski
 gerontopsichiatria	gerontopsychiatria
 perdindirindina	do diaska!
 perdinci	wyraża zaskoczenie
-dindirindina	tylko w wyrażeniu
+dindirindina	per dindirindina
 fiorino	floren
 eroinomania	heroinomania
 ipomania	hipomania
@@ -27082,6 +28098,7 @@ fitormone	fitohormon
 fitogeografico	fitogeograficzny
 citochimica	cytochemia
 citogenetica	cytogenetyka
+citogenetica	cytogenetyczny
 citogenetico	cytogenetyczny
 citocinesi	cytokineza
 citomegalia	cytomegalia
@@ -27093,9 +28110,11 @@ eurocomunista	eurokomunistka
 eurocomunista	eurokomunistyczny
 eurodeputata	eurodeputowana
 eurasiatica	Eurazjatka
+eurasiatica	eurazjatycki
 eurasiano	eurazjatycki
 eurasiano	Eurazjata
 eurasiana	Eurazjatka
+eurasiana	eurazjatycki
 eurodollaro	eurodolar
 eurobbligazione	euroobligacja
 europarlamento	europarlament
@@ -27149,6 +28168,7 @@ moca	moka
 distruggitore	destrukcyjny
 distruggitore	niszczyciel
 distruttrice	niszczycielka
+distruttrice	destrukcyjny
 piccolezza	małość
 piccoloborghese	drobnomieszczański
 piccoloborghese	drobnomieszczanin
@@ -27159,11 +28179,13 @@ piccolo-borghese	drobnomieszczanka
 sacrosanto	przenajświętszy
 sacrificarsi	ofiarować się
 sacrilega	świętokradczyni
+sacrilega	świętokradczy
 sapienziale	mądrościowy
 bacinella	miska
 comboniano	komboniański
 comboniano	kombonianin
 comboniana	kombonianka
+comboniana	komboniański
 francescanamente	po franciszkańsku
 responsorio	responsorium
 responsoriale	responsorialny
@@ -27236,15 +28258,18 @@ tizianesco	tycjanowski
 bullone	śruba z nakrętką
 bullonare	łączyć śrubami
 obbligante	zobowiązujący
+obbligante	zobowiązywać
 obbligatoriamente	obligatoryjnie
 runico	runiczny
 boston	boston
 bostoniano	bostoński
 bostoniano	bostończyk
 bostoniana	bostonka
+bostoniana	bostoński
 apprensione	obawa
 asprezza	kwaśność
 avanzato	umieszczony na przodzie
+avanzato	poruszać się naprzód
 avanzo	resztka
 mosaismo	mozaizm
 bubbola	dudek
@@ -27368,6 +28393,7 @@ trampolino	trampolina
 agevole	niewymagający
 bruciato	przypalony
 diesis	krzyżyk
+anatomiste	anatom
 antimitotico	antymitotyczny
 aeromodellistico	lotniczo-modelarski
 palpitare	o sercu drgać
@@ -27433,6 +28459,7 @@ fondaco	sukiennice
 salvatoriano	salwatoriański
 salvatoriano	salwatorianin
 salvatoriana	salwatorianka
+salvatoriana	salwatoriański
 salvatrice	wybawicielka
 aspio	boleń
 pomello	gałka
@@ -27477,10 +28504,12 @@ chassidismo	chasydyzm
 viareggino	odnoszący się do Viareggio
 viareggino	mieszkaniec Viareggio
 viareggina	mieszkanka Viareggio
+viareggina	odnoszący się do Viareggio
 diascopio	diaskop
 diaproiettore	diaskop
 proiettore	projektor
 washingtoniana	waszyngtonka
+washingtoniana	waszyngtoński
 moggio	korzec
 traboccare	przelać się / przelewać się
 tostare	opiec / opiekać
@@ -27517,9 +28546,12 @@ salumaia	właścicielka wędliniarni
 mugo	Pinus mugo Turra
 luncheonette	rodzaj bufetu
 sconvolgente	denerwujący
+sconvolgente	wstrząsnąć
 sconvolgimento	przewrót
 scoraggiante	zniechęcający
+scoraggiante	zniechęcać
 deprimente	przygnębiający
+deprimente	deprymować
 labaro	labarum
 cacchio	bezowocny pąk
 cacchio	chuj
@@ -27543,6 +28575,7 @@ pecorile	owczy
 pecorile	owczarnia
 pecorella	owieczka
 smarrito	zgubiony
+smarrito	zgubić
 sarcasticamente	sarkastycznie
 liberale	liberalny
 miliziana	milicjantka
@@ -27610,6 +28643,7 @@ semicircolo	półkole
 emistichio	hemistych
 cerebellare	móżdżkowy
 apoliticamente	apolitycznie
+antifonari	antyfonarz
 antifonario	antyfonarz
 pollaio	kurnik
 efod	efod
@@ -27627,10 +28661,13 @@ sbuffare	parsknąć
 dosaggio	dawkowanie
 illogicamente	nielogicznie
 all'oscuro	po ciemku
+santi	święty
+santi	święty
 tolda	pokład
 tomismo	tomizm
 amigdalina	amigdalina
 filariosi	filarioza
+macrocefalie	makrocefalia
 ergometria	ergometria
 disfunzionale	dysfunkcyjny
 disfunzione	dysfunkcja
@@ -27645,6 +28682,7 @@ corticosteroide	kortykosteroid
 egocentrico	egocentryczny
 creazionismo	kreacjonizm
 lustra	udawanie
+lustra	błyszczący
 sommossa	rozruchy
 ciuccio	smoczek
 cordoglio	żałość
@@ -27665,6 +28703,7 @@ camarilla	kamaryla
 iporiflessia	hiporefleksja
 paradossalmente	paradoksalnie
 hitleriana	hitlerówka
+hitleriana	hitlerowski
 ipnagogico	hipnagogiczny
 improvvisazione	improwizacja
 macina	kamień młyński
@@ -27698,6 +28737,7 @@ trentennio	trzydziestolecie
 trentennale	odbywający się co trzydzieści lat
 trentennale	rocznica trzydziestolecia
 treppiedi	statyw
+treppiedi	statyw
 tresca	intryga
 trescare	hasać
 trespolo	kobyłka
@@ -27710,6 +28750,8 @@ arduo	mozolny
 sfavorevole	niepomyślny
 svantaggioso	niepomyślny
 baleniere	wielorybnik
+baleniere	wielorybniczy
+baleniere	statek wielorybniczy
 ramponiere	harpunnik
 discepola	uczennica
 alunna	uczennica
@@ -27915,9 +28957,11 @@ estraeuropeo	pozaeuropejski
 borsaiola	złodziejka kieszonkowa
 borseggiatrice	złodziejka kieszonkowa
 borseggio	złodziejstwo kieszonkowe
+borseggio	okradać
 borseggiare	okradać
 scippare	ukraść
 scippo	ukradzenie
+scippo	ukraść
 sporofito	sporofit
 malese	malajski
 malese	Malaj
@@ -27932,6 +28976,7 @@ inscrizione	inskrypcja
 cilindrico	cylindryczny
 pione	pion
 sconcertare	konsternować
+sconcertante	konsternować
 sconcertante	konsternujący
 bifobia	bifobia
 cattività	niewola
@@ -27963,6 +29008,7 @@ geoglifo	geoglif
 poliritmia	polirytmia
 artiodattili	Artiodactyla Owen
 ippopotami	Hippopotamidae Gray
+ippopotami	hipopotam
 boscoso	lesisty
 boscosità	lesistość
 destabilizzazione	destabilizacja
@@ -27992,6 +29038,7 @@ simmetricamente	symetrycznie
 baio	gniadosz
 baio	gniady
 bagnata	kąpiel
+bagnata	mokry
 bagnatore	kąpielowy
 bagnatura	kąpiel
 bagnature	sezon kąpielowy
@@ -28023,6 +29070,7 @@ scurrilità	trywialność
 scurrile	płaski
 sdoganamento	oclenie
 secca	mielizna
+secca	o winie wytrawny
 crittologo	kryptolog
 elemosinare	prosić o jałmużnę
 megattera	Megaptera novaeangliae Borowski
@@ -28105,6 +29153,7 @@ rodomontata	fanfaronada
 rodigino	dotyczący Rovigo
 rodigino	mieszkaniec Rovigo
 rodigina	mieszkanka Rovigo
+rodigina	dotyczący Rovigo
 colossalmente	kolosalnie
 colostro	siara
 monovalenza	jednowartościowość
@@ -28113,20 +29162,24 @@ monotelita	monoteleta
 monotelita	monoteletyczny
 monostrofo	jednozwrotkowy
 monopoli	monopol
+monopoli	monopol
 monopolistico	monopolistyczny
 monometallico	monometalistyczny
 monomaniaco	dotyczący monomanii
 monomaniaco	monoman
 monomaniacale	dotyczący monomanii
 monomaniaca	monomanka
+monomaniaca	dotyczący monomanii
 monogamicamente	monogamicznie
 commilitone	towarzysz broni
 comizio	zgromadzenie
 collusione	zmowa
 clandestina	pasażerka na gapę
+clandestina	potajemny
 clandestinamente	potajemnie
 clandestinità	potajemność
 colorato	kolorowany
+colorato	kolorować
 piemia	ropnica
 pielite	odmiedniczkowe zapalenie nerek
 orgasmico	orgazmiczny
@@ -28149,6 +29202,7 @@ inestetico	nieestetyczny
 kolchoziano	kołchozowy
 kolchoziano	kołchoźnik
 kolchoziana	kołchoźnica
+kolchoziana	kołchozowy
 colcos	kołchoz
 kuwaitiano	kuwejcki
 kuwaitiano	Kuwejtczyk
@@ -28168,8 +29222,12 @@ quinquenne	pięcioletni
 megaloeritema	rumień zakaźny
 cinquantina	pięćdziesiątka
 cuori	kier
+cuori	serce
 quadri	karo
+quadri	obraz
+quadri	obraz
 picche	pik
+picche	pika
 picchiapetto	bigot
 picchiapetto	bigotka
 picchè	pika
@@ -28179,6 +29237,7 @@ porfiro	porfir
 porfiria	porfiria
 microonda	mikrofala
 microonde	mikrofalówka
+microonde	mikrofala
 salicilato	salicylan
 salicilico	salicylowy
 salicile	salicyl
@@ -28195,9 +29254,11 @@ lussuosamente	luksusowo
 lussurioso	lubieżny
 lussurioso	lubieżnik
 lussuriosa	lubieżnica
+lussuriosa	lubieżny
 lussuriosamente	lubieżnie
 lussureggiare	bujnie rosnąć
 lussureggiante	bujny
+lussureggiante	bujnie rosnąć
 lusaziano	łużycki
 lustrazione	lustracja
 lustrale	oczyszczający
@@ -28217,6 +29278,7 @@ cavalcata	kawalkada
 cavalcatura	wierzchowiec
 cavalcabile	do jazdy konnej
 cavallina	młoda klacz
+cavallina	Źrebię
 cavalleresco	rycerski
 cavallerizzo	jeździec
 cavallerescamente	po rycersku
@@ -28270,9 +29332,11 @@ estraterritoriale	zob. extraterritoriale
 estraterritorialità	zob. extraterritorialità
 evellere	wyrwać z korzeniami
 evulso	wyrwany
+evulso	wyrwać z korzeniami
 faggina	bukiew
 faggeto	las bukowy
 faentina	mieszkanka Faenzy
+faentina	faencki
 faglia	uskok
 fagianiera	bażanciarnia
 fagianella	Tetrax tetrax
@@ -28282,6 +29346,7 @@ falangetta	paliczek dalszy
 falansterio	falanster
 farcino	nosacizna
 farcito	faszerowany
+farcito	faszerować
 farandola	farandola
 fantasmagorico	fantasmagoryczny
 fantasmagoricamente	fantasmagorycznie
@@ -28308,11 +29373,13 @@ ascensorista	windziarka
 arteriosclerotico	miażdżycowy
 arteriosclerotico	chory na arteriosklerozę
 arteriosclerotica	chora na arteriosklerozę
+arteriosclerotica	miażdżycowy
 arterite	zapalenie tętnicy
 arteriale	tętniczy
 arterioso	tętniczy
 arteriola	tętniczka
 canaria	Kanaryjka
+canaria	kanaryjski
 khanato	chanat
 canato	zob. khanato
 canapuccia	siemię konopne
@@ -28329,6 +29396,7 @@ allupare	stać się podobnym do wilka
 perpendicolarmente	pionowo
 personalistico	personalistyczny
 perugina	mieszkanka Perugii
+perugina	perugiański
 petrolifero	roponośny
 quiddità	istota rzeczy
 murena	murena
@@ -28344,7 +29412,10 @@ muliebre	kobiecy
 muliebrità	kobiecość
 mulaggine	upór
 mulattiere	mulnik
+mulattiere	ścieżka górska
+mulattiere	muli
 mulattiera	ścieżka górska
+mulattiera	muli
 mulattiero	muli
 erosione	erozja
 eroticamente	erotycznie
@@ -28371,15 +29442,19 @@ laurearsi	zdobyć dyplom
 laureare	uwieńczyć wawrzynem
 laureando	przygotowujący licencjat
 laureando	licencjant
+laureando	uwieńczyć wawrzynem
 lauretana	loretanka
+lauretana	loretański
 lauro	wawrzyn
 laureo	wawrzynowy
 casciuba	Kaszubka
+casciuba	kaszubski
 casciubica	Kaszubka
 profanamente	bluźnierczo
 macrofotografico	makrofotograficzny
 macroanalisi	makroanaliza
 macrobiotica	makrobiotyka
+macrobiotica	makrobiotyczny
 macrobiotico	makrobiotyczny
 macroclima	makroklimat
 microclima	mikroklimat
@@ -28401,6 +29476,7 @@ fiduciario	powierniczy
 fiduciario	powiernik
 fidente	ufający
 fidato	zaufany
+fidato	powierzyć
 fidarsi	ufać
 fidare	powierzyć
 fidare	wierzyć
@@ -28413,7 +29489,9 @@ organistico	organowy
 organello	organella
 organulo	organella
 organizzatrice	organizatorka
+organizzatrice	organizujący
 piena	wezbranie
+piena	pełny
 giuseppinismo	józefinizm
 pienamente	w pełni
 pienotto	pełniutki
@@ -28492,6 +29570,7 @@ forcella	dulka
 forcina	szpilka do włosów
 fluidificare	upłynniać
 fluorosi	fluoroza
+sentinelle	strażnik
 formolo	formalina
 formalina	formalina
 formico	mrówkowy
@@ -28501,7 +29580,7 @@ formicolare	roić się
 femtometro	femtometr
 garrota	garota
 garotta	garota
-garrulo	o ptakach
+garrulo	gadatliwy
 garzone	młodzieniec
 gargarozzo	gardło
 garibaldino	dotyczący Giuseppe Garibaldiego
@@ -28541,6 +29620,7 @@ ultravioletto	ultrafioletowy
 ultravioletto	ultrafiolet
 umbellato	baldaszkowaty
 ululato	wycie
+ululato	wyć
 ululo	wycie
 umanamente	po ludzku
 macigno	skała
@@ -28557,6 +29637,7 @@ pirex	pyrex
 pirometallurgia	pirometalurgia
 pirometallurgico	pirometalurgiczny
 plagiaria	plagiatorka
+plagiaria	plagiatorski
 plagiatore	plagiator
 plagiatrice	plagiatorka
 platonicamente	platonicznie
@@ -28575,6 +29656,7 @@ pagabile	płatny
 straparlare	paplać
 eritema	rumień
 eristica	erystyka
+eristica	erystyczny
 eristico	erystyczny
 eringio	mikołajek
 ergometrico	ergometryczny
@@ -28595,6 +29677,7 @@ irrefrenabile	niepohamowany
 irredentistico	irredentystyczny
 irredento	okupowany
 islamica	muzułmanka
+islamica	islamski
 islamistica	islamistyka
 islamizzare	islamizować
 islamizzazione	islamizacja
@@ -28624,6 +29707,7 @@ decimare	dziesiątkować
 decimazione	dziesiątkowanie
 deceduto	umarły
 deceduto	umarły
+deceduto	umrzeć
 decelerare	zwalniać
 decelerazione	zwolnienie
 incurabilità	nieuleczalność
@@ -28638,13 +29722,16 @@ incubatrice	inkubator
 incubatore	inkubator
 incubatoio	inkubatornia
 imputato	oskarżony
+imputato	zarzucać
 interdizione	zakaz
 interdipendente	współzależny
 inalare	wdychać
 aliena	obca
+aliena	obcy
 aligero	skrzydlaty
 alighiero	bosak
 invalida	inwalidka
+invalida	niezdolny do pracy
 invalidare	obalić
 invalidamento	obalenie
 invalidazione	obalenie
@@ -28669,6 +29756,7 @@ impudentemente	bezczelnie
 hegeliano	heglowski
 hegeliano	heglista
 hegeliana	heglistka
+hegeliana	heglowski
 hegelianamente	po heglowsku
 hegelismo	heglizm
 hobbistico	hobbystyczny
@@ -28678,10 +29766,11 @@ imprenditrice	przedsiębiorczyni
 imprendere	podjąć
 tolstoiano	tołstojowski
 toledana	toledanka
+toledana	toledański
 dipsomane	dipsomaniakalny
 dipsomane	dipsoman
 dipsomane	dipsomanka
-dipresso	tylko w wyrażeniu
+dipresso	a un dipresso
 dipolare	dipolowy
 dipoi	następnie
 dipoi	następny
@@ -28698,7 +29787,7 @@ dindin	dzyń
 inadattabile	nieadaptowalny
 inacutire	zaostrzyć
 inadoperabile	nie do użytku
-inafferrabile	o człowieku
+inafferrabile	nieuchwytny
 inalterabilmente	niezmiennie
 disidratatore	dehydrator
 disidratazione	dehydratacja
@@ -28709,9 +29798,10 @@ cronotipo	chronotyp
 macabramente	makabrycznie
 amaramente	gorzko
 luogotenenza	namiestnictwo
-lungimirante	o człowieku
+lungimirante	przewidujący
 lungimiranza	zdolność przewidywania
 toponomastica	toponomastyka
+toponomastica	toponomastyczny
 toponimico	toponimiczny
 toponomastico	toponomastyczny
 topologico	topologiczny
@@ -28727,6 +29817,7 @@ tombacco	tombak
 tomaia	przyszwa
 tomaio	przyszwa
 lavoratrice	pracownica
+lavoratrice	pracownik
 lavoratora	pracownica
 copolimero	kopolimer
 epidemicità	epidemiczność
@@ -28786,6 +29877,7 @@ dilofosauro	dilofozaur
 shakshuka	szakszuka
 agiografo	hagiograf
 triceratopo	triceratops
+baronesse	baronowa
 stegosauro	stegozaur
 tagliere	deska do krojenia
 epatosplenomegalia	hepatosplenomegalia
@@ -28883,6 +29975,7 @@ permeabilità	przemakalność
 impermeabilità	nieprzemakalność
 pelagianesimo	pelagianizm
 bovina	samica wołowatych
+bovina	wołowy
 buina	obornik
 egizio	egipski
 egizio	Egipcjanin
@@ -28928,6 +30021,7 @@ burino	chłopski
 zoticone	chamski
 zoticone	cham
 zoticona	chamka
+zoticona	chamski
 screanzato	chamski
 screanzato	cham
 screanzatamente	chamsko
@@ -28970,6 +30064,7 @@ braciolone	od braciola
 braciuola	kotlet
 villeggiante	letnik
 villeggiante	letniczka
+villeggiante	przebywać na wakacjach
 villeggiare	przebywać na wakacjach
 ovulare	jajeczkować
 ovulare	jajowy
@@ -29078,6 +30173,7 @@ betalaina	betalaina
 ripercussione	oddźwięk
 riflesso	odbity
 riflesso	odblask
+riflesso	odbijać
 riecheggiamento	odgłos
 riecheggiare	odbijać
 riecheggiare	pobrzmiewać
@@ -29097,6 +30193,7 @@ stracciarsi	podrzeć się
 striglia	zgrzebło
 strigliare	czyścić zgrzebłem
 strigliata	pociągnięcie zgrzebłem
+strigliata	czyścić zgrzebłem
 viatico	wiatyk
 infusione	napar
 schiettezza	szczerość
@@ -29149,6 +30246,7 @@ scrupoloso	skrupulatny
 scrupuloso	skrupulatny
 scrupolosità	skrupulatność
 sbronza	podchmielenie
+sbronza	podchmielony
 sbronzo	podchmielony
 sbornia	upicie się
 postumo	pośmiertny
@@ -29195,7 +30293,9 @@ moicano	Mohikanin
 mohicano	mohikański
 mohicano	Mohikanin
 mohicana	Mohikanka
+mohicana	mohikański
 moicana	Mohikanka
+moicana	mohikański
 cocktail-party	koktajl party
 cocker	cocker-spaniel
 orice	oryks
@@ -29261,6 +30361,7 @@ sanguinella	Cornus sanguinea L
 congregazione	kongregacja
 amiotrofia	amiotrofia
 sanguinaria	Geranium sanguineum L
+sanguinaria	krwiożerczy
 toffoletta	pianka
 prelievo	pobranie
 prelevamento	pobranie
@@ -29269,6 +30370,7 @@ anatrella	kaczątko
 conservatore	konserwujący
 conservatore	konserwator kustosz
 conservatrice	konserwatorka
+conservatrice	konserwujący
 datore	dawca
 datrice	dawczyni
 mantenitrice	żywicielka
@@ -29284,13 +30386,17 @@ mangiapolenta	mieszkanka północnych Włoch
 polentona	ślamazara
 settentrionalismo	dominacja kultury
 settentrionalista	zwolennik dominacji kultury
+settentrionalista	zwolenniczka dominacji kultury
 settentrionalistico	związany z dominacją kultury
 settentr.	settentrionale → północny
 sanguinerola	Phoxinus phoxinus Linnaeus
 insanguinarsi	zakrwawić się
+insanguinato	zakrwawić
 insanguinato	zakrwawiony
+dissanguato	wykrwawiać
 dissanguato	wykrwawiony
 sanguinante	krwawiący
+sanguinante	krwawić
 sanguineo	krwawy
 sanguineo	krewny
 consanguineo	krewny
@@ -29315,6 +30421,7 @@ sinclinale	synklina
 anticlinale	antyklinalny
 anticlinale	antyklina
 ladrone	łotr
+ladrone	złodziejka
 ladrona	złodziejka
 ladroncello	złodziejaszek
 grassatore	bandyta
@@ -29328,6 +30435,7 @@ mutanda	majtki
 mutandone	majtki
 mutandoni	majtki
 brache	majtki
+brache	nogawka
 mozzo	ucięty
 mozzo	majtek
 barbarizzare	używać barbaryzmów
@@ -29343,6 +30451,7 @@ vinaio	winiarz
 vinificatore	winiarz
 vinificatrice	winiarka
 vinattiere	winiarz
+vinattiere	winiarka
 vinattiera	winiarka
 diecina	dziesiątek
 intrauterino	wewnątrzmaciczny
@@ -29399,6 +30508,7 @@ gonfaloniere	chorąży
 anglofono	anglojęzyczny
 anglofono	anglofon
 anglofona	kobieta mówiąca po angielsku
+anglofona	anglojęzyczny
 germanizzarsi	germanizować się
 polimorfico	polimorficzny
 teoforo	teoforyczny
@@ -29459,6 +30569,7 @@ jella	pech
 disdetta	zaprzeczenie
 disdire	przeczyć
 marinata	marynata
+marinata	marynować
 bumalo	Harpadon nehereus Hamilton
 copritetti	dekarz
 copritetto	dekarz
@@ -29474,6 +30585,7 @@ svezzese	szwedzki
 terranova	pies rasy nowofundland
 terranova	suka rasy nowofundland
 ciciliana	Hypericum androsaemum L
+ciciliana	sycylijski
 ciciliano	sycylijski
 sudcoreano	Koreańczyk z Korei Południowej
 sudcoreano	południowokoreański
@@ -29514,8 +30626,10 @@ ostacolista	płotkarz
 ostacolista	płotkarka
 mezzofondo	bieg średniodystansowy
 ritardato	opóźniony
+ritardato	spóźniać się
 ritardato	chory psychicznie
 ritardata	chora psychicznie
+ritardata	opóźniony
 marciatore	uczestnik marszu
 marciatrice	uczestniczka marszu
 brocchiero	puklerz
@@ -29531,7 +30645,9 @@ minerario	górniczy
 navale	morski
 nautico	żeglarski
 nautica	nautyka
+nautica	żeglarski
 motorizzato	zmotoryzowany
+motorizzato	zmotoryzować
 motorizzare	zmotoryzować
 motorizzarsi	zmotoryzować się
 unicismo	hapax legomenon
@@ -29561,9 +30677,11 @@ esile	cienki
 gracilità	delikatność
 mingherlino	drobny
 aitante	okazały
+aitante	pomagać
 aitare	pomagać
 atare	pomagać
 atante	okazały
+atante	pomagać
 fievole	ledwo słyszalny
 fievolezza	cichość
 fievolmente	słabo słabym głosem
@@ -29625,6 +30743,7 @@ aracnide	pajęczak
 invertebrato	bezkręgowy
 invertebrato	bezkręgowiec
 invertebrata	kobieta pozbawiona kręgosłupa
+invertebrata	bezkręgowy
 precauzione	środek ostrożności
 improvvisatore	improwizator
 pentimento	skrucha
@@ -29660,6 +30779,7 @@ rassegna	kontrola
 rassegnazione	rezygnacja
 rassegnatamente	z rezygnacją
 rassegnato	zrezygnowany
+rassegnato	złożyć
 rassegnarsi	zrezygnować
 lavacro	kąpiel
 catino	miska
@@ -29669,6 +30789,7 @@ sposina	młoda żona panna młoda
 destriero	rumak
 destriere	rumak
 missionaria	misjonarka
+missionaria	misjonarz
 missionariato	misjonarzowanie wolontariat misyjny
 indicizzazione	indeksacja
 aromatizzare	aromatyzować
@@ -29713,7 +30834,7 @@ storto	krzywo
 svalutazione	dewaluacja
 snellire	odchudzać / odchudzić
 snellire	odchudzać się / odchudzić się
-mercenario	o żołnierzu
+mercenario	najemny
 mercenario	najemnik
 orgone	orgon
 fuoriclasse	bezkonkurencyjny
@@ -29748,15 +30869,17 @@ solidale	solidarny
 pionieristico	pionierski
 motocross	motocross
 kajal	kohl
-pilliccia	dawna pisownia od
+pilliccia	pelliccia
 pellicceria	futrzarstwo
 pellicciaio	skórny
 pellicciaio	kuśnierz
-pellicciere	dawna pisownia od
+pellicciere	pellicciaio
 pellicciare	podszyć futrem
 pellicciaia	kuśnierka
+pellicciaia	skórny
 pelletteria	kaletnictwo
 pellettiere	kaletnik
+pellettiere	kaletniczka
 pellettiera	kaletniczka
 menabò	makieta
 compieta	Kompleta
@@ -29793,6 +30916,7 @@ ipoazotide	dwutlenek azotu
 monossido	tlenek
 indovina	wróżka
 divinatrice	wróżka
+divinatrice	wróżbita
 divinare	przepowiadać
 divinatore	wróżbita
 divinatore	wróżbiarski
@@ -29800,15 +30924,16 @@ divinizzare	włączać w poczet bogów
 divinizzazione	deifikacja
 apoteosi	apoteoza
 taverna	tawerna
+taverne	tawerna
 tavernaio	karczmarz
 tavernaia	karczmarka
 taverniere	karczmarz
 taverniera	karczmarka
 tavernetta	od taverna
 tavernella	od taverna
-tavernaccia	od
+tavernaccia	kiepska tawerna
 bettola	knajpa
-sfociare	o cieku wodnym
+sfociare	skutkować
 sfociare	poszerzyć ujście rzeki
 sfocio	ujście cieku
 sfociatura	oczyszczenie
@@ -29816,6 +30941,7 @@ sfociamento	oczyszczenie
 scandinavo	skandynawski
 scandinavo	Skandynaw
 scandinava	Skandynawka
+scandinava	skandynawski
 fiumicello	rzeczka
 niffo	pysk
 niffolo	pysk
@@ -29862,15 +30988,20 @@ portinaio	dozorca
 portinaia	dozorczyni
 bleso	sepleniący
 bleso	sepleniący
+disorientato	zmylić
 disorientato	zdezorientowany
+spaesato	wprawiać w zakłopotanie
 spaesato	zdezorientowany
 spaesare	wprawiać w zakłopotanie
 spaesarsi	zatracać tożsamość
+spaesante	wprawiać w zakłopotanie
 spaesante	dezorientujący
 spaesamento	zdezorientowanie
 interdetto	interdykt
 interdetto	ubezwłasnowolniony
+interdetto	zabronić
 interdetta	ubezwłasnowolniona
+interdetta	interdykt
 almificus	błogosławiący
 almo	życiodajny
 almuzia	almucja
@@ -30041,6 +31172,8 @@ redentore	odkupieńczy
 redentore	odkupiciel
 prigioniera	więźniarka
 patatine	chipsy
+patatine	frytka
+fritto	smażyć
 fritto	smażony
 fritto	smażona potrawa
 frottola	frottola
@@ -30053,6 +31186,7 @@ biblioteconomia	bibliotekoznawstwo
 biblioteconomico	bibliotekoznawczy
 parallelamente	paralelnie
 contemporaneamente	równocześnie
+dita	palec
 rammentare	wspominać
 sposalizio	ślub
 edificare	budować
@@ -30087,9 +31221,11 @@ sopraffollamento	tłok
 autobiograficità	autobiograficzność
 cicciolo	skwarek
 metrico	metryczny
+fessa	pęknięty
 fessa	pęknięcie
 fesso	pęknięty
 fesso	szczelina
+fesso	przeciąć
 fessacchiotto	od fesso
 orsacchiotto	od orso
 radura	polana
@@ -30138,7 +31274,9 @@ regredire	ustępować
 ulivo	Olea europaea L
 ospedaliere	szpitalny
 ospedaliere	pracownik szpitala
+ospedaliere	szpitalny
 ospedaliera	pracowniczka szpitala
+ospedaliera	szpitalny
 nosocomiale	szpitalny
 galaverna	szron
 bricco	dzbanuszek
@@ -30157,6 +31295,7 @@ evangelicalismo	ewangelikalizm
 giudeocristiano	judeochrześcijański
 giudeocristiano	judeochrześcijanin
 giudeocristiana	judeochrześcijanka
+giudeocristiana	judeochrześcijański
 giudeocristianesimo	judeochrześcijaństwo
 trambusto	zamęt
 ghettoblaster	boombox
@@ -30179,7 +31318,9 @@ gesmino	Jasminum L
 retaggio	spadek
 stuolo	chmara
 precolombiano	prekolumbijski
+centralizzato	centralizować
 centralizzato	centralny
+riunito	łączyć
 riunito	połączony
 freeganismo	freeganizm
 crepi	niech zdechnie
@@ -30188,6 +31329,7 @@ front-man	frontman
 apofatico	apofatyczny
 centrifugato	mus
 centrifugato	odwirowany
+centrifugato	wirować
 frociaggine	pedalstwo
 frocesco	pedalski
 frocetto	od frocio
@@ -30219,6 +31361,7 @@ lebbroseria	leprozorium
 paraculo	oportunista
 paraculo	złośliwy
 paracula	oportunistka
+paracula	oportunista
 paraculata	cwane zagranie
 cinedo	homoseksualista
 premurosamente	troskliwie
@@ -30244,6 +31387,7 @@ es-	eks
 pallamanista	piłkarz ręczny
 pallamanista	piłkarka ręczna
 temperato	umiarkowany
+temperato	łagodzić
 esordio	wstęp
 mandobanjo	bandżola
 lottatore	zapaśnik
@@ -30343,7 +31487,7 @@ ippocampo	hipokamp
 corroborare	wzmacniać
 sintonizzatore	tuner
 temporizzatore	minutnik
-sospir	apokopa od
+sospir	sospìro → westchnięcie
 trasponditore	transponder
 revorbaro	rewolwer
 granulomatoso	ziarniniakowy
@@ -30384,7 +31528,7 @@ vagare	włóczyć się
 strettamente	ściśle
 zooterapia	terapię zwierzęcą
 sovraprenotazione	overbooking
-eruttare	o wulkanie
+eruttare	bluzgać
 sensazionale	sensacyjny
 cinofilia	zamiłowanie do psów
 stancante	męczący
@@ -30397,12 +31541,14 @@ biciclettata	wycieczka rowerowa
 deontologico	deontologiczny
 deontologicamente	deontologicznie
 perimenopausa	perimenopauza
+antinomie	antynomia
 banditore	klikon
 colecalciferolo	cholekalcyferol
 nebulizzatore	nebulizator
 rimbombare	dudnić
 valentinite	walentynit
 parapsicologia	parapsicologia
+logomachie	logomachia
 ghiria	giria
 cisteina	cysteina
 fasciale	powięziowy

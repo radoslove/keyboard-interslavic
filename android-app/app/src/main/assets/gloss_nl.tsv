@@ -31,6 +31,7 @@ arm	biedny
 as	oś
 bed	łóżko
 bel	dzwon
+ben	być
 best	najlepszy
 best	dobrze
 bismut	bizmut
@@ -46,6 +47,7 @@ dat	tamto
 dat	że
 demon	demon
 dik	gruby gruby mężczyzna
+drink	pić
 ekster	sroka
 en	i
 er	tam
@@ -459,6 +461,7 @@ giraffe	żyrafa
 alligator	aligator
 bier	piwo
 familie	rodzina
+ga	pójść
 kol	czarownica
 aal	węgorz
 bes	jagoda
@@ -590,6 +593,7 @@ nicht	kuzynka
 blad	liść
 god	bóg
 was	wosk
+was	być
 professor	profesor
 morgen	jutro
 morgen	ranek
@@ -644,6 +648,7 @@ kind	dziecko
 hond	pies
 slot	zamek
 hals	szyja
+had	mieć
 kunst	sztuka
 sesam	Sesamum indicum
 heks	wiedźma
@@ -858,6 +863,7 @@ portier	portier
 portier	drzwi
 technisch	techniczny
 vraag	pytanie
+vraag	pytać
 antidotum	antidotum
 antagonisme	antagonizm
 geologie	geologia
@@ -1165,8 +1171,8 @@ held	bohater
 voetbal	piłka nożna
 voetbal	piłka do gry w piłkę nożną
 buitenspel	w piłce nożnej spalony
-hoekschop	w piłce nożnej
-doelman	w piłce nożnej
+hoekschop	rzut rożny
+doelman	bramkarz
 kunstenaar	artysta
 aanbidden	uwielbiać
 sojamelk	mleko sojowe
@@ -1396,6 +1402,7 @@ zien	widzieć
 aanzien	oglądać
 aanzien	prestiż
 aangezien	z powodu
+aangezien	oglądać
 infinitief	bezokolicznik
 hetzelfde	ten sam
 dezelfde	ten sam
@@ -1540,6 +1547,7 @@ tijd	czas
 zomer	lato
 aardbei	truskawka
 fiets	rower
+fiets	jechać / jeździć na rowerze
 groen	zielony
 helpen	pomagać
 leven	żyć
@@ -1597,6 +1605,7 @@ tijger	tygrys
 trein	pociąg
 vliegen	latać
 werken	pracować
+werken	praca
 ziekenhuis	szpital
 zoeken	szukać
 achttien	osiemnaście
@@ -3204,6 +3213,7 @@ uitvoeren	wykonać
 mythisch	mityczny
 autopsie	autopsja
 pianiste	pianistka
+autopsies	autopsja
 bouclé	bouclé
 palladianisme	palladianizm
 selfie	selfie
@@ -3310,7 +3320,7 @@ gebruiken	używać
 huilen	płakać
 langzaam	wolny
 moeten	musieć
-fatwa	w islamie
+fatwa	fatwa
 aandeel	udział
 seizoen	pora roku
 snijden	ciąć
@@ -5244,6 +5254,7 @@ zuid-amerika	Ameryka Południowa
 mowgli	Mowgli
 andromache	Andromacha
 italiaan	Włoch
+anneke	Anne
 ostia	Ostia
 pittsburgh	Pittsburgh
 hun	Hun

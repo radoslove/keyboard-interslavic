@@ -174,7 +174,7 @@
 буза buza	policzek
 целуна celuna	pocałować
 целуна celuna	pocałować się
-дълъг d″l″g	o kształcie
+дълъг d″l″g	długi
 хубав hubav	ładny
 имам imam	mieć
 имам imam	być
@@ -319,7 +319,7 @@
 семе seme	nasiono
 сила sila	siła
 син sin	syn
-син sin	o kolorze
+син sin	niebieski
 радост radost	radość
 развитие razvitie	rozwój
 размер razmer	rozmiar
@@ -381,7 +381,7 @@
 народ	naród
 назад nazad	do tyłu
 напротив naprotiv	przeciwnie
-на	…wyrażający lokalizację przestrzenną
+на	…wyrażający przynależność
 над	nad
 мускул muskul	mięsień
 муха	mucha
@@ -576,6 +576,7 @@
 пролет prolet	wiosną
 англичанин angličanin	Anglik
 англичанка angličanka	Angielka
+е	być
 планета	planeta
 яд	złość
 човек čovek	człowiek
@@ -775,7 +776,7 @@
 диктатор diktator	dyktator
 възраст v″zrast	wiek
 сутрин sutrin	rano
-валя valâ	o opadach
+валя valâ	padać
 рай	raj
 маниак maniak	maniak
 вече veče	już
@@ -858,7 +859,7 @@
 интелигентен inteligenten	inteligentny
 гордо	dumnie
 бон bon	bon
-за	…określający kierunek
+за	do
 нужен nužen	potrzebny
 статия statiâ	artykuł
 напиша napiša	zapisać
@@ -1072,6 +1073,7 @@
 комшия komšiâ	sąsiad
 шепа šepa	garść
 хора hora	ludzie
+хора hora	hora
 плащам plaŝam	płacić
 принцип princip	zasada
 ябълка âb″lka	jabłoń
@@ -1418,7 +1420,7 @@
 спя spâ	spać
 спортист sportist	sportowiec
 обявя obâvâ	ogłosić
-лют lût	o smaku
+лют lût	ostry
 супа supa	zupa
 чужденец čuždenec	cudzoziemiec
 брой broi	liczba
@@ -1528,13 +1530,14 @@
 пес pes	pies
 сапун sapun	mydło
 прах prah	kurz
+прах prah	prać
 рядко râdko	rzadko
 бърша b″rša	ścierać
 опаковка opakovka	opakowanie
 хитър hit″r	chytry
 пера pera	prać
 зная znaâ	wiedzieć
-плувам pluvam	o ludziach
+плувам pluvam	pływać
 арнаутски arnautski	albański
 пристигна pristigna	przybyć
 долу dolu	na dole
@@ -3313,7 +3316,7 @@
 палестинец palestinec	Palestyńczyk
 популярност populârnost	popularność
 склонение sklonenie	deklinacja
-род	u ludów pierwotnych
+род	ród
 персийски persiiski	perski
 персийски persiiski	perski
 мавритански mavritanski	mauretański
@@ -3857,7 +3860,7 @@
 казарма	koszary
 клин klin	klin
 арбитраж arbitraž	arbitraż
-изверг izverg	o człowieku
+изверг izverg	potwór
 ипсилон ipsilon	ipsylon
 индивид individ	indywiduum
 инвентаризация inventarizaciâ	inwentaryzacja
@@ -4109,7 +4112,7 @@
 комплимент kompliment	komplement
 цигара cigara	papieros
 зет zet	zięć
-мустак mustak	u ludzi
+мустак mustak	wąs
 пекар	piekarz
 суеверие sueverie	zabobon
 виолина violina	skrzypce
@@ -4582,7 +4585,7 @@
 стандартизация standartizaciâ	standaryzacja
 адмиралтейство admiralteistvo	admiralicja
 чип čip	chip
-чип čip	o nosie
+чип čip	zadarty
 кампания kampaniâ	kampania
 отделение otdelenie	oddział
 приятно priâtno	przyjemnie
@@ -5173,7 +5176,7 @@
 безличен bezličen	bezbarwny
 безлюден bezlûden	bezludny
 безмерен bezmeren	bezmierny
-безмесен bezmesen	o jedzeniu
+безмесен bezmesen	bezmięsny
 безмилостен bezmilosten	bezlitosny
 безмитен bezmiten	bezcłowy
 безнадежден beznadežden	beznadziejny
@@ -5362,7 +5365,7 @@
 определен opredelen	określony
 опасност opasnost	niebezpieczeństwo
 опасен opasen	niebezpieczny
-опасвам opasvam	o zwierzętach
+опасвам opasvam	spasać
 опасвам opasvam	opasywać
 онзи onzi	tamten
 олтар oltar	ołtarz
@@ -5576,7 +5579,7 @@
 дроб drob	ułamek
 есперанто esperanto	esperanto
 кама kama	sztylet
-раболепен rabolepen	o człowieku
+раболепен rabolepen	służalczy
 работен raboten	roboczy
 работнически rabotničeski	robotniczy
 работоспособен rabotosposoben	zdolny do pracy
@@ -5754,7 +5757,7 @@
 надкласов nadklasov	ponadklasowy
 надлъжен nadl″žen	podłużny
 надпланов nadplanov	ponadplanowy
-наемен naemen	o człowieku
+наемен naemen	najemny
 наивен naiven	naiwny
 наложителен naložitelen	konieczny
 напредничав napredničav	postępowy
@@ -6064,7 +6067,7 @@
 разговарям razgovarâm	rozmawiać
 разменям razmenâm	wymieniać
 реалност realnost	realność
-рева reva	o zwierzęciu
+рева reva	ryczeć
 реколта rekolta	plon
 реч reč	mowa
 решетка rešetka	krata
@@ -6155,7 +6158,7 @@
 голословен golosloven	gołosłowny
 гостолюбив gostolûbiv	gościnny
 гостоприемен gostopriemen	gościnny
-граблив grabliv	o zwierzętach
+граблив grabliv	drapieżny
 градинарски gradinarski	ogrodniczy
 градински gradinski	ogrodowy
 граматически gramatičeski	gramatyczny
@@ -6175,7 +6178,7 @@
 гумен gumen	gumowy
 гъбен g″ben	grzybowy
 гъвкав g″vkav	giętki
-гърбав g″rbav	o osobie
+гърбав g″rbav	garbaty
 гърбат g″rbat	garbaty
 гърлен g″rlen	gardłowy
 гъст g″st	gęsty
@@ -6777,7 +6780,7 @@
 задминавам zadminavam	wyprzedzać
 задигам zadigam	kraść
 загрявам zagrâvam	zagrzewać
-загрявам zagrâvam	o urządzeniach
+загрявам zagrâvam	rozgrzewać się
 заглъхвам zagl″hvam	głuchnąć
 заглушавам zaglušavam	zagłuszać
 заглавие zaglavie	nagłówek
@@ -6949,7 +6952,7 @@
 идиом idiom	idiom
 избелявам izbelâvam	blaknąć
 избирател izbiratel	wyborca
-избликвам izblikvam	o cieczy
+избликвам izblikvam	wytryskać
 забавен zabaven	rozrywkowy
 забележка zabeležka	uwaga
 заблуда zabluda	błąd
@@ -7101,7 +7104,7 @@
 изящен izâŝen	wytworny
 калкан kalkan	skarp
 кончина končina	zgon
-кукуригам kukurigam	o kogucie
+кукуригам kukurigam	piać
 печат pečat	pieczęć
 площ ploŝ	powierzchnia
 почивка počivka	odpoczynek
@@ -7167,7 +7170,7 @@
 ясност âsnost	jasność
 ясновидство âsnovidstvo	jasnowidztwo
 ясла âsla	żłób
-ярък âr″k	o świetle
+ярък âr″k	jaskrawy
 яростен ârosten	wściekły
 ярост ârost	wściekłość
 ярко ârko	jaskrawo
@@ -7221,7 +7224,7 @@
 шахматен šahmaten	szachowy
 импулс impuls	impuls
 илюстрация ilûstraciâ	ilustracja
-икономичен ikonomičen	o człowieku
+икономичен ikonomičen	ekonomiczny
 пакост pakost	szkoda
 палач palač	kat
 палачинка palačinka	naleśnik
@@ -7908,7 +7911,7 @@
 систематика sistematika	systematyka
 синоптик sinoptik	synoptyk
 синоптика sinoptika	synoptyka
-синод sinod	w prawosławiu
+синод sinod	synod
 синкопа sinkopa	synkopa
 сигма sigma	sigma
 сикатив sikativ	sykatywa
@@ -8876,6 +8879,7 @@
 детински detinski	dziecinny
 абисински abisinski	abisyński
 археоложки arheoložki	archeologiczny
+археоложки arheoložki	archeolożka
 ароматичен aromatičen	aromatyczny
 антропологичен antropologičen	antropologiczny
 анатомичен anatomičen	anatomiczny
@@ -9264,7 +9268,7 @@
 изчезна izčezna	zniknąć
 каймак kaimak	śmietana
 катинар katinar	kłódka
-квакам kvakam	o żabie
+квакам kvakam	kumkać
 кипя kipâ	gotować się
 клюка klûka	plotka
 командвам komandvam	komenderować
@@ -9275,9 +9279,9 @@
 обсъждам obs″ždam	dyskutować
 подобрявам podobrâvam	udoskonalać
 боядисам boâdisam	ufarbować
-бухам buham	o puchaczu
+бухам buham	mocno kaszleć
 бухам buham	uderzać kijanką
-бълбукам b″lbukam	o płynącej wodzie
+бълбукам b″lbukam	szumieć
 бъркам b″rkam	mieszać
 вероятен veroâten	prawdopodobny
 замирам zamiram	ustawać
@@ -9302,7 +9306,7 @@
 пермакултура permakultura	permakultura
 ранен ranen	wczesny
 ранен ranen	ranny
-ранен ranen	od
+ранен ranen	раня
 осъществим os″ŝestvim	możliwy
 мравуняк mravunâk	mrowisko
 многоъгълник mnogo″g″lnik	wielokąt
@@ -9633,6 +9637,7 @@
 антропологически antropologičeski	antropologiczny
 антропологически antropologičeski	antropologicznie
 антроположки antropoložki	antropologiczny
+антроположки antropoložki	antropolożka
 анулиране anulirane	anulowanie
 анцуг ancug	dres
 аншоа anšoa	Engraulis encrasicolus
@@ -9842,7 +9847,7 @@
 бездействен bezdeistven	bierny
 бесилка besilka	szubienica
 бесило besilo	szubienica
-бабувам babuvam	o akuszerce
+бабувам babuvam	odbierać poród
 баданосвам badanosvam	białkować
 баданосам badanosam	pobiałkować
 базирам baziram	opierać / oprzeć
@@ -10591,7 +10596,8 @@
 цветар cvetar	kwiaciarz
 цветарка cvetarka	kwiaciarka
 цветисто cvetisto	kwieciście
-цвиля cvilâ	o koniu
+цветисто cvetisto	kwiecisty
+цвиля cvilâ	rżeć
 целуване celuvane	całowanie
 целулит celulit	cellulit
 целофанен celofanen	celofanowy
@@ -10848,6 +10854,7 @@
 шамаросам šamarosam	spoliczkować
 шамаросване šamarosvane	policzkowanie
 шампанско šampansko	szampan
+шампанско šampansko	szampański
 шампионка šampionka	mistrzyni
 шампионски šampionski	mistrzowski
 шамфъстък šamf″st″k	Pistacia vera
@@ -11031,7 +11038,7 @@
 оптимистичен optimističen	optymistyczny
 оптимистично optimistično	optymistycznie
 никотин nikotin	nikotyna
-бушувам bušuvam	o żywiołach
+бушувам bušuvam	szaleć
 клоака kloaka	kloaka
 клозет klozet	klozet
 велосипеден velosipeden	rowerowy
@@ -11825,7 +11832,7 @@
 рецесивен recesiven	recesywny
 рецидивист recidivist	recydywista
 рецидивистка recidivistka	recydywistka
-реципрочен recipročen	o liczbie
+реципрочен recipročen	wzajemny
 реципрочност recipročnost	wzajemność
 рецитал recital	recital
 рецитация recitaciâ	recytacja
@@ -12567,7 +12574,7 @@
 безветрен bezvetren	bezwietrzny
 безатомен bezatomen	bezatomowy
 безвластен bezvlasten	bezrządny
-безбрежен bezbrežen	o przestrzeni
+безбрежен bezbrežen	bezgraniczny
 безволен bezvolen	bezwolny
 безволев bezvolev	bezwolny
 безвкусен bezvkusen	niesmaczny
@@ -12649,7 +12656,7 @@
 безотечествен bezotečestven	kosmopolityczny
 безотечественик bezotečestvenik	kosmopolita
 безотечественица bezotečestvenica	kosmopolitka
-безотказен bezotkazen	o urządzeniu
+безотказен bezotkazen	sprawny
 безотраден bezotraden	posępny
 безплътен bezpl″ten	niematerialny
 безпокоя bezpokoâ	niepokoić
@@ -12670,7 +12677,7 @@
 безправие bezpravie	bezprawie
 безпределен bezpredelen	bezgraniczny
 безпредметен bezpredmeten	bezprzedmiotowy
-безпрекословен bezprekosloven	o posłuszeństwie
+безпрекословен bezprekosloven	bezwarunkowy
 безпристрастно bezpristrastno	bezstronnie
 безпристрастност bezpristrastnost	bezstronność
 безпристрастие bezpristrastie	bezstronność
@@ -12965,10 +12972,10 @@
 музеен muzeen	muzealny
 мускулен muskulen	mięśniowy
 мускулест muskulest	muskularny
-мустакат mustakat	o człowieku
+мустакат mustakat	wąsaty
 мустанг mustang	mustang
-мяукам mâukam	o kocie
-мяуча mâuča	o kocie
+мяукам mâukam	miauczeć
+мяуча mâuča	miauczeć
 мюсюлманин mûsûlmanin	muzułmanin
 мюсюлманка mûsûlmanka	muzułmanka
 мюсюлмански mûsûlmanski	muzułmański
@@ -14184,7 +14191,7 @@
 застраховател zastrahovatel	ubezpieczyciel
 зашия zašiâ	zszyć
 завеждам zaveždam	zaprowadzać
-залязвам zalâzvam	o ciałach niebieskich
+залязвам zalâzvam	zachodzić
 зареждам zareždam	dostarczać
 заангажирам zaangažiram	angażować / zaangażować
 заангажирам zaangažiram	angażować się / zaangażować się
@@ -14251,7 +14258,7 @@
 гергина gergina	georginia
 двадесетгодишен dvadesetgodišen	dwudziestoletni
 двадесетгодишнина dvadesetgodišnina	dwudziestolecie
-двуактен dvuakten	o utworze scenicznym
+двуактен dvuakten	dwuaktowy
 двуатомен dvuatomen	dwuatomowy
 епистемология epistemologiâ	epistemologia
 елха elha	choinka
@@ -14844,7 +14851,7 @@
 галя galâ	pieścić
 галене galene	pieszczenie
 галфон galfon	dureń
-галопирам galopiram	o zwierzętach
+галопирам galopiram	galopować / pogalopować
 галицизъм galiciz″m	galicyzm
 гаргара gargara	płukanie gardła
 фронтон fronton	fronton
@@ -14934,7 +14941,7 @@
 кърмаче k″rmače	niemowlę
 къдрица k″drica	kędzior
 къдравост k″dravost	kędzierzawość
-кълва k″lva	o ptakach
+кълва k″lva	dziobać
 куцам kucam	kuleć
 куц kuc	kulawy
 гния gniâ	gnić
@@ -14964,7 +14971,7 @@
 граничар graničar	pogranicznik
 грант grant	grant
 гранула granula	granulat
-гранясал granâsal	o maśle
+гранясал granâsal	zjełczały
 графитен grafiten	grafitowy
 грациозен graciozen	pełen gracji
 грижовен grižoven	troskliwy
@@ -15066,6 +15073,7 @@
 волейболистка voleibolistka	siatkarka
 волейболен voleibolen	siatkarski
 едно edno	jednakowo
+едно edno	jeden
 водороден vodoroden	wodorowy
 водоравно vodoravno	poziomo
 водоснабдявам vodosnabdâvam	zaopatrywać w wodę
@@ -15304,7 +15312,7 @@
 акумулирам akumuliram	akumulować
 акумулирам akumuliram	akumulować się
 аксесоар aksesoar	akcesorium
-акостирам akostiram	o statku
+акостирам akostiram	przybijać / przybić do brzegu
 адмирирам admiriram	admirować
 бабинден babinden	święto położnych
 бабит babit	babbit
@@ -15658,7 +15666,7 @@
 бланка blanka	blankiet
 бланков blankov	blankietowy
 бленда blenda	blenda
-блея bleâ	o owcy lub kozie
+блея bleâ	beczeć
 блеене bleene	beczenie
 бледорозов bledorozov	bladoróżowy
 бледосин bledosin	bladoniebieski
@@ -15756,7 +15764,7 @@
 бранител branitel	obrońca
 бримка brimka	oczko
 бруст brust	styl klasyczny
-бръмча br″mča	o owadach
+бръмча br″mča	brzęczeć
 бръщолевя br″ŝolevâ	bredzić
 барбадоски barbadoski	barbadoski
 акведукт akvedukt	akwedukt
@@ -15818,8 +15826,8 @@
 влечение vlečenie	upodobanie
 вихрушка vihruška	wicher
 висулка visulka	wisiorek
-вея veâ	o wietrze
-вея veâ	o wietrze
+вея veâ	wiać
+вея veâ	wiać
 видя vidâ	zobaczyć
 водорасло vodoraslo	glon
 въздухоплаване v″zduhoplavane	lotnictwo
@@ -16048,7 +16056,7 @@
 мънисто m″nisto	koralik
 мързелан m″rzelan	leniuch
 мързел m″rzel	lenistwo
-мъркам m″rkam	o kocie
+мъркам m″rkam	mruczeć
 мъст m″st	zemsta
 маврицийски mavriciiski	maurytyjski
 магнитен magniten	magnetyczny
@@ -16086,7 +16094,7 @@
 вагабонтин vagabontin	nikczemnik
 вагабонтство vagabontstvo	nikczemność
 вагабонтски vagabontski	nikczemny
-вакантен vakanten	o posadzie
+вакантен vakanten	wolny
 ваксаджия vaksadžiâ	pucybut
 ваксина vaksina	szczepionka
 ваксинирам vaksiniram	szczepić / zaszczepić
@@ -16193,7 +16201,7 @@
 грандомания grandomaniâ	megalomania
 грандоман grandoman	megaloman
 грандоманка grandomanka	megalomanka
-гранив graniv	o tłuszczach
+гранив graniv	zjełczały
 грейка greika	ciepło
 гренадир grenadir	grenadier
 гробищен grobiŝen	cmentarny
@@ -16244,8 +16252,8 @@
 изслушам izslušam	wysłuchać
 изстискам izstiskam	wycisnąć
 изрязвам izrâzvam	wycinać
-изревавам izrevavam	o zwierzętach
-изрева izreva	o zwierzętach
+изревавам izrevavam	ryczeć
+изрева izreva	ryknąć
 израствам izrastvam	wyrastać
 иберийски iberiiski	iberyjski
 игленик iglenik	igielnik
@@ -16369,8 +16377,8 @@
 металоид metaloid	metaloid
 мъченик m″čenik	męczennik
 мъченица m″čenica	męczennica
-накъде nak″de	o kierunku ruchu
-накъде nak″de	o kierunku ruchu
+накъде nak″de	dokąd
+накъде nak″de	dokąd
 налягане nalâgane	ciśnienie
 обява obâva	ogłoszenie
 обявление obâvlenie	ogłoszenie
@@ -16407,7 +16415,7 @@
 ласкателка laskatelka	pochlebczyni
 ласкателен laskatelen	pochlebny
 ласкателно laskatelno	pochlebnie
-лая laâ	o psie
+лая laâ	szczekać
 лая laâ	łajać
 либерализирам liberaliziram	liberalizować
 давност davnost	przedawnienie
@@ -16602,8 +16610,8 @@
 изпусна izpusna	upuścić
 изпреварвам izprevarvam	wyprzedzać
 изпреваря izprevarâ	wyprzedzić
-излитам izlitam	o ptaku
-излетя izletâ	o ptaku
+излитам izlitam	wylatywać
+излетя izletâ	wylecieć
 олигофрения oligofreniâ	oligofrenia
 олигофрен oligofren	oligofrenik
 олигоцен oligocen	oligocen
@@ -16748,7 +16756,7 @@
 неброен nebroen	niezliczony
 неизброим neizbroim	niezliczony
 несметен nesmeten	niezliczony
-невалиден nevaliden	o dokumencie
+невалиден nevaliden	nieważny
 невежливо nevežlivo	nieuprzejmie
 невежливост nevežlivost	nieuprzejmość
 невеселост neveselost	niewesołość
@@ -17492,7 +17500,7 @@
 яблан âblan	Platanus
 чинар činar	Platanus
 ябланов âblanov	platanowy
-яваш âvaš	o tytoniu
+яваш âvaš	łagodny
 яваш âvaš	powoli
 ягодов âgodov	poziomkowy
 ягорида âgorida	kwaśne
@@ -17526,7 +17534,7 @@
 сапунджийски sapundžiiski	mydlarski
 сапунар sapunar	mydlarz
 сапунджия sapundžiâ	mydlarz
-сапфирен sapfiren	o kolorze
+сапфирен sapfiren	szafirowy
 сараф saraf	kantorzysta
 сарафин sarafin	kantorzysta
 сарацински saracinski	saraceński
@@ -17783,7 +17791,7 @@
 шегаджия šegadžiâ	żartowniś
 шефка šefka	szefowa
 шефство šefstvo	szefostwo
-ъперкът ″perk″t	w boksie
+ъперкът ″perk″t	hak
 южноамериканка ûžnoamerikanka	mieszkanka Ameryki Południowej
 южноамериканец ûžnoamerikanec	mieszkaniec Ameryki Południowej
 южноафриканка ûžnoafrikanka	Południowoafrykanka
@@ -17896,6 +17904,7 @@
 хвалебствен hvalebstven	pochwalny
 хавлия havliâ	ręcznik kąpielowy
 честит čestit	szczęśliwy
+честитка čestitka	kartka z życzeniami
 честито čestito	szczęśliwie
 четирибуквен četiribukven	czteroliterowy
 четирибой četiriboi	czwórbój
@@ -18080,9 +18089,9 @@
 численост čislenost	liczebność
 числено čisleno	liczebnie
 числително čislitelno	liczebnik
-числителен čislitelen	tylko w wyrażeniu
+числителен čislitelen	числително име
 чиреп čirep	czerep
-чирикам čirikam	o ptakach
+чирикам čirikam	świergotać
 чистокръвен čistokr″ven	czystej krwi
 чистоплътен čistopl″ten	dbający o czystość ciała
 чистосърдечен čistos″rdečen	szczery
@@ -18436,7 +18445,7 @@
 вадичка vadička	strumyczek
 вадица vadica	strumyczek
 вакханка vakhanka	bachantka
-вакъл vak″l	o zwierzęciu
+вакъл vak″l	biały z czarnymi plamami koło oczu
 валцувам valcuvam	walcować
 валцовам valcovam	walcować
 варел varel	beczka
@@ -18566,7 +18575,7 @@
 взискателен vziskatelen	wymagający
 взлом vzlom	włamanie
 взломаджия vzlomadžiâ	włamywacz
-детонирам detoniram	o materiale wybuchowym
+детонирам detoniram	detonować / zdetonować
 детонирам detoniram	detonować / zdetonować
 детронирам detroniram	detronizować / zdetronizować
 детронация detronaciâ	detronizacja
@@ -18786,7 +18795,7 @@
 избраник izbranik	osoba wybrana
 избраница izbranica	ukochana
 избирателка izbiratelka	wyborczyni
-избликна izblikna	o cieczy
+избликна izblikna	wytrysnąć
 изблик izblik	wytrysk
 изблизвам izblizvam	wylizywać
 изближа izbliža	wylizać
@@ -19546,7 +19555,7 @@
 хитлеризъм hitleriz″m	hitleryzm
 хитлеристки hitleristki	hitlerowski
 хитон hiton	chiton
-хищен hiŝen	o zwierzętach
+хищен hiŝen	drapieżny
 хищност hiŝnost	drapieżność
 хомофобия homofobiâ	homofobia
 хомофоб homofob	homofob
@@ -19568,7 +19577,7 @@
 хлороводороден hlorovodoroden	chlorowodorowy
 хлориране hlorirane	chlorowanie
 хлорирам hloriram	chlorować
-хладнокръвен hladnokr″ven	o człowieku
+хладнокръвен hladnokr″ven	zimnokrwisty
 хладно hladno	chłodno
 хладилен hladilen	chłodniczy
 хоров horov	chóralny
@@ -19835,7 +19844,7 @@
 детегледачка detegledačka	niania
 тандем tandem	tandem
 танкер tanker	zbiornikowiec
-покълна pok″lna	o roślinach
+покълна pok″lna	wykiełkować
 гребец grebec	wioślarz
 събирам s″biram	zbierać
 събирам s″biram	zbierać się
@@ -20040,7 +20049,7 @@
 стръмнина str″mnina	stromizna
 стругарски strugarski	tokarski
 стругарство strugarstvo	tokarstwo
-справедлив spravedliv	o człowieku
+справедлив spravedliv	sprawiedliwy
 справедливост spravedlivost	sprawiedliwość
 спогодба spogodba	porozumienie
 смъртно sm″rtno	śmiertelnie
@@ -20054,7 +20063,7 @@
 смирено smireno	pokornie
 смиреност smirenost	pokora
 смирение smirenie	pokora
-суров surov	o żywności
+суров surov	surowy
 сурово surovo	surowo
 суровина surovina	surowiec
 суеверен sueveren	zabobonny
@@ -20112,11 +20121,11 @@
 лятошен lâtošen	zeszłoroczny
 лятос lâtos	minionego lata
 лютеран lûteran	luteranin
-лютив lûtiv	o smaku
+лютив lûtiv	ostry
 люспест lûspest	łuskowaty
 люспообразен lûspoobrazen	łuskowaty
 люсповиден lûspoviden	łuskowaty
-люпя lûpâ	o ptakach
+люпя lûpâ	wysiadywać
 люляков lûlâkov	bzowy
 любознателност lûboznatelnost	dociekliwość
 лъчезарност l″čezarnost	promienność
@@ -20700,7 +20709,7 @@
 ръкополагам r″kopolagam	wyświęcać
 ръкоположа r″kopoloža	wyświęcić
 ръкохватка r″kohvatka	rękojeść
-ръмжа r″mža	o psach
+ръмжа r″mža	warczeć
 ръмжене r″mžene	warczenie
 ръчен r″čen	ręczny
 ръчно r″čno	ręcznie
@@ -20710,7 +20719,7 @@
 позволявам pozvolâvam	pozwalać
 позволя pozvolâ	pozwolić
 позволение pozvolenie	pozwolenie
-обидчив obidčiv	o człowieku
+обидчив obidčiv	obraźliwy
 обидчивост obidčivost	obraźliwość
 обиден obiden	obrażony
 обстоятелство obstoâtelstvo	okoliczność
@@ -20760,7 +20769,7 @@
 бекяр bekâr	kawaler
 бъхтя b″htâ	bić
 бургазлия burgazliâ	burgasyjczyk
-бумтя bumtâ	o maszynie
+бумтя bumtâ	dudnić
 бумтене bumtene	dudnienie
 було bulo	welon
 баяч baâč	szeptun
@@ -20855,7 +20864,7 @@
 вкоравяване vkoravâvane	utwardzanie
 вкоравен vkoraven	utwardzony
 вардя vardâ	strzec
-варирам variram	o liczbach
+варирам variram	wahać się
 вдълбавам vd″lbavam	wydrążać
 вдълбая vd″lbaâ	wydrążyć
 вдълбаване vd″lbavane	wydrążanie
@@ -20877,7 +20886,7 @@
 вехтория vehtoriâ	stary
 вехтея vehteâ	zużywać się
 вехтеене vehteene	zużywanie się
-вехна vehna	o roślinach
+вехна vehna	więdnąć
 донеса donesa	donieść
 доносник donosnik	donosiciel
 доносчик donosčik	donosiciel
@@ -20908,7 +20917,7 @@
 безпорядъчен bezporâd″čen	bezładny
 плагиатствам plagiatstvam	plagiatować
 плагиатствувам plagiatstvuvam	plagiatować
-плаз plaz	w saniach
+плаз plaz	płoza
 плака plaka	klisza
 пламенно plamenno	płomiennie
 пламенност plamennost	płomienność
@@ -20955,9 +20964,9 @@
 вокален vokalen	wokalny
 волфрамит volframit	wolframit
 волфрамов volframov	wolframowy
-вряскам vrâskam	o kozie
-врещя vreŝâ	o kozie
-врякам vrâkam	o żabie
+вряскам vrâskam	wrzeszczeć
+врещя vreŝâ	wrzeszczeć
+врякам vrâkam	wrzeszczeć
 врязвам vrâzvam	wrzynać
 врязвам vrâzvam	wrzynać się
 врежа vreža	werżnąć
@@ -21133,8 +21142,8 @@
 втвърдявам vtv″rdâvam	twardnieć
 втвърдя vtv″rdâ	zrobić twardym
 втвърдя vtv″rdâ	stwardnieć
-втасвам vtasvam	o cieście
-втасам vtasam	o cieście
+втасвам vtasvam	wyrastać
+втасам vtasam	wyrosnąć
 всякак vsâkak	na każdy sposób
 всякога vsâkoga	zawsze
 всъщност vs″ŝnost	w istocie
@@ -21247,7 +21256,7 @@
 мулетар muletar	poganiacz mułów
 мулетарка muletarka	poganiaczka mułów
 мятане mâtane	miotanie
-мътен m″ten	o płynie
+мътен m″ten	mętny
 мътно m″tno	mętnie
 мъртвороден m″rtvoroden	urodzony martwo
 мъркане m″rkane	mruczenie
@@ -21270,7 +21279,7 @@
 неизброден neizbroden	nieprzebyty
 неизбежен neizbežen	nieunikniony
 неизбежност neizbežnost	nieuniknioność
-незрял nezrâl	o owocu
+незрял nezrâl	niedojrzały
 незряло nezrâlo	niedojrzale
 незрялост nezrâlost	niedojrzałość
 незрим nezrim	niewidzialny
@@ -21305,8 +21314,8 @@
 жълтея ž″lteâ	żółknąć
 жълтея ž″lteâ	żółcić się
 жупа župa	żupa
-жужа žuža	o owadach
-жребна žrebna	o klaczy
+жужа žuža	brzęczeć
+жребна žrebna	źrebna
 жмичка žmička	chowany
 жумичка žumička	chowany
 жоржет žoržet	żorżeta
@@ -21404,7 +21413,7 @@
 метаболичен metaboličen	metaboliczny
 метаболитен metaboliten	metaboliczny
 населен naselen	zaludniony
-населявам naselâvam	o ludziach
+населявам naselâvam	zamieszkiwać
 населявам naselâvam	zaludniać
 населяване naselâvane	zaludnianie
 населвам naselvam	zaludniać
@@ -21626,8 +21635,8 @@
 квартирувам kvartiruvam	zamieszkiwać
 квинтесенция kvintesenciâ	kwintesencja
 квинтал kvintal	kwintal
-квестор kvestor	w starożytnym Rzymie
-квестура kvestura	w starożytnym Rzymie
+квестор kvestor	kwestor
+квестура kvestura	kwestura
 кварцитен kvarciten	kwarcytowy
 черешовка čerešovka	czereśniówka
 нимба nimba	nimb
@@ -21897,7 +21906,7 @@
 шестобален šestobalen	sześciostopniowy
 шестокласник šestoklasnik	szóstoklasista
 шестокласничка šestoklasnička	szóstoklasistka
-шестокласен šestoklasen	o szkole
+шестокласен šestoklasen	dotyczący klasy szóstej
 шестократен šestokraten	sześciokrotny
 шестолъчен šestol″čen	sześcioramienny
 шестоъгълен šesto″g″len	sześciokątny
@@ -22007,7 +22016,7 @@
 йерихонски ierihonski	jerychoński
 йодоводород iodovodorod	jodowodór
 йот iot	jota
-инфилтрирам infiltriram	o płynach lub gazach
+инфилтрирам infiltriram	infiltrować
 инфразвук infrazvuk	infradźwięk
 инфразвуков infrazvukov	infradźwiękowy
 инфраструктурен infrastrukturen	infrastrukturalny
@@ -22090,7 +22099,7 @@
 нето neto	netto
 неточен netočen	niedokładny
 неточност netočnost	niedokładność
-нетленен netlenen	o relikwii
+нетленен netlenen	wieczny
 нецивилизован necivilizovan	niecywilizowany
 несмилаем nesmilaem	niestrawny
 несмилаемост nesmilaemost	niestrawność
@@ -22249,8 +22258,8 @@
 литературовед literaturoved	literaturoznawca
 литературоведка literaturovedka	literaturoznawczyni
 литературоведски literaturovedski	literaturoznawczy
-литвам litvam	o ptaku
-литна litna	o ptaku
+литвам litvam	wzlatywać
+литна litna	wzlecieć
 листовиден listoviden	w kształcie liścia
 изопача izopača	wypaczyć
 изопачаване izopačavane	wypaczanie
@@ -22472,7 +22481,7 @@
 чумав čumav	zadżumiony
 чутовен čutoven	sławny
 чутен čuten	sławny
-чуруликам čurulikam	o ptakach
+чуруликам čurulikam	świergotać
 чуруликане čurulikane	świergotanie
 шлосерен šloseren	ślusarski
 шлюзов šlûzov	śluzowy
@@ -22488,7 +22497,7 @@
 сливова slivova	śliwowica
 сливовица slivovica	śliwowica
 слугиня sluginâ	służąca
-покълвам pok″lvam	o roślinach
+покълвам pok″lvam	kiełkować
 покъщнина pok″ŝnina	sprzęty
 покътвам pok″tvam	dotykać
 покътна pok″tna	dotknąć
@@ -22525,7 +22534,7 @@
 раня ranâ	zranić
 раняване ranâvane	ranienie
 ранена ranena	ranna
-рязък râz″k	o głosie
+рязък râz″k	nagły
 светулка svetulka	robaczek świętojański
 ситен siten	drobny
 спагети spageti	spaghetti
@@ -22551,7 +22560,7 @@
 палеоетнология paleoetnologiâ	paleoetnologia
 палеоценски paleocenski	paleoceński
 палиатив paliativ	paliatyw
-румен rumen	o policzkach
+румен rumen	rumiany
 руменина rumenina	rumieniec
 ругатня rugatnâ	obelga
 рубинен rubinen	rubinowy
@@ -22637,7 +22646,7 @@
 родословие rodoslovie	rodowód
 клюмам klûmam	zwieszać
 клюкарствувам klûkarstvuvam	plotkować
-клъввам kl″vvam	o ptaku
+клъввам kl″vvam	docinać
 климвам klimvam	pochylać się
 клепоух klepouh	kłapouchy
 клерикалист klerikalist	klerykał
@@ -22669,8 +22678,8 @@
 конкремент konkrement	konkrement
 конквистадор konkvistador	konkwistador
 конкурсен konkursen	konkursowy
-избледнявам izblednâvam	o kolorze skóry
-избледнея izbledneâ	o kolorze skóry
+избледнявам izblednâvam	blednąć
+избледнея izbledneâ	zblednąć
 изблъсквам izbl″skvam	wypychać
 изблъскам izbl″skam	wypchnąć
 избродвам izbrodvam	przechodzić
@@ -22689,7 +22698,7 @@
 иконограф ikonograf	ikonograf
 илач ilač	lekarstwo
 илеостомия ileostomiâ	ileostomia
-илюстриран ilûstriran	o książce
+илюстриран ilûstriran	ilustrowany
 илюстрован ilûstrovan	ilustrowany
 конфузия konfuziâ	konfuzja
 анюитет anûitet	annuita
@@ -22767,8 +22776,8 @@
 коронясам koronâsam	ukoronować się
 коронован koronovan	koronowany
 копой kopoi	pies gończy
-кабардисвам kabardisvam	o cieście
-кабардисам kabardisam	o cieście
+кабардисвам kabardisvam	rosnąć
+кабардисам kabardisam	wyrosnąć
 канджа kandža	hak
 кандидатски kandidatski	kandydacki
 кандидатствам kandidatstvam	kandydować
@@ -22971,10 +22980,10 @@
 изтривам iztrivam	wycierać
 изтрия iztriâ	wytrzeć
 изтриване iztrivane	wycieranie
-изтрит iztrit	o ubraniu
+изтрит iztrit	wytarty
 изчета izčeta	przeczytać
 изчитам izčitam	czytać
-бълникам b″lnikam	o cieczy
+бълникам b″lnikam	bełtać się
 господарувам gospodaruvam	panować
 господен gospoden	boży
 гостолюбие gostolûbie	gościnność
@@ -23000,8 +23009,8 @@
 коледуване koleduvane	kolędowanie
 коктейлен kokteilen	koktajlowy
 коксов koksov	koksowy
-коксувам koksuvam	o węglu kamiennym
-коксирам koksiram	o węglu kamiennym
+коксувам koksuvam	koksować
+коксирам koksiram	koksować
 кътам k″tam	trzymać
 кисна kisna	moczyć
 кисна kisna	moczyć się
@@ -23071,9 +23080,9 @@
 касаба kasaba	miasteczko
 карнабит karnabit	kalafior
 засичам zasičam	zaczynać ciąć
-засичам zasičam	o mechanizmie
+засичам zasičam	zacinać się
 засека zaseka	zacząć ciąć
-засека zaseka	o mechanizmie
+засека zaseka	zaciąć się
 заселвам zaselvam	zasiedlać
 заселвам zaselvam	osiedlać się
 заселя zaselâ	zasiedlić
@@ -23103,7 +23112,7 @@
 ликвидационен likvidacionen	likwidacyjny
 ликвидаторски likvidatorski	likwidatorski
 ликувам likuvam	radować się
-кацам kacam	o ptakach
+кацам kacam	siadać
 масур masur	szpulka
 маскирам maskiram	maskować / zamaskować
 маскирам maskiram	maskować się / zamaskować się
@@ -23145,7 +23154,7 @@
 могъществен mog″ŝestven	potężny
 моделирам modeliram	modelować / wymodelować
 мнозина mnozina	wielu
-мишкувам miškuvam	o zwierzęciu
+мишкувам miškuvam	myszkować
 миши miši	mysi
 мишок mišok	mysz
 мишеморка mišemorka	trutka na myszy
@@ -23167,9 +23176,9 @@
 будкаджийка budkadžiika	kioskarka
 бъкам b″kam	wrzeć
 бухвам buhvam	uderzać
-бухвам buhvam	o cieście
+бухвам buhvam	wyrastać
 бухна buhna	uderzyć
-бухна buhna	o cieście
+бухна buhna	wyrosnąć
 готварство gotvarstvo	kucharstwo
 готварница gotvarnica	kuchnia
 гостна gostna	pokój gościnny
@@ -23360,11 +23369,11 @@
 изковавам izkovavam	wykuwać
 изкова izkova	wykuć
 изминавам izminavam	przechodzić
-изминавам izminavam	o czasie
-изминавам izminavam	o czasie
+изминавам izminavam	mijać
+изминавам izminavam	mijać
 измина izmina	przejść
-измина izmina	o czasie
-измина izmina	o czasie
+измина izmina	minąć
+измина izmina	minąć
 ида ida	iść
 идеализирам idealiziram	idealizować / wyidealizować
 нагазвам nagazvam	wchodzić
@@ -23384,7 +23393,7 @@
 завия zaviâ	owinąć się
 дългуч d″lguč	wysoki człowiek
 дългун d″lgun	wysoki człowiek
-дрънкам dr″nkam	o metalowych lub szklanych przedmiotach
+дрънкам dr″nkam	brząkać
 копеле kopele	bękart
 копитен kopiten	kopytny
 копривен kopriven	pokrzywowy
@@ -23553,8 +23562,8 @@
 забежка zabežka	odchylenie
 забвение zabvenie	zapomnienie
 заблудя zabludâ	wprowadzić w błąd
-повявам povâvam	o wietrze
-повея poveâ	o wietrze
+повявам povâvam	powiewać
+повея poveâ	powiać
 повтарач povtarač	repetent
 второгодник vtorogodnik	drugoroczniak
 повтарачка povtaračka	repetentka
@@ -23609,14 +23618,14 @@
 кодов kodov	kodowy
 кодирам kodiram	kodować / zakodować
 магнетизирам magnetiziram	magnesować / namagnesować
-лъхвам l″hvam	o wietrze
-лъхвам l″hvam	o wietrze
-лъхна l″hna	o wietrze
-лъхна l″hna	o wietrze
+лъхвам l″hvam	powiewać
+лъхвам l″hvam	owiewać
+лъхна l″hna	powiać
+лъхна l″hna	owiać
 лъскам l″skam	polerować
 лъскам l″skam	błyszczeć
 кръстословица kr″stoslovica	krzyżówka
-кръстоцветен kr″stocveten	o roślinach
+кръстоцветен kr″stocveten	krzyżowy
 кръстов kr″stov	krzyżowy
 кръстник kr″stnik	ojciec chrzestny
 кръстница kr″stnica	matka chrzestna
@@ -23683,7 +23692,7 @@
 изора izora	zaorać
 афтършейв aft″ršeiv	woda po goleniu
 юнец ûnec	młody byk
-насъбера nas″bera	o rzeczach
+насъбера nas″bera	nazbierać
 неравен neraven	nierówny
 неравност neravnost	nierówność
 неравно neravno	nierówno
@@ -24034,7 +24043,7 @@
 глупашки glupaški	głupkowato
 глупавина glupavina	głupota
 глупащина glupaŝina	głupota
-глумлив glumliv	o człowieku
+глумлив glumliv	żartobliwy
 изпращане izpraŝane	wysyłanie
 изпращач izpraŝač	nadawca
 изпращачка izpraŝačka	nadawczyni
@@ -24143,7 +24152,7 @@
 неблагочестивост neblagočestivost	niepobożność
 неблагочестиво neblagočestivo	niepobożnie
 неблагополучие neblagopolučie	niepomyślność
-неблагоустроен neblagoustroen	o zaludnionym miejscu
+неблагоустроен neblagoustroen	niewłaściwie zagospodarowany
 неблагосклонен neblagosklonen	nieżyczliwy
 неблагосклонност neblagosklonnost	nieżyczliwość
 неблагосклонно neblagosklonno	nieżyczliwie
@@ -24234,8 +24243,8 @@
 дубайски dubaiski	dubajski
 земетръсен zemetr″sen	dotyczący trzęsienia ziemi
 бухалка buhalka	kijanka
-бухтя buhtâ	o puchaczu
-бухукам buhukam	o puchaczu
+бухтя buhtâ	mocno kaszleć
+бухукам buhukam	mocno kaszleć
 буен buen	bujny
 брокатен brokaten	brokatowy
 бронхоскопия bronhoskopiâ	bronchoskopia
@@ -24391,7 +24400,7 @@
 чудато čudato	cudacznie
 чудачески čudačeski	cudacki
 чудатост čudatost	cudaczność
-чорбест čorbest	o potrawie
+чорбест čorbest	rzadki
 чизма čizma	but
 чивия čiviâ	kołek
 цирей cirei	czyrak
@@ -24551,7 +24560,7 @@
 тривалентен trivalenten	trójwartościowy
 тривековен trivekoven	trzywiekowy
 тригласен triglasen	trzygłosowy
-триделен tridelen	o liściu
+триделен tridelen	trójdzielny
 тридесетгодишен tridesetgodišen	trzydziestoletni
 триезичен triezičen	trójjęzyczny
 триелементен trielementen	trójelementowy
@@ -24584,7 +24593,7 @@
 полудневен poludneven	półdniowy
 полудрямка poludrâmka	półdrzemka
 полужив poluživ	półżywy
-полунощен polunoŝen	o czasie
+полунощен polunoŝen	północny
 полугладен polugladen	na wpół głodny
 полугласно poluglasno	półgłosem
 полуготов polugotov	na wpół gotowy
@@ -24652,7 +24661,7 @@
 карабинен karabinen	karabinowy
 каракул karakul	karakuł
 каракулски karakulski	karakułowy
-карамбол karambol	w bilardzie
+карамбол karambol	karambol
 карамфилов karamfilov	goździkowy
 карантинен karantinen	kwarantannowy
 карбид karbid	węglik
@@ -24699,7 +24708,7 @@
 пихтиест pihtiest	galaretowaty
 паланка palanka	miasteczko
 паласка palaska	ładownica
-палатален palatalen	o spółgłosce
+палатален palatalen	palatalny
 палатализация palatalizaciâ	palatalizacja
 палешник palešnik	lemiesz
 миролюбец mirolûbec	zwolennik pokoju
@@ -24800,7 +24809,7 @@
 несериозен neseriozen	niepoważny
 несериозно neseriozno	niepoważnie
 несериозност neserioznost	brak powagi
-несдържан nesd″ržan	o człowieku
+несдържан nesd″ržan	nieopanowany
 несдържано nesd″ržano	nieopanowanie
 несдържаност nesd″ržanost	nieopanowanie
 несговор nesgovor	niezgoda
@@ -24855,7 +24864,7 @@
 неверен neveren	nieprawdziwy
 невяста nevâsta	panna młoda
 негли negli	być może
-недозрял nedozrâl	o owocu
+недозрял nedozrâl	niedojrzały
 недозрялост nedozrâlost	niedojrzałość
 незадоволен nezadovolen	niezadowolony
 незаконен nezakonen	bezprawny
@@ -24903,7 +24912,7 @@
 непонятно neponâtno	niezrozumiale
 непоправим nepopravim	nienaprawialny
 непоносим neponosim	nieznośny
-ненадежден nenadežden	o człowieku
+ненадежден nenadežden	niepewny
 капитален kapitalen	kapitalny
 капитански kapitanski	kapitański
 капишон kapišon	kapiszon
@@ -24957,7 +24966,7 @@
 блещя bleŝâ	wytrzeszczać oczy
 благочестивец blagočestivec	człowiek pobożny
 близичък blizič″k	bliziutki
-блудкав bludkav	o jedzeniu i piciu
+блудкав bludkav	płytki
 ауфтакт auftakt	przedtakt
 асма asma	wysoka winorośl rozpięta na podpórkach
 аргатин argatin	robotnik rolny
@@ -25016,7 +25025,7 @@
 надвечер nadvečer	pod wieczór
 надплащам nadplaŝam	przepłacać
 надплатя nadplatâ	przepłacić
-зеленокрак zelenokrak	o ptaku
+зеленокрак zelenokrak	zielononogi
 зеленоок zelenook	zielonooki
 зеленчукопроизводител zelenčukoproizvoditel	producent warzyw
 зелник zelnik	placek przekładany kapustą
@@ -25050,7 +25059,7 @@
 мечи meči	niedźwiedzi
 мече meče	niedźwiadek
 мечкар mečkar	niedźwiednik
-меча meča	o kocie
+меча meča	miauczeć
 метва metva	mięta
 металодобивен metalodobiven	metalurgiczny
 металургичен metalurgičen	metalurgiczny
@@ -25067,11 +25076,11 @@
 намърсявам nam″rsâvam	brudzić
 намърся nam″rsâ	pobrudzić
 гастрол gastrol	występ gościnny
-гастролирам gastroliram	o artyście lub zespole teatralnym
+гастролирам gastroliram	występować / wystąpić gościnnie
 гатер gater	trak
 гасен gasen	gaszony
 гася gasâ	gasić
-гасна gasna	o źródle światła lub ciepła
+гасна gasna	gasnąć
 гарсон garson	garson
 гарнирам garniram	garnirować / ugarnirować
 гангстеризъм gangsteriz″m	gangsteryzm
@@ -25214,8 +25223,8 @@
 авиоас avioas	as lotnictwa
 автовлак avtovlak	ciężarówka z naczepami
 агитгрупа agitgrupa	grupa agitacyjna
-агня agnâ	o owcy
-агня agnâ	o owcy
+агня agnâ	kocić się
+агня agnâ	kocić się
 адов adov	piekielny
 аквалангистка akvalangistka	płetwonurek
 броколи brokoli	Brassica oleracea var. italica L
@@ -25228,7 +25237,7 @@
 крушар krušar	hodowca i sprzedawca gruszek
 крушарка krušarka	hodowczyni i sprzedawczyni gruszek
 кубичен kubičen	kubiczny
-кукам kukam	o kukułce
+кукам kukam	kukać
 кумарка kumarka	Arbutus unedo L
 напълвам nap″lvam	napełniać
 напълвам nap″lvam	napełniać się
@@ -25425,7 +25434,7 @@
 тунеядка tuneâdka	darmozjadka
 тупе tupe	tupet
 тупам tupam	trzepać
-тупам tupam	o sercu
+тупам tupam	bić
 тупаница tupanica	bójka
 тупурдия tupurdiâ	tumult
 туп tup	tup
@@ -25667,7 +25676,7 @@
 счупвам sčupvam	łamać
 счупя sčupâ	złamać
 сухопътен suhop″ten	lądowy
-сухоустойчив suhoustoičiv	o roślinach
+сухоустойчив suhoustoičiv	odporny na suszę
 получавам polučavam	otrzymywać
 получа poluča	otrzymać
 помия pomiâ	pomyje
@@ -25733,9 +25742,9 @@
 метрологичен metrologičen	metrologiczny
 невъзмутимост nev″zmutimost	niewzruszoność
 невъзмутимо nev″zmutimo	niewzruszenie
-невъзпитан nev″zpitan	o człowieku
+невъзпитан nev″zpitan	niegrzeczny
 невъзпитание nev″zpitanie	brak wychowania
-невъзприемчив nev″zpriemčiv	o człowieku
+невъзприемчив nev″zpriemčiv	niepojętny
 невъобразим nev″obrazim	niewyobrażalny
 невъобразимост nev″obrazimost	niewyobrażalność
 невъобразимо nev″obrazimo	niewyobrażalnie
@@ -25795,7 +25804,7 @@
 нравоучение nravoučenie	moralizowanie
 нравоучител nravoučitel	moralizator
 нравоучителен nravoučitelen	moralizatorski
-нравствен nravstven	o człowieku
+нравствен nravstven	moralny
 нравственост nravstvenost	moralność
 нравствено nravstveno	moralnie
 нотариат notariat	notariat
@@ -25864,7 +25873,7 @@
 сияние siânie	blask
 скилидка skilidka	ząbek czosnku
 скилида skilida	ząbek czosnku
-скимтя skimtâ	o psie
+скимтя skimtâ	skomleć
 сушелка sušelka	suszony owoc
 сушилня sušilnâ	suszarnia
 сушилен sušilen	przeznaczony do suszenia
@@ -25900,7 +25909,7 @@
 протестирам protestiram	protestować / zaprotestować
 протестирам protestiram	protestować / zaprotestować
 откачалка otkačalka	huśtawka
-неузрял neuzrâl	o owocu
+неузрял neuzrâl	niedojrzały
 неуравновесен neuravnovesen	niezrównoważony
 нишестен nišesten	skrobiowy
 нишковиден niškoviden	nitkowaty
@@ -25915,7 +25924,7 @@
 пътеводен p″tevoden	przewodni
 пъшкам p″škam	sapać
 пъшкане p″škane	sapanie
-пъстрокрил p″strokril	o ptakach
+пъстрокрил p″strokril	o różnobarwnych skrzydłach
 пърцуца p″rcuca	słaba
 пържене p″ržene	smażenie
 пържола p″ržola	kotlet
@@ -25946,14 +25955,14 @@
 нищожен niŝožen	znikomy
 нищожно niŝožno	znikomo
 нищя niŝâ	pruć
-нищя niŝâ	o tkaninie
+нищя niŝâ	strzępić się
 нито nito	ani
 нито nito	ani
 непродуктивен neproduktiven	nieproduktywny
 непродуктивност neproduktivnost	nieproduktywność
 неприятен nepriâten	nieprzyjemny
 неприятност nepriâtnost	nieprzyjemność
-непробуден neprobuden	o śnie
+непробуден neprobuden	głęboki
 непознат nepoznat	nieznany
 непознат nepoznat	nieznajomy
 необятен neobâten	niezmierzony
@@ -25971,7 +25980,7 @@
 некадърник nekad″rnik	nieudacznik
 некадърница nekad″rnica	nieudacznica
 нека neka	niech
-неистов neistov	o krzyku
+неистов neistov	niezwykle silny
 незаличим nezaličim	niezatarty
 нежелание neželanie	niechęć
 недоучен nedoučen	niedouczony
@@ -26021,7 +26030,7 @@
 напоявам napoâvam	poić
 напоявам napoâvam	nasiąkać
 направа naprava	robota
-недостоверен nedostoveren	o słowach
+недостоверен nedostoveren	niewiarygodny
 недостоверност nedostovernost	niewiarygodność
 недостоверно nedostoverno	niewiarygodnie
 недостоен nedostoen	niegodny
@@ -26087,7 +26096,7 @@
 гребане grebane	czerpanie
 гребеновиден grebenoviden	grzebieniowaty
 гредоред gredored	belkowanie
-грея greâ	o słońcu
+грея greâ	błyszczeć
 грейпфрутов greipfrutov	grejpfrutowy
 грес gres	smar
 гресьорка gres´orka	smarownica
@@ -26148,9 +26157,9 @@
 графа grafa	rubryka
 графично grafično	graficznie
 графомания grafomaniâ	grafomania
-граня granâ	o maśle
-гранясвам granâsvam	o maśle
-гранясам granâsam	o maśle
+граня granâ	jełczeć
+гранясвам granâsvam	jełczeć
+гранясам granâsam	zjełczeć
 грапа grapa	brona
 грапя grapâ	bronować
 грапене grapene	bronowanie
@@ -26238,8 +26247,8 @@
 изгонване izgonvane	wyganianie
 изпащам izpaŝam	cierpieć
 изпатя izpatâ	ucierpieć
-изпепелявам izpepelâvam	o ogniu
-изпепеля izpepelâ	o ogniu
+изпепелявам izpepelâvam	niszczyć
+изпепеля izpepelâ	zniszczyć
 изпепеляване izpepelâvane	spopielanie
 изпитам izpitam	przeegzaminować
 изпитател izpitatel	oblatywacz
@@ -26272,7 +26281,7 @@
 петосричен petosričen	pięciosylabowy
 петостенен petostenen	pięciościenny
 пеницилинов penicilinov	penicylinowy
-лазя lazâ	o zwierzętach
+лазя lazâ	pełzać
 ламя lamâ	lamia
 лебедица lebedica	łabędzica
 лебедов lebedov	łabędzi
@@ -26305,7 +26314,7 @@
 артък art″k	zbędny
 абен aben	zrobiony z "aby"
 абиджански abidžanski	abidżański
-аборигенен aborigenen	o roślinie lub zwierzęciu
+аборигенен aborigenen	rodzimy
 абстракционистка abstrakcionistka	abstrakcjonistka
 авантюристично avantûristično	awanturniczo
 аварирам avariram	ulegać / ulec awarii
@@ -26612,7 +26621,7 @@
 подплата podplata	podszewka
 плъзгав pl″zgav	śliski
 плъзгавост pl″zgavost	śliskość
-дефективен defektiven	o osobie
+дефективен defektiven	defektywny
 дефектен defekten	defektowy
 джавкане džavkane	szczekanie
 джамийски džamiiski	meczetowy
@@ -26748,7 +26757,7 @@
 оглавявам oglavâvam	przewodzić
 оглавя oglavâ	objąć kierownictwo
 овнешки ovneški	barani
-лашкам laškam	o pociągu
+лашкам laškam	ganiać po urzędach
 леген legen	miednica
 лежешком ležeškom	na leżąco
 лежешката ležeškata	na leżąco
@@ -26821,7 +26830,7 @@
 околия okoliâ	jednostka administracyjna
 перигей perigei	perygeum
 пестене pestene	oszczędzanie
-пестелив pesteliv	o człowieku
+пестелив pesteliv	oszczędny
 пестеливост pestelivost	oszczędność
 пестовност pestovnost	oszczędność
 пестовен pestoven	oszczędny
@@ -26907,7 +26916,7 @@
 позволяване pozvolâvane	pozwalanie
 позволително pozvolitelno	wolno
 позволително pozvolitelno	zezwolenie
-позволителен pozvolitelen	o dokumencie
+позволителен pozvolitelen	dozwolony
 пожълтея pož″lteâ	pożółknąć
 пожертвувател požertvuvatel	ofiarodawca
 пожертвувателен požertvuvatelen	ofiarny
@@ -27004,7 +27013,7 @@
 скокливо skoklivo	skocznie
 скорозреен skorozreen	wcześnie dojrzewający
 скорозрейка skorozreika	wczesny owoc
-скоропостижен skoropostižen	o śmierci
+скоропостижен skoropostižen	nagły
 скорбутен skorbuten	szkorbutowy
 скорошен skorošen	niedawny
 безкористие bezkoristie	bezinteresowność
@@ -27129,8 +27138,8 @@
 изклинча izklinča	uniknąć
 изклинчване izklinčvane	unikanie
 изковаване izkovavane	wykuwanie
-изкълвавам izk″lvavam	o ptaku
-изкълва izk″lva	o ptaku
+изкълвавам izk″lvavam	wydziobywać
+изкълва izk″lva	wydziobać
 издайник izdainik	zdrajca
 издайница izdainica	zdrajczyni
 издайнически izdainičeski	zdradziecki
@@ -27169,7 +27178,7 @@
 спортувам sportuvam	uprawiać sport
 спортуване sportuvane	uprawianie sportu
 справочен spravočen	informacyjny
-спрегаем spregaem	o czasowniku
+спрегаем spregaem	odmienny
 сравнителен sravnitelen	porównawczy
 сравнително sravnitelno	w porównaniu
 спявка spâvka	próba chóru
@@ -27274,7 +27283,7 @@
 заработя zarabotâ	zarobić
 забавачка zabavačka	przedszkole
 забавачница zabavačnica	przedszkole
-заблейвам zableivam	o owcach
+заблейвам zableivam	zaczynać beczeć
 заблуждаване zabluždavane	wprowadzanie w błąd
 предци predci	przodkowie
 предчувствувам predčuvstvuvam	przeczuwać
@@ -27340,8 +27349,8 @@
 отмъстя otm″stâ	zemścić się
 отмъщавам otm″ŝavam	mścić się
 отмъстявам otm″stâvam	mścić się
-крея kreâ	o człowieku
-креене kreene	o człowieku
+крея kreâ	marnieć
+креене kreene	marnienie
 ксерокс kseroks	kserokopiarka
 ластовица lastovica	Hirundo
 ластуна lastuna	łodyga
@@ -27419,8 +27428,8 @@
 държанка d″ržanka	utrzymanka
 държало d″ržalo	rękojeść
 дърворезбар d″rvorezbar	drzeworytnik
-заздравявам zazdravâvam	o ranie
-заздравея zazdraveâ	o ranie
+заздравявам zazdravâvam	goić się
+заздравея zazdraveâ	zagoić się
 зазвучавам zazvučavam	zaczynać dźwięczeć
 зазвуча zazvuča	zadźwięczeć
 набраздявам nabrazdâvam	bruzdować
@@ -27508,7 +27517,7 @@
 полусянка polusânka	półcień
 полусъзнание polus″znanie	półświadomość
 полусферичен polusferičen	półkulisty
-полусуров polusurov	o żywności
+полусуров polusurov	na wpół surowy
 полустих polustih	półwiersz
 полустишие polustišie	półwiersz
 полусляп poluslâp	półślepy
@@ -27532,7 +27541,7 @@
 готован gotovan	darmozjad
 готованин gotovanin	darmozjad
 готованец gotovanec	darmozjad
-груб grub	o materiale
+груб grub	szorstki
 грудка grudka	bulwa
 грунд grund	grunt
 обеззаразявам obezzarazâvam	odkażać
@@ -27576,7 +27585,7 @@
 авантаджия avantadžiâ	cwaniak
 авантаджийка avantadžiika	cwaniaczka
 акран akran	rówieśnik
-алабраце alabrace	o dwojgu ludzi
+алабраце alabrace	pod rękę
 батко batko	starszy brat
 бате bate	starszy brat
 батьо bat´o	starszy brat
@@ -27603,12 +27612,12 @@
 впрягам vprâgam	zaprzęgać się
 впрегна vpregna	zaprząc
 впрегна vpregna	zaprząc się
-вран vran	o zwierzęciu
+вран vran	bardzo czarny
 вранен vranen	wroni
 вранин vranin	wroni
 пандурин pandurin	pandur
 пандур pandur	pandur
-петилетен petileten	o planie
+петилетен petileten	pięcioletni
 петилетие petiletie	pięciolecie
 петилетка petiletka	plan pięcioletni
 перест perest	pierzasty
@@ -27643,7 +27652,7 @@
 издоя izdoâ	wydoić
 петльо petl´o	kogut
 петле petle	kogucik
-петобален petobalen	o systemie ocen
+петобален petobalen	pięciostopniowy
 петно petno	plama
 питач pitač	człowiek pytający
 питачка pitačka	kobieta ciekawska
@@ -27677,7 +27686,7 @@
 панетоне panetone	babka
 пантофка pantofka	pantofelek
 паркетчия parketčiâ	parkieciarz
-парий parii	w Indiach
+парий parii	parias
 парабел parabel	parabellum
 патърдия pat″rdiâ	tumult
 патя patâ	cierpieć
@@ -27747,8 +27756,8 @@
 кокалест kokalest	kościsty
 кокален kokalen	kościany
 кокарда kokarda	odznaka na mundurowej czapce
-кокетирам koketiram	o kobiecie
-кокетнича koketniča	o kobiecie
+кокетирам koketiram	kokietować
+кокетнича koketniča	kokietować
 кокосов kokosov	kokosowy
 кокошар kokošar	hodowca kur
 колаборация kolaboraciâ	kolaboracja
@@ -27892,7 +27901,7 @@
 харчлък harčl″k	drobne wydatki
 хвалипръцко hvalipr″cko	chwalipięta
 хвалопръцковщина hvalopr″ckovŝina	samochwalstwo
-хвърча hv″rča	o ptakach
+хвърча hv″rča	pędzić
 хвърчене hv″rčene	latanie
 хегемон hegemon	hegemon
 хекзаметър hekzamet″r	heksametr
@@ -27908,8 +27917,8 @@
 уводна uvodna	wstępniak
 уводен uvoden	wstępny
 уволнение uvolnenie	zwolnienie
-увяхвам uvâhvam	o roślinach
-увехна uvehna	o roślinach
+увяхвам uvâhvam	więdnąć
+увехна uvehna	zwiędnąć
 увеличение uveličenie	zwiększenie
 увеличаване uveličavane	zwiększanie
 уговарям ugovarâm	uzgadniać

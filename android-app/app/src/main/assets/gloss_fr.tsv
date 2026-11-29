@@ -16,7 +16,9 @@ vol	lot
 talent	talent
 tas	stos
 te	w funkcji dopełnienia bliższego ciebie
+tend	napiąć
 testament	testament
+tint	trzymać
 tir	strzelanie
 ton	twój
 tort	krzywda
@@ -25,6 +27,7 @@ trivial	błahy
 turban	turban
 univers	wszechświat
 a	a
+a	mieć
 abat	dudki
 abat	obalić
 amas	sterta
@@ -32,6 +35,7 @@ an	rok
 ananas	ananas
 argument	argument
 art	sztuka
+as	mieć
 avar	awarski
 babil	szczebiot
 ban	ban
@@ -61,6 +65,7 @@ citron	cytryna
 col	kołnierz
 de	…tworzący formę dopełniacza
 dent	ząb
+des	…tworzący formę dopełniacza
 diamant	diament
 diligent	staranny
 divers	różny
@@ -78,11 +83,13 @@ fier	ufać
 fil	nić
 fin	koniec
 fond	dno
+font	robić
 fort	silny
 fort	fort
 fort	silnie
 fragment	fragment
 front	przód
+fut	być
 galon	galon
 gant	rękawiczka
 gland	żołądź
@@ -133,11 +140,13 @@ mort	śmierć
 mort	zmarły
 mort	martwy
 mur	mur
+mut	ruszać
 net	czysty
 ni	ani
 nom	rzeczownik
 nord	północ
 nul	żaden
+ont	mieć
 or	złoto
 os	kość
 pan	kawałek
@@ -173,6 +182,7 @@ pronom	zaimek
 prudent	ostrożny
 pur	czysty
 pus	ropa
+put	móc
 rabot	strug
 rang	rząd
 rat	szczur
@@ -225,6 +235,7 @@ nous	my
 hic	zmyłka
 animal	zwierzę
 animal	zwierzęcy
+anima	ożywiać
 vide	pustka
 vide	pusty
 vide	opróżniać
@@ -302,6 +313,7 @@ fluorine	fluoryt
 potassium	potas
 sodium	sód
 zirconium	cyrkon
+lunes	Księżyc
 dimanche	niedziela
 jeudi	czwartek
 lundi	poniedziałek
@@ -313,11 +325,14 @@ papier	papier
 parasol	duży parasol od słońca
 wagon	wagon towarowy
 but	cel
+but	pić
 police	policja
+es	być
 y	tu
 match	mecz
 kilo	kilo
 gaz	gaz
+fisse	robić
 domino	domino
 bal	bal
 derby	derby
@@ -408,6 +423,7 @@ agricole	rolniczy
 aguerrir	zahartować
 aigrette	czapla biała
 alabastrite	alabaster
+alarma	alarmować
 albatros	albatros
 album	album
 albumine	albumina
@@ -495,7 +511,7 @@ appropriation	przywłaszczenie
 approximative	przybliżony
 apte	zdolny
 aptitude	uzdolnienie
-aquilin	o nosie
+aquilin	orli
 arachide	orzech ziemny
 arbitrage	arbitraż
 architectural	architektoniczny
@@ -624,6 +640,7 @@ blockhaus	blokhauz
 blonde	blondynka
 blonde	blond
 bluff	blef
+bombarda	bombardować
 bonification	bonifikata
 boomerang	bumerang
 borate	boran
@@ -663,6 +680,7 @@ cacao	kakao
 cadette	kadet
 calibre	kaliber
 calice	kielich
+calma	uspokajać
 calmar	kalmar
 calme	spokojny
 calomel	kalomel
@@ -682,6 +700,7 @@ capitalisation	kapitalizacja
 capitulation	kapitulacja
 caporal	kapral
 capsulage	kapslowanie
+captura	zatrzymać
 caricatural	karykaturalny
 carie	próchnica
 carnage	rzeź
@@ -702,6 +721,7 @@ caution	poręka
 cave	piwnica
 caviar	kawior
 cellulose	celuloza
+censura	cenzurować
 centime	centym
 centralisation	centralizacja
 centuple	stukrotny
@@ -766,6 +786,7 @@ cohabitation	wspólne mieszkanie partnerów
 cohorte	kohorta
 coke	koks
 coke	kokaina
+colla	nakleić
 collaboration	współpraca
 colle	klej
 collection	kolekcja
@@ -854,6 +875,7 @@ constitution	konstytucja
 constitutive	składowy
 construction	konstrukcja
 constructive	konstruktywny
+consulta	konsultować
 consultation	konsultacja
 consumer	konsumować
 contagion	zakażenie
@@ -877,6 +899,7 @@ contribution	wkład
 controverse	kontrowersja
 contusion	stłuczenie
 conurbation	konurbacja
+convalescente	rekonwalescent
 convalescente	rekonwalescentka
 convenir	odpowiadać
 convenir	należy
@@ -952,6 +975,7 @@ central	centrala
 dactylo	maszynista
 dactylo	maszynistka
 damnation	potępienie
+dansa	tańczyć
 date	data
 delta	delta
 dense	gęsty
@@ -991,6 +1015,7 @@ dislocation	dyslokacja
 disparition	zniknięcie
 dispersion	dyspersja
 disposition	urządzenie
+disputa	ubiegać się
 dissertation	dysertacja
 dissipation	dyssypacja
 dissuader	odradzić
@@ -1029,6 +1054,7 @@ exactitude	dokładność
 exaltation	egzaltacja
 examine	badać
 excavation	wydobycie
+excellente	wyśmienity
 exclusion	wykluczenie
 excommunication	ekskomunika
 excursion	wycieczka
@@ -1074,7 +1100,10 @@ fatal	fatalny
 fermage	dzierżawa
 festival	festiwal
 fiction	fikcja
+fictive	fikcyjny
+figura	przedstawiać
 figurante	statystka teatralna
+fila	prząść
 filet	siatka
 film	film
 final	końcowy
@@ -1098,6 +1127,7 @@ football	futbol
 formation	formowanie
 formulation	sformułowanie
 forte	forte
+forte	silny
 fortification	fortyfikacja
 fragile	kruchy
 fragile	ostrożnie
@@ -1169,6 +1199,7 @@ gynandromorphe	obojnaczy
 gynandromorphe	gynandromorf
 habile	zręczny
 habitante	mieszkanka
+habitante	mieszkać
 habitat	habitat
 hall	hol
 handicap	handicap
@@ -1213,6 +1244,7 @@ illustration	ilustracja
 imagination	wyobraźnia
 imagine	wyobrażać sobie
 imitation	imitacja
+immanente	immanentny
 immatriculation	rejestracja
 immense	ogromny
 immigrante	imigrantka
@@ -1255,6 +1287,7 @@ incivil	niegrzeczny
 inefficace	nieskuteczny
 inepte	nieudolny
 inerte	nieaktywny
+inexacte	niedokładny
 infirme	niepełnosprawny
 inflammation	zapalenie
 inflation	inflacja
@@ -1309,6 +1342,7 @@ intime	intymny
 intoxication	zatrucie
 introduction	wprowadzenie
 introspection	introspekcja
+introspective	introspekcyjny
 intuition	intuicja
 intuitive	intuicyjny
 inutile	bezcelowy
@@ -1373,11 +1407,13 @@ localisation	lokalizacja
 location	najem
 locomotion	lokomocja
 locomotive	lokomotywa
+locomotive	lokomocyjny
 locution	zwrot
 loge	stróżówka
 longitude	długość
 loyal	lojalny
 lucide	jasny
+lucrative	zyskowny
 lumbago	lumbago
 lupulin	lupulina
 luxation	zwichnięcie
@@ -1508,6 +1544,7 @@ notion	pojęcie
 nuance	niuans
 nuptial	ślubny
 nutrition	żywienie
+nutritive	odżywczy
 nymphomane	nimfomański
 nymphomane	nimfomanka
 oasis	oaza
@@ -1527,12 +1564,14 @@ occipital	potyliczny
 offensive	ofensywa
 offensive	ofensywny
 officinal	lekarski
+olfactive	węchowy
 omelette	omlet
 omission	pominięcie
 omnibus	omnibus
 omnivore	wszystkożerny
 omnivore	zwierzę wszystkożerne
 oncle	wujek
+opalescente	opalizujący
 opinion	opinia
 opium	opium
 opportun	dogodny
@@ -1566,11 +1605,12 @@ page	strona
 pagination	paginacja
 paletot	palto
 palpation	palpacja
+palpitante	taki
 palpitation	palpitacja
 panda	panda
 panorama	panorama
 pantomime	pantomima
-papa	w języku dziecięcym
+papa	tata
 papal	papieski
 paradoxal	paradoksalny
 paradoxe	paradoks
@@ -1580,6 +1620,7 @@ parasite	pasożyt
 parasite	pasożytniczy
 parental	rodzicielski
 parer	zdobić
+paria	zakładać się
 parmesan	parmezan
 parmesan	parmeński
 parterre	parter
@@ -1588,6 +1629,7 @@ parturition	poród
 passage	przejście
 passage	pasażer
 passion	pasja
+passive	pasywny
 patin	łyżwa
 patinage	łyżwiarstwo
 patio	patio
@@ -1600,6 +1642,7 @@ pentagonal	pięciokątny
 perception	percepcja
 perfection	perfekcja
 perfide	podstępny
+permanente	stały
 permission	pozwolenie
 perplexe	niepewny
 perquisition	przeszukiwanie
@@ -1618,6 +1661,7 @@ phrase	zdanie
 pickpocket	kieszonkowiec
 pie	sroka
 pie	pobożny
+pilota	pilotować
 pilotage	pilotaż
 parapluie	parasol przeciwdeszczowy
 pizza	pizza
@@ -1664,6 +1708,7 @@ principe	zasada
 prodige	cud
 production	produkcja
 profusion	obfitość
+programma	programować
 programmation	programowanie
 progression	postęp
 prohibition	zakaz
@@ -1697,6 +1742,7 @@ quadrumane	czteroręki
 quadruple	poczwórny
 qualification	kwalifikacja
 qualitative	jakościowy
+quantitative	kwantytatywny
 quark	kwark
 quartile	kwartyl
 qui	który
@@ -1729,6 +1775,8 @@ record	rekord
 rectification	prostowanie
 rectitude	prostota
 refrain	refren
+refusa	odmówić
+causa	spowodować
 relaxation	relaks
 religion	religia
 repartir	odjechać / odjeżdżać ponownie
@@ -1808,6 +1856,7 @@ aller	iść
 aller	pójście
 scriptural	piśmienny
 sec	suchy
+sella	siodłać
 semestre	semestr
 sentimental	sentymentalny
 septentrional	północny
@@ -1905,6 +1954,7 @@ talisman	talizman
 talon	pięta
 tampon	czop
 tapis	dywan
+taxa	ustalić cenę
 taxation	taksowanie
 taxi	taksówka
 tennis	tenis
@@ -1987,7 +2037,7 @@ verruciforme	brodawkowaty
 versatile	zmienny
 version	wersja
 vertical	wertykalny
-vestigial	o narządzie
+vestigial	szczątkowy
 veto	weto
 vibration	drganie
 vicissitude	zmienność
@@ -1995,6 +2045,7 @@ vilipender	atakować
 villa	willa
 village	wieś
 violation	naruszenie
+violente	gwałtowny
 violette	fiołek
 virage	wiraż
 virginal	dziewiczy
@@ -2086,6 +2137,7 @@ rage	wścieklizna
 sanguine	sangwina
 morte	śmierć
 morte	martwa
+morte	umrzeć
 mais	lecz
 mobile	ruchomy
 mobile	siła napędowa
@@ -2099,6 +2151,7 @@ mot	słowo
 arrive	dojechać
 vos	wasi
 quasi	prawie
+ai	mieć
 fruit	owoc
 fruitier	owocowy - odnoszący się do owoców
 abricot	morela
@@ -2126,7 +2179,7 @@ important	ważny
 restaurant	restauracja
 seul	sam
 naufragé	rozbitek
-naufragé	o statku
+naufragé	rozbity
 cane	kaczka
 maintenant	teraz
 maintenant	utrzymać
@@ -2161,6 +2214,7 @@ doyen	dziekan
 accrue	przyrost
 adage	przysłowie
 bus	autobus
+bus	pić
 aileron	łopatka
 voiture	samochód
 bagnole	samochód
@@ -2194,12 +2248,14 @@ divorce	rozwodzić się
 capitale	stolica
 pèlerin	pielgrzym
 pèlerinage	pielgrzymka
+bu	pić
 bandit	bandyta
 ciel	niebo
 gus	facet
 instrument	instrument
 coin	kąt
 urine	mocz
+les	z rzeczownikami rodzaju żeńskiego
 les	ich
 moi	ja
 mer	morze
@@ -2227,6 +2283,7 @@ hamster	chomik
 alligator	aligator
 soldat	żołnierz
 ne	nie
+est	być
 est	wschód
 mi	mi
 rut	cieczka
@@ -2265,6 +2322,7 @@ policier	policjant
 policier	policyjny
 mutin	buntowniczy
 mutin	buntownik
+sala	solić
 dada	w języku dziecięcym koń
 transparent	przezroczysty
 transparent	transparent
@@ -2345,6 +2403,7 @@ lionne	lwica
 pharmacie	apteka
 diable	diabeł
 neige	śnieg
+neige	padać
 équinoxe	równonoc
 fromage	ser
 parlement	parlament
@@ -2356,6 +2415,7 @@ moine	mnich
 exprès	ekspresowy
 exprès	celowo
 reconnaissant	wdzięczny
+reconnaissant	rozpoznawać
 infiniment	nieskończenie
 boulot	praca
 boulot	o osobie mały i gruby
@@ -2424,6 +2484,7 @@ tilleul	kolor jasny żółto-zielony
 peintre	malarz
 patate	ziemniak
 chou-fleur	kalafior
+fonda	zakładać
 kidnapper	porwać
 malhonnête	nieuczciwy
 honnête	uczciwy
@@ -2461,6 +2522,7 @@ aquarium	akwarium
 algorithme	algorytm
 alliance	alians
 essuie-main	ręcznik
+unit	jednoczyć
 alcool	alkohol
 alcoolique	alkoholik
 alcoolique	alkoholiczka
@@ -2504,8 +2566,13 @@ parent	krewny
 able	słonecznica
 about	koniec belki
 longueur	długość
+banda	bandażować
 hectare	hektar
+bomba	uwypuklać
 moto	motocykl
+sema	siać
+tende	napiąć
+tua	zabijać
 zizi	siusiak
 reggae	reggae
 dette	dług
@@ -2532,6 +2599,7 @@ zygote	zygota
 bible	biblia
 royaume	królestwo
 bois	las
+bois	pić
 if	cis
 accommodation	akomodacja
 gain	zarobek
@@ -2543,17 +2611,18 @@ babiole	drobiazg
 racheter	kupić ponownie
 gorge	gardło
 acquit	kwit
+acquit	nabyć
 quitter	opuszczać
 dispute	spór
 miracle	cud
 fougue	poryw
 dévorer	posilać się
-dévorer	o ludziach
+dévorer	zjadać coś
 conviction	przekonanie
 uni	gładki
 uni	uniwersytet
 venir	przychodzić
-cancer	nowotwór złośliwy
+cancer	rak
 abbaye	opactwo
 refuge	schronienie
 pic	dzięcioł
@@ -2613,9 +2682,12 @@ torrent	potok
 ahi	auć
 piste	ślad
 dame	dama
+dois	musieć
+doit	musieć
 fera	robić
 fini	ukończony
 fini	wystarczy!
+fini	kończyć
 gel	żel
 autre	inny
 autre	inny
@@ -2648,6 +2720,7 @@ ambassade	ambasada
 antenne	antena
 tante	ciotka
 pute	kurwa
+lue	czytać
 danse	taniec
 danse	tańczyć
 danser	tańczyć
@@ -2691,6 +2764,7 @@ paradigme	paradygmat
 uniforme	jednakowy
 uniforme	uniform
 patron	patron
+attende	czekać
 trombone	puzon
 flute	flet
 flatter	schlebiać
@@ -2698,6 +2772,7 @@ crime	przestępstwo
 employer	zatrudniać
 payable	płatny
 alphabet	alfabet
+fit	robić
 source	źródło
 stress	stres
 nef	nawa
@@ -2714,6 +2789,7 @@ ticket	bilet
 cupidité	chciwość
 avarice	chciwość
 bite	fiut
+nota	zapisać
 prison	więzienie
 aine	pachwina
 lyre	lira
@@ -2725,6 +2801,7 @@ entre	wchodzić
 paradis	raj
 danger	niebezpieczeństwo
 bis	bis
+promise	obiecywać
 promise	obiecany
 galant	grzeczny
 galant	galant
@@ -2790,6 +2867,7 @@ correct	poprawny
 occasion	okazja
 pote	kumpel
 case	chata
+su	wiedza
 elles	one
 nectarine	Prunus persica
 kiwi	kiwi
@@ -2803,6 +2881,7 @@ liqueur	likier
 quatre	cztery
 onze	jedenaście
 quinze	piętnaście
+vint	przychodzić
 pub	reklama
 blouse	fartuch roboczy
 fat	zarozumiały
@@ -2896,6 +2975,7 @@ vider	opróżniać
 idiot	idiota
 idiot	idiotyczny
 boutique	butik
+importante	ważny
 mosquée	meczet
 sensible	czuły
 à	do
@@ -2983,6 +3063,7 @@ auge	koryto
 expert	doświadczony
 expert	ekspert
 fertile	żyzny
+osa	śmieć
 attention	uwaga
 basket	koszykówka
 oreille	ucho
@@ -3077,6 +3158,7 @@ pourquoi	dlaczego
 habiter	mieszkać
 soir	wieczór
 visa	wiza
+admit	dopuścić
 chiffre	cyfra
 astronomie	astronomia
 dit	rzeczony
@@ -3153,11 +3235,15 @@ gaze	gaza
 rappel	przywołanie
 gambit	gambit
 sot	głupi
+territoriale	terytorialny
 centrale	centrala
+centrale	centralny
 neutrale	neutralny
 mule	muł
+ombra	cieniować
 terne	blady
 incline	przechylać
+civile	cywilny
 campanile	dzwonnica
 normale	normalny w normie
 xylophone	ksylofon
@@ -3173,6 +3259,7 @@ cyclone	cyklon
 bail	wynajem
 ghetto	getto
 formidable	rewelacyjny
+griffa	drapać pazurami
 cordiale	serdeczny
 aggiornamento	aggiornamento
 intimidation	zastraszanie
@@ -3240,6 +3327,7 @@ incident	incydent
 inconsolable	nieukojony
 inciter	pobudzać
 incendie	pożar
+inculpé	oskarżać
 inculpé	oskarżony
 confiance	zaufanie
 démanteler	zburzyć
@@ -3357,8 +3445,10 @@ dispos	żwawy
 épée	szpada
 bas-relief	płaskorzeźba
 clitoris	łechtaczka
+attend	czekać
 living	pokój gościnny
 dormant	śpiący
+dormant	spać
 comprendre	rozumieć
 tôt	wcześnie
 fraude	oszustwo
@@ -3423,6 +3513,7 @@ hanche	biodro
 patineur	łyżwiarz
 passé	przeszły
 passé	przeszłość
+passé	przejść
 laitage	nabiał
 laiterie	mleczarnia
 otage	zakładnik
@@ -3436,6 +3527,7 @@ querelle	besztać
 quêter	poszukiwać
 fourrure	futro
 garant	poręczyciel
+garant	parkować
 fumeur	palacz
 baiser	całować
 baiser	pocałunek
@@ -3445,6 +3537,7 @@ bouffon	groteskowy
 bouffon	komediant
 abruti	ogłupiały
 abruti	tuman
+abruti	ogłupiać
 boueux	błotnisty
 boueux	śmieciarz
 électeur	wyborca
@@ -3466,6 +3559,7 @@ infinité	nieskończoność
 japper	szczekać
 couture	szycie
 composant	element
+composant	komponować
 ingénu	prostoduszny
 aimable	grzeczny
 étendue	obszar
@@ -3474,6 +3568,7 @@ vantard	chełpliwy
 gribouiller	mazać
 inné	wrodzony
 ingénieur	inżynier
+ergative	ergatywny
 permis	dozwolony
 permis	dopuszczenie
 hangar	hangar
@@ -3536,6 +3631,7 @@ simplement	zwyczajnie
 éclectique	eklektyczny
 apprécier	oceniać
 m'	me
+commerciale	komercyjny
 pétale	płatek
 désespérer	rozpaczać
 transportera	transportować
@@ -3552,6 +3648,7 @@ maigre	chudy
 contrat	kontrakt
 aux	zob. à + les
 après	potem
+moucha	wysmarkać
 ruminant	przeżuwacz
 samovar	samowar
 geisha	gejsza
@@ -3590,6 +3687,7 @@ fidélité	wierność
 cœur	serce
 durant	przez
 trouvé	odnaleziony
+trouvé	znajdować
 unanimité	jednomyślność
 mélancolie	melancholia
 tristesse	smutek
@@ -3615,6 +3713,7 @@ ardent	rozżarzony
 indolence	indolencja
 admire	podziwiać
 ennui	kłopot
+gara	parkować
 endurance	wytrzymałość
 réparation	naprawa
 rafistolage	naprawa
@@ -3630,6 +3729,7 @@ quincaillerie	handel wyrobów metalowych
 poumon	płuco
 ensuite	potem
 surprise	niespodzianka
+surprise	zaskoczyć
 combustible	paliwo
 combustible	zapalny
 abdominal	brzuszny
@@ -3653,6 +3753,7 @@ grossesse	ciąża
 avortement	aborcja
 alphabétique	alfabetyczny
 locale	lokalny
+rusa	używać podstępów
 portier	portier
 rupture	zerwanie
 novice	nowicjusz
@@ -3701,6 +3802,7 @@ affectueux	czuły
 intrépidité	nieustraszoność
 azuré	błękitny
 antagonisme	antagonizm
+banale	zwyczajny
 rambarde	barierka
 appuyer	podpierać
 colore	barwić
@@ -3788,6 +3890,7 @@ skunks	skunks
 magyar	węgierski
 scorpion	skorpion
 agio	ażio
+rota	bekać
 aberrant	nienormalny
 barge	barka
 noble	szlachetny
@@ -3833,6 +3936,7 @@ agave	agawa
 agate	agat
 beau	ładny
 péché	grzech
+caries	próchnica
 chlorate	chloran
 socle	cokół
 rectum	odbytnica
@@ -3886,6 +3990,7 @@ train-train	codzienność
 hivernal	zimowy
 messe	msza
 pape	papież
+prima	przewyższać
 sociologie	socjologia
 risotto	risotto
 commander	komenderować
@@ -3894,6 +3999,7 @@ sinon	jeśli nie
 indolore	bezbolesny
 tempe	skroń
 amitié	przyjaźń
+barra	zagradzać
 cairote	kairski
 digitale	naparstnica
 dixième	jedna dziesiąta
@@ -3932,6 +4038,7 @@ confuse	nieokreślony
 estival	letni
 spirale	spirala
 spirale	spiralny
+accusa	obwiniać
 joug	jarzmo
 barista	barista
 barista	baristka
@@ -3971,6 +4078,7 @@ païen	pogański
 cacaoyer	kakaowiec
 mètre	metr
 clergé	kler
+vomit	wymiotować
 bruyère	wrzos
 dénicher	wybierać z gniazda
 dénicher	wyfrunąć z gniazda
@@ -3995,6 +4103,7 @@ paradisiaque	rajski
 confine	graniczyć
 empire	imperium
 sauge	Salvia
+boit	pić
 tatou	pancernik
 magenta	magenta
 grammaticale	gramatyczny
@@ -4025,6 +4134,7 @@ badge	plakietka
 badge	plakietka
 espace-temps	czasoprzestrzeń
 pensée	myśl
+pensée	myśleć
 débile	głupi
 écrémer	odtłuszczać mleko
 écosystème	ekosystem
@@ -4075,6 +4185,8 @@ d’après	według
 iniquité	niesprawiedliwość
 amoureux	zakochany
 armé	uzbrojony
+armé	zbroić
+proclama	ogłaszać
 honnêteté	uczciwość
 huitième	ósmy
 quereller	besztać
@@ -4138,6 +4250,8 @@ très	bardzo
 arctique	arktyczny
 radeau	tratwa
 papaye	papaja
+notes	notka
+notes	zapisać
 monstre	potwór
 zoologie	zoologia
 contrepoison	odtrutka
@@ -4165,10 +4279,12 @@ existera	egzystować
 pseudoscience	pseudonauka
 gentil	szlachetnie urodzony
 manipulera	posługiwać się
+brava	stawić czoło
 téléchargement	ściąganie
 téléversement	wgrywanie na serwer
 télécharger	ściągać
 téléverser	wgrać na serwer
+permit	pozwalać
 antipathie	antypatia
 cul-de-sac	ślepa uliczka
 fif	homoseksualista
@@ -4262,6 +4378,7 @@ dynastie	dynastia
 gestapo	gestapo
 baryton	baryton
 citera	zacytować
+fis	robić
 bombardera	bombardować
 brodera	haftować
 charmant	czarujący
@@ -4393,6 +4510,7 @@ mensonge	kłamstwo
 parapet	parapet
 galerie	galeria
 impose	narzucać
+filma	filmować
 filtrera	filtrować
 flotte	flota
 formulera	formułować
@@ -4414,12 +4532,14 @@ caféine	kofeina
 abside	apsyda
 dyslexie	dysleksja
 technologie	technologia
+sociale	społeczny
 monologue	monolog
 primogéniture	primogenitura
 protestera	protestować
 plantera	sadzić
 tofu	tofu
 feta	ser feta
+agi	czynić
 muse	muza
 cæcum	jelito ślepe
 radiocassette	radiomagnetofon
@@ -4474,6 +4594,7 @@ carcajou	rosomak
 sucette	lizak
 suçon	malinka
 gombo	Abelmoschus esculentus
+limita	ograniczać
 tautologie	tautologia
 joule	dżul
 natron	natron
@@ -4596,8 +4717,10 @@ somnolence	senność
 inévitable	nieunikniony
 série	seria
 pivot	sworzeń
+servis	służyć
 jury	ławnicy
 lente	gnida
+lente	wolny
 plaisant	przyjemny
 agréable	miły
 labrador	labrador
@@ -4710,7 +4833,7 @@ jalonner	wytyczać
 lorsque	kiedy
 jambe	noga
 interroger	pytać
-pleuvoir	o deszczu
+pleuvoir	padać
 connecter	łączyć
 connecter	łączyć się
 introuvable	nie do znalezienia
@@ -4752,6 +4875,7 @@ ondée	ulewa
 sous-titre	napis
 sous-titrer	dodawać napisy na dole ekranu
 sous-titrage	dodawanie napisów na dole ekranu
+sous-titré	dodawać napisy na dole ekranu
 sous-titré	z napisami
 désarmer	rozbrajać
 manche	rękaw
@@ -4770,6 +4894,7 @@ ace	as serwisowy
 précis	dokładny
 gangrène	gangrena
 scarlatine	płonica
+administra	zarządzać czymś
 tapir	tapir
 aspirine	aspiryna
 cellulite	cellulit
@@ -4810,6 +4935,7 @@ mobilisera	zamienić nieruchomość w ruchomość
 modernisera	modernizować
 modifiera	modyfikować
 montera	wchodzić do góry
+muta	przenosić prawo do czegoś
 jambon-beurre	bagietka z masłem i szynką
 beurre	masło
 beur	osoba pochodzenia północnoafrykańskiego
@@ -5359,6 +5485,7 @@ abonder	obfitować
 abonnataire	abonamentowy
 abonné	abonujący
 abonné	abonent
+abonné	zaprenumerować
 abonnir	poprawić
 abordable	dostępny
 aborner	odgraniczyć
@@ -5405,6 +5532,7 @@ absorbeur	pochłaniający
 absoute	absolucja
 abstème	wstrzemięźliwy
 abstème	abstynent
+dura	trwać
 succomber	ugiąć się
 développement	rozrost
 scie	piła
@@ -5467,6 +5595,7 @@ accessoirement	dodatkowo
 accessoiriste	rekwizytor
 accidenté	uszkodzony
 accidenté	poszkodowany
+accidenté	urozmaicać
 accidentel	przypadkowy
 accidentellement	przypadkowo
 accidenter	urozmaicać
@@ -5956,6 +6085,7 @@ affûteuse	ostrzarka
 affûtiau	fatałaszek
 afistoler	przystrajać
 agaçant	dokuczliwy
+agaçant	denerwować
 agace	sroka
 agace	denerwować
 agacement	rozdrażnienie
@@ -6027,6 +6157,7 @@ courant	nurt
 agréablement	miło
 agréage	pośrednictwo
 agréé	rzecznik
+agréé	przyjmować chętnie
 agréer	przyjmować chętnie
 agrégat	skupienie
 agrégation	skupienie
@@ -6323,6 +6454,7 @@ altération	wietrzenie
 altérer	zmieniać
 alternance	alternacja
 alternant	przemienny
+alternant	zmieniać się kolejno
 alternateur	alternator
 lame	płytka
 alphonse	alfons
@@ -6354,6 +6486,7 @@ contrairement	przeciwnie
 gourde	tykwa
 gourde	ż od gourd
 scrapbooking	scrapbooking
+bouda	dąsać się
 tonne	tona
 traditionnel	tradycyjny
 roupie	rupia
@@ -6381,6 +6514,7 @@ conifère	drzewo iglaste
 conifère	iglasty
 mélèze	modrzew
 répandu	rozpowszechniony
+répandu	wylać
 bambou	bambus
 astronome	astronom
 louve	wilczyca
@@ -6426,6 +6560,7 @@ fez	fez
 pou	wesz
 pouls	puls
 fabriqué	wyprodukowany
+fabriqué	produkować
 végétalisme	weganizm
 exubérant	bujny
 exulter	weselić się
@@ -6463,6 +6598,7 @@ boulangerie	piekarnia
 épier	śledzić
 apôtre	apostoł
 métacarpe	śródręcze
+hyperactive	nadczynny
 hospice	przytułek
 kéfir	kefir
 meute	sfora
@@ -6498,7 +6634,7 @@ cabane	chata
 câbler	kablować
 ça	to
 cabrer	podburzać
-cabrer	o koniu
+cabrer	buntować się
 cache-nez	ciepły długi szalik
 cabale	intryga
 cache-poussière	prochowiec
@@ -6709,6 +6845,7 @@ sommaire	zwięzły
 sommaire	streszczenie
 solennel	uroczysty
 soit	bądź
+soit	być
 singulier	liczba pojedyncza
 sincère	szczery
 simplifier	upraszczać
@@ -6716,8 +6853,10 @@ simuler	symulować
 serre	oranżeria
 sensiblerie	czułostkowość
 produit	wyrób
+produit	wytwarzać
 honneur	honor
 variant	zmienny
+variant	zmieniać się
 vulgariser	rozpowszechniać
 vrombir	brzęczeć
 volet	okiennica
@@ -6761,7 +6900,7 @@ tétrarque	tetrarcha
 terminologie	terminologia
 nomenclature	nomenklatura
 théâtral	teatralny
-volatil	o gazach
+volatil	lotny
 égyptien	egipski
 électoral	wyborczy
 électorat	elektorat
@@ -7027,7 +7166,8 @@ tanière	nora
 tapage	stuk
 tapageur	hałaśliwy
 tapageur	krzykacz
-tapé	o owocu
+tapé	trafny
+tapé	uderzać
 terrain	teren
 lièvre	zając
 danois	duński
@@ -7198,11 +7338,26 @@ zoroastrisme	zaratusztrianizm
 érotisme	erotyzm
 éthylisme	alkoholizm
 épicurisme	epikureizm
+vissions	widzieć
+viens	przychodzić
 courbure	zagięcie
 voûter	zamknąć/zamykać sklepieniem
 voûter	garbić się
 venant	przychodzić
 venu	przychodzić
+vient	przychodzić
+venons	przychodzić
+venez	przychodzić
+viennent	przychodzić
+venais	przychodzić
+venait	przychodzić
+venions	przychodzić
+veniez	przychodzić
+venaient	przychodzić
+vins	przychodzić
+vînmes	przychodzić
+vîntes	przychodzić
+vinrent	przychodzić
 vouvoyer	zwracać się do kogoś per pan
 vouvoyer	być ze sobą na "pan"
 couscous	kuskus
@@ -7233,12 +7388,53 @@ viendra	przychodzić
 viendrons	przychodzić
 viendrez	przychodzić
 viendront	przychodzić
+viendrais	przychodzić
+viendrait	przychodzić
+viendrions	przychodzić
+viendriez	przychodzić
+viendraient	przychodzić
+vienne	przychodzić
+viennes	przychodzić
+vinsse	przychodzić
+vinsses	przychodzić
+vînt	przychodzić
+vinssions	przychodzić
+vinssiez	przychodzić
+vinssent	przychodzić
 étant	być
+suis	być
+sommes	być
+êtes	być
+sont	być
+étais	być
+était	być
+étions	być
+étiez	być
+étaient	być
+fus	być
+fûmes	być
+fûtes	być
+furent	być
 serai	być
 seras	być
 serons	być
 serez	być
 seront	być
+serais	być
+serait	być
+serions	być
+seriez	być
+seraient	być
+sois	być
+soyons	być
+soyez	być
+soient	być
+fusse	być
+fusses	być
+fût	być
+fussions	być
+fussiez	być
+fussent	być
 végétarisme	wegetarianizm
 junker	junkier
 falaise	klif
@@ -7267,28 +7463,111 @@ millénaire	tysiącletni
 revêtement	wykładzina
 tondeuse	postrzygaczka
 tenu	trzymać
+tiens	trzymać
+tient	trzymać
+tenons	trzymać
+tenez	trzymać
+tiennent	trzymać
+tenais	trzymać
+tenait	trzymać
+tenions	trzymać
+teniez	trzymać
+tenaient	trzymać
+tins	trzymać
+tînmes	trzymać
+tîntes	trzymać
+tinrent	trzymać
 tiendrai	trzymać
 tiendras	trzymać
 tiendra	trzymać
 tiendrons	trzymać
 tiendrez	trzymać
 tiendront	trzymać
+tiendrais	trzymać
+tiendrait	trzymać
+tiendrions	trzymać
+tiendriez	trzymać
+tiendraient	trzymać
+tienne	trzymać
+tiennes	trzymać
+tinsse	trzymać
+tinsses	trzymać
+tînt	trzymać
+tinssions	trzymać
+tinssiez	trzymać
+tinssent	trzymać
 contenant	zawierać
 contenu	zawierać
+contiens	zawierać
+contient	zawierać
+contenons	zawierać
+contenez	zawierać
+contiennent	zawierać
+contenais	zawierać
+contenait	zawierać
+contenions	zawierać
+conteniez	zawierać
+contenaient	zawierać
+contins	zawierać
+contint	zawierać
+contînmes	zawierać
+contîntes	zawierać
+continrent	zawierać
 contiendrai	zawierać
 contiendras	zawierać
 contiendra	zawierać
 contiendrons	zawierać
 contiendrez	zawierać
 contiendront	zawierać
+contiendrais	zawierać
+contiendrait	zawierać
+contiendrions	zawierać
+contiendriez	zawierać
+contiendraient	zawierać
+contienne	zawierać
+contiennes	zawierać
+continsse	zawierać
+continsses	zawierać
+contînt	zawierać
+continssions	zawierać
+continssiez	zawierać
+continssent	zawierać
 entretenant	podtrzymać
 entretenu	podtrzymać
+entretiens	podtrzymać
+entretient	podtrzymać
+entretenons	podtrzymać
+entretenez	podtrzymać
+entretiennent	podtrzymać
+entretenais	podtrzymać
+entretenait	podtrzymać
+entretenions	podtrzymać
+entreteniez	podtrzymać
+entretenaient	podtrzymać
+entretins	podtrzymać
+entretint	podtrzymać
+entretînmes	podtrzymać
+entretîntes	podtrzymać
+entretinrent	podtrzymać
 entretiendrai	podtrzymać
 entretiendras	podtrzymać
 entretiendra	podtrzymać
 entretiendrons	podtrzymać
 entretiendrez	podtrzymać
 entretiendront	podtrzymać
+entretiendrais	podtrzymać
+entretiendrait	podtrzymać
+entretiendrions	podtrzymać
+entretiendriez	podtrzymać
+entretiendraient	podtrzymać
+entretienne	podtrzymać
+entretiennes	podtrzymać
+entretinsse	podtrzymać
+entretinsses	podtrzymać
+entretînt	podtrzymać
+entretinssions	podtrzymać
+entretinssiez	podtrzymać
+entretinssent	podtrzymać
 président	prezydent
 vice-président	wiceprezydent
 éluder	unikać
@@ -7320,79 +7599,328 @@ mariage	małżeństwo
 satan	szatan
 pion	pion
 revenant	wracać
+reviens	wracać
+revient	wracać
+revenons	wracać
+revenez	wracać
+reviennent	wracać
+revenais	wracać
+revenait	wracać
+revenions	wracać
+reveniez	wracać
+revenaient	wracać
+revins	wracać
+revint	wracać
+revînmes	wracać
+revîntes	wracać
+revinrent	wracać
 reviendrai	wracać
 reviendras	wracać
 reviendra	wracać
 reviendrons	wracać
 reviendrez	wracać
 reviendront	wracać
+reviendrais	wracać
+reviendrait	wracać
+reviendrions	wracać
+reviendriez	wracać
+reviendraient	wracać
+revienne	wracać
+reviennes	wracać
+revinsse	wracać
+revinsses	wracać
+revînt	wracać
+revinssions	wracać
+revinssiez	wracać
+revinssent	wracać
 ayant	mieć
 ayant	posiadacz
+avons	mieć
+avez	mieć
+avais	mieć
+avait	mieć
+avions	mieć
+aviez	mieć
+avaient	mieć
+eus	mieć
+eut	mieć
+eûmes	mieć
+eûtes	mieć
+eurent	mieć
 aurai	mieć
 auras	mieć
 aurons	mieć
 aurez	mieć
 auront	mieć
+aurais	mieć
+aurait	mieć
+aurions	mieć
+auriez	mieć
+auraient	mieć
+aie	mieć
+aies	mieć
+ait	mieć
+ayons	mieć
+ayez	mieć
+aient	mieć
+eusse	mieć
+eusses	mieć
+eût	mieć
+eussions	mieć
+eussiez	mieć
+eussent	mieć
 buvant	pić
+buvons	pić
+buvez	pić
+boivent	pić
+buvais	pić
+buvait	pić
+buvions	pić
+buviez	pić
+buvaient	pić
+bûmes	pić
+bûtes	pić
+burent	pić
 boirai	pić
 boiras	pić
 boira	pić
 boirons	pić
 boirez	pić
 boiront	pić
+boirais	pić
+boirait	pić
+boirions	pić
+boiriez	pić
+boiraient	pić
+boive	pić
+boives	pić
+busse	pić
+busses	pić
+bût	pić
+bussions	pić
+bussiez	pić
+bussent	pić
 faisant	robić
 fait	robić
+fais	robić
+faisons	robić
+faites	robić
+faisais	robić
+faisait	robić
+faisions	robić
+faisiez	robić
+faisaient	robić
+fîmes	robić
+fîtes	robić
+firent	robić
 ferai	robić
 feras	robić
 ferons	robić
 ferez	robić
 feront	robić
+ferais	robić
+ferait	robić
+ferions	robić
+feriez	robić
+feraient	robić
+fasse	robić
+fasses	robić
+fassions	robić
+fassiez	robić
+fassent	robić
+fisses	robić
+fît	robić
+fissions	robić
+fissiez	robić
+fissent	robić
 refaisant	przerabiać
 refait	przerabiać
+refais	przerabiać
+refaisons	przerabiać
+refaites	przerabiać
+refont	przerabiać
+refaisais	przerabiać
+refaisait	przerabiać
+refaisions	przerabiać
+refaisiez	przerabiać
+refaisaient	przerabiać
+refis	przerabiać
+refit	przerabiać
+refîmes	przerabiać
+refîtes	przerabiać
+refirent	przerabiać
 referai	przerabiać
 referas	przerabiać
 refera	przerabiać
 referons	przerabiać
 referez	przerabiać
 referont	przerabiać
+referais	przerabiać
+referait	przerabiać
+referions	przerabiać
+referiez	przerabiać
+referaient	przerabiać
+refasse	przerabiać
+refasses	przerabiać
+refassions	przerabiać
+refassiez	przerabiać
+refassent	przerabiać
+refisse	przerabiać
+refisses	przerabiać
+refît	przerabiać
+refissions	przerabiać
+refissiez	przerabiać
+refissent	przerabiać
 satisfaisant	zadowalać
 satisfait	zadowalać
+satisfais	zadowalać
+satisfaisons	zadowalać
+satisfaites	zadowalać
+satisfont	zadowalać
+satisfaisais	zadowalać
+satisfaisait	zadowalać
+satisfaisions	zadowalać
+satisfaisiez	zadowalać
+satisfaisaient	zadowalać
+satisfis	zadowalać
+satisfit	zadowalać
+satisfîmes	zadowalać
+satisfîtes	zadowalać
+satisfirent	zadowalać
 satisferai	zadowalać
 satisferas	zadowalać
 satisfera	zadowalać
 satisferons	zadowalać
 satisferez	zadowalać
 satisferont	zadowalać
+satisferais	zadowalać
+satisferait	zadowalać
+satisferions	zadowalać
+satisferiez	zadowalać
+satisferaient	zadowalać
+satisfasse	zadowalać
+satisfasses	zadowalać
+satisfassions	zadowalać
+satisfassiez	zadowalać
+satisfassent	zadowalać
+satisfisse	zadowalać
+satisfisses	zadowalać
+satisfît	zadowalać
+satisfissions	zadowalać
+satisfissiez	zadowalać
+satisfissent	zadowalać
 apiculteur	pszczelarz
 entendant	słuchać
 entendu	słuchać
+entends	słuchać
+entend	słuchać
+entendons	słuchać
+entendez	słuchać
+entendent	słuchać
+entendais	słuchać
+entendait	słuchać
+entendions	słuchać
+entendiez	słuchać
+entendaient	słuchać
+entendis	słuchać
+entendit	słuchać
+entendîmes	słuchać
+entendîtes	słuchać
+entendirent	słuchać
 entendrai	słuchać
 entendras	słuchać
 entendra	słuchać
 entendrons	słuchać
 entendrez	słuchać
 entendront	słuchać
+entendrais	słuchać
+entendrait	słuchać
+entendrions	słuchać
+entendriez	słuchać
+entendraient	słuchać
+entende	słuchać
+entendes	słuchać
+entendisse	słuchać
+entendisses	słuchać
+entendît	słuchać
+entendissions	słuchać
+entendissiez	słuchać
+entendissent	słuchać
 croyant	wierzyć
 croyant	wierzący
 cru	wierzyć
 cru	surowy
 cru	plantacja winorośli
+crois	wierzyć
+croit	wierzyć
+croyons	wierzyć
+croyez	wierzyć
+croient	wierzyć
+croyais	wierzyć
+croyait	wierzyć
+croyions	wierzyć
+croyiez	wierzyć
+croyaient	wierzyć
+crus	wierzyć
+crut	wierzyć
+crûmes	wierzyć
+crûtes	wierzyć
+crurent	wierzyć
 croirai	wierzyć
 croiras	wierzyć
 croira	wierzyć
 croirons	wierzyć
 croirez	wierzyć
 croiront	wierzyć
+croirais	wierzyć
+croirait	wierzyć
+croirions	wierzyć
+croiriez	wierzyć
+croiraient	wierzyć
+croie	wierzyć
+croies	wierzyć
+crusse	wierzyć
+crusses	wierzyć
+crût	wierzyć
+crussions	wierzyć
+crussiez	wierzyć
+crussent	wierzyć
 devant	przed
 devant	przodem
 devant	przód
 devant	musieć
+devons	musieć
+devez	musieć
+doivent	musieć
+devais	musieć
+devait	musieć
+devions	musieć
+deviez	musieć
+devaient	musieć
+dus	musieć
+dut	musieć
+dûmes	musieć
+dûtes	musieć
+durent	musieć
 devrai	musieć
 devras	musieć
 devra	musieć
 devrons	musieć
 devrez	musieć
 devront	musieć
+devrais	musieć
+devrait	musieć
+devrions	musieć
+devriez	musieć
+devraient	musieć
+doive	musieć
+doives	musieć
+dusse	musieć
+dusses	musieć
+dût	musieć
+dussions	musieć
+dussiez	musieć
+dussent	musieć
 cuire	gotować
 cuire	gotować się
 cuire	gotować się
@@ -7443,7 +7971,7 @@ astrolabe	astrolabium
 assimilation	asymilacja
 augite	augit
 autosuggestion	autosugestia
-avatar	w hinduizmie
+avatar	awatar
 nitrate	azotan
 ballade	ballada
 baryon	barion
@@ -7540,6 +8068,7 @@ profitable	zyskowny
 rossignol	słowik
 abasie	abazja
 abattu	zmęczony
+abattu	obalić
 apathique	apatyczny
 acrophobie	akrofobia
 phobie	fobia
@@ -7691,28 +8220,111 @@ nitrile	nitryl
 nuclide	nuklid
 obtenant	otrzymać
 obtenu	otrzymać
+obtiens	otrzymać
+obtient	otrzymać
+obtenons	otrzymać
+obtenez	otrzymać
+obtiennent	otrzymać
+obtenais	otrzymać
+obtenait	otrzymać
+obtenions	otrzymać
+obteniez	otrzymać
+obtenaient	otrzymać
+obtins	otrzymać
+obtint	otrzymać
+obtînmes	otrzymać
+obtîntes	otrzymać
+obtinrent	otrzymać
 obtiendrai	otrzymać
 obtiendras	otrzymać
 obtiendra	otrzymać
 obtiendrons	otrzymać
 obtiendrez	otrzymać
 obtiendront	otrzymać
+obtiendrais	otrzymać
+obtiendrait	otrzymać
+obtiendrions	otrzymać
+obtiendriez	otrzymać
+obtiendraient	otrzymać
+obtienne	otrzymać
+obtiennes	otrzymać
+obtinsse	otrzymać
+obtinsses	otrzymać
+obtînt	otrzymać
+obtinssions	otrzymać
+obtinssiez	otrzymać
+obtinssent	otrzymać
 parvenant	dojść
+parviens	dojść
+parvient	dojść
+parvenons	dojść
+parvenez	dojść
+parviennent	dojść
+parvenais	dojść
+parvenait	dojść
+parvenions	dojść
+parveniez	dojść
+parvenaient	dojść
+parvins	dojść
+parvint	dojść
+parvînmes	dojść
+parvîntes	dojść
+parvinrent	dojść
 parviendrai	dojść
 parviendras	dojść
 parviendra	dojść
 parviendrons	dojść
 parviendrez	dojść
 parviendront	dojść
+parviendrais	dojść
+parviendrait	dojść
+parviendrions	dojść
+parviendriez	dojść
+parviendraient	dojść
+parvienne	dojść
+parviennes	dojść
+parvinsse	dojść
+parvinsses	dojść
+parvînt	dojść
+parvinssions	dojść
+parvinssiez	dojść
+parvinssent	dojść
 cuisant	dotkliwy
 cuisant	gotować
 cuit	gotować
+cuis	gotować
+cuisons	gotować
+cuisez	gotować
+cuisent	gotować
+cuisais	gotować
+cuisait	gotować
+cuisions	gotować
+cuisiez	gotować
+cuisaient	gotować
+cuisis	gotować
+cuisit	gotować
+cuisîmes	gotować
+cuisîtes	gotować
+cuisirent	gotować
 cuirai	gotować
 cuiras	gotować
 cuira	gotować
 cuirons	gotować
 cuirez	gotować
 cuiront	gotować
+cuirais	gotować
+cuirait	gotować
+cuirions	gotować
+cuiriez	gotować
+cuiraient	gotować
+cuise	gotować
+cuises	gotować
+cuisisse	gotować
+cuisisses	gotować
+cuisît	gotować
+cuisissions	gotować
+cuisissiez	gotować
+cuisissent	gotować
 rite	rytuał
 interaction	oddziaływanie
 antidote	odtrutka
@@ -7738,9 +8350,11 @@ intensément	intensywnie
 maintenir	utrzymać
 maintenir	utrzymać się
 animé	żywy
+animé	ożywiać
 ancienneté	staż
 dépendre	zależeć
 durée	okres
+durée	trwać
 travesti	transwestyta
 grange	szopa
 bactérien	bakteryjny
@@ -7751,6 +8365,7 @@ délinquant	przestępczy
 démission	dymisja
 fatigué	zmęczony
 épuisé	wyczerpany
+épuisé	wykończyć
 gratuitement	za darmo
 contrôle	kontrola
 contrôle	kontrolować
@@ -7785,6 +8400,7 @@ opiniâtreté	krnąbrność
 pénitencier	zakład karny
 processeur	procesor
 rangée	szereg
+rangée	ustawić rzędem
 quinzième	piętnasty
 péjoratif	pejoratywny
 plébiscite	plebiscyt
@@ -7850,6 +8466,7 @@ statue	statua
 payer	płacić
 entrepreneurial	przedsiębiorczy
 assistant	asystent
+assistant	asystować
 lotus	lotos
 irritation	irytacja
 insane	szalony
@@ -7860,6 +8477,7 @@ violent	gwałtowny
 automobiliste	kierowca
 passant	uczęszczany
 passant	przechodzień
+passant	przejść
 passe	ciąg
 passe	przejść
 passionner	roznamiętniać
@@ -7950,6 +8568,7 @@ instant	chwila
 pantoprazole	pantoprazol
 parade	parada
 passivation	pasywacja
+patina	jeździć na łyżwach
 pentazocine	pentazocyna
 pentose	pentoza
 pesticide	pestycyd
@@ -8113,6 +8732,7 @@ joint	połączenie
 joint	złączony
 cité-dortoir	miasto-sypialnia
 remise	postawienie
+remise	odkładać
 cape	peleryna
 planétarium	planetarium
 homosexualité	homoseksualizm
@@ -8166,69 +8786,293 @@ certainement	na pewno
 sombre	ciemny
 détenant	zatrzymać
 détenu	zatrzymać
+détiens	zatrzymać
+détient	zatrzymać
+détenons	zatrzymać
+détenez	zatrzymać
+détiennent	zatrzymać
+détenais	zatrzymać
+détenait	zatrzymać
+détenions	zatrzymać
+déteniez	zatrzymać
+détenaient	zatrzymać
+détins	zatrzymać
+détint	zatrzymać
+détînmes	zatrzymać
+détîntes	zatrzymać
+détinrent	zatrzymać
 détiendrai	zatrzymać
 détiendras	zatrzymać
 détiendra	zatrzymać
 détiendrons	zatrzymać
 détiendrez	zatrzymać
 détiendront	zatrzymać
+détiendrais	zatrzymać
+détiendrait	zatrzymać
+détiendrions	zatrzymać
+détiendriez	zatrzymać
+détiendraient	zatrzymać
+détienne	zatrzymać
+détiennes	zatrzymać
+détinsse	zatrzymać
+détinsses	zatrzymać
+détînt	zatrzymać
+détinssions	zatrzymać
+détinssiez	zatrzymać
+détinssent	zatrzymać
 maintenu	utrzymać
+maintiens	utrzymać
+maintient	utrzymać
+maintenons	utrzymać
+maintenez	utrzymać
+maintiennent	utrzymać
+maintenais	utrzymać
+maintenait	utrzymać
+maintenions	utrzymać
+mainteniez	utrzymać
+maintenaient	utrzymać
+maintins	utrzymać
+maintint	utrzymać
+maintînmes	utrzymać
+maintîntes	utrzymać
+maintinrent	utrzymać
 maintiendrai	utrzymać
 maintiendras	utrzymać
 maintiendra	utrzymać
 maintiendrons	utrzymać
 maintiendrez	utrzymać
 maintiendront	utrzymać
+maintiendrais	utrzymać
+maintiendrait	utrzymać
+maintiendrions	utrzymać
+maintiendriez	utrzymać
+maintiendraient	utrzymać
+maintienne	utrzymać
+maintiennes	utrzymać
+maintinsse	utrzymać
+maintinsses	utrzymać
+maintînt	utrzymać
+maintinssions	utrzymać
+maintinssiez	utrzymać
+maintinssent	utrzymać
 retenant	zachowywać
 retenu	zachowywać
+retiens	zachowywać
+retient	zachowywać
+retenons	zachowywać
+retenez	zachowywać
+retiennent	zachowywać
+retenais	zachowywać
+retenait	zachowywać
+retenions	zachowywać
+reteniez	zachowywać
+retenaient	zachowywać
+retins	zachowywać
+retint	zachowywać
+retînmes	zachowywać
+retîntes	zachowywać
+retinrent	zachowywać
 retiendrai	zachowywać
 retiendras	zachowywać
 retiendra	zachowywać
 retiendrons	zachowywać
 retiendrez	zachowywać
 retiendront	zachowywać
+retiendrais	zachowywać
+retiendrait	zachowywać
+retiendrions	zachowywać
+retiendriez	zachowywać
+retiendraient	zachowywać
+retienne	zachowywać
+retiennes	zachowywać
+retinsse	zachowywać
+retinsses	zachowywać
+retînt	zachowywać
+retinssions	zachowywać
+retinssiez	zachowywać
+retinssent	zachowywać
 prévenant	uprzedzać
 prévenu	uprzedzać
 prévenu	uprzedzony
 prévenu	oskarżony
+préviens	uprzedzać
+prévient	uprzedzać
+prévenons	uprzedzać
+prévenez	uprzedzać
+préviennent	uprzedzać
+prévenais	uprzedzać
+prévenait	uprzedzać
+prévenions	uprzedzać
+préveniez	uprzedzać
+prévenaient	uprzedzać
+prévins	uprzedzać
+prévint	uprzedzać
+prévînmes	uprzedzać
+prévîntes	uprzedzać
+prévinrent	uprzedzać
 préviendrai	uprzedzać
 préviendras	uprzedzać
 préviendra	uprzedzać
 préviendrons	uprzedzać
 préviendrez	uprzedzać
 préviendront	uprzedzać
+préviendrais	uprzedzać
+préviendrait	uprzedzać
+préviendrions	uprzedzać
+préviendriez	uprzedzać
+préviendraient	uprzedzać
+prévienne	uprzedzać
+préviennes	uprzedzać
+prévinsse	uprzedzać
+prévinsses	uprzedzać
+prévînt	uprzedzać
+prévinssions	uprzedzać
+prévinssiez	uprzedzać
+prévinssent	uprzedzać
 provenant	pochodzić
 provenu	pochodzić
+proviens	pochodzić
+provient	pochodzić
+provenons	pochodzić
+provenez	pochodzić
+proviennent	pochodzić
+provenais	pochodzić
+provenait	pochodzić
+provenions	pochodzić
+proveniez	pochodzić
+provenaient	pochodzić
+provins	pochodzić
+provint	pochodzić
+provînmes	pochodzić
+provîntes	pochodzić
+provinrent	pochodzić
 proviendrai	pochodzić
 proviendras	pochodzić
 proviendra	pochodzić
 proviendrons	pochodzić
 proviendrez	pochodzić
 proviendront	pochodzić
+proviendrais	pochodzić
+proviendrait	pochodzić
+proviendrions	pochodzić
+proviendriez	pochodzić
+proviendraient	pochodzić
+provienne	pochodzić
+proviennes	pochodzić
+provinsse	pochodzić
+provinsses	pochodzić
+provînt	pochodzić
+provinssions	pochodzić
+provinssiez	pochodzić
+provinssent	pochodzić
 subvenant	dopomagać
 subvenu	dopomagać
+subviens	dopomagać
+subvient	dopomagać
+subvenons	dopomagać
+subvenez	dopomagać
+subviennent	dopomagać
+subvenais	dopomagać
+subvenait	dopomagać
+subvenions	dopomagać
+subveniez	dopomagać
+subvenaient	dopomagać
+subvins	dopomagać
+subvint	dopomagać
+subvînmes	dopomagać
+subvîntes	dopomagać
+subvinrent	dopomagać
 subviendrai	dopomagać
 subviendras	dopomagać
 subviendra	dopomagać
 subviendrons	dopomagać
 subviendrez	dopomagać
 subviendront	dopomagać
+subviendrais	dopomagać
+subviendrait	dopomagać
+subviendrions	dopomagać
+subviendriez	dopomagać
+subviendraient	dopomagać
+subvienne	dopomagać
+subviennes	dopomagać
+subvinsse	dopomagać
+subvinsses	dopomagać
+subvînt	dopomagać
+subvinssions	dopomagać
+subvinssiez	dopomagać
+subvinssent	dopomagać
 survenant	nadejść
 survenu	nadejść
+surviens	nadejść
+survient	nadejść
+survenons	nadejść
+survenez	nadejść
+surviennent	nadejść
+survenais	nadejść
+survenait	nadejść
+survenions	nadejść
+surveniez	nadejść
+survenaient	nadejść
+survins	nadejść
+survint	nadejść
+survînmes	nadejść
+survîntes	nadejść
+survinrent	nadejść
 surviendrai	nadejść
 surviendras	nadejść
 surviendra	nadejść
 surviendrons	nadejść
 surviendrez	nadejść
 surviendront	nadejść
+surviendrais	nadejść
+surviendrait	nadejść
+surviendrions	nadejść
+surviendriez	nadejść
+surviendraient	nadejść
+survienne	nadejść
+surviennes	nadejść
+survinsse	nadejść
+survinsses	nadejść
+survînt	nadejść
+survinssions	nadejść
+survinssiez	nadejść
+survinssent	nadejść
 convenant	odpowiadać
 convenu	odpowiadać
+conviens	odpowiadać
+convient	odpowiadać
+convenons	odpowiadać
+convenez	odpowiadać
+conviennent	odpowiadać
+convenais	odpowiadać
+convenait	odpowiadać
+convenions	odpowiadać
+conveniez	odpowiadać
+convenaient	odpowiadać
+convins	odpowiadać
+convint	odpowiadać
+convînmes	odpowiadać
+convîntes	odpowiadać
+convinrent	odpowiadać
 conviendrai	odpowiadać
 conviendras	odpowiadać
 conviendra	odpowiadać
 conviendrons	odpowiadać
 conviendrez	odpowiadać
 conviendront	odpowiadać
+conviendrais	odpowiadać
+conviendrait	odpowiadać
+conviendrions	odpowiadać
+conviendriez	odpowiadać
+conviendraient	odpowiadać
+convienne	odpowiadać
+conviennes	odpowiadać
+convinsse	odpowiadać
+convinsses	odpowiadać
+convînt	odpowiadać
+convinssions	odpowiadać
+convinssiez	odpowiadać
+convinssent	odpowiadać
 businessman	przedsiębiorca
 -er	…tworzący bezokoliczniki czasowników
 transept	transept
@@ -8246,15 +9090,18 @@ extraordinaire	wyjątkowy
 atypique	nietypowy
 énorme	ogromny
 étourdissant	ogłuszający
+étourdissant	ogłuszać
 exceptionnel	wyjątkowy
 phénoménal	wyjątkowy
 inouï	niebywały
 génial	genialny
 achevé	ukończony
+achevé	dobić
 délicieux	cudowny
 savoureux	smaczny
 merveilleux	niezwykły
 dégoûtant	obrzydliwy
+dégoûtant	brzydzić
 obscène	obsceniczny
 biscornu	dziwny
 farfelu	postrzelony
@@ -8264,19 +9111,25 @@ rationnel	racjonalny
 conséquent	konsekwentny
 méthodique	metodyczny
 réfléchi	przemyślany
+réfléchi	odbijać
 irréfléchi	nieprzemyślany
 irraisonné	nieuzasadniony
 délibéré	umyślny
+délibéré	obradować
 voulu	chciany
+voulu	chcieć
 marrant	śmieszny
 ennuyeux	kłopotliwy
 déplaisant	nieprzyjemny
+déplaisant	nie podobać się
 comique	komiczny
 comique	komik
 amusant	zabawny
+amusant	rozweselić
 grisâtre	szarawy
 désopilant	zabawny
 désolant	smutny
+désolant	pustoszyć / spustoszyć
 glauque	koloru morskiego
 guilleret	wesoły
 folâtre	figlarny
@@ -8286,6 +9139,7 @@ cadence	takt
 orin	bojrep
 couchant	kładący się
 couchant	zachód słońca
+couchant	kłaść
 réticulocyte	retikulocyt
 erythropoïèse	erytropoeza
 hémolyse	hemoliza
@@ -8437,6 +9291,7 @@ irréligion	niereligijność
 appréciation	ocena
 embryologie	embriologia
 convaincu	przekonujący
+convaincu	przekonywać
 historique	historyczny
 hasardeux	ryzykowny
 interlope	podejrzany
@@ -8489,7 +9344,21 @@ numérateur	licznik
 numéro	numer
 tendant	napiąć
 tendu	napiąć
+tends	napiąć
 obéissance	posłuszeństwo
+tendons	napiąć
+tendez	napiąć
+tendent	napiąć
+tendais	napiąć
+tendait	napiąć
+tendions	napiąć
+tendiez	napiąć
+tendaient	napiąć
+tendis	napiąć
+tendit	napiąć
+tendîmes	napiąć
+tendîtes	napiąć
+tendirent	napiąć
 tendrai	napiąć
 tendras	napiąć
 tendra	napiąć
@@ -8498,13 +9367,39 @@ tendrez	napiąć
 nouvelle	wiadomość
 nouvelle	nowy
 tendront	napiąć
+tendrais	napiąć
+tendrait	napiąć
+tendrions	napiąć
+tendriez	napiąć
 noyade	utonięcie
+tendraient	napiąć
+tendes	napiąć
+tendisse	napiąć
+tendisses	napiąć
+tendît	napiąć
+tendissions	napiąć
+tendissiez	napiąć
+tendissent	napiąć
 attendu	czekać
+attends	czekać
 obscurcir	zaciemniać
+attendons	czekać
+attendez	czekać
+attendent	czekać
+attendais	czekać
 officier	oficer
 officier	odprawiać nabożeństwo
+attendait	czekać
+attendions	czekać
+attendiez	czekać
+attendaient	czekać
+attendis	czekać
 odieux	ohydny
+attendit	czekać
+attendîmes	czekać
 onguent	maść
+attendîtes	czekać
+attendirent	czekać
 attendrai	czekać
 attendras	czekać
 attendra	czekać
@@ -8512,47 +9407,205 @@ attendrons	czekać
 onéreux	kosztowny
 attendrez	czekać
 attendront	czekać
+attendrais	czekać
+attendrait	czekać
+attendrions	czekać
 orbite	orbita
+attendriez	czekać
+attendraient	czekać
+attendes	czekać
 originel	pierwotny
+attendisse	czekać
+attendisses	czekać
+attendît	czekać
+attendissions	czekać
+attendissiez	czekać
+attendissent	czekać
 détendant	rozprężyć
 détendu	rozprężyć
+détends	rozprężyć
+détend	rozprężyć
+détendons	rozprężyć
+détendez	rozprężyć
+détendent	rozprężyć
+détendais	rozprężyć
+détendait	rozprężyć
+détendions	rozprężyć
+détendiez	rozprężyć
+détendaient	rozprężyć
+détendis	rozprężyć
+détendit	rozprężyć
+détendîmes	rozprężyć
+détendîtes	rozprężyć
+détendirent	rozprężyć
 détendrai	rozprężyć
 détendras	rozprężyć
 détendra	rozprężyć
 détendrons	rozprężyć
 détendrez	rozprężyć
 détendront	rozprężyć
+détendrais	rozprężyć
+détendrait	rozprężyć
+détendrions	rozprężyć
+détendriez	rozprężyć
+détendraient	rozprężyć
+détende	rozprężyć
+détendes	rozprężyć
+détendisse	rozprężyć
+détendisses	rozprężyć
+détendît	rozprężyć
+détendissions	rozprężyć
+détendissiez	rozprężyć
+détendissent	rozprężyć
 retendant	napiąć/napinać ponownie
 retendu	napiąć/napinać ponownie
+retends	napiąć/napinać ponownie
+retend	napiąć/napinać ponownie
+retendons	napiąć/napinać ponownie
+retendez	napiąć/napinać ponownie
+retendent	napiąć/napinać ponownie
+retendais	napiąć/napinać ponownie
+retendait	napiąć/napinać ponownie
+retendions	napiąć/napinać ponownie
+retendiez	napiąć/napinać ponownie
+retendaient	napiąć/napinać ponownie
+retendis	napiąć/napinać ponownie
+retendit	napiąć/napinać ponownie
+retendîmes	napiąć/napinać ponownie
+retendîtes	napiąć/napinać ponownie
+retendirent	napiąć/napinać ponownie
 retendrai	napiąć/napinać ponownie
 retendras	napiąć/napinać ponownie
 retendra	napiąć/napinać ponownie
 retendrons	napiąć/napinać ponownie
 retendrez	napiąć/napinać ponownie
 retendront	napiąć/napinać ponownie
+retendrais	napiąć/napinać ponownie
+retendrait	napiąć/napinać ponownie
+retendrions	napiąć/napinać ponownie
+retendriez	napiąć/napinać ponownie
+retendraient	napiąć/napinać ponownie
+retende	napiąć/napinać ponownie
+retendes	napiąć/napinać ponownie
+retendisse	napiąć/napinać ponownie
+retendisses	napiąć/napinać ponownie
+retendît	napiąć/napinać ponownie
+retendissions	napiąć/napinać ponownie
+retendissiez	napiąć/napinać ponownie
+retendissent	napiąć/napinać ponownie
 défaisant	niszczyć/zniszczyć
 défait	niszczyć/zniszczyć
+défais	niszczyć/zniszczyć
+défaisons	niszczyć/zniszczyć
+défaites	niszczyć/zniszczyć
+défont	niszczyć/zniszczyć
+défaisais	niszczyć/zniszczyć
+défaisait	niszczyć/zniszczyć
+défaisions	niszczyć/zniszczyć
+défaisiez	niszczyć/zniszczyć
+défaisaient	niszczyć/zniszczyć
+défis	niszczyć/zniszczyć
+défit	niszczyć/zniszczyć
+défîmes	niszczyć/zniszczyć
+défîtes	niszczyć/zniszczyć
+défirent	niszczyć/zniszczyć
 déferai	niszczyć/zniszczyć
 déferas	niszczyć/zniszczyć
 défera	niszczyć/zniszczyć
 déferons	niszczyć/zniszczyć
 déferez	niszczyć/zniszczyć
 déferont	niszczyć/zniszczyć
+déferais	niszczyć/zniszczyć
+déferait	niszczyć/zniszczyć
+déferions	niszczyć/zniszczyć
+déferiez	niszczyć/zniszczyć
+déferaient	niszczyć/zniszczyć
+défasse	niszczyć/zniszczyć
+défasses	niszczyć/zniszczyć
+défassions	niszczyć/zniszczyć
+défassiez	niszczyć/zniszczyć
+défassent	niszczyć/zniszczyć
+défisse	niszczyć/zniszczyć
+défisses	niszczyć/zniszczyć
+défît	niszczyć/zniszczyć
+défissions	niszczyć/zniszczyć
+défissiez	niszczyć/zniszczyć
+défissent	niszczyć/zniszczyć
 parfaisant	wykańczać/wykończyć
+parfais	wykańczać/wykończyć
+parfaisons	wykańczać/wykończyć
+parfaites	wykańczać/wykończyć
+parfont	wykańczać/wykończyć
+parfaisais	wykańczać/wykończyć
+parfaisait	wykańczać/wykończyć
+parfaisions	wykańczać/wykończyć
+parfaisiez	wykańczać/wykończyć
+parfaisaient	wykańczać/wykończyć
+parfis	wykańczać/wykończyć
+parfit	wykańczać/wykończyć
+parfîmes	wykańczać/wykończyć
+parfîtes	wykańczać/wykończyć
+parfirent	wykańczać/wykończyć
 parferai	wykańczać/wykończyć
 parferas	wykańczać/wykończyć
 parfera	wykańczać/wykończyć
 parferons	wykańczać/wykończyć
 parferez	wykańczać/wykończyć
 parferont	wykańczać/wykończyć
+parferais	wykańczać/wykończyć
+parferait	wykańczać/wykończyć
+parferions	wykańczać/wykończyć
+parferiez	wykańczać/wykończyć
+parferaient	wykańczać/wykończyć
+parfasse	wykańczać/wykończyć
+parfasses	wykańczać/wykończyć
+parfassions	wykańczać/wykończyć
+parfassiez	wykańczać/wykończyć
+parfassent	wykańczać/wykończyć
+parfisse	wykańczać/wykończyć
+parfisses	wykańczać/wykończyć
+parfît	wykańczać/wykończyć
+parfissions	wykańczać/wykończyć
+parfissiez	wykańczać/wykończyć
+parfissent	wykańczać/wykończyć
 redéfaisant	pruć/spruć ponownie
 redéfait	pruć/spruć ponownie
+redéfais	pruć/spruć ponownie
+redéfaisons	pruć/spruć ponownie
+redéfaites	pruć/spruć ponownie
+redéfont	pruć/spruć ponownie
+redéfaisais	pruć/spruć ponownie
+redéfaisait	pruć/spruć ponownie
+redéfaisions	pruć/spruć ponownie
+redéfaisiez	pruć/spruć ponownie
+redéfaisaient	pruć/spruć ponownie
+redéfis	pruć/spruć ponownie
+redéfit	pruć/spruć ponownie
+redéfîmes	pruć/spruć ponownie
+redéfîtes	pruć/spruć ponownie
+redéfirent	pruć/spruć ponownie
 redéferai	pruć/spruć ponownie
 redéferas	pruć/spruć ponownie
 redéfera	pruć/spruć ponownie
 redéferons	pruć/spruć ponownie
 redéferez	pruć/spruć ponownie
 redéferont	pruć/spruć ponownie
+redéferais	pruć/spruć ponownie
+redéferait	pruć/spruć ponownie
+redéferions	pruć/spruć ponownie
+redéferiez	pruć/spruć ponownie
+redéferaient	pruć/spruć ponownie
+redéfasse	pruć/spruć ponownie
+redéfasses	pruć/spruć ponownie
+redéfassions	pruć/spruć ponownie
+redéfassiez	pruć/spruć ponownie
+redéfassent	pruć/spruć ponownie
+redéfisse	pruć/spruć ponownie
+redéfisses	pruć/spruć ponownie
+redéfît	pruć/spruć ponownie
+redéfissions	pruć/spruć ponownie
+redéfissiez	pruć/spruć ponownie
+redéfissent	pruć/spruć ponownie
 mob	motorower
 omniprésent	wszechobecny
 omniprésence	wszechobecność
@@ -8705,6 +9758,7 @@ documentaliste	dokumentalistka
 châtaignier	kasztanowiec
 fibreux	włóknisty
 mélisse	melisa
+psychoactive	psychoaktywny
 sexuellement	seksualnie
 attirant	pociągający
 avantageusement	korzystnie
@@ -8778,10 +9832,12 @@ uruguayen	urugwajski
 verbe	czasownik
 vandaliser	niszczyć
 noire	ćwierćnuta
+noire	czarny
 microbe	mikrob
 menuisier	stolarz
 mendier	żebrać
 mendiant	żebrak
+mendiant	żebrać
 révélation	rewelacja
 anarchiste	anarchista
 anarchiste	anarchistka
@@ -8804,11 +9860,13 @@ opportuniste	oportunistyczny
 cadavre	trup
 meneur	przywódca
 végétarienne	wegetarianka
+végétarienne	bezmięsny
 menacer	grozić
 expédier	wysyłać
 expédient	stosowny
 expédient	środek zaradczy
 exaspérant	oburzający
+exaspérant	oburzać
 exaspérer	oburzać
 anarchisme	anarchizm
 empêcher	przeszkadzać
@@ -8886,6 +9944,7 @@ santé	zdrowie
 examinateur	egzaminator
 marine	flota
 marine	marine
+marine	marynarz
 marine	marynować
 dandy	dandy
 balustrade	balustrada
@@ -8942,6 +10001,7 @@ semi-conducteur	półprzewodnik
 bataille	bitwa
 bataille	wydawać walkę
 occupé	zajęty
+occupé	zajmować
 rappeler	przypominać
 sympathique	sympatyczny
 plupart	większość
@@ -9009,6 +10069,7 @@ flegmatique	flematyczny
 flegmatique	flegmatyk
 flegmatique	flegmatyczka
 exalté	entuzjastyczny
+exalté	opiewać
 fiévreux	gorączkowy
 enthousiaste	entuzjastyczny
 enthousiaste	entuzjasta
@@ -9044,7 +10105,9 @@ clientèle	klientela
 budgétaire	budżetowy
 blasé	zblazowany
 dégoûté	zdegustowany
+dégoûté	brzydzić
 exténué	wyczerpany
+exténué	bardzo męczyć
 chasse-neige	odśnieżarka
 châsse	relikwiarz
 charmeur	uwodzicielski
@@ -9120,13 +10183,13 @@ entièrement	całkowicie
 organique	organiczny
 composé	pełen powagi
 composé	związek
+composé	komponować
 cyclique	cykliczny
 cycliquement	cyklicznie
 toucher	dotykać
 toucher	dotyk
 terre	ziemia
 ouvrage	praca
-madame	pani
 moins	mniej
 moins	minus
 jusque	aż
@@ -9183,7 +10246,7 @@ cinématographie	kinematografia
 cinématographe	kinematograf
 cancérigène	kancerogenny
 cancérigène	czynnik rakotwórczy
-c'	od
+c'	ce
 critique	krytyka
 critique	krytyk
 critique	krytyczny
@@ -9257,6 +10320,7 @@ idéaliste	idealistyczny
 idéalisme	idealizm
 idéologie	ideologia
 isolé	odosobiony
+isolé	izolować
 isoler	izolować
 inséparablement	nierozłącznie
 jalousie	zazdrość
@@ -9299,6 +10363,7 @@ traumatologie	traumatologia
 synthétique	syntetyczny
 énergique	energiczny
 ramolli	miękki
+ramolli	rozmiękczyć
 républicain	republikański
 républicain	republikanin
 prétention	zarozumiałość
@@ -9366,6 +10431,7 @@ capitaliste	kapitalista
 capitaliste	kapitalistka
 copie	kopia
 copie	przepisywać
+cette	to
 d'	de
 chambre	pokój
 coucher	kłaść
@@ -9402,6 +10468,7 @@ inimaginable	niewyobrażalny
 inconcevable	niepojęty
 intolérable	nie dający się znieść
 irrationnel	irracjonalny
+rationalisera	zracjonalizować
 équilibriste	ekwilibrysta
 équilibriste	ekwilibrystka
 matérialisme	materializm
@@ -9453,6 +10520,7 @@ décoratif	dekoracyjny
 mépriser	gardzić
 provenance	pochodzenie
 boucle	klamra
+tombé	przewracać się
 tombé	opadły
 écoute	słuchanie
 écoute	słuchać
@@ -9489,6 +10557,7 @@ intra-utérin	wewnątrzmaciczny
 transporte	transportować
 commencement	początek
 marié	zamężny
+marié	dawać ślub
 célibataire	kawaler
 célibataire	panna
 célibataire	kawalerski
@@ -9552,6 +10621,7 @@ synergie	synergia
 contribuable	podatnik
 contribuable	podatniczka
 descendant	potomek
+descendant	zejść
 sauvagement	dziko
 irrégulier	nierównomierny
 notablement	wybitnie
@@ -9638,7 +10708,7 @@ exercice	ćwiczenie
 enrichissement	wzbogacenie
 exploiter	eksploatować
 expectative	wyczekiwanie
-expectative	ż od
+expectative	expectatif
 badiane	badian
 chinois	chiński
 chinois	język chiński
@@ -9809,6 +10879,7 @@ urticaire	pokrzywka
 usage	zwyczaj
 usagé	używany
 usé	zużyty
+usé	używać
 usité	używany
 ustensile	sprzęt
 usuel	zwykły
@@ -9892,6 +10963,7 @@ truie	świnia
 végétalien	wegański
 végétalien	weganin
 végétalienne	weganka
+végétalienne	wegański
 tunique	tunika
 truite	pstrąg
 trébucher	potknąć się
@@ -9976,10 +11048,13 @@ statut	ustawa
 non-violent	pozbawiony przemocy
 marchandise	towar
 extrêmement	ekstremalnie
+reconnu	rozpoznawać
 verglas	gołoledź
 considérant	wywód
 considérant	zważywszy
+considérant	rozważać
 vivant	żywy
+vivant	żyć
 gérer	administrować
 surchoix	najlepsza jakość
 surcharger	przeładowywać
@@ -10044,6 +11119,7 @@ frousse	strach
 limite	limit
 barrière	bariera
 suspendu	wstrzymany
+suspendu	powiesić
 indésirable	niepożądany
 valeur	zaleta
 wigwam	wigwam
@@ -10063,6 +11139,7 @@ sèche-cheveux	suszarka do włosów
 états-unien	amerykański
 oblong	podłużny
 connu	znany
+connu	zaznawać
 échecs	szachy
 découvrir	odkryć
 découvreur	odkrywca
@@ -10073,6 +11150,7 @@ ouest	zachód
 ordinaire	zwykły
 offrir	przedstawiać
 offre	oferta
+offre	przedstawiać
 marseillais	marsylski
 régulièrement	regularnie
 régulier	regularny
@@ -10157,6 +11235,7 @@ inspirer	inspirować się
 maternel	matczyny
 contre	przeciw
 contre	kontra
+contre	działać przeciwko
 légalisation	legalizacja
 légaliser	legalizować
 délégaliser	delegalizować
@@ -10190,6 +11269,7 @@ quadragénaire	czterdziestoletni
 quadragénaire	czterdziestolatek
 quadragénaire	czterdziestolatka
 effrayant	straszny
+effrayant	przestraszyć
 quadrangulaire	kwadratowy
 quadrillé	kratkowany
 qualifier	nazywać
@@ -10206,6 +11286,7 @@ qu'	que
 qu'	que
 quelconque	jakikolwiek
 déchu	upadły
+déchu	podupadać
 démissionner	zdymisjonować
 souligner	podkreślać
 coloniser	kolonizować
@@ -10222,7 +11303,7 @@ idéologique	ideologiczny
 séculier	świecki
 répression	represja
 bond	skok
-djihad	w islamie
+djihad	dżihad
 manifestant	manifestant
 bonnet	czapka
 quête	poszukiwanie
@@ -10291,10 +11372,11 @@ toi-même	sam
 fisc	skarb państwa
 forger	kuć
 conduit	kanał
+conduit	prowadzić
 masse	masa
 retard	spóźnienie
 mahométisme	mahometanizm
-oumma	w islamie
+oumma	umma
 témérité	zuchwałość
 coefficient	współczynnik
 libanais	libański
@@ -10311,6 +11393,7 @@ prédilection	słabość
 conquête	podbój
 schématique	schematyczny
 arrivée	przybycie
+arrivée	dojechać
 onirique	oniryczny
 onirisme	oniryzm
 thématique	tematyczny
@@ -10327,6 +11410,7 @@ interruption	przerwanie
 abusive	nieprawny
 cèdre	cedr
 entrée	wejście
+entrée	wchodzić
 emblème	godło
 toi	ty
 arabisme	arabizm
@@ -10538,6 +11622,7 @@ amaryllis	amarylis
 ginseng	żeń-szeń
 rugueux	szorstki
 rêche	szorstki
+engageant	angażować
 engageant	pociągający
 eh	eh
 remporter	odebrać
@@ -10550,6 +11635,7 @@ désagréable	nieprzyjemny
 gênant	żenujący
 volumineux	o dużej objętości
 embarrassant	krępujący
+embarrassant	zatarasować
 étouffant	duszny
 paraître	wydawać się
 transparaître	przebijać
@@ -10601,11 +11687,13 @@ alarmant	alarmujący
 préoccupant	niepokojący
 tranquillisant	uspokajający
 rassurant	upewniający
+rassurant	upewnić
 redoutable	groźny
 remarquable	wybitny
 navrant	bolesny
 enquiquinant	irytujący
 endormant	usypiający
+endormant	usypiać
 distrayant	rozrywkowy
 récréatif	rozweselający
 folichon	śmieszny
@@ -10634,6 +11722,7 @@ pudique	skromny
 indécent	nieprzyzwoity
 indécemment	nieprzyzwoicie
 choquant	szokujący
+choquant	szokować
 bienséant	stosowny
 inconvenant	niestosowny
 malséant	niewłaściwy
@@ -10657,7 +11746,9 @@ antisioniste	antysyjonista
 antisioniste	antysyjonistka
 blogueur	blogger
 hypnose	hipnoza
+antivirale	antywirusowy
 australe	południowy
+divisa	dzielić
 expiation	pokuta
 carapace	pancerz
 non-interventionnisme	nieinterwencjonizm
@@ -10878,6 +11969,7 @@ chaîne	łańcuch
 biogéographie	biogeografia
 poseur	pozer
 biogéographique	biogeograficzny
+blinda	opancerzać
 incontestable	niezaprzeczalny
 différenciation	zróżnicowanie
 ambivalent	ambiwalentny
@@ -10907,7 +11999,7 @@ gendre	zięć
 généraliser	generalizować
 ouragan	huragan
 juridique	prawny
-nième	alternatywna pisownia
+nième	zob. énième
 suffixe	sufiks
 sixième	szósty
 patriarcat	patriarchat
@@ -10925,7 +12017,7 @@ rapiéçage	łatanie
 sincèrement	szczerze
 tornade	tornado
 scierie	tartak
-schah	alternatywna pisownia
+schah	zob. chah
 bahreïnien	bahrański
 angolais	angolski
 char	wóz
@@ -11014,7 +12106,7 @@ glycérine	gliceryna
 gentilhomme	dżentelmen
 gentilhommesque	dżentelmeński
 hémisphérique	hemisferyczny
-haschisch	haszysz
+haschisch	zob. haschich
 haschich	haszysz
 inintéressant	nieinteresujący
 horreur	horror
@@ -11047,7 +12139,7 @@ capitule	kapitulować
 jurassique	jurajski
 kilométrer	mierzyć w kilometrach
 kilométrique	kilometrowy
-kényan	kenijski
+kényan	zob. kenyan
 lecteur	czytelnik
 lectrice	czytelniczka
 silésien	śląski
@@ -11100,7 +12192,9 @@ périodique	okresowy
 périodique	periodyk
 périodiquement	okresowo
 suicidée	samobójczyni
+suicidée	popełnić samobójstwo
 suicidé	samobójca
+suicidé	popełnić samobójstwo
 déverbal	odczasownikowy
 trompeur	oszust
 trompeur	oszukańczy
@@ -11144,6 +12238,7 @@ copte	koptyjski
 niqab	nikab
 importer	pociągnąć za sobą
 longer	iść wzdłuż
+oppressive	opresyjny
 pique	pika
 pique	kłuć
 anonymement	anonimowo
@@ -11188,6 +12283,8 @@ commune	gmina
 sourdine	surdyna
 sécularisme	sekularyzm
 ethnique	etniczny
+orientale	wschodni
+orientale	wschodni
 voilà	…wprowadzający określenie czasowe
 voilà	proszę bardzo!
 schizophrénique	schizofreniczny
@@ -11267,6 +12364,7 @@ bijou	klejnot
 antisionisme	antysyjonizm
 antiracisme	antyrasizm
 promiscuité	bezład
+agit	czynić
 désembourgeoiser	pozbawiać cech mieszczańskich
 hummus	humus
 cataloguer	katalogować
@@ -11282,9 +12380,11 @@ créatif	kreatywny
 créativement	twórczo
 civiliser	cywilizować
 fémininement	kobieco
+analyses	analiza
 analyses	analizować
 torturer	torturować
 opale	opal
+marginale	marginalny
 coexistence	koegzystencja
 arabophone	arabskojęzyczny
 arabophone	osoba mówiąca biegle po arabsku
@@ -11321,6 +12421,7 @@ spécialiste	specjalistka
 spécialisation	specjalizacja
 subordination	podporządkowanie
 lassitude	znużenie
+tortura	torturować
 contrebasse	kontrabas
 mauve	kolor jasnofioletowy
 mauve	jasnofioletowy
@@ -11513,6 +12614,7 @@ familiarité	zażyłość
 imperturbabilité	niewzruszoność
 imperturbable	niezachwiany
 vibrant	wibrujący
+vibrant	wibrować
 opportune	dogodny
 transcontinental	transkontynentalny
 armature	armatura
@@ -11524,6 +12626,7 @@ vendange	winobranie
 vénérer	czcić
 venelle	uliczka
 arthrite	zapalenie stawów
+anale	analny
 veilleur	czuwający
 caroténoïde	karotenoid
 électriquement	elektronicznie
@@ -11638,6 +12741,7 @@ brittonique	brytański
 istriote	istriocki
 istriote	istryjski
 crainte	trwoga
+crainte	bać się
 craindre	bać się
 stratosphère	stratosfera
 philharmonique	filharmoniczny
@@ -11649,6 +12753,7 @@ calmement	spokojnie
 nord-africain	północnoafrykański
 équipement	sprzęt
 expérimentatrice	eksperymentatorka
+colonisé	kolonizować
 colonisé	skolonizowany
 syncrétique	synkretyczny
 synchronie	synchronia
@@ -11691,6 +12796,7 @@ physiologie	fizjologia
 physiologique	fizjologiczny
 physiologiquement	fizjologicznie
 handicapé	upośledzony
+handicapé	handikapować
 atteint	dotknięty
 prof	profesor
 légalement	prawnie
@@ -11698,8 +12804,10 @@ manquant	brakujący
 gaspacho	zupa gazpacho
 damasquin	damasceński
 émigrante	emigrantka
+émigrante	emigrant
 émigrant	emigrant
 émigrant	emigrujący
+émigrant	emigrować
 émigrer	emigrować
 émigration	emigracja
 prismatoïde	pryzmatoid
@@ -12030,7 +13138,7 @@ hilarité	wesołość
 hindou	hinduski
 grille	krata
 jean	dżins
-tenable	o twierdzeniu
+tenable	rozsądny
 obsolescence	przestarzałość
 distiller	destylować
 philatélie	filatelistyka
@@ -12114,9 +13222,11 @@ onzième	jedenasty
 quatorzième	czternasty
 haie	żywopłot
 canneberge	żurawina
+miles	mila
 kaolin	kaolin
 coucou	kuku!
 coucou	kukułka
+urina	oddawać mocz
 imago	imago
 montrer	pokazywać
 puis	potem
@@ -12222,6 +13332,7 @@ physiocratique	fizjokratyczny
 thérapeute	terapeuta
 substantif	rzeczownik
 armée	armia
+armée	zbroić
 cheville	kostka
 corbeau	kruk
 corne	róg
@@ -12524,6 +13635,7 @@ cybernétique	cybernetyczny
 débâcle	krach
 débarquement	wyładunek
 débouché	rynek zbytu
+débouché	odtykać
 débudgétisation	usunięcie z budżetu
 décapitalisation	dekapitalizacja
 décartellisation	dekartelizacja
@@ -12562,6 +13674,7 @@ effondrement	bankructwo
 émetteur	emitujący
 emmagasinage	magazynowanie
 employé	pracownik
+employé	zatrudniać
 économétrique	ekonometryczny
 emprunteur	pożyczkobiorca
 encaisse	stan kasy
@@ -12944,6 +14057,7 @@ salle	pokój
 selle	siodło
 seau	wiadro
 naine	karlica
+naine	karzeł
 abelsonite	abelsonit
 adamite	adamin
 adipocyte	adipocyt
@@ -12966,6 +14080,7 @@ anastrozole	anastrozol
 andradite	andradyt
 anomie	anomia
 appliqué	stosowany
+appliqué	nakładać
 arbovirus	arbowirus
 aripiprazole	arypiprazol
 astrocyte	astrocyt
@@ -13048,8 +14163,10 @@ péfloxacine	pefloksacyna
 oranger	drzewo pomarańczowe
 oranger	nadawać czemuś pomarańczowy kolor
 crevasse	szczelina w lodzie
+yeux	oko
 coupé	samochód dwudrzwiowy
 droite	prawa strona
+droite	prawo
 colombe	gołębica
 méthane	metan
 coller	nakleić
@@ -13121,6 +14238,7 @@ indigner	oburzać się
 régler	liniować
 héritier	spadkobierca
 indigné	oburzony
+indigné	oburzać
 pastille	pastylka
 paranormal	paranormalny
 tripode	statyw
@@ -13203,6 +14321,7 @@ sans-papiers	imigrant bez papierów
 clou	gwóźdź
 famotidine	famotydyna
 phycobilisome	fikobilisom
+frit	smażyć
 flagellant	biczownik
 fluconazole	flukonazol
 folivore	liściożerny
@@ -13354,6 +14473,7 @@ promontoire	przylądek
 espacement	odstęp
 chahada	szahada
 propulsé	napędzany
+propulsé	napędzać
 hydrographique	hydrograficzny
 hydrographie	hydrografia
 limnologie	limnologia
@@ -13365,6 +14485,7 @@ prunelle	źrenica
 prunier	śliwa
 puanteur	smród
 demeuré	umysłowo nierozwinięty
+demeuré	mieszkać
 puberté	dojrzałość płciowa
 puce	pchła
 impudeur	bezwstydność
@@ -13930,6 +15051,7 @@ ouvrier	robotniczy
 oxygéné	utleniony
 oxydation	utlenianie
 ouvrière	robotnica
+ouvrière	robotnik
 ouvreur	odźwierny
 ouvre-boîtes	otwieracz do konserw
 outrer	przesadzać
@@ -14070,7 +15192,7 @@ pousseur	pchacz
 éclore	wykluwać się
 poussoir	przycisk
 poutre	belka
-praticable	o drodze
+praticable	wykonalny
 praticien	lekarz praktykujący
 préalable	uprzedni
 préalablement	najpierw
@@ -14283,7 +15405,7 @@ approximativement	mniej więcej
 écorcher	obdzierać ze skóry
 écorchure	zadraśnięcie
 écouler	zbywać towar
-écouler	o płynach
+écouler	wyciekać
 écraser	miażdżyć
 écraseur	pirat drogowy
 écrier	wykrzyknąć
@@ -14391,6 +15513,7 @@ dix-septième	siedemnasty
 confus	nieokreślony
 plastique	plastyczny
 combattant	bojownik
+combattant	walczyć
 analyste	analityk
 analyste	analityczka
 réduire	redukować
@@ -14400,7 +15523,7 @@ prolétaire	związany z proletariatem
 provisoire	tymczasowy
 provisoire	stan tymczasowy
 première	premiera
-première	ż od
+première	premier
 navigateur	żeglarz
 letton	łotewski
 letton	łotewski
@@ -14429,7 +15552,7 @@ stœchiométrie	stechiometria
 bas-fond	kotlina
 barreau	drążek
 équilibré	zrównoważony
-basané	o kolorze skóry
+basané	śniady
 bas-côté	pobocze
 bassine	miseczka
 bataclan	majdan
@@ -14499,7 +15622,6 @@ bercail	owczarnia
 douter	wątpić
 douter	domyślać się
 tête-bêche	tetbeszka
-tête-bêche	o dwóch obiektach
 donneur	dawca
 donneuse	dawczyni
 dopage	doping
@@ -14549,7 +15671,7 @@ amener	zabrać
 enfiler	nawleć
 enflure	obrzęk
 enfoncer	wbijać
-enfoncer	o statku
+enfoncer	zagłębiać się
 législateur	ustawodawca
 législateur	prawodawczy
 souverainement	suwerennie
@@ -14654,12 +15776,14 @@ baigner	kąpać się
 buffle	bawół
 biffer	przekreślać
 bienvenue	serdeczne przyjęcie
+bienvenue	mile widziany
 bienvenue	witaj!
 marraine	matka chrzestna
 parrain	ojciec chrzestny
 arrière-grand-mère	prababcia
 arrière-grand-père	pradziadek
 blanche	półnuta
+blanche	biały
 arrière-petite-fille	prawnuczka
 arrière-petit-fils	prawnuk
 papi	dziadziuś
@@ -14705,6 +15829,9 @@ fusible	topliwy
 fuyard	uciekinier
 paraboloïde	paraboloida
 parachronisme	parachronizm
+sports	sport
+civils	cywilny
+civils	cywilny
 gonfler	nadmuchać
 gonfler	pęcznieć
 gonfler	wzbierać
@@ -14786,7 +15913,7 @@ métathèse	metateza
 méthylène	metylen
 méthylique	metylowy
 lanceur	miotacz
-lanciner	o bólu
+lanciner	przeszywać
 lancinant	kłujący
 larron	złodziej
 largeur	szerokość
@@ -15009,6 +16136,7 @@ tumorogenèse	powstawanie guzów
 hypermétropie	nadwzroczność
 budgétisation	budżetowanie
 tensiomètre	ciśnieniomierz
+parla	mówić
 anti-inflammatoire	przeciwzapalny
 orthèse	orteza
 prothèse	proteza
@@ -15172,7 +16300,7 @@ transeuropéen	transeuropejski
 hasard	przypadek
 manteau	płaszcz
 muet	niemy
-neiger	o śniegu
+neiger	padać
 pareil	podobny
 pareil	osoba równa innej
 flotter	unosić się
@@ -15267,6 +16395,7 @@ mélange	mieszanka
 gardien	strażnik
 gardienne	strażniczka
 gelée	mróz
+gelée	marznąć
 gisement	złoże
 givre	szron
 grimper	wspinać się
@@ -15405,7 +16534,7 @@ bijoutier	jubiler
 bijoutière	jubilerka
 bijouterie	jubilerstwo
 boucler	zapinać
-boucler	o włosach
+boucler	kręcić się
 bouillir	wrzeć
 bouillir	gotować
 bouillonnement	bulgotanie
@@ -15588,6 +16717,7 @@ raser	golić się
 raseur	nudziarz
 raseur	nudzący
 raseuse	nudziara
+raseuse	nudziarz
 rapidité	szybkość
 raisonner	rozumować
 raisonner	argumentować
@@ -15679,6 +16809,7 @@ volaille	drób
 tricolore	trójkolorowy
 traverser	przechodzić
 traversée	przeprawa
+traversée	przechodzić
 pis	gorzej
 pis	wymię
 terminer	kończyć
@@ -15732,6 +16863,7 @@ cafetière	ekspres do kawy
 caniche	pudel
 carambolage	karambol
 chaussée	jezdnia
+chaussée	włożyć/zakładać obuwie
 chaux	wapno
 ciseler	obrabiać dłutem
 classer	klasyfikować
@@ -15754,6 +16886,7 @@ conjonctivite	zapalenie spojówek
 conquérir	zdobywać
 conquérant	zdobywca
 conquérant	zdobywczy
+conquérant	zdobywać
 câble	kabel
 câble	kablować
 reconstructive	rekonstrukcyjny
@@ -15780,6 +16913,7 @@ demi-sommeil	półsen
 dessein	zamierzenie
 destinée	przeznaczenie
 dictée	dyktando
+dictée	dyktować
 dicter	dyktować
 grincer	skrzypieć
 gratuit	darmowy
@@ -15825,6 +16959,7 @@ forcer	forsować się
 forcer	zmuszać się
 forcément	przymusowo
 forcé	przymusowy
+forcé	forsować
 mât	maszt
 mâture	omasztowanie
 mâle	samiec
@@ -15883,8 +17018,10 @@ sacré	święty
 amandier	migdałowiec
 anticonstitutionnellement	niezgodnie z konstytucją
 assemblée	zebranie
+assemblée	zebrać
 bavardage	gadanina
 bavarde	gaduła
+bavarde	gadatliwy
 bavarde	gawędzić
 bourdonner	brzęczeć
 bourdonner	nucić
@@ -15892,6 +17029,7 @@ buse	myszołów
 colibri	koliber
 échalote	szalotka
 émoussé	tępy
+émoussé	stępiać / stępić
 émoussement	tępienie
 tremper	nasączać
 tremper	moczyć się
@@ -15965,6 +17103,7 @@ blancheur	biel
 bobine	szpulka
 borgne	jednooki
 bouchée	kawałek jedzenia na jeden kęs
+bouchée	zakorkowany
 bouché	zakorkowany
 ligue	liga
 gêne	żenada
@@ -15975,7 +17114,7 @@ braconnier	kłusownik
 braconnière	kłusowniczka
 braderie	wyprzedaż
 braguette	rozporek
-braire	o ośle
+braire	ryczeć
 braiser	dusić
 branchage	gałęzie korony drzewa
 boutonnière	butonierka
@@ -16181,6 +17320,7 @@ merveille	cud
 meunier	młynarz
 meunier	młynarski
 meunière	młynarka
+meunière	młynarz
 meurtrier	morderca
 meurtrière	morderczyni
 mi-bas	podkolanówki
@@ -16212,15 +17352,20 @@ polyèdre	wielościan
 porcelaine	porcelana
 consommé	rosół
 consommé	doskonały
+consommé	konsumować
 concupiscence	pożądliwość
 communiqué	komunikat
+communiqué	komunikować
+fora	wywiercić
 protectrice	opiekunka
 protectrice	ochronna
+cria	krzyczeć
 chimpanzé	szympans
 gentamicine	gentamycyna
 cohue	motłoch
 volley-ball	piłka siatkowa
 pria	prosić
+conta	opowiadać
 pagaie	pagaj
 pagaie	wiosłować
 mezzé	meze
@@ -16239,9 +17384,11 @@ assurément	niewątpliwie
 ataraxie	ataraksja
 atrocité	okrutność
 attachant	zajmujący
+attachant	dołacząć
 bucolique	bukoliczny
 bucolique	bukolika
 recherché	wyszukany
+recherché	szukać
 cécité	ślepota
 sagacité	bystrość
 creux	wydrążony
@@ -16260,7 +17407,7 @@ oubli	zapomnienie
 soupçon	podejrzenie
 vertige	zawroty głowy
 cohésion	kohezja
-confesser	w katolicyzmie
+confesser	wyznać
 confrère	konfrater
 différer	różnić się
 différer	odraczać
@@ -16271,11 +17418,13 @@ renforcer	wzmagać się
 muraille	gruby mur
 piété	pobożność
 ravissant	zachwycający
+ravissant	zachwycić
 saillant	wystający
 saillant	występ
 significatif	znaczący
 subitement	nagle
 accablant	przytłaczający
+accablant	obciążać
 austérité	surowość
 assumer	podjąć się
 austère	surowy
@@ -16286,6 +17435,7 @@ pénible	uciążliwy
 fatigant	męczący
 rigorisme	rygoryzm
 relaxant	relaksujący
+relaxant	odprężać
 relativiste	relatywistyczny
 relativiste	relatywista
 relativiste	relatywistka
@@ -16307,12 +17457,14 @@ essoufflé	zdyszany
 estropier	okaleczyć
 estuaire	zatoka
 excepté	z wyjątkiem
+excepté	wykluczać
 éventer	przewietrzać
 éventer	zwietrzeć
 étrennes	prezent
 ajuste	dopasować
 manioc	Manihot esculenta
 cheveux	włosy
+cheveux	włos
 collège	college
 dessous	pod
 dessus	nad
@@ -16321,12 +17473,14 @@ garde	dozór
 garde	strażnik
 garde	pilnować
 gardé	strzeżony
+gardé	pilnować
 congolais	kongijski
 ramener	odprowadzać
 veiller	czuwać
 bander	bandażować
 bander	stawać
 salé	słony
+salé	solić
 bretelle	szelka
 bergeronnette	Motacilla
 détourner	zmienić kierunek
@@ -16350,10 +17504,12 @@ silencieusement	cicho
 résine	żywica
 prosélytisme	prozelityzm
 occident	zachód
+ans	rok
 musaraigne	ryjówka
 hellénistique	hellenistyczny
 méconnu	nieuznawany
 méconnu	osoba niedoceniana
+méconnu	nie rozpoznać
 frangin	braciszek
 pauvret	biedaczek
 indéterministe	indeterministyczny
@@ -16361,10 +17517,13 @@ indéterministe	indeterminista
 indéterministe	indeterministka
 spadice	kolba
 asocial	aspołeczny
+rebelles	buntowniczy
+rebelles	buntowniczy
 vacuité	pustka
 rempli	wypełniony
+rempli	napełniać
 vieille	stary
-vieille	o matce
+vieille	stara
 oud	oud
 serveur	serwer
 secourir	pomagać
@@ -16386,6 +17545,7 @@ délictueux	występny
 proxénétisme	stręczycielstwo
 familièrement	potocznie
 maquerelle	stręczycielka
+tombes	grób
 tombes	przewracać się
 artériosclérose	miażdżyca
 aryen	aryjski
@@ -16399,6 +17559,7 @@ promouvoir	promować
 récompenser	wynagrodzić
 récompense	nagroda
 récompense	wynagrodzić
+récompenses	nagroda
 récompenses	wynagrodzić
 anathème	anatema
 cacophonie	kakofonia
@@ -16425,21 +17586,30 @@ barbarie	barbarzyństwo
 profondément	głęboko
 transporteur	transportowiec
 transsibérien	transsyberyjski
+abaisses	baza do ciasta
 abaisses	zniżyć
 transportes	transportować
+abalourdi	ogłupiać
 abandonne	opuścić
 abasourdi	zdumiony
+abasourdi	ogłuszać
 surpris	zaskoczony
+surpris	zaskoczyć
+surprises	zaskoczyć
 surprises	zaskoczony
+abâtardi	degenerować
 abaya	abaja
+abayas	abaja
 abcède	ropieć
 abcèdes	ropieć
+abcédé	ropieć
 aboie	szczekać
 aboies	szczekać
 abonde	obfitować
 abondes	obfitować
 abonne	zaprenumerować
 abonnes	zaprenumerować
+abonni	poprawić
 aborde	zwracać się
 abordes	zwracać się
 aborne	odgraniczyć
@@ -16466,7 +17636,9 @@ amoraliste	amoralista
 amoraliste	amoralistka
 abrège	streszczać
 aberre	zboczyć
+abêti	ogłupiać
 abhorre	czuć wstręt
+abîmes	otchłań
 abîmes	niszczyć
 abomine	brzydzić się
 onco-	onko
@@ -16477,6 +17649,7 @@ absente	wyjść
 absente	nieobecny
 absente	nieobecny
 absorbe	pochłaniać
+abominé	brzydzić się
 accable	obciążać
 accapare	skupywać na spekulację
 accède	prowadzić
@@ -16546,6 +17719,7 @@ calomnier	spotwarzyć
 calomnie	oszczerstwo
 calomnie	spotwarzyć
 calomnies	spotwarzyć
+calomnies	oszczerstwo
 affole	oszołomić
 affrète	czarterować
 urne	urna
@@ -16554,12 +17728,15 @@ affuble	przystrajać
 sonne	dzwonić
 colorant	barwnik
 colorant	barwiący
+colorant	barwić
 coloriage	kolorowanie
 colosse	kolos
 affûte	zasadzić się
 agenouille	klęczeć
 agaces	denerwować
+agaces	sroka
 agences	ozdabiać
+agences	agencja
 agglomère	gromadzić
 agglutine	zlepiać
 aggrave	zwiększyć
@@ -16581,31 +17758,40 @@ ajourne	odkładać
 ajoute	uzupełnienie
 ajoute	dodawać
 ajoutes	dodawać
+ajoutes	uzupełnienie
 alcalinise	alkalizować
 alcoolise	alkoholizować
 alèse	wygładzić
 aliène	alienować
 émouvoir	wzruszyć
 émouvant	wzruszający
+émouvant	wzruszyć
 émeus	wzruszyć
 aides	pomagać
+aides	pomoc
 vanille	Vanilla
 vanille	kolor waniliowy
 aligne	odmierzyć
 alimente	karmić
 alkyle	alkil
 allaite	karmić piersią
+vanilles	Vanilla
 allaites	karmić piersią
 allonges	przedłużać
+allonges	alonż
 lisboète	lizboński
 charogne	padlina
+charognes	padlina
 boum	bum!
 boum	boom
 bradype	Bradypus
 multimilliardaire	multimiliarder
 multimilliardaire	multimiliarderka
 fourche	widły
+fourches	widły
 fourché	rozwidlony
+roues	koło
+valves	zawór
 multivibrateur	multiwibrator
 multimillionnaire	multimilioner
 multimillionnaire	multimilionerka
@@ -16613,6 +17799,8 @@ multiplicateur	multiplikacyjny
 négresse	Murzynka
 totipotence	totipotencja
 multicellulaire	wielokomórkowy
+rayons	porysować
+rayons	promień
 moyeu	piasta
 multiflore	wielokwiatowy
 manivelle	korba
@@ -16655,11 +17843,13 @@ touareg	tuareski
 prophétie	proroctwo
 épopée	epopeja
 ruines	rujnować
+ruines	ruina
 déchet	odpad
 complicité	współwina
 citadelle	cytadela
 sandre	Sander lucioperca
 pointe	koniuszek
+pointes	koniuszek
 sélectif	selektywny
 sélectivité	wybiórczość
 salafiste	salafita
@@ -16671,9 +17861,11 @@ millénarisme	millenaryzm
 compte-gouttes	kroplomierz
 chausse-pied	łyżka do butów
 planches	podłoga
+planches	deska
 chérubin	cherubin
 chuchotement	szeptanie
 portée	pięciolinia
+portée	nieść
 ronger	gryźć
 commémoration	komemoracja
 compresse	kompres
@@ -16687,6 +17879,7 @@ compagne	towarzyszka
 compilateur	kompilator
 compilateur	kompilacyjny
 composante	składnik
+composante	element
 colorimétrie	kolorymetria
 quadrige	kwadryga
 quadrilatère	czworoboczny
@@ -16694,8 +17887,10 @@ quadriplace	czteromiejscowy
 qualitatif	jakościowy
 reprographie	reprografia
 arrosage	polewanie
+ovules	komórka jajowa
 centigramme	centygram
 nonpareille	wąska tasiemka
+nonpareille	niezrównany
 dépasser	przekraczać
 babille	paplać
 badigeonne	malować farbą wapienną
@@ -16715,6 +17910,16 @@ pantin	kukiełka
 chenapan	ladaco
 légalise	legalizować
 délégalise	delegalizować
+sources	źródło
+abuses	nadużywać
+machines	maszyna
+caches	skrytka
+caches	ukrywać
+affixes	afiks
+causes	powód
+causes	spowodować
+taxes	taksa
+taxes	ustalić cenę
 sarcoïdose	sarkoidoza
 équanimité	opanowanie
 indissociable	nieodłączny
@@ -16745,8 +17950,11 @@ réimpression	przedruk
 hindouiste	hinduistyczny
 hindouiste	hinduista
 hindouiste	hinduistka
+réitéré	powtarzać
 réitéré	ponawiany
+considéré	rozważać
 considéré	szanowany
+absous	wybaczyć
 fondue	fondue
 taoïste	taoista
 taoïste	taoistka
@@ -16767,10 +17975,12 @@ stationner	być na postoju
 sympathie	sympatia
 réclamation	upominanie się
 meublé	umeblowany
+meublé	meblować
 meubler	meblować
 sympa	sympatyczny
 introduire	wprowadzić
 dispensé	wolny
+dispensé	zwalniać
 appart	mieszkanie
 dix-neuvième	dziewiętnasty
 soixante-dixième	siedemdziesiąty
@@ -16790,6 +18000,7 @@ tiret	myślnik
 guetter	czatować
 constantan	konstantan
 vomi	wymioty
+vomi	wymiotować
 courante	obiegowy
 courante	kurant
 fructification	owocowanie
@@ -16801,6 +18012,7 @@ zoroastrienne	wyznawczyni zaratusztrianizmu
 zoroastrienne	wyznawca zaratusztrianizmu
 chrétienne	chrześcijanka
 chrétienne	chrześcijanin
+activa	przyspieszyć
 mâche	gryźć
 mâche	Valerianella locusta
 védisme	wedyzm
@@ -16828,6 +18040,7 @@ fric	kasa
 arbalète	kusza
 contraindre	ograniczać
 outrageant	znieważający
+outrageant	obrażać
 dès	od
 ouvrer	pracować
 imposer	narzucać
@@ -16871,6 +18084,7 @@ taux	taksa
 alterner	zmieniać się kolejno
 vêtir	odziać
 vêtu	ubrany
+vêtu	odziać
 amygdale	migdałek
 approvisionnement	aprowizacja
 assainir	uzdrowić
@@ -16903,6 +18117,7 @@ sarcelle	cyranka
 sarcosine	sarkozyna
 scarification	skaryfikacja
 stylobate	stylobat
+mentale	psychiczny
 fétidité	cuchnięcie
 mathématicien	matematyk
 philologique	filologiczny
@@ -16947,6 +18162,7 @@ disperser	rozrzucić
 disperser	rozproszyć się
 découper	krajać
 défilé	defilada
+défilé	defilować
 dégager	wykupić
 efficacité	wydajność
 inefficacité	nieskuteczność
@@ -16973,6 +18189,8 @@ dari	dari
 bourgade	wioska
 pipi	siusiu
 verte	absynt
+verte	zielony
+lues	czytać
 aprèm	popołudnie
 similaire	podobny
 possiblement	prawdopodobnie
@@ -16989,6 +18207,7 @@ aliter	kłaść kogoś do łóżka
 aliter	leżeć w łóżku
 affairé	zajęty
 opposé	przeciwny
+opposé	przeciwstawiać
 féal	wierny
 vilain	brzydki
 vilain	chłop
@@ -17026,15 +18245,18 @@ carabine	karabin
 attractif	atrakcyjny
 furibond	wściekły
 souhaitable	pożądany
+sons	dźwięk
 inespéré	nieoczekiwany
 paisible	pokojowy
 gouverneur	gubernator
 fréquentable	szanowany
 approprié	właściwy
+approprié	przywłaszczać
 considérablement	znacząco
 sourdement	cicho
 justifier	usprawiedliwiać
 montée	wchodzenie na górę
+montée	wchodzić do góry
 cognée	siekiera
 posément	spokojnie
 épieu	włócznia
@@ -17078,6 +18300,7 @@ helvète	szwajcarski
 helvétique	szwajcarski
 falot	latarnia
 juridiction	jurysdykcja
+occipitale	potyliczny
 silex	krzemień
 galet	otoczak
 typique	typowy
@@ -17510,11 +18733,13 @@ dégèle	topić
 décisif	decydujący
 découragement	zniechęcenie
 décomposer	rozkładać
+forces	siła
 forces	forsować
 immuablement	niezmiennie
 invariablement	niezmiennie
 variablement	zmiennie
 changeant	zmienny
+changeant	zmieniać
 communément	powszechnie
 galamment	z wdziękiem
 extraordinairement	nadzwyczajnie
@@ -17646,7 +18871,7 @@ charlatanisme	szarlataństwo
 charlatanerie	szarlataneria
 charitablement	miłosiernie
 extraconjugal	pozamałżeński
-megahertz	megaherc
+megahertz	zob. mégahertz
 illustrateur	ilustrator
 illustratrice	ilustratorka
 mécréance	niewiara
@@ -17657,6 +18882,7 @@ rationaliser	zracjonalizować
 antimusulman	antymuzułmański
 antimusulman	przeciwnik islamu i/lub muzułmanów
 éloigné	odległy
+éloigné	oddalać
 contrôleur	kontroler
 didactique	dydaktyczny
 didactique	dydaktyka
@@ -17672,6 +18898,7 @@ rondache	wielka tarcza
 floraison	rozkwit
 montant	idący w górę
 montant	słup
+montant	wchodzić do góry
 rassurer	upewnić
 soigneux	ostrożny
 idéalité	idealność
@@ -17686,6 +18913,7 @@ convive	współbiesiadniczka
 coquettement	kokieteryjnie
 convoitise	pożądanie
 contrée	kraj
+contrée	działać przeciwko
 contrefaçon	podróbka
 plagiat	plagiat
 consécutif	kolejny
@@ -17693,11 +18921,13 @@ constitutionnellement	konstytucyjnie
 comiquement	komicznie
 consciemment	świadomie
 consterner	przestraszyć
+conjectures	przypuszczenie
 constat	protokół
 charismatique	charyzmatyczny
 antiquité	starożytność
 apostolique	apostolski
 argenté	posrebrzany
+argenté	posrebrzać
 micellaire	micelarny
 orthopédie	ortopedia
 primitif	pierwotny
@@ -17715,6 +18945,7 @@ aplatir	spłaszczyć
 rouille	rdza
 rouille	rdzewieć / zardzewieć
 rouille	rdzawy
+fiches	zawiasa
 collecte	kwesta
 collecte	gromadzić
 clameur	łoskot
@@ -17745,6 +18976,7 @@ précise	sprecyzować
 précise	dokładny
 préciser	sprecyzować
 plongée	nurkowanie
+plongée	zanurzać
 plonge	zanurzać
 annihiler	zniszczyć
 pousse	pchać
@@ -17755,6 +18987,7 @@ pète	pierdzieć
 pruneau	suszona śliwka
 pianiste	pianista
 pianiste	pianistka
+autopsies	autopsja
 pieusement	pobożnie
 réconciliation	zgoda
 affirmera	objawiać
@@ -17843,6 +19076,7 @@ râper	trzeć
 râpe	tarka
 râpe	trzeć
 saignant	krwawiący
+saignant	krwawić
 saigne	krwawić
 réformer	reformować
 réformatrice	reformatorka
@@ -17880,7 +19114,8 @@ visualisera	wizualizować
 vandalisera	niszczyć
 transformera	przekształcać
 terrorisera	terroryzować
-foncé	o kolorze
+foncé	ciemny
+foncé	przyciemniać
 garniture	ozdoba
 rembourser	spłacać
 gardon	Rutilus rutilus
@@ -17891,6 +19126,7 @@ rancune	uraza
 débarrasser	uprzątnąć
 débarrasser	pozbyć się
 doré	złocony
+doré	złocić
 embarrasser	zatarasować
 envers	względem
 envers	odwrotna strona
@@ -17919,6 +19155,8 @@ vœu	śluby
 épargner	oszczędzić
 œillet	oczko
 abasourdissant	zdumiewający
+abasourdissant	ogłuszać
+allons	iść
 astucieux	chytry
 auditeur	słuchacz
 bouffer	jeść
@@ -17930,6 +19168,7 @@ bricole	majsterkować
 brouillon	brudnopis
 brouillon	roztrzepany
 brûlé	spalony
+brûlé	palić
 caméra	kamera
 canette	kaczuszka
 exigence	wymaganie
@@ -17939,6 +19178,7 @@ exigence	wymaganie
 abordage	abordaż
 amadouer	umizgiwać się
 chargé	obciążony
+chargé	ładować
 difficilement	trudno
 cratère	krater
 déserter	opuścić
@@ -17987,6 +19227,7 @@ persienne	żaluzja
 cavité	jama
 caqueter	gdakać
 bouclé	kręcony
+bouclé	zapinać
 avocate	adwokatka
 arrivage	przybicie do brzegu
 analgésique	analgetyczny
@@ -18019,9 +19260,11 @@ exclave	eksklawa
 palladianisme	palladianizm
 gommage	usuwanie
 purifiant	oczyszczający
+purifiant	czyścić
 exfolier	złuszczać
 exfolier	złuszczać się
 caché	ukryty
+caché	ukrywać
 épendymome	wyściółczak
 tartiner	smarować
 hamamélis	Hamamelis
@@ -18029,6 +19272,7 @@ altérité	odmienność
 évocation	odwołanie
 consistoire	konsystorz
 consolidant	konsolidujący
+consolidant	umocnić
 judaïque	judaistyczny
 hassidique	hasydzki
 conteur	gawędziarz
@@ -18067,6 +19311,7 @@ bémol	bemol
 bécarre	kasownik
 bâillonner	zakneblować
 buté	uparty
+buté	uderzyć
 butoir	bufor
 buriner	dłutować
 voltiger	podlatywać
@@ -18098,6 +19343,7 @@ diététique	dietetyka
 envoi	wysłanie
 froisser	miąć
 fâché	zły
+fâché	irytować
 gueule	paszcza
 recueillir	zebrać
 brasser	warzyć
@@ -18142,6 +19388,7 @@ diphallia	difalia
 décolleté	dekolt
 décolleté	wydekoltowany
 désolé	przykro mi
+désolé	pustoszyć / spustoszyć
 désolé	zmartwiony
 négatif	negatywny
 négatif	negatyw
@@ -18164,7 +19411,7 @@ colonoscopie	kolonoskopia
 assaisonner	przyprawić
 déduction	dedukcja
 chipset	chipset
-fatwa	w islamie
+fatwa	fatwa
 débiteur	dłużnik
 débiteur	debetowy
 outre	bukłak
@@ -18178,6 +19425,7 @@ rédaction	redakcja
 rétablir	przywrócić
 sillon	bruzda
 sucré	słodki
+sucré	słodzić
 sureau	Sambucus
 sévère	surowy
 sévèrement	surowo
@@ -18209,6 +19457,7 @@ réglementation	uregulowanie
 réservoir	zalew
 résident	rezydent
 résistant	wytrzymały
+résistant	opierać się
 rétrécir	zwęzić
 rétrécissement	kurczenie
 révérence	uszanowanie
@@ -18286,7 +19535,9 @@ zigzaguer	tworzyć zygzak
 échange	wymiana
 échange	zamieniać
 élu	wybrany
+élu	obierać
 étendu	rozległy
+étendu	rozciągać
 étourneau	szpak
 amiante	azbest
 amincir	zestrugać
@@ -18306,6 +19557,7 @@ chiendent	perz
 criquet	szarańcza
 dirigeant	kierujący
 dirigeant	kierownik
+dirigeant	kierować
 enrôler	zaciągnąć do wojska
 garum	garum
 anthropophagie	antropofagia
@@ -18366,6 +19618,7 @@ dibbouk	dybuk
 syntagme	pułk
 nahuatl	język nahuatl
 tierce	tercja
+tierce	trzecia część
 poutou	pocałunek
 ensemblement	razem
 antre	jaskinia
@@ -18468,6 +19721,7 @@ assouvir	zaspokoić
 assujettir	podbijać
 privilégié	osoba uprzywilejowana
 privilégié	uprzywilejowany
+privilégié	uprzywilejować
 théière	imbryczek
 théorème	teoremat
 stationnement	postój
@@ -18548,6 +19802,7 @@ onycholyse	onycholiza
 nestorien	nestorianin
 nestorien	nestoriański
 nestorienne	nestorianka
+nestorienne	nestorianin
 christologie	chrystologia
 introspectif	introspekcyjny
 souiller	brudzić
@@ -18595,6 +19850,7 @@ vasectomie	wazektomia
 amortisseur	amortyzator
 faiblir	słabnąć
 branchie	skrzele
+douce	słodki
 manipuler	posługiwać się
 planer	szybować
 plâtre	gips
@@ -18637,6 +19893,7 @@ subjectivité	subiektywność
 cartographie	kartografia
 bécasse	słonka
 thermogenèse	termogeneza
+galéra	harować
 balinais	balijski
 phtalate	ftalan
 gourdin	kij
@@ -18656,6 +19913,7 @@ boiter	kuleć
 bouée	boja
 chandail	pulower
 abandons	opuszczenie
+abdomens	brzuch
 portique	portyk
 semestriel	odbywający się co pół roku
 sectionner	przecinać
@@ -18739,6 +19997,7 @@ excepter	wykluczać
 exhorter	napominać
 expérimenter	eksperymentować
 expérimenté	doświadczony
+expérimenté	eksperymentować
 exterminer	dokonać zagłady
 faille	uskok
 fantasme	złudzenie
@@ -18795,7 +20054,7 @@ zoophytique	dotyczący zwierzokrzewu
 zoophilie	zoofilia
 zoophage	zoofagiczny
 zoomorphe	zoomorficzny
-zoolite	zoolit
+zoolite	zob. zoolithe
 zoolithe	zoolit
 zoolâtre	czciciel zwierząt
 zoolâtre	czcicielka zwierząt
@@ -18818,6 +20077,7 @@ falsificatrice	fałszerka
 froncer	marszczyć
 gagnant	zwycięzca
 gagnant	wygrywający
+gagnant	zarabiać
 implanter	ulokować
 polaire	polarny
 parallèle	równoległy
@@ -18884,6 +20144,7 @@ sultanat	sułtanat
 infinitésimal	infinitezymalny
 dessinatrice	rysowniczka
 voisine	sąsiadka
+voisine	bliski
 nucléosome	nukleosom
 hétérochromatine	heterochromatyna
 euchromatine	euchromatyna
@@ -18949,6 +20210,7 @@ curcumine	kurkumina
 éthanol	etanol
 hétéronomie	heteronomia
 machiniste	maszynista
+coupant	obcinać
 coupant	ostry
 fillette	dziewczynka
 fiole	fiolka
@@ -19094,6 +20356,7 @@ rayer	porysować
 verrou	zasuwa
 blâme	nagana
 boisé	lesisty
+boisé	zalesiać
 boiser	zalesiać
 galvanisation	galwanizacja
 olfactif	węchowy
@@ -19158,6 +20421,7 @@ venimeux	jadowity
 déviation	odchylenie
 gué	bród
 jetée	molo
+jetée	rzucać
 pioche	kilof
 frivolité	płochość
 friture	smażenie
@@ -19200,6 +20464,7 @@ méprisable	godny pogardy
 métropolitain	metropolitalny
 nazisme	nazizm
 montgolfière	balon na ogrzane powietrze
+minutes	minuta
 massivement	masowo
 maquiller	malować
 maquette	makieta
@@ -19297,6 +20562,7 @@ anesthésique	znieczulający
 anesthésique	środek znieczulający
 anesthésier	znieczulać
 consolant	pocieszający
+consolant	pocieszyć
 consolatoire	pocieszycielski
 lobotomie	lobotomia
 leucotomie	leukotomia
@@ -19337,6 +20603,8 @@ rapporter	przynosić z powrotem
 donne	rozdawanie
 donne	dawać
 nouvelles	wiadomości
+nouvelles	wiadomość
+nouvelles	nowy
 organisateur	organizator
 organisatrice	organizatorka
 chromosomique	chromosomowy
@@ -19411,6 +20679,7 @@ ballerine	baletnica
 ballotter	trząść
 bergerie	owczarnia
 islamisation	islamizacja
+monuments	monument
 shékel	zob. shekel
 isométrique	izometryczny
 radiofréquence	częstotliwość radioelektryczna
@@ -19445,6 +20714,7 @@ traquer	osaczać
 topaze	topaz
 topaze	topazowy
 supposé	fałszywy
+supposé	przypuszczać
 spécifier	precyzować
 spatule	łopatka
 signalement	rysopis
@@ -19452,6 +20722,7 @@ sieste	sjesta
 récidive	recydywa
 légitimité	prawowitość
 cireux	woskowy
+abstinents	wstrzemięźliwy
 caméraman	kamerzysta
 biscotte	sucharek
 glume	plewa
@@ -19480,6 +20751,7 @@ stocker	składować
 stipuler	zastrzegać sobie
 calandre	kalander
 avancé	podeszły
+avancé	posuwać
 chaire	ambona
 détenteur	posiadający
 celluloïd	celuloid
@@ -19498,6 +20770,7 @@ encadrement	oprawienie
 biculturel	dwukulturowy
 déconseiller	odradzać
 foudroyant	piorunujący
+foudroyant	razić/zabić
 leucose	leukoza
 jumeler	połączyć
 franciscain	franciszkanin
@@ -19534,6 +20807,7 @@ scénariste	scenarzysta
 scénariste	scenarzystka
 scolarité	nauczanie
 répugnant	odrażający
+répugnant	odrażać
 répugner	odrażać
 réglisse	lukrecja
 septantième	siedemdziesiąty
@@ -19573,7 +20847,7 @@ permittivité	przenikalność elektryczna
 vingt-et-un	dwadzieścia jeden
 vingt-et-un	dwudziesty pierwszy
 aout	sierpień
-nouvel	od
+nouvel	nouveau
 vacance	urlop
 dépouiller	obedrzeć/obdzierać ze skóry
 propos	rozmowa
@@ -19600,6 +20874,7 @@ diablesse	diablica
 grouiller	roić się
 grouiller	spieszyć się
 invité	gość
+invité	zaprosić
 lionceau	lwiątko
 lionçonne	lwiątko
 niquer	pieprzyć
@@ -19609,6 +20884,7 @@ opticienne	optyczka
 désorientation	brak orientacji
 désorienter	dezorientować
 préféré	ulubiony
+préféré	preferować
 tiède	letni
 chausser	włożyć/zakładać obuwie
 chausser	nosić rozmiar buta
@@ -19631,8 +20907,11 @@ régicide	królobójstwo
 régicide	królobójczyni
 ataxie	ataksja
 assourdissant	ogłuszający
+assourdissant	zagłuszać
 assaillant	atakujący
+assaillant	atakować
 séparé	różny
+séparé	separować
 suprême	najwyższy
 numismatique	numizmatyczny
 numismatique	numizmatyka
@@ -19655,6 +20934,7 @@ serviteur	sługa
 panser	opatrzyć
 caverne	jaskinia
 concernant	dotyczący
+concernant	dotyczyć
 crachat	plwocina
 déconcerter	zbić z tropu
 flageller	biczować
@@ -19677,6 +20957,7 @@ protoplasmique	protoplazmatyczny
 cesse	zakończenie
 cesse	przestawać
 couché	leżący w łóżku
+couché	kłaść
 dedans	wewnątrz
 haubert	kolczuga
 ogresse	ogrzyca
@@ -19695,13 +20976,17 @@ baleineau	mały wieloryb
 boursouflure	opuchlizna
 converti	nawrócony
 converti	który dokonał konwersji
+converti	zmienić
+convertie	nawrócony
 convertie	konwertytka
+convertie	zmienić
 antiroman	antypowieść
 idiome	język
 idiopathie	idiopatia
 idiopathique	idiopatyczny
 subordonné	podwładny
 subordonné	podwładny
+subordonné	podporządkować
 subordonner	podporządkować
 vibrer	wibrować
 virer	skręcać
@@ -19808,10 +21093,12 @@ commercer	prowadzić handel
 commercialement	handlowo
 combiné	łączony
 combiné	kombinacja
+combiné	zestawiać
 colérique	choleryczny
 colérique	choleryk
 colérique	choleryczka
 coloré	zabarwiony
+coloré	barwić
 colophane	kalafonia
 cocasse	pocieszny
 cocarde	kokarda
@@ -19848,6 +21135,7 @@ diacre	diakon
 frémissement	drżenie
 ypérite	iperyt
 règles	miesiączka
+règles	linijka
 règles	liniować
 vilnois	wileński
 discréditer	zdyskredytować
@@ -19898,7 +21186,7 @@ fourmilier	mrówkojad
 fusionner	połączyć
 fusionner	połączyć się
 galoche	drewniak
-gazouiller	o ptaku
+gazouiller	świergotać
 genèse	geneza
 gitan	cygan hiszpański
 gitan	cygański
@@ -19918,8 +21206,11 @@ lamenter	skarżyć się
 lubrifier	smarować
 machette	maczeta
 mariée	panna młoda
+mariée	zamężny
+mariée	dawać ślub
 méfiant	nieufny
 obligé	konieczny
+obligé	zobowiązywać
 pacifique	pokojowy
 papeterie	papiernictwo
 paralyser	sparaliżować
@@ -19987,6 +21278,7 @@ aperception	apercepcja
 assise	warstwa
 associé	członek stowarzyszenia
 associé	stowarzyszony
+associé	przyjąć na wspólnika
 rassasier	sycić
 droiture	prawość
 déboutonner	rozpiąć
@@ -20013,6 +21305,7 @@ stéroïdien	steroidowy
 stéroïde	steryd
 cacographie	błędna ortografia
 désobéissant	nieposłuszny
+désobéissant	nie słuchać
 désabonnement	wykreślenie z listy abonentów
 désabonner	wykreślić z listy abonamentów
 désarmement	rozbrojenie
@@ -20023,6 +21316,7 @@ dérivé	derywat
 dérivé	pochodny
 dénouer	rozwiązać
 démenti	dementi
+démenti	zaprzeczyć
 démarreur	rozrusznik
 déluge	ulewa
 délivrance	uwolnienie
@@ -20034,6 +21328,7 @@ dégourdir	usuwać odrętwienie
 dégonfler	wypuścić powietrze
 défiance	nieufność
 décédé	zmarły
+décédé	umrzeć
 déclamer	deklamować
 décimal	dziesiętny
 décilitre	decylitr
@@ -20069,6 +21364,7 @@ faucheur	kosiarz
 faucheuse	kostucha
 autogenèse	autogeneza
 fatigues	męczyć
+fatigues	zmęczenie
 faste	przepych
 phyllade	fyllit
 fanfaronner	zadzierać nosa
@@ -20104,6 +21400,7 @@ fracturer	wyłamać
 fourreau	pochwa miecza
 flasque	obwisły
 figuré	przenośny
+figuré	przedstawiać
 fifre	piszczałka
 fiabilité	niezawodność
 fatalité	nieuchronność
@@ -20303,6 +21600,7 @@ sédimentation	sedymentacja
 coteau	stok
 tertre	wzniesienie
 généralisé	ogólny
+généralisé	generalizować
 testamentaire	testamentowy
 puceron	mszyca
 scolyte	kornik
@@ -20392,6 +21690,7 @@ ratafia	ratafia
 dauber	żartować sobie
 protégé	chroniony
 protégé	protegowany
+protégé	chronić
 adventiste	adwentysta
 adventiste	adwentystka
 bigorexique	bigorektyk
@@ -20414,6 +21713,7 @@ origamiste	origamistka
 guérisseur	uzdrowiciel
 guérisseuse	uzdrowicielka
 pivotant	obrotowy
+pivotant	wirować
 cybernaute	cybernauta
 toxicomanie	narkomania
 narcose	narkoza
@@ -20586,6 +21886,7 @@ déloyauté	nielojalność
 mozambicain	mozambicki
 équinoxial	równonocny
 livres	dostarczać
+livres	książka
 sucrosité	słodkość
 parallactique	paralaktyczny
 anaphorique	anaforyczny
@@ -20694,6 +21995,7 @@ ploutocratie	plutokracja
 presbytérianisme	prezbiterianizm
 choucas	Coloeus
 haute	śmietanka towarzyska
+haute	wysoki
 piller	plądrować / splądrować
 historiographique	historiograficzny
 craniométrique	kraniometryczny
@@ -20714,6 +22016,7 @@ divaguer	zbaczać z drogi
 destructeur	wyniszczacający
 destructeur	niszczyciel
 destructrice	niszczycielka
+destructrice	wyniszczacający
 demandeur	ubiegający się o coś
 moisi	spleśniały
 moisi	pleśń
@@ -20854,6 +22157,7 @@ polyamoureux	poliamoryczny
 polyamoureux	osoba poliamoryczna
 polype	polip
 polyamoureuse	poliamoryczka
+polyamoureuse	poliamoryczny
 ferromanganèse	żelazomangan
 monogastrique	monogastryczny
 nyctophobie	nyktofobia
@@ -20971,6 +22275,7 @@ oncogène	czynnik onkogenny
 rifampicine	rifampicyna
 esculine	eskulina
 incroyante	niewierząca
+incroyante	niewierzący
 après-shampooing	odżywka do włosów
 après-shampoing	odżywka do włosów
 orignal	łoś
@@ -20998,6 +22303,7 @@ sionisme	syjonizm
 jouabilité	grywalność
 désintéressement	bezstronność
 initié	wtajemiczony
+initié	wtajemniczyć
 initier	wtajemniczyć
 existentiel	egzystencjalny
 écrivaine	pisarka
@@ -21040,18 +22346,23 @@ retrancher	odciąć
 retrancher	okopać się
 présente	prezentować
 pensant	myślący
+pensant	myśleć
 pneumatique	dotyczący powietrza
 pommade	maść
 pâtissier	cukiernik
 brisé	złamany
+brisé	łamać
 chuter	upadać
 châtier	karać
 étroitement	ściśle
 disparu	zaginiony
+disparu	zniknąć
 éclatamment	promieniująco
 angoissant	niepokojący
+angoissant	niepokoić
 astigmatisme	astygmatyzm
 affolant	oszałamiający
+affolant	oszołomić
 milanais	mediolański
 abaissable	dający się obniżyć
 haïssable	znienawidzony
@@ -21074,8 +22385,10 @@ calomniateur	oszczerca
 calomniateur	oszczerczy
 calomnieux	oszczerczy
 calomniatrice	opluwaczka
+calomniatrice	oszczerca
 intoxiquer	zatruć
 infectant	zakaźny
+infectant	zanieczyszczać
 motiver	uzasadniać
 moquette	wykładzina
 ferreux	żelazny
@@ -21092,6 +22405,7 @@ crêperie	naleśnikarnia
 électrotechnique	elektrotechnika
 électrotechnique	elektrotechniczny
 étonné	zdumiony
+étonné	dziwić
 bigrement	bardzo
 beurré	pijany
 ballonnement	wzdęcie
@@ -21118,6 +22432,7 @@ panaméen	panamski
 yourte	jurta
 votant	głosujący
 votant	wyborca
+votant	głosować
 éidétique	ejdetyczny
 vitrier	szklarz
 valider	zatwierdzać
@@ -21359,6 +22674,7 @@ porteclé	brelok do kluczy
 porte-clef	brelok do kluczy
 porte-clefs	strażnik więzienny
 porte-clés	brelok do kluczy
+porte-clés	brelok do kluczy
 breloque	wisiorek
 psalmodique	psalmodyczny
 psalmodie	psalmodia
@@ -21446,6 +22762,7 @@ anthropophobe	antropofob
 anthropophobe	kobieta antropofob
 trichomanie	trichotillomania
 insociable	nietowarzyski
+flambeaux	pochodnia
 hyperlipémie	hiperlipidemia
 hypervitaminose	hiperwitaminoza
 hypomanie	hipomania
@@ -21735,8 +23052,9 @@ voyeur	dotyczący oglądactwa
 camarilla	kamaryla
 ténébreux	ciemny
 ombreux	cienisty
-amphigourique	o stylu literackim
+amphigourique	zagmatwany
 ignoré	nieznany
+ignoré	nie wiedzieć
 arnaquer	oszukiwać
 barbouiller	mazać
 arpenter	mierzyć grunt
@@ -22016,6 +23334,7 @@ aquariophile	akwarysta
 cointreau	cointreau
 semeur	siewca
 donné	dany
+donné	dawać
 guillemet	cudzysłów
 tribord	sterburta
 base-ball	alternatywna pisownia terminu baseball
@@ -22040,6 +23359,7 @@ piézoélectricité	piezoelektryczność
 kippa	jarmułka
 hospitalisable	nadający się do hospitalizacji
 hospitalisé	hospitalizowany
+hospitalisé	hospitalizować
 nécrophage	padlinożerca
 nécrophage	padlinożerczy
 orthodontique	ortodontyczny
@@ -22064,6 +23384,7 @@ déshonorer	hańbić
 badigeonner	malować farbą wapienną
 lourdement	ciężko
 limité	ograniczony
+limité	ograniczać
 magnétophone	magnetofon
 oisiveté	próżniactwo
 racaille	hołota
@@ -22099,7 +23420,10 @@ odorant	aromatyczny
 obsidienne	obsydian
 néolithique	neolityczny
 polyrythmie	polirytmia
+bananes	banan
 palissade	palisada
+oranges	pomarańczowy
+oranges	drzewo pomarańczowe
 morpion	wesz łonowa
 lexicographe	leksykograf
 ophtalmoscopie	oftalmoskopia
@@ -22127,6 +23451,7 @@ coumarone	kumaron
 benzofurane	benzofuran
 embryonnaire	embrionalny
 étudié	badany
+étudié	studiować
 néphrologue	nefrolog
 néphrologue	kobieta nefrolog
 néphrologie	nefrologia
@@ -22139,12 +23464,13 @@ hybride	hybryda
 hybride	hybrydowy
 bronchique	oskrzelowy
 adaptif	adaptacyjny
-hennir	o koniu
+hennir	płakać lub śmiać się głośno
 gingivectomie	gingiwektomia
 tout-puissant	wszechpotężny
 réactivité	reaktywność
 réactif	reaktywny
 chantant	śpiewający
+chantant	śpiewać
 connecteur	łącznik
 connecteur	łączący
 gazoduc	gazociąg
@@ -22238,11 +23564,15 @@ dynastique	dynastyczny
 dynastiquement	dynastycznie
 droitier	praworęczny
 droitier	praworęczny
+droitière	praworęczny
 droitière	praworęczna
 décagone	dziesięciokąt
 jardiner	uprawiać ogród
+pensées	myśl
+pensées	myśleć
 insuline	insulina
 intégrale	całka
+intégrale	integralny
 imbuvable	nie nadający się do picia
 hérisser	najeżyć
 horrifier	przejmować grozą
@@ -22250,6 +23580,7 @@ dyslexique	dyslektyczny
 dyslexique	dyslektyk
 dyslexique	dyslektyczka
 conciliant	pojednawczy
+conciliant	godzić
 archiver	archiwizować
 alaskien	alaskański
 véranda	weranda
@@ -22261,8 +23592,11 @@ vidanger	opróżniać
 crachoir	spluwaczka
 viole	wiola
 viole	gwałcić
+voyages	podróż
+voyages	podróżować
 vomissure	wymioty
 abbatiale	kościół opacki
+abbatiale	opacki
 placarder	rozklejać plakaty
 avorton	karłowate zwierzę
 irréparablement	nieodwracalnie
@@ -22270,6 +23604,7 @@ irréparable	nieodwracalny
 bidonville	uboga dzielnica
 restant	pozostałość
 restant	pozostały
+restant	przebywać
 resplendir	błyszczeć
 respectif	odnośny
 renoncement	wyrzeczenie się
@@ -22281,15 +23616,18 @@ girouette	wiatrowskaz
 glaïeul	mieczyk
 immatriculer	rejestrować
 immaculé	nieskazitelny
+lettres	litera
 lettres	literatura lub kultura
 locatif	lokatorski
 mégahertz	megaherc
 obsolète	przestarzały
 oisif	próżniaczy
 oisif	próżniak
+oisive	próżniaczy
 oisive	próżniaczka
 opter	optować
 parlé	mówiony
+parlé	mówić
 rauque	ochrypły
 hégélien	heglowski
 caravelle	karawela
@@ -22321,7 +23659,7 @@ tolédan	toledański
 mairesse	burmistrzowa
 monégasque	monakijski
 larmoiement	łzawienie
-néo-calédonien	nowokaledoński
+néo-calédonien	zob. néocalédonien
 néocalédonien	nowokaledoński
 papauté	papiestwo
 microclimat	mikroklimat
@@ -22334,12 +23672,14 @@ ascétiquement	ascetycznie
 plagier	popełnić plagiat
 siéger	zasiadać
 salissant	brudzący się
+salissant	brudzić
 saladier	salaterka
 dynamomètre	dynamometr
 descriptible	opisywalny
 descriptivisme	deskryptywizm
 déminage	rozminowanie
 mesuré	opanowany
+mesuré	mierzyć
 inadéquat	nieadekwatny
 inexistant	nieistniejący
 déminer	rozminować
@@ -22357,12 +23697,15 @@ embellissement	upiększanie
 préparatif	przygotowawczy
 préparatif	przygotowania
 pratiquant	praktykujący
+pratiquant	praktykować
 métronome	metronom
 mutagène	mutagen
 mutagène	mutagenny
 frappé	uderzony
+frappé	uderzać
 habilité	zdolność prawna
 habilité	upoważniony
+habilité	uprawnić
 mildiou	mączniak
 stérilisation	sterylizacja
 stériliser	sterylizować
@@ -22380,6 +23723,7 @@ jésuite	jezuicki
 frauder	oszukać
 fortuné	mający szczęście
 fastidieux	nudny
+hamburgers	hamburger
 anaphylactique	anafilaktyczny
 verrue	brodawka
 corniche	gzyms
@@ -22506,6 +23850,7 @@ batifoler	dokazywać
 cache-cache	zabawa w chowanego
 barbouillage	bazgroły
 constituant	konstytutywny
+constituant	ustanawiać
 devin	wróżbiarz
 gentiane	goryczka
 germain	rodzony
@@ -22555,13 +23900,16 @@ lambris	boazeria
 rotule	rzepka
 anacardier	nanercz zachodni
 abaissé	obniżony
+abaissé	zniżyć
 appesantir	obciążać
 brusquer	przyspieszać
 chiffonner	miąć
 condamné	skazaniec
 condamné	skazany
+condamné	potępiać
 contourner	okrążać
 développé	rozwinięty
+développé	rozwijać
 méandre	meander
 bariolé	pstrokaty
 barreur	sternik
@@ -22835,6 +24183,7 @@ indemniser	wypłacić odszkodowanie
 bredouillage	bełkot
 pyrométallurgie	pirometalurgia
 micropaléontologie	mikropaleontologia
+touché	dotykać
 touché	wzruszony
 non-conformiste	nonkonformista
 non-conformiste	nonkonformistka
@@ -22998,6 +24347,7 @@ bombeur	grafficiarz
 graffeur	grafficiarz
 dermographisme	dermografizm
 voyant	jasnowidz
+voyant	widzieć
 voyante	jasnowidząca
 pissette	tryskawka
 lenticelle	przetchlinka
@@ -23171,9 +24521,11 @@ moelle	rdzeń
 revers	rewers
 vison	norka
 allez	słuchaj
+chaude	ciepły
 quatre-vingt	osiemdziesiąt
 iconographie	ikonografia
 îles	Antyle
+îles	wyspa
 passepied	passepied
 hindutva	hindutwa
 crisper	napinać
@@ -23535,6 +24887,7 @@ rarissime	ekstremalnie rzadki
 génoise	biszkopt genueński
 enrober	pokrywać coś całkowicie
 enrobé	przykryty warstwą czegoś
+enrobé	pokrywać coś całkowicie
 hetmanat	hetmanat
 freeganisme	freeganizm
 tatie	ciocia
@@ -23731,7 +25084,7 @@ célesta	celesta
 célestin	celestyn
 multiethnique	wieloetniczny
 cœlostat	celostat
-stratifié	o społeczeństwie
+stratifié	warstwowe
 stratifié	laminat
 soumis	posłuszny
 particularisme	partykularyzm
@@ -23758,7 +25111,7 @@ polyvalent	wielofunkcyjny
 antichar	przeciwczołgowy
 ajoutable	dodawalny
 pénaliser	karać grzywną
-interpeller	o policji
+interpeller	strofować kogoś
 pléthore	mnóstwo
 raviver	ożywiać
 rattacher	wiązać
@@ -23874,11 +25227,11 @@ dahabieh	dahabija
 décemvir	decemwir
 déverser	wylewać
 déferler	rozwijać
-déferler	o falach
+déferler	rozbryzgiwać się
 derviche	derwisz
 diablotin	diabełek
 compartimenter	przedzielić
-viander	o jeleniu
+viander	paść się
 inventivité	pomysłowość
 surpuissant	przepotężny
 sous-continent	subkontynent
@@ -23903,7 +25256,7 @@ moucher	wysmarkać
 moucher	wysmarkać się
 rorate	roraty
 piémont	pogórze
-désaliniser	zwł. o słonej wodzie
+désaliniser	odsalać
 énergivore	energochłonny
 bourse-à-pasteur	Capsella bursa-pastoris L
 stramoine	bieluń
@@ -23963,7 +25316,7 @@ commutativité	przemienność
 sidérer	bardzo zaskakiwać
 estampiller	stemplować
 ferriste	zawodnik siłowania na rękę
-incomber	o np. odpowiedzialności
+incomber	przypadać komuś
 contingence	ewentualność
 simplet	głupkowaty
 infranchissable	nieprzekraczalny
@@ -23996,7 +25349,7 @@ sarcler	pielić
 audion	audion
 pivoter	wirować
 pérenniser	uwieczniać
-picoter	o ptaku
+picoter	dziobać
 piocher	kopać kilofem
 reparler	mówić o czymś ponownie
 papoter	paplać
@@ -24141,7 +25494,7 @@ autodérision	autoironia
 reconnecter	połączyć ponownie
 reconnecter	połączyć się ponownie
 détremper	namoczyć
-piaffer	o koniu
+piaffer	tupać niecierpliwie
 expressément	wyraźnie
 cramer	spalić
 cramer	spalić się
@@ -24193,7 +25546,7 @@ déplorer	opłakiwać
 abscons	tajemny
 imbattable	niezwyciężony
 rougeaud	o zaczerwienionej twarzy
-chouiner	o dziecku
+chouiner	narzekać
 pechblende	uraninit
 griser	odurzać
 tangenter	muskać
@@ -24312,7 +25665,7 @@ illégitime	bezprawny
 redoux	ocieplenie
 vapoteur	mężczyzna palący e-papierosy
 siglaison	proces tworzenia skrótowców
-sérénissime	tytularnie o monarsze
+sérénissime	najjaśniejszy
 péjoration	pejoratywizacja
 émietter	rozdrabniać
 brassicole	browarniczy
@@ -24395,7 +25748,7 @@ teigne	grzybica skóry głowy
 engorgement	zatkanie
 liesse	ogólne rozradowanie
 rancœur	uraza
-rajuster	o krawacie
+rajuster	korygować
 rajuster	poprawiać ubranie na sobie
 endogamie	endogamia
 amétropie	ametropia

@@ -273,7 +273,6 @@ tank tanky tanku tanků tankům tancích tankem	czołg
 den dni dny dne dní dnů dnu dnům dnech dnem	dzień
 mikrofon mikrofony mikrofonu mikrofonů mikrofonům mikrofone mikrofonech mikrofonem	mikrofon
 tu	tu
-tu	od
 bos	bosy
 hic hicy hicu hiců hicům hice hicech hicem	gorąco
 lux luxy luxu luxů luxům luxe luxech luxem	luks
@@ -985,7 +984,7 @@ moto mota mot motu motům motech motem moty	motto
 pata paty pat patě patám patu pato patách patou patami	pięta
 tele telata telete telat teleti telatům telatech teletem telaty	cielę
 kamera kamery kamer kameře kamerám kameru kamero kamerách kamerou kamerami	kamera
-ryby	od
+ryby	ryba
 fara fary far faře farám faru faro farách farou farami	parafia
 cukr cukry cukru cukrů cukrům cukre cukře cukrech cukrem	cukier
 živočich živočichové živočicha živočichů živočichovi živočichu živočichům živočichy živočiších živočichem	zwierzę
@@ -1972,7 +1971,7 @@ bratranec bratranci bratrance bratranců bratrancovi bratrancům bratranče brat
 švagrová švagrové švagrových švagrovým švagrovou švagrovými	szwagierka
 strýc strýci strýcové strýce strýců strýcům strýče strýcích strýcem	wujek
 rodiče	rodzice
-rodiče	od
+rodiče	rodzic
 manželé	małżeństwo
 sourozenci	rodzeństwo
 dvojče dvojčata dvojčete dvojčat dvojčeti dvojčatům dvojčatech dvojčetem dvojčaty	bliźniak
@@ -2578,8 +2577,8 @@ ony	one
 analista	annalista
 anekdota anekdoty anekdot anekdotě anekdotám anekdotu anekdoto anekdotách anekdotou anekdotami	anegdota
 matrimonium matrimonia matrimonií matrimoniu matrimoniím matrimoniích matrimoniem matrimonii	małżeństwo
-blíženci	od
-váhy	od
+blíženci	bliźniak
+váhy	waga
 akvadukt akvadukty akvaduktu akvaduktů akvaduktům akvadukte akvaduktech akvaduktem	akwedukt
 akvárium akvária akvárií akváriu akváriím akváriích akváriem akvárii	akwarium
 bod body bodu bodů bodům bode bodě bodech bodem	punkt
@@ -3360,7 +3359,7 @@ brázda brázdy brázd brázdě brázdám brázdu brázdo brázdách brázdou br
 brunet bruneti brunetové bruneta brunetů brunetovi brunetu brunetům brunety brunete brunetech brunetem	brunet
 brunetka brunetky brunetek brunetce brunetkám brunetku brunetko brunetkách brunetkou brunetkami	brunetka
 břicháč břicháči břicháče břicháčů břicháčovi břicháčům břicháčích břicháčem	grubas
-cuchta	o kobiecie
+cuchta	czupiradło
 čahoun čahouni čahounové čahouna čahounů čahounovi čahounu čahounům čahouny čahoune čahounech čahounem	drągal
 černoch černoši černocha černochů černochovi černochu černochům černochy černoších černochem	Murzyn
 čistotný	schludny
@@ -3992,7 +3991,7 @@ catering cateringy cateringu cateringů cateringům caterinzích cateringem	cate
 číšník číšníci číšníka číšníků číšníkovi číšníku číšníkům číšníky číšnících číšníkem	kelner
 hostidřel	kelner
 chod chody chodu chodů chodům chode chodech chodem	chód
-chutnat	o jedzeniu
+chutnat	smakować
 nalít	nalać
 nasytit	nasycić
 objednání objednáním objednáních objednáními	zamówienie
@@ -7202,7 +7201,7 @@ zeď zdi zdí zdem zdím zdech zdích zdmi	mur
 asistence asistencí asistenci asistencím asistencích asistencemi	asysta
 brankoviště brankovišť brankovišti brankovištím brankovištích brankovištěm	pole bramkowe
 červená	krew
-červená	od
+červená	czerwony
 forhend forhendy forhendu forhendů forhendům forhende forhendech forhendem	forhend
 hákovat	zahaczać
 helma helmy helem helmě helmám helmu helmo helmách helmou helmami	kask
@@ -10607,7 +10606,7 @@ rasista rasisté rasisti rasisty rasistů rasistovi rasistům rasistu rasisto ra
 přímo	bezpośrednio
 holandština holandštiny holandštin holandštině holandštinám holandštinu holandštino holandštinách holandštinou holandštinami	holenderski
 individualista individualisté individualisti individualisty individualistů individualistovi individualistům individualistu individualisto individualistech individualistou	indywidualista
-má	od
+má	mieć
 žití žitím žitích žitími	życie
 děcko děcka děcek děcku děckám děckům děckách děckem děcky	dziecko
 flus	chark
@@ -11192,7 +11191,7 @@ souostroví souostrovím souostrovích souostrovími	archipelag
 schizofrenie schizofrenií schizofrenii schizofreniím schizofreniích schizofreniemi	schizofrenia
 upír upíři upíra upírů upírovi upíru upírům upíry upíre upírech upírem	wampir
 děkuju	dziękuję
-děkuju	od
+děkuju	dziękować
 malomocenství malomocenstvím malomocenstvích malomocenstvími	trąd
 brány bran bránám branám bránách branách bránami branami	brona
 opozitum opozita opozit opozitu opozitům opozitech opozitem opozity	antonim
@@ -11227,6 +11226,7 @@ uher	krosta
 plášť pláště plášťů plášti plášťům pláštích pláštěm	płaszcz
 zjednodušit	uprościć
 div divy divu divů divům dive divech divem	cud
+jedna	jeden
 yetti yettiové yettiho yettiů yettich yettimu yettiům yettim yettie yettiích yettii yettimi	yeti
 skald skaldi skaldové skalda skaldů skaldovi skaldu skaldům skaldy skalde skaldech skaldem	skald
 jazykozpytec	językoznawca
@@ -11832,7 +11832,7 @@ zatímní	tymczasowy
 botanický	botaniczny
 rodinný	rodzinny
 děkuji	dziękuję
-děkuji	od
+děkuji	dziękować
 klnout	klnąć
 pohanský	pogański
 nebojácnost nebojácnosti nebojácností nebojácnostem nebojácnostech nebojácnostmi	nieustraszoność
@@ -12664,7 +12664,7 @@ ukazovat	okazywać
 určitě	niewątpliwie
 vajíčko vajíčka vajíček vajíčku vajíčkům vajíčcích vajíčkách vajíčkem vajíčky	jajeczko
 vézt	wieźć
-větší	większy
+větší	velký
 zvláštní	szczególny
 zvýšit	zwiększyć
 zájem zájmy zájmu zájmů zájmům zájme zájmech zájmem	zainteresowanie
@@ -12850,7 +12850,7 @@ zrát	dojrzewać
 zkoumat	analizować
 válečný	wojenny
 vzniknout	pochodzić z
-vyšší	wyższy
+vyšší	vysoký
 vyšetřování vyšetřováním vyšetřováních vyšetřováními	śledztwo
 vybírat	wybierać
 vulgární	wulgarny
@@ -12860,7 +12860,7 @@ drogový	narkotykowy
 polopravda polopravdy polopravd polopravdě polopravdám polopravdu polopravdo polopravdách polopravdou polopravdami	półprawda
 žár žáry žáru žárů žárům žáre žárech žárem	żar
 žalář žaláře žalářů žaláři žalářům žalářích žalářem	więzienie
-žabožrout žabožrouti žabožroutové žabožrouta žabožroutů žabožroutovi žabožroutu žabožroutům žabožrouty žabožroute žabožroutech žabožroutem	o Francuzie
+žabožrout žabožrouti žabožroutové žabožrouta žabožroutů žabožroutovi žabožroutu žabožroutům žabožrouty žabožroute žabožroutech žabožroutem	żabojad
 šířka šířky šířek šířce šířkám šířku šířko šířkách šířkou šířkami	szerokość
 šílený	szalony
 školní	szkolny
@@ -13307,7 +13307,7 @@ teheránský	teherański
 aristokratka aristokratky aristokratek aristokratce aristokratkám aristokratku aristokratko aristokratkách aristokratkou aristokratkami	arystokratka
 aristokratický	arystokratyczny
 aerolinky	linie lotnicze
-aerolinky	od
+aerolinky	linia lotnicza
 asexualita asexuality asexualit asexualitě asexualitám asexualitu asexualito asexualitách asexualitou asexualitami	aseksualizm
 asertivita asertivity asertivit asertivitě asertivitám asertivitu asertivito asertivitách asertivitou asertivitami	asertywność
 ateliér ateliéry ateliéru ateliérů ateliérům ateliére ateliérech ateliérem	atelier
@@ -13533,7 +13533,7 @@ tabule tabulí tabuli tabulím tabulích tabulemi	tablica
 bestiář bestiáře bestiářů bestiáři bestiářům bestiářích bestiářem	bestiariusz
 bestie bestií bestii bestiím bestiích bestiemi	bestia
 bestiální	bestialski
-křížek křížky křížku křížků křížkům křížcích křížkem	od
+křížek křížky křížku křížků křížkům křížcích křížkem	krzyżyk
 suterén suterény suterénu suterénů suterénům suteréne suteréně suterénech suterénem	suterena
 svědomitý	sumienny
 svéhlavý	uparty
@@ -13656,7 +13656,7 @@ helénský	helleński
 škrob škrobi škrobové škroba škrobů škrobovi škrobu škrobům škroby škrobe škrobech škrobem	łakomczuch
 škrob škroby škrobu škrobů škrobům škrobe škrobech škrobem	skrobia
 ženská ženské ženských ženským ženskou ženskými	kobieta
-ženská	od
+ženská	żeński
 mezonet mezonety mezonetu mezonetů mezonetům mezonete mezonetech mezonetem	duże
 orogeneze orogenezí orogenezi orogenezím orogenezích orogenezemi	orogeneza
 hemisféra hemisféry hemisfér hemisféře hemisférám hemisféru hemisféro hemisférách hemisférou hemisférami	półkula
@@ -14010,7 +14010,7 @@ socialistický	socjalistyczny
 troposférický	troposferyczny
 natrvalo	na stałe
 trvalá trvalé trvalých trvalým trvalou trvalými	trwała
-trvalá	od
+trvalá	trwały
 seraf serafové serafa serafů serafovi serafu serafům serafy serafe serafech serafem	seraf
 farizej farizeji farizejové farizeje farizejů farizejovi farizejům farizejích farizejem	faryzeusz
 -ový	owy
@@ -14507,7 +14507,7 @@ neurofyziologie neurofyziologií neurofyziologii neurofyziologiím neurofyziolog
 fyziologický	fizjologiczny
 dohromady	razem
 boudař boudaře boudaři boudařovi boudařem boudařů boudařům boudařích	chatar
-pochozí	o powierzchni
+pochozí	odpowiedni do chodzenia
 rovněž	również
 reorganizace reorganizací reorganizaci reorganizacím reorganizacích reorganizacemi	reorganizacja
 zarděnky zarděnek zarděnkám zarděnkách zarděnkami	różyczka
@@ -15341,7 +15341,7 @@ pětiminutový	pięciominutowy
 novokantovství novokantovstvím novokantovstvích novokantovstvími	neokantyzm
 koenzym koenzymy koenzymu koenzymů koenzymům koenzyme koenzymech koenzymem	koenzym
 polyamorie polyamorií polyamorii polyamoriím polyamoriích polyamoriemi	poliamoria
-polype	od
+polype	polip
 čardáš čardáše čardášů čardáši čardášům čardáších čardášem	czardasz
 folkový	folkowy
 westernový	westernowy
@@ -15831,7 +15831,6 @@ antinatalismus antinatalismy antinatalismu antinatalismů antinatalismům antina
 kredenc kredence kredencí kredenci kredencím kredencích kredencemi	kredens
 kredenc kredence kredenců kredenci kredencům kredencích kredencem	kredens
 holota holoty holot holotě holotám holotu holoto holotách holotou holotami	motłoch
-lolek	od
 pórovitý	porowaty
 promrhat	roztrwonić
 propisovačka propisovačky propisovaček propisovačce propisovačkám propisovačku propisovačko propisovačkách propisovačkou propisovačkami	długopis
@@ -17408,7 +17407,7 @@ acetonový	acetonowy
 koronavirus koronaviry koronavirusy koronaviru koronavirusu koronavirů koronavirusů koronavirům koronavirusům koronavire koronaviruse koronavirech koronavirusech koronavirem koronavirusem	koronawirus
 genový	genowy
 etnografie etnografií etnografii etnografiím etnografiích etnografiemi	etnografia
-koho	kogo
+koho	kdo
 konurbace konurbací konurbaci konurbacím konurbacích konurbacemi	konurbacja
 čtyřstěn čtyřstěny čtyřstěnu čtyřstěnů čtyřstěnům čtyřstěne čtyřstěnech čtyřstěnem	czworościan
 frigidní	oziębły
@@ -17474,7 +17473,7 @@ alobal alobaly alobalu alobalů alobalům alobale alobalech alobalem	folia alumi
 diskžokej diskžokejové diskžokeje diskžokejů diskžokeji diskžokejovi diskžokejům diskžokejích diskžokejem	dyskdżokej
 mrňavý	malutki
 alergologie alergologií alergologii alergologiím alergologiích alergologiemi	alergologia
-karantén	od
+karantén	kwarantanna
 papiňák papiňáky papiňáku papiňáků papiňákům papiňácích papiňákách papiňákem	szybkowar
 papouškovat	papugować
 laxní	niedbały
@@ -18669,7 +18668,7 @@ dlask dlasci dlaskové dlaska dlasků dlaskovi dlasku dlaskům dlasky dlascích 
 dřevěnice	dom drewniany
 dřišťál	berberys
 dřít	trzeć
-dštít	o deszczu
+dštít	ziać
 ducnout	uderzyć
 fregatka fregatky fregatek fregatce fregatkám fregatku fregatko fregatkách fregatkou fregatkami	fregata
 duchařina	sprawa spirytystyczna
@@ -19718,7 +19717,7 @@ uličník	ulicznik
 agrochemie agrochemií agrochemii agrochemiím agrochemiích agrochemiemi	agrochemia
 agrochemikálie agrochemikálií agrochemikálii agrochemikáliím agrochemikáliích agrochemikáliemi	agrochemikalia
 panák	marionetka
-panáček	zdrobn od
+panáček	panák
 gelový	żelowy
 obklad	okład
 nádobka	naczyńko
@@ -19929,9 +19928,9 @@ devalvační	dewaluacyjny
 devalvovat	dewaluować
 kumpán	kompan
 kumpánka	kompanka
-kumpánek	od
+kumpánek	kompan
 kumpánečka	kompanka
-kumpáneček	od
+kumpáneček	kompan
 kumpánský	dotyczący kompana
 podřízený	podwładny
 spazmolytický	spazmolityczny
@@ -21408,6 +21407,7 @@ hodiny hodin hodinám hodinách hodinami	Zegar
 lukášek	Lukáš
 honzík honzíkové honzíka honzíků honzíkovi honzíku honzíkům honzíky honzících honzíkem	Jaś
 helenka	Helenka
+zuzanka	Zuzana
 albínka	od Albína
 štěpánka	Stefania
 černobyl	Czarnobyl
@@ -22398,7 +22398,7 @@ zliv zlivi zliví	miasto w Czechach
 žulová žulové žulovou	miasto w Czechach
 cikánka	Cyganka
 mazovanka	Mazowszanka
-radoslávek	od
+radoslávek	Radoslav
 cchinvali	Cchinwali
 aidsák	osoba posiadająca AIDS
 železnogorsk	Żeleznogorsk

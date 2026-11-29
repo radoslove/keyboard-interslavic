@@ -61,9 +61,18 @@ def clean(g):
     """`(w złożeniach) dotyczący domu, domowy` -> `dotyczący domu`."""
     g = re.sub(r"\([^)]*\)", "", g)
     g = re.sub(r"\[[^\]]*\]", "", g)
-    g = re.split(r"[;,:]", g)[0]
+    # Before a colon stands the context, after it the equivalent:
+    # `o miejscu: gdzie` gave English `where` = "o miejscu" (261129), and
+    # `how`, `over`, `were` the same way.
+    # A form page's own label (`lm od: airman`) stays whole: GRAMMAR later
+    # swaps it for the lemma's gloss.
+    if ":" in g and not GRAMMAR.search(g.split(":")[0]):
+        g = g.rsplit(":", 1)[1]
+    g = re.split(r"[;,]", g)[0]
     g = re.sub(r"\s+", " ", g).strip(" .-–")
-    return g if 0 < len(g) <= 40 else ""
+    # A gloss that names a form (`2. lp forma ... czasownika to be`) is
+    # swapped for its lemma's gloss later, so its length does not count.
+    return g if 0 < len(g) <= (80 if GRAMMAR.search(g) else 40) else ""
 
 
 def pl_list(lang="pl"):
@@ -95,12 +104,13 @@ def main():
             if not keys:
                 continue
             if lc in gloss:
+                # A plain gloss first; one with a context before a colon
+                # (`często przed gerund: twój` under `you`) only when the
+                # entry has nothing else (`o miejscu: gdzie` under `where`).
                 g = ""
-                for s in d.get("senses", []):
-                    for gl in s.get("glosses", []):
-                        g = clean(gl)
-                        if g:
-                            break
+                gls = [gl for s in d.get("senses", []) for gl in s.get("glosses", [])]
+                for gl in sorted(gls, key=lambda x: ":" in re.sub(r"\([^)]*\)", "", x)):
+                    g = clean(gl)
                     if g:
                         break
                 if not g:
@@ -181,6 +191,7 @@ def main():
     # it names (`sein` -> `być`); one that names nothing usable is dropped, so
     # the word stays as typed instead of grammar talk (2026-11-15: `ist` came
     # out as `3. lp czasownika sein`).
+    from_form = {l: set() for l in LANGS}    # (head, gloss) taken from the lemma
     for l, rows in gloss.items():
         lemma = {}
         for keys, g in rows:
@@ -193,6 +204,7 @@ def main():
                 g = lemma.get(named) or lemma.get(named.lower()) or ""
                 if not g or GRAMMAR.search(g):
                     continue
+                from_form[l].add((keys[0], g))
             fixed.append((keys, g))
         gloss[l] = fixed
     # Polish -> X where the Polish entry has no translation into X: the X
@@ -200,7 +212,9 @@ def main():
     rev = {l: {} for l in LANGS}
     for l, rows in gloss.items():
         for keys, g in rows:
-            if " " not in g:
+            # A form answered by its lemma is no word to fill with:
+            # `biec` -> it `corrente` instead of `correre` (261129).
+            if " " not in g and (keys[0], g) not in from_form[l]:
                 rev[l].setdefault(g.lower(), keys[0])
     filled = []
     for keys, tr in trans:
@@ -217,8 +231,13 @@ def main():
     en_rank = pl_list("en")
     ranked = [(min((en_rank[k] for k in keys if k in en_rank), default=None), keys, g)
               for keys, g in gloss["en"]]
-    gloss["en"] = [(k, g) for r, k, g in sorted((t for t in ranked if t[0] is not None),
-                                                key=lambda t: t[0])[:EN_MAX_ENTRIES]]
+    # The cap is for words; a form answered by its lemma (`were` -> `być`)
+    # rides along, or the forms would push rarer words out (261129).
+    words = [t for t in ranked if t[0] is not None and (t[1][0], t[2]) not in from_form["en"]]
+    forms = [t for t in ranked if t[0] is not None and (t[1][0], t[2]) in from_form["en"]]
+    gloss["en"] = [(k, g) for r, k, g in sorted(sorted(words, key=lambda t: t[0])[:EN_MAX_ENTRIES] + forms,
+                                                # a tie goes to the form: `are` is `być` before the unit `ar`
+                                                key=lambda t: (t[0], (t[1][0], t[2]) not in from_form["en"]))]
     for l, rows in gloss.items():
         with open(os.path.join(OUT, f"gloss_{l}.tsv"), "w", encoding="utf-8", newline="\n") as f:
             rows = [(keys, g) for keys, g in rows if (keys[0], g) not in names[l]]

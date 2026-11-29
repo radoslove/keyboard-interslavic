@@ -278,7 +278,7 @@
 седло	siodło
 сезон	sezon
 секс	seks
-сердце serdce	serce - u ludzi i wielu zwierząt
+сердце serdce	centralne
 сила	siła
 раз	raz
 развитие	rozwój
@@ -361,7 +361,7 @@
 народ	naród
 назад	do tyłu
 напротив	naprzeciwko
-на	…wyrażający lokalizację przestrzenną
+на	…wyrażający grę na jakimś instrumencie
 над	nad
 мускул	mięsień
 муха	mucha
@@ -510,7 +510,7 @@
 закон	prawo
 зал	sala
 залив	zatoka
-залив	uprzedni od
+залив	зали́ть
 замок	zamek
 запад	zachód
 звук	dźwięk
@@ -542,7 +542,7 @@
 колено	kolano
 колесо koleso	koło
 компас	kompas
-кон	w grach hazardowych
+кон	partia
 континент	kontynent
 кора	kora
 коридор	korytarz
@@ -629,6 +629,7 @@
 твой	twój
 политик	polityk
 говоря	język
+говоря	mówić
 пчела	pszczoła
 биология	biologia
 администратор	administrator
@@ -976,7 +977,7 @@
 губка gubka	gąbka
 ряд râd	rząd
 старый	stary
-старый	o człowieku
+старый	stary
 последний poslednij	ostatni
 последний poslednij	reszta
 хороший horošij	dobry
@@ -1045,12 +1046,12 @@
 просто	wprost
 есть estʹ	jeść
 есть estʹ	tak jest
-есть estʹ	od
+есть estʹ	быть
 свой	swój
 свой	свой swój
 свой	своё swoje
 надо nado	zob. над
-вот	…wskazująca
+вот	oto
 едва	zaledwie
 география	geografia
 даже	nawet
@@ -1059,6 +1060,7 @@
 чтобы čtoby	żeby
 чтобы čtoby	zob. чтоб
 уже uže	już
+уже uže	wąski
 такой takoj	taki
 бы	by
 после	później
@@ -1278,7 +1280,7 @@
 лютик lûtik	jaskier
 мой	mój
 пить pitʹ	pić
-когда kogda	…pytajny
+когда kogda	kiedy
 когда kogda	kiedy
 когда kogda	służy do wyrażenia silnego pragnienia
 почему počemu	dlaczego
@@ -1287,7 +1289,7 @@
 аккаунт akkaunt	konto
 блэкаут blèkaut	przerwa w dostawie energii elektrycznej
 имхо imho	IMHO → MSZ
-девайс devajs	o sprzęcie komputerowym
+девайс devajs	urządzenie
 залогиненный zaloginennyj	zalogowany
 оффсет offset	offset
 наркотрафик	handel narkotykami
@@ -1396,7 +1398,7 @@
 вычитать vyčitatʹ	odejmować
 вязать vâzatʹ	wiązać
 вязнуть vâznutʹ	grzęznąć
-вянуть vânutʹ	o roślinach
+вянуть vânutʹ	więdnąć
 гаснуть gasnutʹ	gasnąć
 гибнуть gibnutʹ	ginąć
 глохнуть glohnutʹ	głuchnąć
@@ -1553,7 +1555,7 @@
 вкось vkosʹ	na ukos
 вкратце	pokrótce
 вкривь vkrivʹ	krzywo
-вкрутую vkrutuû	o jajku
+вкрутую vkrutuû	na twardo
 вкупе vkupe	razem
 влево vlevo	w lewo
 влёт vlёt	o strzelaniu do lecącego celu w locie
@@ -1928,6 +1930,7 @@
 государство gosudarstvo	państwo
 пара	para
 пар	para wodna
+пар	para
 деревня derevnâ	wieś
 речь rečʹ	mowa
 средство sredstvo	środek do osiągnięcia celu
@@ -2393,6 +2396,7 @@
 плавать plavatʹ	pływać
 пелёнка pelёnka	pielucha
 ползунки polzunki	śpiochy
+уважаемый uvažaemyj	szanować
 уважаемый uvažaemyj	szanowny
 уважать uvažatʹ	szanować
 ухаживать uhaživatʹ	pielęgnować
@@ -2427,7 +2431,7 @@
 блаженство	błogość
 индустрия	przemysł
 небоскрёб neboskrёb	drapacz chmur
-конёк konёk	od конь
+конёк konёk	konik
 сцена	scena
 верхний verhnij	górny
 провинция	prowincja
@@ -2998,7 +3002,7 @@
 спереди speredi	z przodu
 спервоначала spervonačala	z początku
 наизнанку naiznanku	na lewą stronę
-напрокат naprokat	wraz z czasownikami
+напрокат naprokat	patrz kolokacje wypożyczać
 наизусть naizustʹ	na pamięć
 гусеница gusenica	gąsienica
 орбита	orbita
@@ -3298,6 +3302,7 @@
 девять	dziewięć
 одиннадцать odinnadcatʹ	jedenaście
 банка	bańka
+банка	bank
 двенадцать dvenadcatʹ	dwanaście
 тринадцать trinadcatʹ	trzynaście
 библиотекарь bibliotekarʹ	bibliotekarz
@@ -3311,6 +3316,7 @@
 двадцать dvadcatʹ	dwadzieścia
 тридцать tridcatʹ	trzydzieści
 сорок sorok	czterdzieści
+сорок sorok	Pica pica
 прогноз prognoz	prognoza
 ливень livenʹ	ulewa
 загар	opalenizna
@@ -3871,6 +3877,7 @@
 бездомный bezdomnyj	bezdomny
 деятельность deâtelʹnostʹ	działanie
 суть sutʹ	sedno
+суть sutʹ	być
 направление	kierunek
 источник istočnik	źródło
 интрига	intryga
@@ -4316,9 +4323,10 @@
 интересно	ciekawie
 исключительно isklûčitelʹno	wyłącznie
 конечно konečno	oczywiście
+конечно konečno	skończony
 косвенно kosvenno	pośrednio
 круто kruto	stromo
-надолго nadolgo	o czasie
+надолго nadolgo	na długo
 напрасно naprasno	niepotrzebnie
 настолько nastolʹko	na tyle
 недалеко	niedaleko
@@ -4358,6 +4366,7 @@
 официантка oficiantka	kelnerka
 охранник ohrannik	ochroniarz
 очки očki	okulary
+очки očki	w zawodach
 попугай popugaj	papuga
 парад	parada
 пароход parohod	parowiec
@@ -4665,6 +4674,7 @@
 абсцисса abscissa	odcięta
 абазин abazin	Abazyńczyk
 абазин abazin	abazyna
+абак	abakus
 абак	abakus
 аббревиатура abbreviatura	abrewiatura
 абдомен	abdomen
@@ -5205,7 +5215,7 @@
 карий karij	o kolorze oczu brązowy
 каменный kamennyj	kamienny
 голодный golodnyj	głodny
-гениальный genialʹnyj	o człowieku
+гениальный genialʹnyj	genialny
 горький gorʹkij	gorzki
 городской gorodskoj	miejski
 государственный gosudarstvennyj	państwowy
@@ -5551,7 +5561,7 @@
 ассистент assistent	asystent
 аттестат attestat	świadectwo
 баня	bania
-баня	od
+баня	ба́нить
 барабан	bęben
 бескрайний beskrajnij	bezkresny
 бессточный besstočnyj	bezodpływowy
@@ -6909,7 +6919,7 @@
 мебельный mebelʹnyj	meblowy
 синдром	zespół
 адаптационный adaptacionnyj	adaptacyjny
-адаптированный adaptirovannyj	od
+адаптированный adaptirovannyj	адапти́ровать
 адаптированный adaptirovannyj	adaptowany
 трудолюбивый trudolûbivyj	pracowity
 чмок čmok	cmok
@@ -7064,7 +7074,7 @@
 капитуляция kapitulâciâ	kapitulacja
 капризный kapriznyj	kapryśny
 караван karavan	karawana
-карамболь karambolʹ	w bilardzie
+карамболь karambolʹ	karambol
 карась	karaś
 канонический kanoničeskij	kanoniczny
 канализация	kanalizacja
@@ -11179,6 +11189,7 @@
 яйцо-пашот âjco-pašot	jajko w koszulce
 фри fri	smażony
 сладости sladosti	słodycze
+сладости sladosti	słodycz
 базилик bazilik	bazylia
 розмарин	rozmaryn
 тимьян timʹân	macierzanka
@@ -13281,6 +13292,7 @@
 спесь spesʹ	pycha
 госбюджет gosbûdžet	budżet państwa
 госбанк gosbank	bank państwowy
+книго- knigo-	książkowy
 апостроф	apostrof
 фототропизм fototropizm	fototropizm
 автомобилестроитель avtomobilestroitelʹ	producent samochodów
@@ -13811,7 +13823,7 @@
 кума	matka chrzestna
 предплечье predplečʹe	przedramię
 телеграф	telegraf
-пение penie	o ludziach
+пение penie	śpiew
 инцест	kazirodztwo
 жевачка ževačka	guma
 сексизм seksizm	seksizm
@@ -15278,6 +15290,7 @@
 подсемейство podsemejstvo	podrodzina
 овцебык ovcebyk	Ovibos moschatus
 рентгенов	rentgenowski
+рентгенов	rentgen
 торф	torf
 идеализм idealizm	idealizm
 арборетум arboretum	arboretum
@@ -15307,7 +15320,7 @@
 кончаться končatʹsâ	kończyć się
 классный klassnyj	klasowy
 чешуйчатый češujčatyj	pokryty łuskami
-огнестрельный ognestrelʹnyj	o broni
+огнестрельный ognestrelʹnyj	palny
 мерзость merzostʹ	świństwo
 засекретить zasekretitʹ	utajnić
 луговой lugovoj	łąkowy
@@ -15333,6 +15346,7 @@
 псевдоним	pseudonim
 санкция	sankcja
 клещи	obcęgi
+клещи	kleszcz
 базилика	bazylika
 гедонист gedonist	hedonista
 интертекстуальный intertekstualʹnyj	intertekstualny
@@ -15454,7 +15468,7 @@
 индюшонок indûšonok	indyczę
 голубеводство golubevodstvo	gołębiarstwo
 голубятник golubâtnik	gołębiarz
-голубок golubok	od
+голубок golubok	gołębię
 именной imennoj	imienny
 икать ikatʹ	czkać
 иканье ikanʹe	ikanie
@@ -15790,9 +15804,9 @@
 обобрать obobratʹ	zebrać
 перебрать perebratʹ	przebrać
 подобрать podobratʹ	wziąć
-пробрать probratʹ	o strachu
+пробрать probratʹ	zrugać
 собрать sobratʹ	zebrać
-собраться sobratʹsâ	tylko 3 os
+собраться sobratʹsâ	przygotować się do podróży
 убрать ubratʹ	zabrać lub zebrać
 разобраться razobratʹsâ	rozłożyć się
 прибрать pribratʹ	uporządkować
@@ -15823,7 +15837,7 @@
 перехватить perehvatitʹ	przechwycić
 подхватить podhvatitʹ	podtrzymać
 прихватить prihvatitʹ	złapać
-прохватить prohvatitʹ	tylko 3 os
+прохватить prohvatitʹ	przeciąć
 ухватить uhvatitʹ	złapać
 выдвинуть vydvinutʹ	wysunąć
 вдвинуть vdvinutʹ	wsunąć
@@ -15854,7 +15868,7 @@
 содержать soderžatʹ	utrzymywać
 выдержать vyderžatʹ	wytrzymać
 издержать izderžatʹ	wydać
-одержать oderžatʹ	w połączeniu ze słowami
+одержать oderžatʹ	победа lub верх – wygrać
 передержать perederžatʹ	przetrzymać
 придержать prideržatʹ	przytrzymać
 продержать proderžatʹ	potrzymać
@@ -15887,7 +15901,7 @@
 донять donâtʹ	dokuczyć
 нанять nanâtʹ	wynająć
 перенять perenâtʹ	przejąć
-пронять pronâtʹ	o uczuciach
+пронять pronâtʹ	przejąć
 разнять raznâtʹ	rozdzielić
 унять unâtʹ	uspokoić
 вправить vpravitʹ	wprawić
@@ -16036,6 +16050,7 @@
 женевец ženevec	genewczyk
 рейнский rejnskij	reński
 коньки konʹki	łyżwy
+коньки konʹki	konik
 мощность moŝnostʹ	moc
 дендролог	dendrolog
 эстафета èstafeta	sztafeta
@@ -16104,6 +16119,7 @@
 деза	kłamstwo
 карт	gokart
 карт	kart
+карт	mapa
 напряг naprâg	trudność
 художница hudožnica	artystka
 неолиберализм neoliberalizm	neoliberalizm
@@ -16359,7 +16375,7 @@
 экстремизм èkstremizm	ekstremizm
 экстремист èkstremist	ekstremista
 экстремистка èkstremistka	ekstremistka
-разделить razdelitʹ	aspekt dokonany od
+разделить razdelitʹ	podzielić
 эксцентричный èkscentričnyj	ekscentryczny
 эксцентрик èkscentrik	ekscentryk
 эксцентрик èkscentrik	mimośród
@@ -16383,7 +16399,7 @@
 киоскёр kioskёr	kioskarz
 киоскёрша kioskёrša	kioskarka
 султан	sułtan
-тебе tebe	i od
+тебе tebe	ты
 тест	test
 шпора špora	ostroga
 вердикт	werdykt
@@ -16606,7 +16622,7 @@
 кинолента	taśma filmowa
 загвоздка zagvozdka	zagwozdka
 мотель motelʹ	motel
-обосновать obosnovatʹ	uzasadnić
+обосновать obosnovatʹ	обосновывать
 исламофашизм islamofašizm	islamofaszyzm
 капсюль kapsûlʹ	kapiszon
 исчисление isčislenie	rachunek
@@ -17214,6 +17230,7 @@
 хуторянин hutorânin	chutornik
 гитлеризм gitlerizm	hitleryzm
 тотем	totem
+веганства	weganizm
 тиф	tyfus
 йота	jota
 кинематограф	kinematograf
@@ -17317,7 +17334,7 @@
 мицелла micella	micela
 пахта	maślanka
 маслёнка maslёnka	maselniczka
-сучка sučka	od
+сучка sučka	o kobiecie lekkich obyczajów
 гейша	gejsza
 гематит gematit	hematyt
 иррационально irracionalʹno	irracjonalnie
@@ -17433,7 +17450,7 @@
 тригонометрический trigonometričeskij	trygonometryczny
 электромеханика èlektromehanika	elektromechanika
 рентген	rentgen
-вскипать vskipatʹ	o wodzie
+вскипать vskipatʹ	wrzeć
 машиноведение mašinovedenie	maszynoznawstwo
 кабардинка kabardinka	Kabardyjka
 рентгенограмма rentgenogramma	rentgenogram
@@ -17637,7 +17654,7 @@
 электромагнитный èlektromagnitnyj	elektromagnetyczny
 лексика	leksyka
 шелкопряд šelkoprâd	jedwabnik
-незрелый nezrelyj	o owocu
+незрелый nezrelyj	niedojrzały
 несовершенство nesoveršenstvo	niedoskonałość
 должник	dłużnik
 шаровой šarovoj	kulisty
@@ -17795,7 +17812,7 @@
 транзитный tranzitnyj	tranzytowy
 тарпан tarpan	Equus ferus ferus
 крестьянство krestʹânstvo	chłopstwo
-всего vsego	od
+всего vsego	весь
 всего vsego	tylko
 стих stih	wiersz
 жуткий žutkij	upiorny
@@ -18313,6 +18330,7 @@
 электрооптический èlektrooptičeskij	elektrooptyczny
 электроорган èlektroorgan	organy elektroniczne
 контролируемый kontroliruemyj	kontrolowany
+контролируемый kontroliruemyj	контролировать
 электролюминесценция èlektrolûminescenciâ	elektroluminescencja
 электролюминесцентный èlektrolûminescentnyj	elektroluminescencyjny
 электролит èlektrolit	elektrolit
@@ -19881,7 +19899,7 @@
 неуживчивый neuživčivyj	trudny we współżyciu
 неузнаваемо neuznavaemo	nie do poznania
 неурожай neurožaj	nieurodzaj
-неурочный neuročnyj	o czasie
+неурочный neuročnyj	nieodpowiedni
 неуспеваемость neuspevaemostʹ	słabe postępy w nauce
 неутешительный neutešitelʹnyj	niepocieszający
 неф nef	nawa
@@ -19908,7 +19926,7 @@
 немытый nemytyj	nieumyty
 ненадобность nenadobnostʹ	zbędność
 ненападение nenapadenie	nieagresja
-ненадолго nenadolgo	o czasie
+ненадолго nenadolgo	na krótko
 ненастье nenastʹe	słota
 ненатуральный nenaturalʹnyj	nienaturalny
 ненормальность nenormalʹnostʹ	nienormalność
@@ -20905,6 +20923,7 @@
 колобок	kołacz
 губница gubnica	zupa grzybowa
 коты koty	typ skórzanego obuwia
+коты koty	kot
 хунвейбин	hunwejbin
 интерферон	interferon
 баля	owca
@@ -20939,7 +20958,9 @@
 дениализм denializm	denializm
 гепатэктомия gepatèktomiâ	hepatektomia
 чугунка čugunka	kolej
+чугунка čugunka	kociołek
 может možet	może
+может možet	móc
 видать vidatʹ	widać
 видать vidatʹ	widzieć
 дилижанец diližanec	dyliżans
@@ -21002,6 +21023,7 @@
 бр.	брутто → brutto
 амилоза	amyloza
 значит značit	czyli to jest
+значит značit	mieć znaczenie
 машинопись mašinopisʹ	maszynopisanie
 пряжа prâža	przędza
 балкарский balkarskij	bałkarski
@@ -21324,6 +21346,7 @@
 ампер-виток amper-vitok	amperozwój
 безнадёжность beznadёžnostʹ	beznadziejność
 безнадёжно beznadёžno	beznadziejnie
+безнадёжно beznadёžno	beznadziejny
 бенинский beninskij	beniński
 восхищать voshiŝatʹ	zachwycać
 восхитительно voshititelʹno	zachwycająco
@@ -21710,14 +21733,14 @@
 автоматный avtomatnyj	automatowy
 подмосковный podmoskovnyj	podmoskiewski
 абрикосовка abrikosovka	morelówka
-двувидовой dvuvidovoj	o czasowniku
+двувидовой dvuvidovoj	dwuaspektowy
 продовольствие prodovolʹstvie	żywność
 скачать skačatʹ	pobrać
 намного namnogo	o wiele
 баловаться balovatʹsâ	dokazywać
 беднеть bednetʹ	biednieć
 грузовой gruzovoj	towarowy
-безвкусно bezvkusno	o jedzeniu
+безвкусно bezvkusno	niegustownie
 бездарный bezdarnyj	bez talentu
 баклажановый baklažanovyj	bakłażanowy
 баклажанный baklažannyj	bakłażanowy
@@ -22589,7 +22612,7 @@
 резюме	CV
 теплица teplica	cieplarnia
 живность živnostʹ	ogół zwierząt
-ржать ržatʹ	o koniu
+ржать ržatʹ	rżeć
 копить kopitʹ	gromadzić
 заведение zavedenie	instytucja
 ниже niže	poniżej

@@ -174,6 +174,9 @@ wo	gdzie
 wor-	zob. wo
 wor	zob. wo
 USA	Vereinigte Staaten von Amerika → USA
+den	ten
+den	ten
+den	ten
 CD	płyta kompaktowa
 tu	czynić
 AC	Klimaanlage → klimatyzacja
@@ -547,6 +550,7 @@ lila	liliowy
 pink	mocno różowy
 schwarz	czarny
 weiß	biały
+weiß	wiedzieć
 silbern	srebrny
 violett	fioletowy
 Autobahngebühr	opłata za przejazd autostradą
@@ -557,7 +561,7 @@ Siamkatze	kot syjamski
 Pulsweitenmodulation	modulacja szerokości impulsów
 hahaha	cha
 Kuba	Kuba
-äh	okrzyk obrzydzenia
+äh	fuj
 äh	partykuła powtarzana
 AI	all inklusive → AI
 Sprache	język
@@ -994,6 +998,7 @@ Po	pupa
 Po	Pad
 Pokal	kufel
 Pole	Polak
+Pole	biegun
 Politik	polityka
 Polka	polka
 Polonaise	polonez
@@ -1268,7 +1273,9 @@ Abgabe	oddanie
 Abgas	spalina
 Abgaskatalysator	katalizator spalin
 abgehetzt	zaganiany
+abgekartet	kartować
 abgeklärt	rozumny
+abgeklärt	wyjaśniać
 abartig	perwersyjny
 abbeißen	odgryzać
 Abberufung	odwołanie
@@ -1291,11 +1298,13 @@ abfeuern	wystrzelić
 abfüllen	rozlewać
 abgebenfrei	wolny od podatku
 abgabenpflichtig	podlegający opodatkowaniu
+abgemagert	chudnąć
 abgeordnet	oddelegowany
+abgeordnet	delegować
 Abgesandte	wysłanniczka
 Abgesandte	zob. Abgesandter
-abgestorben	obumarły
-abgestoßen	odrzucony
+abgestorben	obumierać
+abgestoßen	odrzucać
 Botanik	botanika
 Biologie	biologia
 Verzicht	rezygnacja
@@ -1312,10 +1321,10 @@ Kaffee	kawa
 Main	Men
 abändern	zmieniać
 abgebrüht	cyniczny
+abgebrüht	sparzyć
 abgefeimt	cwany
-abgegriffen	zniszczony
 Abgeschiedenheit	samotność
-abgestumpft	zgłuszony
+abgestumpft	stępić
 abgucken	podpatrywać
 abhacken	odrąbać
 Abhang	zbocze
@@ -1354,6 +1363,7 @@ abermals	znowu
 Abfall	odpad
 Abfallbeseitigung	usuwanie odpadów
 abfallend	spadzisty
+abfallend	odpadać
 abfallfrei	bezodpadowy
 Lehrer	nauczyciel
 sing	od singen
@@ -1519,6 +1529,7 @@ Frida	imię żeńskie
 Geige	skrzypce
 einbüßen	utracić
 gebildet	wykształcony
+gebildet	formować
 Nixe	rusałka
 nördlich	północny
 gebrochen	złamany
@@ -1596,7 +1607,6 @@ Akzise	akcyza
 Alge	glon
 Akazie	Acacia
 abirren	zbaczać
-abgezehrt	wychudzony
 Druckmesser	manometr
 Manometer	manometr
 Milchstraße	Droga Mleczna
@@ -1698,6 +1708,7 @@ Weise	mędrzec
 Weise	sposób
 weise	mądry
 Weinen	płacz
+Weinen	wino
 weinen	płakać
 Zunge	język
 Zunft	cech
@@ -1735,6 +1746,7 @@ zurechtlegen	szykować
 zurechtmachen	naprawiać
 zusammenfassen	reasumować
 Zusammenfassung	podsumowanie
+siege	zwyciężyć
 zuschauen	przyglądać się
 Zusammenstoß	zderzenie
 zusammenstoßen	zderzać się
@@ -1744,6 +1756,7 @@ abnorm	anormalny
 Widder	baran
 Stier	byk
 Zwillinge	Bliźnięta
+Zwillinge	bliźniak
 Krebs	rak
 Jungfrau	dziewica
 Waage	waga
@@ -1752,6 +1765,7 @@ Schütze	Strzelec
 Steinbock	Koziorożec
 Wassermann	Wodnik
 Fische	Ryby
+Fische	ryba
 Zugkraft	siła rozciągająca
 Zügel	cugle
 zügellos	nieokiełzany
@@ -1762,6 +1776,7 @@ zugänglich	dostępny
 Zugeständnis	ustępstwo
 zugestehen	przyznawać
 zugetan	oddany
+zugetan	dodawać
 Zugabe	dodatek
 zudecken	przykrywać
 zubereiten	przyrządzać
@@ -1927,6 +1942,7 @@ Zecke	kleszcz
 Zusammenkunft	spotkanie
 Ausflug	wycieczka
 heute	dziś
+Gewissensbisse	wyrzut sumienia
 Zäpfchen	czopek
 Zaun	płot
 Zebrastreifen	pasy
@@ -2005,7 +2021,7 @@ kein	żaden
 Meistbegünstigungsklausel	klauzula największego uprzywilejowania
 Ahorn	Acer
 Nadelbaum	drzewo iglaste
-keine	od
+keine	kein → żadna
 Vogel	ptak
 Vogelscheuche	strach na wróble
 Feld	pole
@@ -2070,6 +2086,7 @@ Liebe	miłość
 jederzeit	zawsze
 jedermann	każdy
 jedermann	każdy
+leitend	przewodzić
 leitend	czołowy
 Stelle	miejsce
 Mann	mężczyzna
@@ -2096,6 +2113,7 @@ fahren	prowadzić
 Faulheit	lenistwo
 Elter	rodzic
 Eltern	rodzice
+Eltern	rodzic
 nach	do
 nach	zob. nach
 Flugzeug	samolot
@@ -2349,6 +2367,7 @@ Rotkohl	modra kapusta
 rostfrei	nierdzewny
 rotglühend	rozżarzony do czerwoności
 glühend	rozżarzony
+glühend	żarzyć się
 Erlösung	zbawienie
 hoffnungslos	beznadziejny
 hoffnungslos	beznadziejnie
@@ -2509,6 +2528,7 @@ Schlüsselbein	obojczyk
 Bauer	chłop
 Bauer	klatka dla ptaków
 bekannt	znany
+bekannt	przyznać
 ledig	wolny
 fett	gruby
 abbuchen	odpisywać z konta
@@ -2614,6 +2634,9 @@ jeweils	każdorazowo
 immerzu	ciągle
 Asien	Azja
 fabelhaft	bajeczny
+dem	ten
+dem	ten
+dem	ten
 makaber	makabryczny
 Gebrauch	użycie
 Habgier	chciwość
@@ -2675,12 +2698,14 @@ mittelpolnisch	środkowopolski
 Mittelpolen	Środkowa Polska
 veraltet	przestarzały
 überholt	przestarzały
-abgekämpft	zmęczony walką
 abgelegen	ustronny
 abgerissen	porwany
-abgerundet	zaokrąglony
+abgerissen	odrywać
+abgerundet	zaokrąglać
 abgeschieden	samotny
+abgeschieden	wydzielać
 abgeschlossen	zamknięty
+abgeschlossen	zamykać na klucz
 abgleiten	ześlizgiwać
 abgrenzen	odgraniczać
 Abgrenzung	odgraniczenie
@@ -2793,7 +2818,7 @@ abschirmen	osłaniać
 abschlachten	zarzynać
 aus	…służący do określania pochodzenia → z
 nahm	brać
-genommen	wzięty
+genommen	brać
 abschlägig	odmowny
 abschleifen	zeszlifowywać
 Abschleppdienst	pomoc drogowa
@@ -2802,6 +2827,7 @@ abschnallen	odpinać
 abschrauben	odśrubować
 abschreckend	odstraszający
 abschreckend	odstraszająco
+abschreckend	odstraszać
 abschrubben	szorować
 außer	oprócz
 außer	chyba że
@@ -2836,6 +2862,7 @@ Madagaskar	Madagaskar
 Maja	Maja
 entsprechend	odpowiedni
 entsprechend	zgodnie z
+entsprechend	być zgodnym
 gegen	…służący do opisywania zamiany → na
 gegenüber	naprzeciw
 gegenüber	naprzeciw
@@ -2950,7 +2977,7 @@ Kompromiß	kompromis
 Kommune	komuna
 Konsul	konsul
 kompromittieren	kompromitować
-kondensiert	skondensowany
+kondensiert	kondensować
 Komplott	spisek
 kommend	przyszły
 komplett	kompletny
@@ -3062,12 +3089,14 @@ samt	wraz
 samt	razem
 zerren	szarpnąć
 zerrissen	rozerwany
+zerrissen	rozdzierać
 Zerrung	nadwerężenie
 waten	brodzić
 Watte	wata
 weben	tkać
 wehen	wiać
 Wehe	wydma
+Wehe	boleść
 Wand	ściana
 seit	…służący do określania czasu → od
 seitens	ze strony
@@ -3096,6 +3125,7 @@ identisch	identyczny
 Ideologie	ideologia
 Tropfen	kropla
 Tropfen	kapanie
+Tropfen	kroplówka
 Idiot	idiota
 ideologisch	ideologiczny
 Igel	jeż
@@ -3111,8 +3141,11 @@ Immobilie	nieruchomość
 Immobilienmakler	agent nieruchomości
 ihnen	on
 wuchs	rosnąć
+gewachsen	rosnąć
 stieg	rosnąć
+gestiegen	rosnąć
 rief	wołać
+gerufen	wołać
 HIV	HIV
 Streik	strajk
 Strafe	kara
@@ -3144,8 +3177,11 @@ Hass	nienawiść
 Zimmer	pokój
 unter	poniżej
 unter	…służący do określania położenia → pod
+gelesen	czytać
 städtisch	miejski
+schloss	zamykać
 geschlossen	zamknięty
+geschlossen	zamykać
 aufräumen	sprzątać
 Teddybär	miś
 amerikanisch	amerykański
@@ -3206,6 +3242,7 @@ Pastete	pasztet
 Vertrag	umowa
 normalerweise	zwykle
 Blitz	piorun
+getroffen	spotykać
 zwei	dwa
 Zwei	dwójka
 Darlehensvertrag	umowa o pożyczkę
@@ -3238,8 +3275,10 @@ glücklich	szczęśliwie
 glücklich	w końcu
 Ehefrau	małżonka
 gelegen	dogodny
+gelegen	leżeć
 hatte	mieć
 gehabt	w zwrocie wie gehabt → jak poprzednio
+gehabt	mieć
 Ehemann	małżonek
 Atheist	ateista
 ehe	zanim
@@ -3248,6 +3287,7 @@ nachdem	po tym gdy
 Atheismus	ateizm
 Theismus	teizm
 ritt	jeździć
+geritten	jeździć
 total	totalny
 anrufen	dzwonić
 Anruf	telefon
@@ -3290,9 +3330,11 @@ Hopfen	Humulus
 daß	zob. dass
 dass	że
 gestanden	doświadczony
+gestanden	stać
 Kabarett	kabaret
 brennen	palić
 brannte	palić
+gebrannt	palić
 Flamme	płomień
 Umgehungsstraße	obwodnica
 male	od malen
@@ -3361,6 +3403,7 @@ Frisur	fryzura
 Erschöpfung	wyczerpanie
 Erlebnis	przeżycie
 erholt	wypoczęty
+erholt	wypoczywać
 Erholung	wypoczynek
 Erlaß	dekret
 ermorden	zamordować
@@ -3435,6 +3478,7 @@ getreu	wierny
 Gestank	smród
 Gesteck	kompozycja
 Gesundung	uzdrowienie
+gewellt	falować
 Gewißheit	pewność
 Gezerre	przepychanka
 Gewinde	gwint
@@ -3921,6 +3965,7 @@ Zuverlässigkeitsprüfung	próba na niezawodność
 Zuverlässigkeit	pewność
 zutun	dodawać
 verboten	zakazany
+verboten	zabraniać/zabronić
 Zutraulichkeit	ufność
 Kapuziner	kapucyn
 zutraulich	ufny
@@ -3956,7 +4001,7 @@ Vorredner	przedmówca
 Vorrecht	przywilej
 Diskretion	dyskrecja
 Diskussionsteilnehmer	dyskutant
-Diskussions-	w złożeniach
+Diskussions-	dyskusyjny
 Diskriminierung	dyskryminacja
 diskriminieren	dyskryminować
 Diskuswerfen	rzut dyskiem
@@ -3966,6 +4011,7 @@ Enquette	ankieta
 enorm	ogromny
 Enkelkinder	wnuki
 entblößt	obnażony
+entblößt	obnażać
 Entbindungsanstalt	klinika położnicza
 Entbindungsstation	oddział porodowy
 Entbehrung	bieda
@@ -4014,6 +4060,7 @@ Zugriffszeit	czas dostępu
 Menü	menu
 auswählen	wybierać
 eingebildet	urojony
+eingebildet	wyobrazić
 Schimpfwort	wyzwisko
 Schlachter	rzeźnik
 Schlachthof	ubojnia
@@ -4375,6 +4422,7 @@ Zugfestigkeit	wytrzymałość na rozciąganie
 Zugfeder	sprężyna ściągająca / napędowa
 Zugewinngemeinschaft	wspólnota dorobku majątkowego małżonków
 Zugewinn	wspólny dorobek
+zugeknöpft	zapinać na guzik
 zugeknöpft	nieprzystępny
 zugeben	dodawać
 Zugbrücke	most zwodzony
@@ -4642,7 +4690,7 @@ zehn	dziesięć
 Zementwerk	cementownia
 Zenit	zenit
 Zensor	cenzor
-Zenti-	w złożeniach
+Zenti-	centy
 zentnerschwer	bardzo ciężki
 Zentraleinheit	jednostka centralna
 Zentralgewalt	władza centralna
@@ -4685,6 +4733,7 @@ Zerlegung	rozkład
 zerlesen	zniszczyć przez częste czytanie
 zermahlen	rozemleć
 zermürben	wyczerpywać
+zermürbend	wyczerpywać
 zernagen	rozgryzać
 zerplatzen	pękać
 zerquetschen	rozgniatać
@@ -4702,6 +4751,7 @@ zerschießen	przestrzelić
 zerschlagen	rozbijać
 zerschneiden	rozkrawać
 zersetzen	rozkładać
+zersetzend	rozkładać
 Zersetzung	rozkład
 Zersetzungsprodukt	produkt rozkładu
 zerspanen	skrawać
@@ -4924,6 +4974,7 @@ Maler	malarz
 gelten	obowiązywać
 Funktion	funkcja matematyczna
 bezeichnend	znamienny
+bezeichnend	oznaczać
 Fischereigenossenschaft	spółdzielnia rybacka
 Rumänien	Rumunia
 Serbien	Serbia
@@ -5254,6 +5305,7 @@ dividieren	dzielić
 Dichter	poeta
 angreifen	atakować
 aufregend	ekscytujący
+aufregend	denerwować
 langfristig	długoterminowy
 langfristig	długoterminowo
 feststellen	stwierdzać
@@ -5263,6 +5315,7 @@ gegenwärtig	obecny
 gegenwärtig	obecnie
 vertreten	reprezentować
 verwandt	pokrewny
+verwandt	używać
 Anwendung	użycie
 Umstellung	przestawienie
 überzeugen	przekonywać
@@ -5301,12 +5354,12 @@ merkwürdig	dziwnie
 wer	kto
 wer	kto
 wer	ktoś
-wen	od
-wen	od
-wem	od
-wem	od
-wessen	od
-wessen	od
+wen	wer? → kogo?
+wen	wer → kogo
+wem	wer? → komu?
+wem	wer → komu
+wessen	wer? → czyj?
+wessen	wer → czyj
 wann	kiedy
 woher	skąd
 Politiker	polityk
@@ -5410,6 +5463,7 @@ einschrauben	wkręcać
 erläutern	objaśniać
 Deckel	pokrywa
 angetrunken	podpity
+abstehend	odstawać
 Gehalt	zawartość
 Gehalt	pensja
 Stellvertreter	zastępca
@@ -5436,6 +5490,7 @@ drucken	drukować
 Welt	świat
 bestimmt	określony
 bestimmt	na pewno
+bestimmt	ustalać
 weil	ponieważ
 sicher	pewny
 sicher	z pewnością
@@ -5505,6 +5560,7 @@ dinglich	rzeczowy
 Dienstbarkeit	służebność
 Besitz	majątek
 bewölkt	pochmurny
+bewölkt	chmurzyć
 abbrechen	odłamywać
 Eingriff	ingerencja
 Leistungspflicht	obowiązek świadczenia
@@ -5566,6 +5622,7 @@ Astana	Astana
 Brazzaville	Brazzaville
 Vaduz	Vaduz
 Skopje	Skopje
+Male	raz
 Male	Male
 Bamako	Bamako
 Palikir	Palikir
@@ -6401,6 +6458,7 @@ rütteln	trząść
 angenehm	miły
 unangenehm	nieprzyjemny
 ausgerechnet	akurat
+ausgerechnet	wyliczać
 prima	doskonały
 pomposo	pomposo
 Christine	imię żeńskie
@@ -6473,6 +6531,7 @@ dass.	dasselbe → ts
 dasselbe	to samo
 Schwarzmarktpreis	cena czarnorynkowa
 gelangweilt	znudzony
+gelangweilt	nudzić
 leihen	pożyczać
 Boden	grunt
 Grund	dno
@@ -6508,7 +6567,7 @@ Thriller	thriller
 Katarina	imię żeńskie Katarzyna
 Aviong	w Brazylii samolot
 Oukie	w Namibii chłopak
-Pale	w Brazylii
+Pale	cukierek
 Bonbon	cukierek
 Elise	imię żeńskie
 Ella	imię żeńskie
@@ -6655,6 +6714,7 @@ herunterladen	ściągać
 downloaden	ściągać
 Gazastreifen	Strefa Gazy
 gehoben	wysoki
+gehoben	podnosić
 geh.	gehoben → górnolotnie
 Wallonie	Walonia
 Schloss	zamek
@@ -6925,6 +6985,7 @@ Kairo	Kair
 Libyen	Libia
 Topographie	topografia
 Mauretanien	Mauretania
+Atlanten	atlas
 Saskatchewan	Saskatchewan
 Saskatchewan	Saskatchewan
 Manitoba	Manitoba
@@ -7672,6 +7733,7 @@ Thorsten	imię męskie
 Tobias	imię męskie Tobiasz
 Tor	brama
 Tor	idiota
+Tore	brama
 Tore	imię męskie Tore
 Ralf	imię męskie
 Ralph	imię męskie
@@ -7682,7 +7744,7 @@ Rune	runa
 Rafael	imię męskie Rafael
 Pelle	skorupa
 Per	imię męskie
--ion	częściowo
+-ion	ia
 -ität	ość
 Olav	imię męskie
 Oliver	imię męskie
@@ -8205,7 +8267,7 @@ folgend	następujący
 insbesondere	zwłaszcza
 Daniela	imię żeńskie
 fasten	pościć
-Beitragsbemessungsgrenze	granica naliczania składki
+Beitragsbemessungsgrenze	określony ustawą górny próg dochodów
 Pronominaladverb	przysłówek zaimkowy
 Europäer	Europejczyk
 Europäerin	Europejka
@@ -9203,7 +9265,7 @@ Matador	matador
 destruktiv	destruktywny
 Geschichtsschreibung	dziejopisarstwo
 negativ	negatywny
--lich	jeżeli podstawą jest rzeczownik -wski
+-lich	charakterystyczny dla wyrazu bazy
 Akkadisch	akadyjski
 Eigenname	rzeczownik własny
 Gattungsname	rzeczownik pospolity
@@ -9284,7 +9346,7 @@ Torschützenkönig	król strzelców
 Alufelge	alufelga
 Schwa	szwa
 baumlos	bezdrzewny
-holzfrei	o papierze
+holzfrei	bezdrzewny
 Federpennal	piórnik
 Lagen	Lagenschwimmen → styl zmienny
 nutzen	korzystać
@@ -9293,6 +9355,7 @@ Franzose	Francuz
 Staatsbürgerschaft	obywatelstwo
 beneiden	zazdrościć
 Proletarier	proletariusz
+Proletarierin	proletariusz
 Rudi	imię męskie
 Nagellack	lakier do paznokci
 Nagellackentferner	zmywacz do paznokci
@@ -9459,6 +9522,7 @@ Fingernagel	paznokieć u palca ręki
 Itaka	włoski żołnierz
 Arian	imię męskie
 Ellen	imię żeńskie
+Ellen	kość łokciowa
 Michelle	imię żeńskie
 Nathan	imię męskie
 Feuerwerk	fajerwerk
@@ -9543,6 +9607,7 @@ Kormoran	kormoran
 Annette	imię żeńskie
 lachen	śmiać się
 Lachen	śmianie się
+Lachen	kałuża
 täglich	dzienny
 täglich	dziennie
 wöchentlich	tygodniowy
@@ -9679,6 +9744,7 @@ Belial	Belial
 Kate	chata
 Lee	odwietrzna
 aufgeregt	zdenerwowany
+aufgeregt	denerwować
 hitzig	gwałtowny
 hitzig	gwałtownie
 selbstsicher	pewny siebie
@@ -9755,7 +9821,7 @@ Bilingualismus	bilingwizm
 Billard	bilard
 Billion	bilion
 Bilsenkraut	lulek
-Bim	szczególnie w Wiedniu
+Bim	tramwaj
 Bindehaut	spojówka
 Binse	Juncus
 Biodiversität	bioróżnorodność
@@ -10606,6 +10672,7 @@ Fremdsprache	język obcy
 Fremdwort	wyraz obcy
 Frequenz	frekwencja
 Fressen	żarcie
+Fressen	gęba
 Frettchen	fretka
 Freude	radość
 Freudenhaus	dom publiczny
@@ -12245,6 +12312,7 @@ Dokumentenakkreditiv	akredytywa dokumentowa
 Fries	fryz
 Ammenmärchen	bajka dla grzecznych dzieci
 überzeugt	przekonany
+überzeugt	przekonywać
 Mattia	imię męskie
 heutzutage	obecnie
 MB	Meerblick → widok na morze
@@ -13786,6 +13854,7 @@ abdizieren	abdykować
 abenteuerdurstig	żądny przygód
 abenteuerhungrig	żądny przygód
 abgefahren	zjechany
+abgefahren	odjeżdżać
 abgöttisch	bałwochwalczy
 abgöttisch	bałwochwalczo
 abholen	odbierać
@@ -13944,10 +14013,13 @@ aufwachsen	wychowywać się
 ausatmen	wydychać
 ausbrechen	wyłamywać
 ausdruckslos	bez wyrazu
+ausgeglichen	wyrównywać
 ausgeglichen	wyrównany
+ausgekocht	wygotowywać
 ausgekocht	cwany
 ausgeschlossen	wykluczony
 ausgeschlossen	wykluczone
+ausgeschlossen	wykluczać
 aushungern	wygładzać
 aushärten	utwardzać
 aushärten	twardnieć
@@ -13988,10 +14060,13 @@ behutsam	ostrożny
 beinahe	prawie
 beiten	czekać
 beißend	gryzący
+beißend	gryzący
 belanglos	nieważny
 belassen	pozostawić
 belastend	obciążający
+belastend	obciążyć
 beliebt	lubiany
+beliebt	raczyć
 bemannt	załogowy
 bemängeln	krytykować
 bemühen	fatygować
@@ -14003,6 +14078,7 @@ besteigen	wspinać się
 bestrafen	karać
 betrachten	przyglądać się oglądać
 betrunken	pijany
+betrunken	upijać
 betucht	nadziany
 beurteilen	osądzać
 bevormunden	traktować protekcjonalnie
@@ -14189,6 +14265,7 @@ gastral	gastralny
 gastrisch	gastryczny
 gastrointestinal	gastrointestynalny
 gebenedeit	błogosławiony
+gebenedeit	błogosławić
 gefrieren	zamarzać
 gegenseitig	wzajemny
 gegenseitig	wzajemnie
@@ -14692,7 +14769,7 @@ kath.	katholisch → katolicki
 katholisch	katolicki
 keck	rezolutny
 keifen	wyzywać
-keiner	od
+keiner	kein → żaden
 kiffen	palić haszysz
 kikeriki	kukuryku
 klatschen	klasnąć
@@ -15114,6 +15191,7 @@ südöstlich	południowo-wschodni
 taktil	taktylny
 talentiert	utalentowany
 pflücken	zrywać
+verzweifelt	zwątpić
 verzweifelt	zdesperowany
 verzweifelt	rozpaczliwie
 taubstumm	głuchoniemy
@@ -15215,6 +15293,7 @@ verstreichen	rozsmarowywać
 verstört	roztrzęsiony
 versüßen	słodzić
 verwunden	ranić
+verwunden	przezwyciężać
 vibrieren	wibrować
 viele	dużo
 vietnamesisch	wietnamski
@@ -15401,7 +15480,6 @@ Laborant	laborant
 Wissenschaftlerin	naukowczyni
 ausbilden	kształcić
 Aufsatz	nastawka
--chen	ek
 Gleichgewicht	równowaga
 Jenseits	zaświaty
 A-Bombe	bomba atomowa
@@ -15435,6 +15513,7 @@ immerhin	jak by nie było
 Demonstration	demonstracja
 betonen	podkreślać
 Delphine	Delphinidae
+Delphine	zob. Delfin
 Delphine	imię żeńskie
 Enos	imię męskie
 Extremadura	Estremadura
@@ -15463,6 +15542,7 @@ aufführen	wystawiać
 Hautausschlag	wysypka skórna
 Kategorie	kategoria
 Kette	łańcuch
+Kinder	dziecko
 Pusteblume	dmuchawiec
 Leidenschaft	zamiłowanie
 trüb	mętny
@@ -15733,11 +15813,11 @@ regen	ruszać
 Engels	Engels
 Engels	anioł
 Äsop	Ezop
--bar	alny
 infektiös	infekcyjny
 Kalzium	wapń
 historisch	historyczny
 historisch	historycznie
+Augen	oko
 Bügeleisen	żelazko
 Durchfall	biegunka
 Haushalt	gospodarstwo domowe
@@ -15839,6 +15919,7 @@ Klammer	klamra
 Krabbe	Brachyura
 Krabbe	Brachyura
 Lehre	nauka
+Menschen	człowiek
 Musikinstrument	instrument muzyczny
 bluten	krwawić
 klagen	skarżyć się
@@ -15874,6 +15955,7 @@ Gemahl	małżonek
 Gemahl	małżonka
 Glaube	wiara
 Handlung	działanie
+Häuser	dom
 Kanzler	kanclerz
 Konto	konto
 Lebensmittel	artykuł spożywczy
@@ -15899,6 +15981,7 @@ Dreirad	pojazd trójkołowy
 brausen	szumieć
 schnarchen	chrapać
 Mehrzahl	większość
+Männer	ludzie
 seither	od tego czasu
 Versöhnung	pogodzenie
 Versöhnungsprozess	proces pojednania
@@ -15946,6 +16029,7 @@ Anfänger	początkujący
 Angeber	chwalipięta
 Angelegenheit	sprawa
 Angestellte	pracownica
+Angestellte	pracownik
 Anspruch	roszczenie
 Attentat	zamach
 Betrag	kwota
@@ -16019,6 +16103,9 @@ Schirm	parasol
 Seemann	marynarz
 Sichel	sierp
 Sonnenschein	światło słońca
+Bücher	książka
+Eier	jajo
+Frauen	kobieta
 Springer	skoczek
 Staatsbürger	obywatel
 Stall	stajnia
@@ -16161,7 +16248,6 @@ Kaution	kaucja
 Kieme	skrzele
 Kopfschmerz	ból głowy
 Kritiker	krytyk
-Kuli	kulis
 Landung	lądowanie
 Last	obciążenie
 Lautsprecher	głośnik
@@ -16176,6 +16262,11 @@ Matrose	marynarz
 Maurer	murarz
 Melancholie	melancholia
 Mitteilung	wiadomość
+Hunde	pies
+Haare	włos
+Äpfel	jabłko
+Jahre	rok
+Autos	auto
 Nachkomme	potomek
 Nagetier	gryzoń
 Nahrungsmittel	artykuł spożywczy
@@ -16226,7 +16317,10 @@ Waise	sierota
 Wirkung	działanie
 Zeh	palec
 abdecken	nakrywać
+Vögel	ptak
 Vögel	Aves
+Türen	drzwi
+Wörter	słowo
 Aasfliege	ścierwica
 abfallen	odpadać
 absichtlich	umyślny
@@ -16534,6 +16628,7 @@ auftreten	pojawiać się
 ausmachen	wyłączać
 außerordentlich	nadzwyczajny
 bedeutend	znaczny
+bedeutend	znaczyć
 bedienen	obsługiwać
 beherrschen	opanować
 belagern	oblegać
@@ -16564,6 +16659,7 @@ evakuieren	ewakuować
 fotografieren	fotografować
 fruchtbar	płodny
 geeignet	nadający się
+geeignet	nadawać
 gemein	podły
 glänzen	błyszczeć
 glänzend	błyszczący
@@ -16749,6 +16845,7 @@ Hüfte	biodro
 Blasinstrument	instrument dęty
 Bräutigam	pan młody
 Daten	dane
+Daten	data
 Weltmeister	mistrz świata
 Hülle	okładka
 Hürde	przeszkoda
@@ -16910,6 +17007,9 @@ besorgen	załatwiać
 durchsichtig	przezroczysty
 durchsichtig	przejrzyście
 einbrechen	włamywać się
+einem	jakiś
+einem	jakiś
+einem	jakiś
 erkundigen	zasięgać informacji
 gesamt	cały
 glühen	żarzyć się
@@ -16926,23 +17026,29 @@ schaden	szkodzić
 später	później
 starten	startować
 verbunden	połączony
+verbunden	łączyć
 vernachlässigen	zaniedbywać
+weniger	mało
 weniger	odjąć
 widerlegen	obalić
 widersprechen	sprzeciwić się
 wird	stać się
+Ärzte	lekarz
 Abdeckplatte	płyta nakrywająca
 Accessoire	akcesorium
 Analgetikum	analgetyk
 Andacht	nabożeństwo
 Angeln	wędkowanie
 Angeln	Angeln
+Angeln	wędka
 Ansatz	zaczątek
 Aufhebung	zniesienie
 Autobiographie	autobiografia
 Azoren	Azory
 BMW	BMW
 Backpulver	proszek do pieczenia
+Banken	ławka
+Bedeutungen	znaczenie
 Behaglichkeit	przytulność
 Bekenntnis	przyznanie się
 Blende	przesłona
@@ -17003,6 +17109,7 @@ abweichen	odmaczać
 abweichen	zbaczać
 Schlauchboot	ponton
 Busfahrer	kierowca autobusu
+Dinge	rzecz
 Drittel	tercja
 Dunkel	ciemno
 Düsseldorf	Düsseldorf
@@ -17035,6 +17142,7 @@ Lakai	lokaj
 Lampenfieber	trema
 Luftdruck	ciśnienie atmosferyczne
 Mangold	Beta vulgaris
+Medien	środki masowego przekazu
 Medien	Media
 Mindestlohn	płaca minimalna
 Mitteleuropa	Europa Środkowa
@@ -17043,6 +17151,7 @@ Kruppe	zad
 Sarkopenie	sarkopenia
 Fracking	szczelinowanie
 verziehen	wykrzywiać
+verziehen	wybaczać
 Nasenbluten	krwawienie z nosa
 Nichtraucher	niepalący
 Obdachlose	bezdomna
@@ -17082,6 +17191,7 @@ Vergeltung	odwet
 Vermieter	wynajmujący
 Vertrauen	zaufanie
 Vitamin	witamina
+Väter	ojciec
 Völkerkunde	etnologia
 Wachstum	wzrost
 Walfisch	wieloryb
@@ -17117,7 +17227,8 @@ absolvieren	ukończyć
 abwickeln	odwijać
 algerisch	algierski
 angebracht	stosowny
-angekommen	przybyły
+angebracht	przymocowywać
+angekommen	przybyć
 anstrengen	wytężać
 anvertrauen	powierzać
 argumentieren	argumentować
@@ -17139,6 +17250,7 @@ belegen	obkładać
 benachbart	sąsiedni
 berechnen	obliczać
 besorgt	zatroskany
+besorgt	załatwiać
 betreiben	prowadzić
 betrinken	upijać
 beweisen	udowadniać
@@ -17156,8 +17268,10 @@ empfindlich	wrażliwy
 empfindlich	dotkliwie
 enden	kończyć
 entfernt	oddalony
+entfernt	usuwać
 entmutigen	odbierać odwagę
 entscheidend	decydujący
+entscheidend	decydować
 entweder	albo
 erheben	wznosić
 erlangen	osiągnąć
@@ -17183,7 +17297,9 @@ geschwind	szybki
 geschwätzig	gadatliwy
 gewaltig	potężny
 gewesen	były
+gewesen	być
 gewohnt	przyzwyczajony
+geworden	stać się
 gültig	ważny
 halbieren	przepoławiać
 hebräisch	hebrajski
@@ -17297,6 +17413,7 @@ zünden	zapalać
 überdenken	przemyśleć
 übernachten	nocować
 überrascht	zaskoczony
+überrascht	zaskakiwać
 übertragen	przenosić
 überwachen	dozorować
 überwiegend	przeważający
@@ -17306,6 +17423,7 @@ zünden	zapalać
 -heit	stwo
 -ig	ny
 -keit	stwo
+Aale	Anguilla anguilla
 Aale	Anguillidae
 Aargau	Argowia
 Abchasisch	abchaski
@@ -17330,6 +17448,7 @@ Ambiguität	wieloznaczność
 Ammer	trznadel
 Anbetung	uwielbienie
 Angeklagte	oskarżona
+Angeklagte	oskarżony
 Angreifer	napastnik
 Anmut	wdzięk
 Anstand	przyzwoitość
@@ -17422,6 +17541,7 @@ drängen	pchać
 entbehren	obyć się
 paddeln	wiosłować
 passend	pasujący
+passend	pasować
 probieren	próbować
 richten	kierować
 scherzen	żartować
@@ -17619,6 +17739,7 @@ anbrechen	nadłamywać
 anfechten	kwestionować
 ankündigen	zapowiadać
 anschließend	następnie
+anschließend	przyłączać
 ausfallen	wypadać
 ausrichten	przekazać
 beanspruchen	domagać się
@@ -17637,10 +17758,12 @@ derb	mocny
 dulden	znosić
 eifrig	gorliwy
 enttäuscht	zawiedziony
+enttäuscht	rozczarowywać
 Pips	pypeć
 Mikroorganismus	mikroorganizm
 entschieden	zdecydowany
 entschieden	zdecydowanie
+entschieden	decydować
 entwerfen	projektować
 erfordern	wymagać
 erkiesen	obierać
@@ -17661,6 +17784,7 @@ fortfahren	odjeżdżać
 fromm	pobożny
 fromm	pobożnie
 fälschen	fałszować
+geboren	rodzić
 geboren	z domu
 geistig	duchowy
 gemütlich	przytulny
@@ -17704,6 +17828,7 @@ trächtig	kotna
 typisch	typowy
 umfallen	przewracać się
 umfassend	wyczerpujący
+umfassend	chwytać
 umgehen	obchodzić się
 umgehen	traktować
 umkehren	nawracać
@@ -17724,6 +17849,7 @@ witzig	dowcipnie
 Öffnung	otwór
 Überwachung	nadzór
 Aase	imię żeńskie
+Aase	padlina
 Abecedarium	skorowidz
 Abfrage	odpytanie
 Ablage	składanie
@@ -17760,6 +17886,7 @@ weilen	przebywać
 unterwegs	w drodze
 verdammt	przeklęty
 verdammt	cholera!
+verdammt	przeklinać
 scheiße	gówniany
 selber	sam
 schröpfen	stawiać bańki
@@ -17803,9 +17930,11 @@ Briefwechsel	korespondencja
 Brigade	brygada
 Bronzemedaille	brązowy medal
 Broschüre	broszura
+Brüder	brat
 Buchbinder	introligator
 Bundespräsident	prezydent federalny
 Burgund	Burgundia
+Busse	autobus
 Butt	Bothidae
 Buße	grzywna
 Bäckerin	piekarka
@@ -17934,6 +18063,7 @@ Heugabel	widły
 Gliederung	podział
 Glockenspiel	dzwonki orkiestrowe
 Glossar	słowniczek
+Gläser	szkło
 Gläser	szkła
 Gotisch	gotycki
 Gotisch	gotyk
@@ -17998,6 +18128,7 @@ Kampagne	kampania
 Kap	przylądek
 Karibik	Karaiby
 Karren	wóz drabiniasty
+Karren	wózek
 Kartoffelbrei	purée ziemniaczane
 Kasachisch	kazachski
 Kaste	kasta
@@ -18050,6 +18181,8 @@ Krimi	kryminał
 Kropf	wole
 Krätze	kosz
 Kulisse	kulisa
+Kunden	klient
+Kunden	klient
 Köder	przynęta
 Körperteil	część ciała
 Kündigung	wypowiedzenie
@@ -18131,6 +18264,7 @@ Planung	planowanie
 Pleonasmus	pleonazm
 Plünderer	szabrownik
 Pocken	ospa
+Pocken	krosta
 Pogrom	pogrom
 Polemik	polemika
 Politikerin	polityk
@@ -18158,6 +18292,7 @@ Rate	rata
 Raumfahrt	lot kosmiczny
 Rauschmittel	środek odurzający
 Rechte	prawica
+Rechte	słuszność
 Reflexion	refleksja
 Regenbogenhaut	tęczówka
 Regenmantel	płaszcz przeciwdeszczowy
@@ -18173,6 +18308,7 @@ Roboter	robot
 Rolltreppe	ruchome schody
 Ruck	szarpnięcie
 Ruß	sadza
+Räume	pomieszczenie
 Räumen	uprzątanie
 Räumen	pomieszczenie
 Rückseite	tylna strona
@@ -18236,6 +18372,7 @@ Steg	kładka
 Steigung	wzniesienie
 Organschaft	podatkowa grupa kapitałowa
 einzelsträngig	jednoniciowy
+Steine	kamień
 Steine	Ścinawka
 Stempel	stempel
 Stengel	zob. Stängel
@@ -18272,6 +18409,7 @@ Tritt	krok
 Trottoir	chodnik
 Trotz	przekora
 Tschechei	Czechy
+Töchter	córka
 Tümpel	sadzawka
 Ungeheuer	potwór
 Unwetter	nawałnica
@@ -18322,6 +18460,7 @@ Witterung	pogoda
 Woge	fala
 Wohl	dobro
 Wohlstand	dobrobyt
+Zahlen	liczba
 Zahlen	płacenie
 Zehennagel	paznokieć u palca nogi
 Ziegelstein	cegła
@@ -18395,6 +18534,7 @@ betragen	wynosić
 beunruhigen	niepokoić
 bewaffnen	zbroić
 bewegt	poruszony
+bewegt	poruszać
 beziehungsweise	względnie
 bezwingen	pokonywać
 bildlich	obrazowy
@@ -18466,13 +18606,20 @@ fügen	łączyć
 gackern	gdakać
 garantieren	gwarantować
 gebogen	zgięty
+gebogen	zginać
 gefangen	uwięziony
-gefunden	znaleziony
+gefangen	łapać
+gefunden	znajdować
+gegangen	chodzić
 gegeben	dany
+gegeben	dawać
 gehörig	należny
+gekommen	przybywać
 gelassen	spokojny
-geliebt	kochany
+gelassen	zostawiać
+geliebt	kochać
 gemacht	odnoszący sukces
+gemacht	robić
 generieren	generować
 genesen	zdrowieć
 gerben	garbować
@@ -18480,7 +18627,9 @@ gesetzlich	ustawowy
 gesetzlich	ustawowo
 gesprächig	rozmowny
 geteilt	podzielony
+geteilt	dzielić
 geöffnet	otwarty
+geöffnet	otwierać
 glaubwürdig	wiarygodny
 gleichgültig	obojętny
 gleichgültig	obojętnie
@@ -18627,6 +18776,7 @@ versehen	zaopatrywać
 versenden	rozsyłać
 verstaatlichen	upaństwawiać upaństwowić
 versteckt	ukryty
+versteckt	ukrywać
 vertraulich	poufny
 vertreiben	wyganiać
 vertun	trwonić
@@ -18661,15 +18811,15 @@ zurückweisen	odrzucać
 Übersicht	rozeznanie
 ß	ß
 äthiopisch	etiopski
--los	bez
--schaft	stwo
--ung	anie
+-schaft	grupa osób
+-ung	proces lub stan wyrażony przez czasownik
 Aalmutter	Zoarces viviparus
 Aalreuse	więcierz na węgorze
 Abbestellung	odwoływanie
 Abbiegespur	pas do zjazdu z drogi głównej
 Abc-Buch	elementarz
 Abenteuerlust	żądza przygód
+Abfälle	odpad
 Abgeordnete	posłanka
 Abgeordnete	zob. Abgeordneter
 Abgeordneter	poseł
@@ -18723,6 +18873,7 @@ Apfelstrudel	strudel jabłkowy
 Apfelwein	wino z jabłek
 Arachnophobie	arachnofobia
 Arbeiten	pracowanie
+Arbeiten	praca
 Arbeitsmarkt	rynek pracy
 Arbeitstag	dzień roboczy
 Armenhaus	przytułek
@@ -18746,6 +18897,7 @@ Auswanderer	emigrant
 Außenseite	strona zewnętrzna
 Backen	pieczenie
 Backen	pośladek
+Backen	policzek
 Backgammon	tryktrak
 Balustrade	balustrada
 Banjo	banjo
@@ -18773,6 +18925,7 @@ Benutzername	nazwa użytkownika
 Beobachter	obserwator
 Berechnung	obliczanie
 Bergamotte	Citrus bergamia
+Berge	góra
 Bergen	wyciąganie
 Bergen	Bergen
 Bergkristall	kryształ górski
@@ -18793,12 +18946,14 @@ verschlafen	zaspany
 heimelig	przytulny
 Saat	siew
 besetzt	zajęty
+besetzt	obsadzać
 Buchhändler	księgarz
 Bürde	brzemię
 Disput	dysputa
 Doppelzimmer	pokój dwuosobowy
 Kopfhörer	słuchawki
 Noten	nuty
+Noten	nuta
 Synthese	synteza
 Weber	tkacz
 Website	serwis internetowy
@@ -18820,12 +18975,15 @@ sorgfältig	staranny
 Abteilungsleiter	kierownik działu
 Angesicht	twarz
 Anzeigen	wskazywanie
+Anzeigen	ogłoszenie
 Befugnis	uprawnienie
 Bluff	blef
 Braue	brew
 Brechung	załamanie
 Buchen	księgowanie
+Buchen	Fagus
 Bukett	bukiet
+Bänke	ławka
 Bäuerin	chłopka
 Chauvinist	szowinista
 Croissant	croissant
@@ -18833,8 +18991,10 @@ Daune	puch
 Dekolletee	dekolt
 Devise	dewiza
 Durchschnittseinkommen	średni dochód
+Ehemänner	małżonek
 Eichen	kalibrowanie
 Eichen	od Ei
+Eichen	Quercus
 Eigelb	żółtko
 Einleitung	wstęp
 Einsicht	wgląd
@@ -18850,7 +19010,11 @@ Faktum	fakt
 Favorit	faworyt
 Finanz	finanse
 Fliegen	latanie
+Fliegen	mucha
 Fragen	pytanie
+Fragen	pytanie
+Früchte	owoc
+Fußbälle	piłka nożna
 Fußsohle	podeszwa
 Galeere	galera
 Gastgeber	gospodarz
@@ -18862,11 +19026,17 @@ Gesuch	wniosek
 Gladiole	Gladiolus
 Gobelin	gobelin
 Grundstück	działka
+Gärten	ogród
+Gäste	gość
 Hinterhalt	zasadzka
 Holzblasinstrument	instrument dęty drewniany
 Hort	świetlica dla dzieci
+Hosen	spodnie
 Hyazinthe	Hyacinthus
 Häfen	port
+Häfen	port
+Hämmer	młot
+Hühner	kura
 Imitation	imitacja
 Inquisition	inkwizycja
 Invasion	inwazja
@@ -18880,28 +19050,36 @@ Kollaps	kolaps
 Kollision	kolizja
 Komposition	kompozycja
 Kondensator	kondensator
+Kopfschmerzen	ból głowy
 Kratzer	draśnięcie
 Kriechtier	gad
 Kurt	imię męskie
+Lampen	lampa
 Lampen	kapuś
 Landtag	sejm krajowy np. w Niemczech
 Lesen	czytanie
 Liegenschaft	nieruchomość
 Lothringen	Lotaryngia
 Lump	drań
+Löhne	płaca
 Manko	manko
 Medium	medium
 Medium	medium
+Menschenrechte	prawo człowieka
 Merlin	Falco columbarius
 Merlin	legend. imię męskie
 Milchprodukt	produkt mleczny
 Missionar	misjonarz
 Monopol	monopol
+Museen	muzeum
 Musikant	muzykant
 Mutation	mutacja
+Mäntel	płaszcz
+Mäuse	mysz
 Mörser	moździerz
 Nachschlagewerk	leksykon
 Nationalität	narodowość
+Nägel	gwóźdź
 Paläontologie	paleontologia
 Patent	patent
 Pickel	pryszcz
@@ -18914,16 +19092,20 @@ Reck	drążek
 Regiment	pułk
 Reichstag	Reichstag
 Reisen	podróżowanie
+Reisen	podróż
 Schacht	szyb
 Schallplatte	płyta gramofonowa
 Scheinwerfer	reflektor
 Scheitel	przedziałek
 Schelle	dzwonek
 Schiffe	siki
+Schiffe	statek
 Schimmer	blask
 Schlepper	traktor
 Schleuder	wirówka
+Schläge	uderzenie
 Schnake	komar
+Schuhe	but
 Schumacher	szewc
 Stabilität	stabilność
 Standpunkt	punkt widzenia
@@ -18931,30 +19113,40 @@ Steigbügel	strzemię
 Strich	kreska
 Studie	studium
 Stunden	prolongowanie
+Stunden	godzina
+Städte	miasto
+Stühle	krzesło
+Sätze	zestaw
 Teilung	podział
 Teleskop	teleskop
 Treue	wierność
+Träume	sen
 Tänzer	tancerz
 Tänzerin	tancerka
 Ultimatum	ultimatum
 Unterlage	podkładka
 Verachtung	pogarda
+Verbände	związek
 Verlangen	pragnienie
 Waffenruhe	zawieszenie broni
 Wagner	stelmach
 Wehrpflicht	pobór
--ös	o znaczeniu
+-ös	mający
 Konterbande	kontrabanda
 Schiebedach	szyberdach
 simpel	łatwy
 Angiologie	angiologia
 Willen	wola
+Wände	ściana
+Zähne	ząb
+Züge	pociąg
 abfragen	odpytywać
 abladen	wyładowywać
 ablaufen	spływać
 abräumen	uprzątać
 abschalten	odłączać
 absenden	wysyłać
+absteigend	zsiadać
 abtrennen	oddzielać
 abtrocknen	osuszać
 abwehren	odpierać
@@ -18985,6 +19177,7 @@ auszeichnen	oznaczać
 bannen	fascynować
 barsch	szorstki
 bedeutungsvoll	znaczący
+beendet	kończyć
 beispiellos	bezprzykładny
 bekämpfen	zwalczać
 belästigen	nagabywać
@@ -19015,18 +19208,22 @@ einweihen	inaugurować
 entnehmen	wyjmować
 entschlossen	zdecydowany
 erlaubt	dozwolony
+erlaubt	pozwalać/pozwolić
 ernennen	mianować
 erschüttern	wstrząsać
 erträglich	znośny
 fokussieren	ogniskować
 furzen	pierdnąć
+gegessen	jeść
 gerissen	cwany
+gerissen	drzeć
 harsch	zlodowaciały
 heterogen	heterogenny
 kandieren	kandyzować
 korrespondieren	korespondować
 laufend	bieżący
 laufend	ciągle
+laufend	biegać
 lauschen	słuchać
 logisch	logiczny
 machbar	możliwy
@@ -19054,6 +19251,7 @@ testen	testować
 theoretisch	teoretyczny
 tippen	typować
 umgekehrt	odwrotny
+umgekehrt	nawracać
 unentgeltlich	bezpłatny
 ungewiss	niepewny
 unterschiedlich	różny
@@ -19065,6 +19263,7 @@ verschweigen	przemilczać
 versetzen	przenosić
 versterben	umierać
 verwechseln	mylić
+Ängste	strach
 Ökonom	ekonomista
 Öse	ucho
 Abordnung	delegowanie
@@ -19079,6 +19278,7 @@ Anordnung	zarządzenie
 Anspannung	napięcie
 Ansprache	przemowa
 Antworten	odpowiadanie
+Antworten	odpowiedź
 Argwohn	podejrzliwość
 Aufschub	zwłoka
 Aufseher	nadzorca
@@ -19130,6 +19330,7 @@ Brotkorb	koszyk na pieczywo
 Brotmesser	nóż do chleba
 Browser	przeglądarka
 Brunnenwasser	woda źródlana
+Brüste	pierś
 Bub	chłopak
 Buchhandel	księgarstwo
 Buchmacher	bukmacher
@@ -19139,6 +19340,9 @@ Bulldogge	buldog
 Bumerang	bumerang
 Bundeskanzlerin	kanclerz federalny
 Bussi	buziak
+Bälle	piłka
+Bärte	broda
+Böden	grunt
 Bügelbrett	deska do prasowania
 Bürgschaft	poręczenie
 Büroklammer	spinacz
@@ -19153,6 +19357,7 @@ Cookinseln	Wyspy Cooka
 Darmstadt	Darmstadt
 Debitor	dłużnik
 Decken	krycie
+Decken	sufit
 Defilee	defilada
 Defizit	deficyt
 Deist	deista
@@ -19189,6 +19394,7 @@ Dualismus	dualizm
 Duett	duet
 Durchbruch	przełom
 Durchgang	przejście
+Dächer	dach
 Dübel	dybel
 Dünndarm	jelito cienkie
 Edelstahl	stal szlachetna
@@ -19267,6 +19473,7 @@ Feuergefahr	zagrożenie pożarem
 Feuerwaffe	broń palna
 Fiedel	skrzypce
 Finanzierung	finansowanie
+Fingernägel	paznokieć u palca ręki
 Fingerspitze	czubek palca
 Firewall	firewall
 Flakon	flakon
@@ -19275,6 +19482,7 @@ Flansch	kołnierz
 Flaum	puch
 Flaute	zastój
 Flegel	cham
+Flüsse	rzeka
 Folklore	folklor
 Format	format
 Formatierung	formatowanie
@@ -19294,8 +19502,10 @@ Furz	pierdnięcie
 Fussball	zob. Fußball
 Fußabdruck	odcisk stopy
 Fußknöchel	kostka
+Fälle	wypadek
 Fälligkeit	termin roszczenia
 Föderalismus	federalizm
+Füchse	lis
 Fürstentum	księstwo
 Galaxis	galaktyka
 Gamma	gamma
@@ -19349,15 +19559,18 @@ Graugans	Anser anser
 Graureiher	Ardea cinerea
 Grimasse	grymas
 Gruppensex	seks grupowy
+Gräber	grób
 Gräuel	okropność
 Grönländisch	grenlandzki
 Größenwahn	mania wielkości
+Grüße	pozdrowienie
 Gugelhupf	babka drożdżowa
 Gutachten	opinia
 Gutdünken	widzimisię
 Gynäkologin	ginekolożka
 Gälisch	gaelicki
 Gänsefüßchen	cudzysłów
+Güter	dobro
 Halbbruder	przyrodni brat
 Halbgott	półbóg
 Halbmetall	półmetal
@@ -19397,6 +19610,8 @@ Horrorfilm	film grozy
 Huflattich	Tussilago farfara
 Hydraulik	hydraulika
 Hyperbel	hiperbola
+Hähne	kogut
+Hälse	szyja
 Häufigkeit	częstość
 Höflichkeit	uprzejmość
 Hüne	olbrzym
@@ -19438,22 +19653,32 @@ fraglich	wątpliwy
 Ausgrabung	wykopalisko
 Auszug	wyprowadzka
 Dualität	dwoistość
+Frösche	żaba
 Integral	całka
 Konzentrationslager	obóz koncentracyjny
 Landsmann	rodak
 Leichtigkeit	lekkość
 Mähne	grzywa
+Nachrichten	wiadomości
+Nächte	noc
 Osterinsel	Wyspa Wielkanocna
+Plätze	plac
 Pudel	pudel
 Rappen	rappen
 Rappen	rapowanie
+Röcke	surdut
 Schaumwein	wino musujące
 Scheren	strzyżenie
 Schmiede	kuźnia
 Schnitte	kromka chleba
+Schnitte	cięcie
 Sulfat	siarczan
+Säfte	sok
+Söhne	syn
 Vorrichtung	urządzenie
+Vorschläge	propozycja
 Zeugen	płodzenie
+Zeugen	świadek
 allenfalls	najwyżej
 analytisch	analityczny
 andernfalls	w innym przypadku
@@ -19535,10 +19760,16 @@ stürmisch	burzliwy
 verlängern	przedłużać
 vertragen	znosić
 wüst	bezludny
+Äcker	rola
 Abbitten	przeprosiny
+Abbitten	prośba o wybaczenie
 Absagen	odmówienie
+Absagen	odmowa
+Absätze	zbyt
 Ameisenbären	Myrmecophagidae
+Ameisenbären	mrówkojad
 Amüsement	przyjemność
+Anfänge	początek
 Ankläger	oskarżyciel
 Topp	top
 Kilo-	kilo- razy większych)
@@ -19552,21 +19783,31 @@ Sojasauce	sos sojowy
 E-Government	e-rząd
 Anregung	pobudzanie
 Anschein	pozór
+Anträge	podanie
 Appartement	mieszkanie
 Arabien	Arabia
+Arbeitskräfte	siła robocza
+Arbeitsplätze	miejsce pracy
 Arche	arka
 Arten	bycie podobnym
+Arten	rodzaj
 Asylbewerber	ubiegający się o azyl
 Aufgebot	zapowiedzi
 Aufschnitt	plastry sera
 Aufschrei	okrzyk
 Aufstieg	wejście na/pod górę
+Aufträge	zlecenie
+Ausdrücke	wyraz
 Aushang	wywieszka
 Ausrufewort	wykrzyknik
 Aussagen	zeznawanie
+Aussagen	wypowiedź
 Ausstand	strajk
+Babys	niemowlę
 Backblech	blacha do pieczenia
+Bahnhöfe	dworzec
 Bakterien	Bacteria
+Bakterien	bakteria
 Baryon	barion
 Bauholz	drewno budowlane
 Begründung	zakładanie
@@ -19576,6 +19817,7 @@ Bergarbeiter	górnik
 Betroffenheit	konsternacja
 Bewässerung	nawadnianie
 Bienen	Apiformes
+Bienen	pszczoła
 Bitterkeit	gorycz
 Kalifat	kalifat
 Blutrache	krwawa zemsta
@@ -19584,14 +19826,20 @@ Bruchteil	ułamek
 Brutalität	brutalność
 Bunker	bunkier
 Bären	Ursidae
+Bären	niedźwiedź
+Bögen	łuk
+Bünde	związek
 Camping	kemping
 Dachdecker	dekarz
 Deutung	interpretacja
 Diagonale	przekątna
 Diktat	dyktando
 Dissoziation	dysocjacja
+Drücke	nacisk
 Dynamik	dynamika
 Einbrecher	włamywacz
+Einfälle	pomysł
+Eingänge	wejście
 Einhalt	powstrzymanie
 Einwanderung	imigracja
 Elastizität	elastyczność
@@ -19599,12 +19847,14 @@ Elementarladung	ładunek elektryczny elementarny
 Elfenbeinturm	wieża z kości słoniowej
 Entzug	pozbawienie
 Erben	dziedziczenie
+Erben	spadkobierca
 Erhöhung	podwyższenie
 Ermittlung	dochodzenie
 Ersatzteil	część zamienna
 Esslöffel	łyżka stołowa
 Exaktheit	dokładność
 Erden	uziemianie
+Erden	Ziemia
 Exemplar	egzemplarz
 Expansion	ekspansja
 Facharzt	lekarz specjalista
@@ -19616,6 +19866,8 @@ Festmahl	uczta
 Fettsäure	kwas tłuszczowy
 Feuerlöscher	gaśnica
 Flechten	plecenie
+Flechten	porost
+Flughäfen	lotnisko
 Formalität	formalność
 Formen	formowanie
 Fortpflanzung	rozmnażanie
@@ -19626,22 +19878,32 @@ Fremde	nieznajoma
 Fremde	zob. Fremder
 Friseurin	fryzjerka
 Frondienst	pańszczyzna
+Fäden	nić
 Galicisch	galicyjski
 Gegebenheit	okoliczności
 Geigen	granie na skrzypcach
+Geigen	skrzypce
 Gemeinplatz	komunał
 Gewand	szata
+Großväter	dziadek
+Gründe	dno
 Haferflocken	płatki owsiane
 Halde	hałda
+Handbälle	piłka ręczna
 Hasen	Leporidae
+Hasen	zając
+Hauptstädte	stolica
 Heilige	święta
 Heilige	zob. Heiliger
 Hochzeitsreise	podróż poślubna
 Höhlen	żłobienie
+Höhlen	jama
+Hüte	kapelusz
 Immission	imisja
 Impression	impresja
 Infix	wrostek
 Insolvenz	niewypłacalność
+Irrtümer	pomyłka
 Knüppel	pała
 Koitus	coitus
 Kolik	kolka
@@ -19705,6 +19967,7 @@ Kiosk	kiosk
 Kitt	kit
 Kittel	kitel
 Klagen	skarżenie
+Klagen	skarga
 Klamm	jar
 Kleber	klej
 Klimaanlage	klimatyzacja
@@ -19739,9 +20002,13 @@ Kreuzfahrt	rejs wycieczkowy
 Kreuzigung	ukrzyżowanie
 Kriegsverbrechen	zbrodnia wojenna
 Kristallisation	krystalizacja
+Kräfte	siła
 Krähen	pianie
+Krähen	wrona
 Kränkung	zniewaga
 Kröten	Bufonidae
+Kröten	ropucha
+Krüge	dzban
 Kubaner	Kubańczyk
 Kubikmeter	metr sześcienny
 Kunstgeschichte	historia sztuki
@@ -19750,8 +20017,12 @@ Kurie	kuria
 Kutscher	kuczer
 Kuvert	koperta
 Kuß	zob. Kuss
+Kämpfe	walka
+Kästen	skrzynka
 Köchin	kucharka
 Körner	punktak
+Körner	wódka zbożowa
+Kühlschränke	lodówka
 Küster	zakrystian
 Lache	kałuża
 Lachmöwe	Chroicocephalus ridibundus
@@ -19777,9 +20048,12 @@ Lot	imię męskie Lot
 Luftpost	poczta lotnicza
 Luftverschmutzung	zanieczyszczenie powietrza
 Lumpen	łachman
+Lumpen	drań
 Lunte	lont
+Läden	sklep
 Lähmung	bezwład
 Lügnerin	kłamczyni
+Lüste	ochota
 Magier	magik
 Magnolie	Magnolia
 Maibaum	drzewko majowe
@@ -19788,6 +20062,7 @@ Malz	słód
 Mannheim	Mannheim
 Marken	markowanie
 Marken	Marche
+Marken	marka
 Markgraf	margrabia
 Marktplatz	rynek
 Maschinengewehr	karabin maszynowy
@@ -19880,8 +20155,10 @@ Muse	muza
 Muskelkater	zakwas
 Mähre	szkapa
 Mähre	Morawianin
+Märkte	rynek
 Mörtel	zaprawa
 Mülltonne	pojemnik na śmieci
+Münzen	moneta
 Münzen	bicie monet
 Nachahmung	naśladowanie
 Nachhaltigkeit	długotrwałość
@@ -19914,6 +20191,7 @@ Phantasie	fantazja
 Pharao	faraon
 Pietät	pietyzm
 Pilzkunde	nauka o grzybach
+Pinguine	pingwin
 Pinguine	Spheniscidae
 Pipette	pipeta
 Planke	deska
@@ -19979,11 +20257,13 @@ Ringeltaube	Columba palumbus
 Rivalität	rywalizacja
 Rohöl	ropa naftowa
 Rollen	kulanie
+Rollen	krążek
 Rollschuh	wrotka
 Romantik	romantyka
 Route	trasa
 Ruhestand	stan spoczynku
 Runzel	zmarszczka
+Räte	rada
 Rückstand	pozostałość
 Sadismus	sadyzm
 Sakrament	sakrament
@@ -20007,6 +20287,7 @@ Schema	schemat
 Schizophrenie	schizofrenia
 Schlachten	zarzynanie
 Schlangen	Serpentes
+Schlangen	wąż
 Schlegel	udo
 Schleimhaut	śluzówka
 Schleuse	śluza
@@ -20014,15 +20295,19 @@ Schlips	krawat
 Schluck	łyk
 Schluckauf	czkawka
 Schnecken	Gastropoda
+Schnecken	ślimak
 Schneebesen	trzepaczka do ubijania piany
 Schneepflug	pług śnieżny
 Schraubenmutter	nakrętka
 Schrot	śruta
 Schulen	szkolenie
+Schulen	szkoła
 Schulterblatt	łopatka
 Schultern	branie na ramię
+Schultern	bark
 Schwur	przysięga
 Schwätzer	gaduła
+Schäden	szkoda
 Schössling	pęd
 Seeräuber	rozbójnik morski
 Seetaucher	Gaviiformes
@@ -20053,13 +20338,16 @@ Sporn	ostroga
 Spreu	plewa
 Sprosse	szczebel
 Spruch	powiedzenie
+Späße	uciecha
 Spülmaschine	zmywarka
 Stadtviertel	dzielnica miasta
 Staffelei	sztaluga
 Stagnation	stagnacja
 Steineiche	Quercus ilex
 Stellen	stawianie
+Stellen	miejsce
 Steuern	sterowanie
+Steuern	kierownica
 Stichwort	hasło
 Stiel	trzonek
 Strickjacke	rozpinany sweter z dzianiny
@@ -20067,6 +20355,7 @@ Stromschnelle	bystrze
 Strophe	strofa
 Strudel	wir
 Stundenplan	rozkład zajęć
+Stämme	pień
 Ständer	stojak
 Stöpsel	zatyczka
 Sudoku	sudoku
@@ -20075,6 +20364,7 @@ Symmetrie	symetria
 Synonymwörterbuch	słownik synonimów
 Systematik	systematyka
 Sägen	piłowanie piłą
+Sägen	piła
 Sünder	grzesznik
 Süßigkeit	słodycz
 Tabu	tabu
@@ -20109,15 +20399,20 @@ Trinkspruch	toast
 Triumphbogen	łuk triumfalny
 Trommler	dobosz
 Tränen	łzawienie
+Tränen	łza
 Tunesier	Tunezyjczyk
+Töne	ton
 Uhrmacher	zegarmistrz
 Umbau	przebudowa
 Umsatz	obrót
+Umschläge	okład
+Unfälle	wypadek
 Ungeziefer	robactwo
 Unheil	nieszczęście
 Untergrundbahn	metro
 Unternehmer	przedsiębiorca
 Unterwelt	kraina zmarłych
+Urwälder	puszcza
 Urzeit	czasy pradawne
 Valenz	walencja
 Vehikel	wehikuł
@@ -20151,6 +20446,7 @@ Vögeln	bzykać
 Völkermord	ludobójstwo
 Waisenkind	sierota
 Wandelstern	planeta
+Waren	towar
 Waren	Waren
 Wassermühle	młyn wodny
 Wasservogel	ptak wodny
@@ -20175,8 +20471,11 @@ Windpocken	ospa wietrzna
 Walburga	imię żeńskie Walburga
 Wohnsitz	miejsce zamieszkania
 Wohnwagen	przyczepa kempingowa
+Wälder	las
+Wölfe	wilk
 Zacke	wystający czubek
 Zahnweh	ból zęba
+Zahnärzte	dentysta
 Zeitangabe	czas
 Zentralbank	bank centralny
 Zinke	wystający czubek
@@ -20185,12 +20484,19 @@ Zunder	hubka
 Zungenkuss	pocałunek z językiem
 Zusammenschluss	połączenie
 Zyklone	cyklon
+Zyklone	cyklon
 Zündung	zapalenie
 abandonnieren	opuszczać
 abbeizen	usuwać
 abblocken	blokować
 abfangen	przechwytywać
 abflachen	obniżać
+abgebaut	zmniejszać
+abgebrannt	spalać
+abgebrochen	odłamywać
+abgegeben	oddawać
+abgelehnt	odmawiać
+abgemacht	uzgadniać
 abgemacht	dobra
 abhaken	odhaczać
 abrufen	wywoływać
@@ -20200,6 +20506,7 @@ abtrünnig	niewierny
 abwerfen	zrzucać
 abwertend	negatywny
 abwertend	negatywnie
+abwertend	zmniejszać wartość
 achteckig	ośmiokątny
 achtgeben	uważać
 adrett	schludny
@@ -20220,11 +20527,14 @@ anbellen	oszczekiwać
 anderes	n
 anderes	n
 anerkannt	uznany
+anerkannt	doceniać
 anführen	dowodzić
+angegeben	podawać
 angelsächsisch	anglosaski
-angenommen	przyjęty
+angenommen	przyjmować
 anhäufen	gromadzić
 anmaßend	arogancki
+anmaßend	rościć
 annehmbar	do przyjęcia
 anprangern	potępiać
 anschnallen	przypinać
@@ -20247,11 +20557,13 @@ augenscheinlich	widoczny
 ausbauen	rozbudowywać
 ausbessern	wyreperować
 ausgelassen	swawolny
+ausgelassen	roztapiać
 auskommen	wystarczać
 auslaufen	wypływać
 ausnehmen	wyjmować
 ausreichend	wystarczający
 ausreichend	wystarczająco
+ausreichend	wystarczyć
 ausschlagen	wybijać
 ausstatten	zaopatrywać
 austreten	wychodzić
@@ -20268,9 +20580,11 @@ Levkoje	lewkonia
 Gerbera	gerbera
 basieren	bazować
 beabsichtigt	zamierzony
+beabsichtigt	zamierzać
 beauftragen	zlecać
 bebauen	zabudowywać
 bedeckt	pokryty
+bedeckt	zakrywać
 beeinträchtigen	wpływać
 befangen	zakłopotany
 befruchten	zapładniać
@@ -20278,7 +20592,9 @@ befürchten	obawiać się
 beglückwünschen	gratulować
 begrenzen	ograniczać
 begrenzt	ograniczony
+begrenzt	ograniczać
 behindert	niepełnosprawny
+behindert	przeszkodzić
 beiseite	na bok
 beisteuern	wnosić
 bekam	dostawać
@@ -20293,14 +20609,20 @@ beschimpfen	zwymyślać
 beschwerlich	uciążliwy
 beschämen	zawstydzać
 beschämt	zawstydzony
+beschämt	zawstydzać
 besessen	opętany
+besessen	posiadać
 besonnen	roztropny
+besonnen	zastanawiać się
 bestehend	istniejący
+bestehend	składać się
 besten	Superlativ od gut
 bester	dobry
 bester	najlepszy
+bestraft	karać
 besudeln	kalać
 betroffen	dotknięty
+betroffen	dotyczyć
 betrüben	smucić
 betäuben	znieczulać
 bewältigen	uporać się
@@ -20312,6 +20634,7 @@ blanchieren	blanszować
 blumig	kwiecisty
 brachte	przynosić
 brennend	płonący
+brennend	palić
 Freesie	frezja
 Bouquet	bukiet
 Rauschen	szum
@@ -20334,6 +20657,7 @@ bürsten	szczotkować
 chartern	czarterować
 dauernd	stały
 dauernd	stale
+dauernd	trwać
 deinem	twój
 denkbar	wyobrażalny
 denkbar	możliwie
@@ -20379,6 +20703,7 @@ eisern	żelazny
 elend	nędzny
 emittieren	emitować
 empört	oburzony
+empört	oburzać
 obskur	obskurny
 Larissa	imię żeńskie
 häuslich	domowy
@@ -20393,11 +20718,19 @@ Infektionskrankheit	choroba zakaźna
 Inneres	wnętrze
 Keramik	ceramika
 Konfession	konfesja
+Mächte	moc
 bewegend	wzruszający
+bewegend	poruszać
 garen	gotować
+gebunden	wiązać
+gefordert	żądać
 gefragt	wzięty
+gefragt	pytać
 gekocht	gotowany
+gekocht	gotować
 geladen	naładowany
+geladen	ładować
+gesagt	powiedzieć
 gestehen	przyznawać
 gewaltsam	gwałtowny
 gewaltsam	siłą
@@ -20409,6 +20742,7 @@ hervorheben	podkreślać
 hinaus	na zewnątrz
 hinein	do wewnątrz
 hinlegen	położyć
+hängend	wieszać
 hölzern	drewniany
 ihre	zob. ihr
 inspizieren	przeprowadzać inspekcję
@@ -20462,15 +20796,20 @@ unterstellen	podlegać
 unverständlich	niezrozumiały
 vermindern	zmniejszać
 vertraut	zaufany
+vertraut	ufać
 weißen	bielić
 zurückgehen	wracać
+Ämter	urząd
 Abbé	duchowny we Francji
 Abreisen	odjeżdżanie
+Abreisen	odjazd
 Abschaum	szumowina
 Ameisen	Formicidae
+Ameisen	mrówka
 Amtszeit	okres pełnienia urzędu
 Angehöriger	krewny
 Angehöriger	zob. Angehörige
+Antibiotika	antybiotyk
 Aufteilung	podział
 Nadia	imię żeńskie
 Naomi	imię żeńskie
@@ -20478,9 +20817,11 @@ Kunstlicht	sztuczne światło
 Chrysoberyll	chryzoberyl
 Axolotl	Ambystoma mexicanum
 Banause	prostak
+Basen	zasada
 Baustoff	materiał budowlany
 Bauteil	element konstrukcyjny
 Bauteil	część budowli
+Beete	grządka
 Beichtstuhl	konfesjonał
 Bekanntmachung	komunikat
 Betreff	temat
@@ -20490,6 +20831,7 @@ Boxer	bokser
 Buchs	zob. Buch
 Bundesstaat	federacja
 Bürsten	szczotkowanie
+Bürsten	szczotka
 Cent	cent
 Computerprogramm	program komputerowy
 Debakel	klęska
@@ -20512,6 +20854,8 @@ erproben	wypróbowywać
 erschlagen	zabijać
 erschlagen	wykończony
 erschreckend	przerażający
+erschreckend	przestraszyć się
+erschrocken	przestraszyć się
 erstatten	zwracać
 ersuchen	prosić
 evangelisch	ewangelicki
@@ -20527,6 +20871,7 @@ fehlschlagen	nie udawać się
 feierlich	uroczysty
 fertigmachen	wykańczać
 fesselnd	fascynujący
+fesselnd	krępować
 festlich	świąteczny
 filmen	filmować
 finanziell	finansowy
@@ -20543,21 +20888,29 @@ garstig	obrzydliwy
 gasförmig	gazowy
 gastfreundlich	gościnny
 gebieten	nakazywać
+gebraten	smażyć
 gebrechlich	niedołężny
 Phytagoras	Pitagoras
+Drogen	substancja psychoaktywna/psychotropowa
 Drogen	Drogen
 Duschen	branie prysznica
+Duschen	prysznic
 Einteilung	podział
 Einzelfall	przypadek
 Eisscholle	kra
 Enthusiasmus	entuzjazm
 Erniedrigung	poniżanie
 Ernten	żniwo
+Ernten	żniwo
+Eschen	Fraxinus
 Eschen	Eschen
 Facharbeiter	robotnik wykwalifikowany
+Fahrräder	rower
 Faustschlag	kułak
 Feiern	bawienie się
+Feiern	uroczystość
 Freier	zalotnik
+Fremdwörter	wyraz obcy
 Fundbüro	biuro rzeczy znalezionych
 Furunkel	czyrak
 Gala	gala
@@ -20570,6 +20923,7 @@ Gefangene	zob. Gefangener
 Gefangener	więzień
 Gefangener	zob. Gefangene
 Gehege	wybieg dla zwierząt
+Gehälter	zawartość
 Gelbsucht	żółtaczka
 Geltung	obowiązywanie
 Geländewagen	samochód terenowy
@@ -20591,6 +20945,7 @@ Grönländer	Grenlandczyk
 Grübchen	dołeczek
 Grüne	zieleń
 Grünling	Carduelis chloris
+Gänse	gęś
 Hallenbad	kryty basen
 Handgriff	ruch ręką
 Handvoll	garść
@@ -20601,6 +20956,8 @@ Heuchelei	obłuda
 Hochstapler	oszust
 Hohlraum	pusta przestrzeń
 Hundehütte	psia buda
+Häupter	głowa
+Höfe	dwór
 Hühnerstall	kurnik
 Innenstadt	śródmieście
 Inspiration	inspiracja
@@ -20608,6 +20965,7 @@ Jugendlicher	młodociany
 Jugendlicher	zob. Jugendliche
 Kanten	piętka
 Kanten	stawianie kantem
+Kanten	kant
 Kichererbse	Cicer
 Klapper	grzechotka
 Klarheit	jasność
@@ -20626,6 +20984,7 @@ Redakteur	redaktor
 Quaste	sznur z pomponem
 Klassenzimmer	klasa
 Klingen	brzmienie
+Klingen	ostrze
 Koloss	kolos
 Komplex	kompleks
 Konkubine	konkubina
@@ -20644,9 +21003,12 @@ Lebenshaltungskosten	koszty utrzymania
 Lebensstandard	życiowy standard
 Lefze	fafel
 Lehren	nauczanie
+Lehren	nauka
 Lindenbaum	Tilia
 Lügen	kłamanie
+Lügen	kłamstwo
 Massen	Massen
+Massen	masa
 Mietshaus	kamienica
 Milde	łagodność
 Mineralöl	olej mineralny
@@ -20657,12 +21019,15 @@ Mobilmachung	mobilizacja
 Morast	grzęzawisko
 Morgendämmerung	świt
 Mythen	Mythen
+Mägen	żołądek
 Männlichkeit	męskość
+Münder	usta
 Mündung	ujście rzeki
 Narzisse	Narcissus
 Natriumchlorid	chlorek sodu
 Nebenwirkung	skutek uboczny
 Netze	Noteć
+Netze	sieć
 Patriot	patriota
 Produzent	producent
 Proviant	prowiant
@@ -20683,20 +21048,27 @@ Apfelbeere	Aronia
 Waschbrettbauch	kaloryfer
 Sixpack	sześciopak
 Shikoku	Sikoku
+Schränke	szafa
 Serum	serum
 Sippe	plemię
+Skier	narta
 Sklavin	niewolnica
 Simeon	imię męskie
 Soldatin	żołnierz
 Spannweite	rozpiętość
 Speierling	Sorbus domestica
 Speisen	przyjmowanie posiłku
+Speisen	potrawa
 Sprachfamilie	rodzina języków
 Spuren	przecieranie trasy
+Spuren	ślad
 Strafen	karanie
+Strafen	kara
+Stürme	wichura
 Stütze	podpora
 Substantivierung	substantywizacja
 Suppen	cieknięcie
+Suppen	zupa
 Teetasse	filiżanka do herbaty
 Telefonat	rozmowa telefoniczna
 Thermostat	termostat
@@ -20710,11 +21082,14 @@ Vorschrift	przepis
 Vorsilbe	przedrostek
 Wadenbein	kość strzałkowa
 Weichen	ustępowanie
+Weichen	zwrotnica
 Wirtschaften	gospodarownie
+Wirtschaften	gospodarka
 Wolkenbruch	oberwanie chmury
 alsbald	niebawem
 aufschreiben	zapisywać
 ausgewachsen	dorosły
+ausgewachsen	wyrastać
 basisch	zasadowy
 befolgen	przestrzegać
 behaart	owłosiony
@@ -20722,6 +21097,7 @@ beruhen	polegać
 bescheinigen	zaświadczać
 bestatten	grzebać
 beteiligt	biorący udział
+beteiligt	brać udział
 breiten	rozpościerać
 breiten	szeroki
 dahinter	za tym
@@ -20738,35 +21114,57 @@ engstirnig	ograniczony
 entreißen	wyrywać
 expandieren	ekspandować
 faulen	gnić
+faulen	leniwy
 florieren	kwitnąć
 fragwürdig	wątpliwy
 gebraucht	używany
+gebraucht	potrzebować
 gedacht	domyślny
+gedacht	myśleć
 gedeckt	przyćmiony
+gedeckt	kryć
 gediegen	czysty
+gebeten	prosić
+gefahren	jechać
+geflogen	latać
 gefällig	uczynny
 geführt	prowadzony
+geführt	przewodzić
 gefüllt	wypełniony
+gefüllt	napełniać
+geglaubt	wierzyć
 gehalten	zobowiązany
+gehalten	trzymać
 geifern	ślinić się
 geistlich	duchowy
 geizen	skąpić
+gekauft	kupować
 gelehrt	uczony
+gelehrt	uczyć
+genehmigt	zezwalać
 genetisch	genetyczny
 genügen	starczać
 geordnet	uporządkowany
+geordnet	układać
 georgisch	gruziński
 geradezu	wręcz
 geringfügig	nieznaczny
 gerinnen	krzepnąć
+geschieden	oddzielać
 geschmackvoll	gustowny
 gesetzt	stateczny
+gesetzt	sadzać
 gespannt	napięty
+gespannt	napinać
+gestohlen	kraść
 gesucht	wyszukany
+gesucht	szukać
 gewalttätig	brutalny
 gewandt	zręczny
+gewandt	obracać
 gewissenhaft	sumienny
 gewollt	chciany
+gewollt	chcieć
 gewähren	udzielać
 gleichsam	niejako
 glätten	gładzić
@@ -20843,6 +21241,7 @@ kolumbianisch	kolumbijski
 kombinieren	łączyć
 komfortabel	wygodny
 Pausen	robienie przerwy
+Pausen	przerwa
 Pein	udręka
 Pflanzenart	gatunek rośliny
 Postbote	listonosz
@@ -20853,8 +21252,10 @@ Regenwolke	chmura deszczowa
 Remis	remis
 Reserve	rezerwa
 Rotation	rotacja
+Räder	koło
 Schaufenster	okno wystawowe
 Schienen	zakładanie szyny
+Schienen	szyna
 Schlaginstrument	instrument perskusyjny
 Schmelzpunkt	temperatura topnienia
 Schneefall	opad śniegu
@@ -21045,11 +21446,14 @@ veranstalten	organizować
 verbeugen	skłonić
 verborgen	rozpożyczać
 verborgen	ukryty
+verborgen	ukrywać
 verbreitet	rozpowszechniony
+verbreitet	szerzyć
 verdoppeln	podwajać
 verdächtig	podejrzany
 verdünnen	rozcieńczać
 vereinigt	zjednoczony
+vereinigt	jednoczyć
 verfahren	postępować
 verfahren	nie do rozwikłania
 verfehlen	chybić
@@ -21062,6 +21466,7 @@ Dreimaster	trójmasztowiec
 vergesslich	zapominający
 vergeuden	trwonić
 verkehrt	niepoprawny
+verkehrt	kursować
 verkleinern	zmniejszać
 verleumden	oczerniać
 vermengen	zmieszać
@@ -21078,6 +21483,7 @@ verspäten	spóźniać się
 verständig	rozumny
 verständlich	zrozumiały
 vertauschen	zamieniać
+verwendet	używać
 verzehren	konsumować
 verzieren	zdobić
 verärgert	zirytowany
@@ -21142,11 +21548,14 @@ Abendausgabe	wydanie wieczorne
 Abendgymnasium	gimnazjum wieczorowe
 Abenteuerfilm	film przygodowy
 Abenteuerin	poszukiwaczka przygód
+Abflüge	odlot
+Abflüsse	odpływ
 Abi	matura
 Abkehr	odejście
 Abkomme	potomek
 Abkühlung	chłodzenie
 Ablassbrief	list odpustowy
+Ablässe	odpływ
 Ablösung	oddzielanie
 Türkis	turkus
 Türkis	turkus
@@ -21255,6 +21664,7 @@ Schwiele	odcisk
 Schöpflöffel	chochla
 Schützen	czółenko tkackie
 Schützen	chronienie
+Schützen	strzelec
 Schützengraben	okop
 Sensor	sensor
 Setzling	sadzonka
@@ -21262,6 +21672,7 @@ Slang	slang
 Slawe	Słowianin
 Spanne	odstęp
 Spinnen	przędzenie
+Spinnen	pająk
 Sprühregen	mżawka
 Spucke	ślina
 Stecknadel	szpilka
@@ -21335,10 +21746,12 @@ fehlerhaft	błędny
 fehlerhaft	błędnie
 fertigen	wytwarzać
 fundieren	gruntować
+geblieben	zostawać
 geografisch	geograficzny
 geografisch	geograficznie
 geschichtlich	historyczny
 gewagt	śmiały
+gewagt	odważyć się
 hinsichtlich	odnośnie
 kläglich	żałosny
 koreanisch	koreański
@@ -21383,6 +21796,7 @@ solidarisch	solidarny
 spärlich	skąpy
 spürbar	odczuwalny
 strahlend	promienny
+strahlend	promieniować
 streuen	rozsypywać
 strikt	absolutny
 säkular	świecki
@@ -21398,6 +21812,7 @@ Abmessung	pomiar
 Abraxas	Abraxas
 Abrüstung	rozbrojenie
 Abschlussprüfung	egzamin końcowy
+Abschlüsse	zakończenie
 Abschwung	zeskok
 Absolventin	absolwentka
 Absprung	odbicie
@@ -21425,6 +21840,7 @@ Alabaster	alabaster
 Alaun	ałun
 Albdruck	zmora
 Alben	rodzaj grona
+Alben	album
 Alkali	alkalia
 Alkohole	alkohole
 deciso	deciso
@@ -21526,6 +21942,7 @@ Vorfahre	przodek
 Tatze	łapa
 krallen	wczepiać się
 vergnügt	rozbawiony
+vergnügt	zabawiać
 näherungsweise	w przybliżeniu
 Dingwort	rzeczownik
 Gegenstandswort	rzeczownik
@@ -21566,6 +21983,7 @@ verkommen	zniszczony
 verpacken	pakować
 verschaffen	dostarczać
 verschwiegen	dyskretny
+verschwiegen	przemilczać
 versklaven	czynić niewolnikiem
 verstärken	wzmacniać
 verwitwet	owdowiały
@@ -21575,6 +21993,7 @@ vielseitig	wielostronny
 visuell	wizualny
 vollenden	ukończyć
 vollendet	zakończony
+vollendet	ukończyć
 voraussichtlich	przypuszczalny
 voraussichtlich	przypuszczalnie
 vorschreiben	nakazywać
@@ -21659,6 +22078,7 @@ Amphitheater	amfiteatr
 Andrang	tłok
 Androide	android
 Anfragen	zapytanie
+Anfragen	zapytanie ofertowe
 Anfälle	zob. Anfall
 Anführerin	przywódczyni
 Angelschnur	żyłka wędkarska
@@ -21676,15 +22096,18 @@ Ansiedlung	osada
 Antipyretikum	środek przeciwgorączkowy
 Antiquariat	antykwariat
 Antritt	rozpoczęcie
+Anwälte	adwokat
 Anzeichen	oznaka
 Anziehung	urok
 Anästhesist	anestezjolog
+Apfelbäume	Malus domestica
 Apoptose	apoptoza
 Arbeiterklasse	klasa robotnicza
 Arbeitserlaubnis	pozwolenie na pracę
 Arbeitskampf	walka ekonomiczna
 Arbeitslohn	płaca
 Ardennen	Ardeny
+Armbänder	bransoleta
 Armlehne	podłokietnik
 leid	niewygodny
 Titanium	tytan
@@ -21699,6 +22122,7 @@ Tausendschön	stokrotka
 Dynastie	dynastia
 Belaubung	ulistowienie
 gehorchend	posłuszny
+gehorchend	być posłusznym
 schottisch	szkocki
 siegreich	zwycięski
 Sheriff	szeryf
@@ -21747,6 +22171,7 @@ Rasierer	maszynka do golenia
 Arschbacke	półdupek
 Artenvielfalt	bogactwo gatunkowe
 Aschen	sypanie popiołu
+Aschen	popiół
 Atomphysik	fizyka atomowa
 Attitüde	poza
 Attrappe	atrapa
@@ -21768,10 +22193,12 @@ Augenmerk	uwaga
 Ausbausprache	język kształtujący się
 Ausbeutung	eksploatacja
 Ausblick	widok
+Ausbrüche	wybuch
 Ausdrucksweise	sposób wyrażania się
 Ausgangspunkt	punkt wyjściowy
 Ausgangssperre	godzina policyjna
 Ausgleich	wyrównanie
+Ausgänge	wyjście
 Auslegung	wykładnia
 Auslese	wybór
 Ausreise	wyjazd
@@ -21810,6 +22237,7 @@ Ringkämpfer	zapaśnik
 Hautschuppe	łuska łupieżu
 elektromagnetisch	elektromagnetyczny
 verblieben	pozostały
+verblieben	pozostawać
 Wettbewerber	konkurent
 Zuname	nazwisko
 Psychologin	psycholog
@@ -21824,6 +22252,7 @@ Bienenstich	użądlenie przez pszczołę
 Billett	bilet
 Borste	szczecina
 Brunnenkresse	Nasturtium
+Bäuche	brzuch
 Chefredakteur	redaktor naczelny
 Dampflokomotive	lokomotywa parowa
 Deckname	pseudonim
@@ -21833,6 +22262,7 @@ Farbton	odcień
 Fieberthermometer	termometr lekarski
 Fischstäbchen	paluszek rybny
 Fließband	taśma produkcyjna
+Gabeln	rozwidlanie
 Gabeln	rozwidlanie
 Gehaltserhöhung	podwyżka
 Geschehen	zdarzenie
@@ -21946,6 +22376,7 @@ Backpfeife	policzek
 Backslash	backslash
 Baguette	bagietka
 Bahnen	torowanie
+Bahnen	kolej
 Bahnübergang	przejazd kolejowy
 Bakteriologe	bakteriolog
 Ballspiel	gra w piłkę
@@ -21953,6 +22384,7 @@ Ballungsraum	aglomeracja
 Barkasse	barkas
 Barrel	baryłka
 Barzahlung	zapłata gotówką
+Bassins	basen
 Bassins	Bassins
 Bassist	bas
 Bauchschmerz	ból brzucha
@@ -21974,6 +22406,7 @@ Behaviorismus	behawioryzm
 weißlich	białawy
 Einfühlungsvermögen	empatia
 Pneu	opona
+wes	kto
 Techniker	technik
 Hüttenwesen	hutnictwo
 Niesen	kichnięcie
@@ -21995,6 +22428,7 @@ Psychiaterin	psychiatra
 Divis	dywiz
 Geschichtenerzähler	gawędziarz
 beeindruckend	imponujący
+beeindruckend	robić wrażenie
 Völlerei	obżarstwo
 Falklandinseln	Falklandy
 Schwarzenberg	nazwa wielu miejscowości i regionów
@@ -22021,6 +22455,7 @@ Segeln	żeglowanie
 Siedepunkt	punkt wrzenia
 Start	start
 Sternzeichen	znak zodiaku
+Supermärkte	supermarket
 Telekommunikation	telekomunikacja
 Theke	lada
 Tölpel	niezdara
@@ -22046,6 +22481,7 @@ eigenartig	szczególny
 flussaufwärts	w górę rzeki
 getrennt	osobny
 getrennt	osobno
+getrennt	rozdzielić
 gütig	dobrotliwy
 harmonisch	harmonijny
 herumlaufen	biegać w kółko
@@ -22066,6 +22502,7 @@ Schneeregen	deszcz ze śniegiem
 Sektor	sektor
 umstritten	kontrowersyjny
 bestritten	kontrowersyjny
+bestritten	zaprzeczać
 verzehrbar	jadalny
 Vorgehensweise	procedura
 Inhaltsstoff	składnik
@@ -22095,6 +22532,7 @@ häuten	ściągać skórę
 imstande	w stanie
 kohärent	koherentny
 leuchtend	świecący
+leuchtend	świecić
 meines	ja
 meines	mój
 misstrauisch	podejrzliwy
@@ -22103,6 +22541,7 @@ mithin	zatem
 nachschlagen	poszukiwać
 naß	zob. nass
 niedergeschlagen	załamany
+niedergeschlagen	powalić
 potenziell	potencjalny
 schweigsam	milczący
 schönen	oczyszczać
@@ -22121,6 +22560,7 @@ verunglimpfen	zniesławiać
 vorwiegend	przeważnie
 widerfahren	przydarzać się
 zurückhaltend	powściągliwy
+zurückhaltend	przytrzymywać
 zuschlagen	zatrzaskiwać
 Überprüfung	sprawdzanie
 überlaufen	przebiegać
@@ -22399,15 +22839,19 @@ allergisch	alergiczny
 mikroskopisch	mikroskopowy
 hinreichend	wystarczający
 hinreichend	wystarczająco
+hinreichend	wystarczać
 Blutvergießen	rozlew krwi
 Blättchen	listek
+Blätter	liść
 Blätterteig	ciasto francuskie
 Bläue	kolor niebieski
 Bodensatz	osad
 Bohrturm	wieża wiertnicza
 Bombardierung	bombardowanie
 Bomben	bombardowanie
+Bomben	bomba
 Bombenangriff	atak bombowy
+Boni	bonus
 Bonmot	bon mot
 Bonner	Bończyk
 Bonner	boński
@@ -22427,17 +22871,22 @@ Brechnuss	Strychnos nux-vomica
 Brechungsindex	współczynnik załamania
 Brennholz	drewno na opał
 Brieffreundin	przyjaciółka korespondencyjna
+Briefkästen	skrzynka pocztowa
 Briefwaage	waga pocztowa
 Brikett	brykiet
 Brotaufstrich	pasta kanapkowa
 Brudermord	bratobójstwo
 Brunst	ruja
 Brustkorb	klatka piersiowa
+Bräuche	zwyczaj
 Bräune	opalenizna
+Bräute	panna młoda
+Brüche	złamanie
 Bewandtnis	właściwość
 Beweggrund	pobudka
 Beweisstück	dowód rzeczowy
 Bewirtung	poczęstunek
+Bezüge	powłoka
 Bhutaner	Bhutańczyk
 Bhutanerin	Bhutanka
 Bielefeld	Bielefeld
@@ -22456,14 +22905,17 @@ Biophysik	biofizyka
 Birkenholz	brzezina
 Birkhuhn	Lyrurus tetrix
 Blasen	dmuchanie
+Blasen	pęcherz
 Blasrohr	dmuchawka
 Blaulicht	lampa sygnalizacyjno-ostrzegawcza
 Blaustrumpf	bluestocking
 Bleibe	tymczasowe mieszkanie
 Blenden	oślepianie
+Blenden	przesłona
 Blickwinkel	punkt widzenia
 Blindwiderstand	opór bierny
 Blockhaus	dom zrębowy
+Blumentöpfe	doniczka
 Bluterguss	krwiak
 Blutplättchen	płytka krwi
 Blutprobe	próbka krwi
@@ -22544,8 +22996,13 @@ Buchecker	bukiew
 Buchmesse	targi książki
 Bummel	przechadzka
 Bundeslade	Arka Przymierza
+Bundesländer	kraj związkowy
 Bundesministerium	ministerstwo
 Butterblume	kaczeniec
+Bäche	potok
+Bäder	kąpiel
+Bände	tom
+Bänder	tom
 Bärlapp	widłak
 Bärtierchen	niesporczak
 Börsenkrach	krach giełdowy
@@ -22561,6 +23018,7 @@ Chiffre	szyfr
 Chloroplast	chloroplast
 Christkind	dzieciątko Jezus
 Chronometer	chronometr
+Chöre	chór
 City	śródmieście
 Clan	klan
 Computervirus	wirus komputerowy
@@ -22576,10 +23034,12 @@ Duodenum	dwunastnica
 Enzephalitis	zapalenie mózgu
 Essay	esej
 Falten	składanie
+Falten	fałda
 Finanzamt	urząd skarbowy
 Flusswasser	woda rzeki
 Freundschaftsspiel	mecz towarzyski
 Gaskammer	komora gazowa
+Gezeiten	pływ
 Grau	szarość
 Horst	gniazdo ptaka
 Horst	imię męskie Horst
@@ -22600,6 +23060,7 @@ Optimierung	optymalizacja
 Papi	tatuś
 Pisse	siki
 Planierraupe	spychacz
+Pläne	plan
 Rührung	wzruszenie
 Schlick	szlam
 Sirene	syrena
@@ -22607,6 +23068,7 @@ Skulptur	rzeźba
 Süßkartoffel	słodki ziemniak
 Warenhaus	dom towarowy
 Warten	czekanie
+Warten	wieża strażnicza
 Container	kontener
 Containerschiff	kontenerowiec
 Cunnilingus	cunnilingus
@@ -22615,6 +23077,7 @@ Daoismus	taoizm
 Date	randka
 Datenschutz	ochrona danych
 Datenverarbeitung	przetwarzanie danych
+Datteln	daktyl
 Datteln	Datteln
 Dauerlutscher	duży lizak
 Daumenregel	ogólna zasada
@@ -22631,11 +23094,11 @@ Depp	głupek
 Deserteur	dezerter
 Dessous	dessous
 Devisen	dewizy
+Devisen	dewiza
 Dezibel	decybel
 Dezimalzahl	liczba dziesiętna
 Diadem	diadem
 Dichotomie	dychotomia
-Diesel	diesel
 Diffamierung	dyfamacja
 Differentialgleichung	równanie różniczkowe
 Diner	bankiet
@@ -22661,6 +23124,8 @@ beschatten	ocieniać
 bestärken	umacniać
 büßen	pokutować
 changieren	zmieniać
+deines	ty
+deines	twój
 dementieren	dementować
 desavouieren	dezawuować
 detachieren	odosabniać
@@ -22670,6 +23135,7 @@ durchsuchen	przeszukiwać
 ebnen	wyrównywać
 eigens	specjalnie
 eingefallen	zapadnięty
+eingefallen	wpadać
 ekeln	brzydzić
 erbarmen	litować
 erfreulich	pomyślny
@@ -22732,6 +23198,7 @@ verbünden	wejść w sojusz
 vergleichsweise	relatywnie
 verkennen	nie doceniać
 verletzt	ranny
+verletzt	ranić
 verrichten	wykonywać
 versäumen	tracić
 verwelken	więdnąć
@@ -22754,6 +23221,7 @@ Besitzerin	posiadaczka
 Bredouille	tarapaty
 Buchtitel	tytuł książki
 Bürgen	ręczenie
+Bürgen	poręczyciel
 Cellulose	celuloza
 Chemielabor	laboratorium chemiczne
 Contenance	konktenans
@@ -22765,6 +23233,7 @@ Diärese	diereza
 Doktorand	doktorant
 Dominikanerin	Dominikanka
 Dompteur	pogromca zwierząt
+Dosen	puszka
 Dosenöffner	otwieracz do puszek
 Drahtesel	rower
 Drall	spin
@@ -22773,6 +23242,7 @@ Dressur	tresura
 Dringlichkeit	niezwłoczność
 Drosseln	zduszanie
 Drosseln	Turdidae
+Drosseln	drozd
 Drucksache	druk
 Drückeberger	migacz
 Drücken	naciskanie
@@ -22780,10 +23250,13 @@ Duftstoff	substancja zapachowa
 Duktilität	ciągliwość
 Duplikat	duplikat
 Durchschlag	kopia
+Dämpfe	para
+Därme	jelito
 Dünung	falowanie morza
 Ebenbild	podobieństwo
 Echtheit	autentyczność
 Ecken	robienie ząbków
+Ecken	kąt
 abschrecken	odstraszać
 hacken	siekać
 Trainingseinheit	sesja treningowa
@@ -22794,6 +23267,7 @@ Eheleute	para małżeńska
 Ehrenamt	urząd honorowy
 Ehrenwort	słowo honoru
 Ehrfurcht	cześć
+Eicheln	żołądź
 Eicheln	trefle
 Eiffelturm	Wieża Eiffla
 Eigenheim	własny dom zamieszkały przez właściciela
@@ -22802,16 +23276,20 @@ Eigentor	bramka samobójcza
 Eigentumswohnung	mieszkanie własnościowe
 Eignung	przydatność
 Einberufung	powołanie
+Eindrücke	wrażenie
 Einfamilienhaus	dom jednorodzinny
 Einfluß	zob. Einfluss
 Einklang	współbrzmienie
 Einkristall	monokryształ
+Einkäufe	zakup
 Einlage	wkładka
 Einlauf	wbiegnięcie na stadion
 Einreise	wjazd
 Einschnitt	wcięcie
 Einschreiben	wpisywanie
 Einschränkung	ograniczanie
+Einsätze	wkładka
+Eintöpfe	danie jednogarnkowe
 Einwirkung	oddziaływanie
 Einzimmerwohnung	mieszkanie jednopokojowe
 Eisenbahnwagen	wagon kolejowy
@@ -22834,6 +23312,7 @@ Email	emalia
 Empfindungswort	wykrzyknik
 Emulation	emulacja
 Enden	kończenie
+Enden	koniec
 Endogamie	endogamia
 Energieverbrauch	zużycie energii
 Enge	ciasnota
@@ -22847,6 +23326,7 @@ Entlehnung	pożyczanie
 Entsagung	wyrzeczenie
 Entsendung	wysyłanie
 Entsetzen	zgroza
+Entwürfe	zarys
 Epitaph	epitafium
 Epos	epos
 Equilibrium	równowaga
@@ -22889,8 +23369,10 @@ Fadenkreuz	krzyż nitkowy
 Fahndung	poszukiwanie
 Fahrerflucht	ucieczka kierowcy z miejsca wypadku
 Fahrgestell	podwozie
+Fahrgäste	pasażer
 Fallbeil	gilotyna
 Fallen	spadanie
+Fallen	pułapka
 Falschheit	fałszywość
 Falz	falc
 Familienmitglied	członek rodziny
@@ -22898,6 +23380,7 @@ Farad	farad
 Fauteuil	fotel
 Faß	zob. Fass
 Federhalter	obsadka
+Federn	pióro
 Federn	sprężynowanie
 Fehlerstromschutzschalter	wyłącznik różnicowoprądowy
 Fehlschluss	błędny wniosek
@@ -22910,6 +23393,7 @@ Feldlerche	Alauda arvensis
 HH	Haupthaus → budynek główny
 Gedeck	nakrycie
 Kleinbuchstabe	mała litera
+denen	ten
 Automatisierung	automatyzacja
 Denunziant	denuncjant
 Freibad	kąpielisko
@@ -22954,9 +23438,12 @@ erhitzen	podgrzewać
 fettig	tłusty
 flackern	migotać
 gefeiert	cieszący się popularnością
+gefeiert	świętować
 gegebenenfalls	w razie potrzeby
 Instandhaltung	utrzymanie
+gezogen	ciągnąć
 gravierend	znaczny
+gravierend	grawerować
 guatemaltekisch	gwatemalski
 haarig	owłosiony
 heim	do swojego domu
@@ -22994,6 +23481,7 @@ Dominostein	płytka do domina
 Entrüstung	oburzenie
 Ernennung	mianowanie
 Fahnenstange	maszt flagowy
+Fakten	fakt
 Federbett	pierzyna
 Fehlschlag	niepowodzenie
 Investor	inwestor
@@ -23002,6 +23490,7 @@ verschärfen	zaostrzać
 ducken	kulić
 Bildungseinrichtung	instytucja oświatowa
 Nachrichtensendung	program informacyjny
+aufgenommen	przyjąć
 Ami	Amerykaniec
 Feldmesser	nóż polowy
 Feldmesser	mierniczy
@@ -23012,6 +23501,7 @@ Fesseln	zakuwanie w kajdany
 Festessen	uczta
 Festumzug	uroczysty pochód
 Fette	tłustość
+Fette	tłuszcz
 Fettfleck	tłusta plama
 Feudalismus	feudalizm
 Feueralarm	alarm pożarowy
@@ -23021,25 +23511,39 @@ Filet	filet
 Findelkind	znajda
 Fingerknöchel	paliczek
 Firmen	bierzmowanie
+Firmen	firma
 Firmenname	nazwa firmowa
 Fischen	łowienie
+Fischen	ryba
 Fischschwarm	ławica ryb
 Fladen	przaśny
 Flame	Flamandczyk
 Flame	flejm
 Flamingos	Phoenicopteriformes
+Flamingos	flaming
 Flammen	opalanie
+Flammen	płomień
 Flanken	flankowanie
+Flanken	flanka
 Flecken	plama
 Flecken	robienie plamy
+Flecken	plama
+Fledermäuse	nietoperz
 Fleischerei	rzeźnik
 Flicken	łatka do łatania
 Flicken	łatanie
+Flohmärkte	pchli targ
 Flugzeugabsturz	rozbicie się samolotu
 Fluoreszenz	fluorescencja
+Flächen	powierzchnia
+Flöhe	pchła
+Flöße	tratwa
 Folsäure	kwas foliowy
+Foren	forum
 Crispinus	imię męskie
 U-Boot	okręt podwodny
+gezeichnet	rysować
+Fertighäuser	dom z gotowych elementów
 Ganzzahl	liczba całkowita
 Garnison	garnizon
 Garnitur	zespół
@@ -23051,6 +23555,7 @@ Gaze	gaza
 Gebein	kończyna
 Gebell	szczekanina
 Gebirgspass	przełęcz górska
+Gebräuche	użycie
 Gebälk	belkowanie
 Gedenken	pamięć
 Gefrierpunkt	temperatura krzepnięcia
@@ -23107,6 +23612,7 @@ Freiherr	baron
 Freilichtmuseum	muzeum na wolnym powietrzu
 Freistaat	wolne państwo
 Fremdkapital	kapitał obcy
+Friedhöfe	cmentarz
 Frikassee	potrawka
 Friktion	tarcie
 Frischkäse	ser świeży
@@ -23155,12 +23661,14 @@ Gesellschaftsspiel	gra towarzyska
 Gesprächspartner	rozmówca
 Gesprächsstoff	temat rozmowy
 Gestalten	kształtowanie
+Gestalten	postać
 Gesundheitswesen	służba zdrowia
 Getue	zamieszanie
 Gewahrsam	przechowanie
 Gewahrsam	areszt
 Gewerbeschein	koncesja
 Gewerk	fach
+Gewächshäuser	cieplarnia
 Gezeit	pływ
 Ghanaerin	Ghanka
 Gibbon	gibon
@@ -23175,6 +23683,7 @@ Glasauge	szklane oko
 Glashütte	huta szkła
 Glasur	glazura
 Gleichnis	porównanie
+Gleise	tor
 Gleise	Gleise
 Gliederfüßer	stawonóg
 opportunistisch	oportunistyczny
@@ -23195,6 +23704,7 @@ Nymphomanin	nimfomanka
 Nazismus	nazizm
 Nanotechnologie	nanotechnologia
 Pfeifen	gwizdanie
+Pfeifen	fajka
 Lebensabend	starość
 folgern	wnioskować
 glimpflich	niegroźny
@@ -23232,6 +23742,7 @@ Moskitonetz	moskitiera
 Protestaktion	akcja protestacyjna
 begünstigen	faworyzować
 herablassend	protekcjonalny
+herablassend	spuszczać
 Protektionismus	protekcjonizm
 Protestantin	protestantka
 Ballsaal	sala balowa
@@ -23252,6 +23763,7 @@ orthopädisch	ortopedycznie
 mystisch	mistyczny
 physiologisch	fizjologiczny
 Grillen	grillowanie
+Grillen	świerszcz
 Großbuchstabe	duża litera
 enzyklopädisch	encyklopedyczny
 unverfälscht	niepodrobiony
@@ -23278,6 +23790,7 @@ Hochzeitstag	dzień ślubu
 Hufschmied	podkuwacz koni
 Isolator	izolator
 Jagdflugzeug	samolot myśliwski
+Jungs	chłopiec
 Kanalisation	kanalizacja
 Kandidatin	kandydatka
 Karteikarte	karta katalogowa
@@ -23289,6 +23802,7 @@ Kaufpreis	cena kupna
 Kaverne	kawerna
 Kitz	koźlę
 Klingeln	dzwonienie
+Klingeln	ostrze
 Knoblauchzehe	ząbek czosnku
 Kochlöffel	kopyść
 Kohlekraftwerk	elektrownia węglowa
@@ -23312,6 +23826,7 @@ Käseblatt	szmatławiec
 Käsekuchen	sernik
 Königtum	monarchia królewska
 ausgesprochen	oczywisty
+ausgesprochen	wymawiać
 schauerlich	straszny
 verwöhnen	rozpieszczać
 spießig	kołtuński
@@ -23327,6 +23842,7 @@ Hackbrett	deska
 Hacken	obcas
 Hacken	siekanie
 Hacken	zajęcie
+Hacken	motyka
 Haftstrafe	kara więzienia
 Hagedorn	Crataegus L
 Hagelkorn	gradzina
@@ -23343,10 +23859,13 @@ Harnisch	zbroja
 Harnstein	kamień moczowy
 Harpyie	harpia
 Hasenscharte	zajęcza warga
+Hauptbahnhöfe	dworzec główny
 Hauptquartier	kwatera główna
+Hechte	szczupak
 Hechte	Esox
 Hedonist	hedonista
 Heidekraut	Erica
+Heiden	poganin
 Heiden	wsch. gryka
 Heiler	uzdrowiciel
 Heiliger	święty
@@ -23354,6 +23873,7 @@ Heiliger	zob. Heilige
 Heilkraut	zioło lecznicze
 Heimspiel	mecz u siebie
 Hellene	Hellen
+Heringe	śledź
 Heringe	Clupeidae
 Herold	herold
 Herzogtum	księstwo
@@ -23372,6 +23892,7 @@ Leckerbissen	przysmak
 Leerzeichen	spacja
 Matsch	szlam
 Musikerin	muzyk
+Nüsse	orzech
 Potential	potencjał
 Radikal	pierwiastek
 Rendezvous	rendez-vous
@@ -23442,11 +23963,13 @@ einschreiben	wpisywać
 erstarren	krzepnąć
 fingieren	fingować
 geneigt	pochylony
-geschrieben	pisany
+geneigt	pochylać
+geschrieben	pisać
 irgendein	jakiś
 kicken	kopnąć piłkę
 kommandieren	komenderować
 lahmen	kuleć
+lahmen	kulawy
 mehrfach	wielokrotny
 niederlassen	osiadać
 pudern	pudrować
@@ -23489,6 +24012,7 @@ Hexer	czarodziej
 Hoffart	buta
 Hurenkind	bękart
 Ihre	Pana
+Indizes	indeks
 Inhaltsverzeichnis	spis treści
 Inspektion	inspekcja
 Installation	instalacja
@@ -23501,6 +24025,7 @@ Journal	dziennik
 Jury	jury
 Kerf	owad
 Kloß	kluska
+Klöster	klasztor
 Knick	zgięcie
 Kniebeuge	przysiad
 Kniff	zagięcie
@@ -23535,6 +24060,7 @@ Majestät	majestat
 Majorität	większość
 Management	management
 Manufaktur	manufaktura
+Materialien	materiał
 Messgerät	miernik
 Messung	pomiar
 Misserfolg	niepowodzenie
@@ -23550,6 +24076,7 @@ Mündel	podopieczny
 Mündel	podopieczna
 Neonlicht	światło neonowe
 Nervensystem	układ nerwowy
+Niete	nit
 Niete	nit
 Nobelpreisträger	noblista
 Notebook	laptop
@@ -23639,14 +24166,17 @@ Roß	zob. Ross
 Rufnummer	numer telefonu
 Rutsch	obsunięcie
 Rutschen	ślizganie
+Rutschen	zjeżdżalnia
 Räuchern	wędzenie
 Rückzug	wycofanie
 Saxophonist	saksofonista
 Schaltung	obwód
 Schaukeln	bujanie
+Schaukeln	huśtawka
 Schauspielhaus	teatr
 Scheiß	gówno
 Schichten	układanie warstwami
+Schichten	warstwa
 Schieber	zasuwa
 Schlaflosigkeit	bezsenność
 Schlamassel	nieszczęście
@@ -23674,6 +24204,7 @@ Schöne	piękna
 Schöne	zob. Schöner
 Schöpfkelle	chochla
 Sehen	widzenie
+Sehnen	ścięgno
 Sehnen	tęsknienie
 Selbstvertrauen	wiara w siebie
 Senior	senior
@@ -23725,6 +24256,7 @@ Tangens	tangens
 Taoismus	taoizm
 Tarnung	kamuflaż
 Tasten	szukanie dotykiem
+Tasten	klawisz
 Tasteninstrument	instrument klawiszowy
 Homo	człowiekowaty
 schob	pchać
@@ -23747,6 +24279,7 @@ Blindleistung	moc bierna
 sommersprossig	piegowaty
 Tatort	miejsce zbrodni
 Taxis	taksja
+Taxis	taksówka
 Temperament	temperament
 Thermodynamik	termodynamika
 Tiefsee	głębia
@@ -23828,6 +24361,7 @@ Großmut	wielkoduszność
 Grundrecht	prawo podstawowe
 Grundriss	rzut poziomy
 Grundwort	wyraz podstawowy
+Gräben	rów
 Grönländerin	Grenlandka
 Grünschnabel	żółtodziób
 Gudscharati	gudżarati
@@ -23853,7 +24387,9 @@ archäologisch	archeologiczny
 aufziehen	podciągać
 auslachen	wyśmiewać
 erschöpft	wykończony
+erschöpft	wyczerpywać
 ersinnen	zmyślać
+geschützt	chronić
 glotzen	gapić się
 gurren	gruchać
 knien	klękać
@@ -23876,6 +24412,7 @@ Ausübung	wykonywanie
 Baumeister	budowniczy
 Bestrebung	dążenie
 Blättern	wertowanie
+Blättern	liść
 Ehescheidung	rozwiązanie małżeństwa
 Einsturz	zawalenie się
 Fertigung	produkcja
@@ -23885,8 +24422,10 @@ Füllung	wypełnienie
 Genuß	zob. Genuss
 Geschäftsstelle	filia
 Honigbiene	Apis mellifera
+Hölzer	drewno
 Immobilienmarkt	rynek nieruchomości
 Ingrimm	gniew
+Insekten	owad
 Insekten	Insecta
 Kambodschaner	Kambodżanin
 Katzenfutter	pokarm dla kotów
@@ -23916,6 +24455,7 @@ Mexikaner	Meksykanin
 Mexikanerin	Meksykanka
 Nachtlokal	klub nocny
 Notruf	numer alarmowy
+Ochsen	wół
 Ochsen	Ochsen
 Okkupation	okupacja
 Pfleger	opiekun
@@ -23986,6 +24526,7 @@ Wiederbelebung	odżycie
 Wiedergutmachung	reparacja
 Wiedervereinigung	ponowne zjednoczenie
 Wiegen	ważenie
+Wiegen	kołyska
 Wildgans	dzika gęś
 Wildkatze	Felis silvestris
 Winden	wicie
@@ -23997,7 +24538,9 @@ Wirtschaftswissenschaftler	ekonomista
 Wissenschaftstheorie	filozofia nauki
 Wohlfahrt	dobro
 Wurzeln	zakorzeniać
+Wurzeln	korzeń
 Wäscheklammer	klamerka do wieszania prania
+Wässer	woda
 Xylose	ksyloza
 Yamswurzel	Dioscorea
 Zauberspruch	zaklęcie
@@ -24006,6 +24549,7 @@ unerreichbar	nieosiągalny
 Zeitspanne	przedział czasu
 abendessen	jeść kolację
 abgedroschen	oklepany
+abgesehen	odpatrywać
 alleinig	jedyny
 anbiedern	podlizywać
 anlocken	przyciągać
@@ -24017,7 +24561,9 @@ aufklären	oświecać
 aufzeichnen	narysować
 ausbeinen	wykrawać
 ausbeuten	wyzyskiwać
+ausgedehnt	rozwijać
 ausgefallen	wyszukany
+ausgefallen	wypadać
 ausrasten	wyskakiwać
 ausschmücken	stroić
 ausstehen	znosić
@@ -24025,7 +24571,10 @@ ausstrecken	wyciągać
 aussuchen	wyszukiwać
 beaufsichtigen	nadzorować
 bedingt	uwarunkowany
+bedingt	powodować
 bedingungslos	bezwarunkowy
+beerdigt	grzebać
+befreit	uwalniać
 befürworten	popierać
 beherzt	dzielny
 beifügen	dołączać
@@ -24043,6 +24592,7 @@ betten	kłaść
 bewilligen	zezwalać
 bewußt	zob. bewusst
 bezaubernd	czarujący
+bezaubernd	oczarowywać
 blöde	głupkowaty
 blöken	beknąć
 grell	jaskrawy
@@ -24051,6 +24601,7 @@ bräunlich	brązowawy
 bündeln	związywać
 differenzieren	rozróżniać
 diffundieren	dyfundować
+duftend	pachnieć
 dämonisch	demoniczny
 einfangen	schwytać
 einigermaßen	jako tako
@@ -24064,6 +24615,7 @@ einsperren	zamykać
 einzäunen	ogradzać
 elfenbeinfarben	koloru kości słoniowej
 entgegengesetzt	przeciwny
+entgegengesetzt	przeciwstawiać
 entgegenkommen	wychodzić naprzeciw
 entladen	wyładowywać
 entwässern	odwadniać
@@ -24071,11 +24623,15 @@ erdulden	znosić
 erhaben	wzniosły
 erröten	rumienić się
 erschöpfen	wyczerpywać
+erwartet	oczekiwać
+erzählt	opowiadać
 eskortieren	eskortować
 eure	wasz
+existierend	egzystować
 fabrizieren	fabrykować
 fehlbar	omylny
 fehlend	brakujący
+fehlend	brakować
 fiebrig	gorączkowy
 filtern	filtrować
 findig	pomysłowy
@@ -24091,18 +24647,36 @@ Wanderlust	ochota na wędrówkę
 Kostümball	bal kostiumowy
 tosto	tosto
 Mentalität	mentalność
+Löcher	dziura
+Läuse	wesz
+Küsse	pocałunek
+Fürwörter	zaimek
+Greifvögel	ptak szponiasty
+Kennwörter	hasło
+Köche	kucharz
 fräsen	frezować
 funkeln	iskrzyć
+gearbeitet	pracować
 geborgen	bezpieczny
+geborgen	ratować
 geistreich	dowcipny
 gekonnt	umiejętny
+gekonnt	móc
 gemischt	mieszany
+gemischt	mieszać
 geräumig	obszerny
+geschnitten	kroić
 gesegnet	cudowny
+gesegnet	błogosławić
+gesehen	widzieć
 getragen	powolny
+getragen	nieść
 getrocknet	suszony
+getrocknet	suszyć
 gewählt	wybrany
+gewählt	wybierać
 gezwungen	wymuszony
+gezwungen	zmuszać
 glasieren	glazurować
 glatzköpfig	łysy
 glaubhaft	wiarygodny
@@ -24150,7 +24724,7 @@ kaputtmachen	psuć
 katalogisieren	katalogizować
 kategorisieren	kategoryzować
 kaufmännisch	kupiecki
-keines	od
+keines	kein → żadnego
 klappern	kłapać
 kleinlich	małostkowy
 knutschen	obściskiwać
@@ -24171,6 +24745,7 @@ küren	wybierać
 lagern	magazynować
 lasch	słaby
 lasziv	nieprzyzwoity
+liebend	kochać
 lindern	łagodzić
 linken	oszukiwać
 linken	podejrzany
@@ -24179,6 +24754,7 @@ losen	losować
 losen	luźny
 lüften	wietrzyć
 lüstern	lubieżny
+machend	robić
 machtlos	bezsilny
 mangeln	maglować
 manuell	manualny
@@ -24282,6 +24858,7 @@ erliegen	ulegać
 erneuerbar	odnawialny
 erschließen	uzbrajać
 freisprechen	uniewinniać
+gesendet	słać
 heften	przypinać
 hehlen	melinować
 herausfordern	wyzywać
@@ -24330,6 +24907,7 @@ rechtwinklig	prostokątny
 redegewandt	wygadany
 regenerieren	regenerować
 reserviert	zarezerwowany
+reserviert	rezerwować
 restaurieren	restaurować
 revozieren	rewokować
 runden	zaokrąglać
@@ -24370,11 +24948,13 @@ spreizen	rozwierać
 spähen	podglądać
 starb	umierać
 stempeln	stemplować
+sterbend	umierać
 steril	sterylny
 strafrechtlich	karny
 striegeln	czyścić zgrzebłem
 stutzen	zdumieć
 stählen	wzmacniać
+suchend	szukać
 suspendieren	suspendować
 säumen	obrębiać
 tadellos	nienaganny
@@ -24414,6 +24994,7 @@ unterlegen	słabszy
 unzureichend	niewystarczający
 urteilen	sądzić
 verflucht	przeklęty
+verflucht	przeklinać
 vergießen	rozlewać
 vermeintlich	rzekomy
 vermeintlich	rzekomo
@@ -24421,6 +25002,8 @@ vermählen	zaślubiać
 verpfänden	zastawiać
 verschiedenartig	różnego rodzaju
 verschmähen	pogardzać
+verspätet	spóźniać się
+verstanden	rozumieć
 verstellen	poprzestawiać
 versöhnen	jednać
 vertilgen	tępić
@@ -24430,6 +25013,7 @@ veräußern	sprzedawać
 vomieren	wymiotować
 voraussehen	przewidywać
 vorder	przedni
+vorliegend	być przedłożonym
 vorrücken	przesuwać do przodu
 walken	uprawiać chodziarstwo
 weglassen	opuszczać
@@ -24452,6 +25036,7 @@ Pulverschnee	puch
 Rundreise	wycieczka objazdowa
 Straftat	przestępstwo
 Vorsorge	zapobieganie
+bevorstehend	wkrótce nastąpić
 schrillen	brzęczeć
 Aktienkurs	kurs akcji
 Beamtin	urzędniczka
@@ -24473,6 +25058,7 @@ Hochspannung	wysokie napięcie
 Intonation	intonacja
 Kandidatur	kandydatura
 Kappen	przycinanie
+Kappen	nasadka
 Kennzahl	wskaźnik
 Keuchhusten	krztusiec
 Kinderbuch	książka dla dzieci
@@ -24515,6 +25101,7 @@ Vorzeichen	oznaka
 Xylitol	ksylitol
 Yen	jen
 Yen	¥
+abgesondert	oddzielać
 abrechnen	odliczać
 abwechseln	zmieniać się
 anarchisch	anarchiczny
@@ -24524,10 +25111,12 @@ aufladen	ładować
 aufrechterhalten	utrzymywać
 babbeln	gaworzyć
 balgen	szarpać się
+begleitend	towarzyszyć
 bekanntlich	jak wiadomo
 beruflich	zawodowy
 beteuern	zapewniać
 betrübt	zasmucony
+betrübt	smucić
 brüskieren	urażać
 donnerstags	każdego czwartku
 einbeziehen	włączać
@@ -24538,7 +25127,10 @@ erbitten	wypraszać
 freitags	każdego piątku
 furchtsam	bojaźliwy
 geboten	pożądany
+geboten	oferować
 geehrt	szanowny
+geehrt	honorować
+gewogen	kołysać
 Hyperonym	hiperonim
 Nomophobie	nomofobia
 Liniment	mazidło
@@ -24551,8 +25143,10 @@ Boom	boom
 ächzen	jęczeć
 überblicken	ogarniać
 überlegt	przemyślany
+überlegt	rozważać
 übermitteln	przekazywać
 übrigbleiben	zostawać
+Abdrücke	odcisk
 Abfassung	napisanie
 Abgottschlange	Boa constrictor
 Abortus	aborcja
@@ -24569,6 +25163,7 @@ Altnordisch	staronordyjski
 Anfertigung	wykonanie
 Anhängerkupplung	hak holowniczy
 Annullierung	anulowanie
+Anschlüsse	łączenie
 Araberin	Arabka
 Arbeitsgemeinschaft	grupa robocza
 Arbeitskreis	zespół roboczy
@@ -24581,7 +25176,7 @@ Aufmarsch	przemarsz
 Augenbutter	ropki w oczach
 Ausbau	rozbudowa
 kess	figlarny
-jeher	tylko w połączeniu z von albo seit
+jeher	zawsze
 Sprachbund	liga językowa
 Mithilfe	pomoc
 schriftstellerisch	pisarski
@@ -24603,6 +25198,7 @@ Wohltäter	dobroczyńca
 gleichwohl	jednakże
 gleichwohl	choć
 grünen	zielenić
+grünen	zielony
 gutheißen	zgadzać się
 hinnehmen	przyjmować
 inner-	wewnątrz
@@ -24625,7 +25221,9 @@ umständlich	skomplikowany
 undankbar	niewdzięczny
 undankbar	możliwie
 universell	uniwersalny
+unterhaltend	utrzymywać
 unwahrscheinlich	nieprawdopodobny
+verpflichtet	zobowiązywać
 versperren	ryglować
 vertagen	przekładać
 vorladen	wzywać
@@ -24634,6 +25232,7 @@ widerwillig	niechętny
 widerwillig	niechętnie
 wässrig	wodnisty
 übertrieben	przesadny
+übertrieben	przesadzać
 Aalsuppe	zupa węgorzowa
 Abietinsäure	kwas abietynowy
 Adressbuch	książka adresowa
@@ -24643,6 +25242,7 @@ Apfelmost	wino jabłkowe
 Arbeitslager	obóz pracy
 Arbeitslosenquote	wskaźnik bezrobocia
 Aufwendung	nakład
+Aufzüge	winda
 Ausgangssituation	sytuacja wyjściowa
 Tattoo	tatuaż
 Schwirrvogel	koliber
@@ -24748,7 +25348,9 @@ Weinglas	kieliszek do wina
 Wendepunkt	przełom
 ablöschen	gasić
 auffallend	podpadający
+auffallend	podpadać
 bedacht	rozważny
+bedacht	rozważać
 einfallsreich	pomysłowy
 eingestehen	przyznawać
 grimmig	gniewny
@@ -24793,6 +25395,7 @@ Eck	róg
 Edelfrau	szlachcianka
 Editor	edytor
 Eidam	zięć
+Eide	przysięga
 Eide	Eide
 Eigenvektor	wektor własny
 Einbildungskraft	wyobraźnia
@@ -24818,6 +25421,7 @@ Blutgerinnsel	zakrzep
 Botanikerin	botaniczka
 Brandwunde	oparzenie
 Brausen	szum
+Brausen	lemoniada
 Break	break
 Briefkopf	nagłówek listu
 Briefmarkensammlung	zbiór znaczków pocztowych
@@ -24864,6 +25468,7 @@ Exponat	eksponat
 Exekution	egzekucja
 Expressionist	ekspresjonista
 abgelaufen	przeterminowany
+abgelaufen	spływać
 Erderwärmung	ocieplenie
 Erbauer	budowniczy
 Erdachse	oś ziemska
@@ -24964,6 +25569,7 @@ Große	zob. Großer
 Grundbesitz	posiadłość ziemska
 Grüßen	pozdrawianie
 Gästebuch	księga gości
+Gäule	koń
 Gönner	protektor
 Haaren	linienie
 Haaren	Haaren
@@ -25000,6 +25606,7 @@ Heimatstadt	rodzinne miasto
 Heimtier	zwierzę domowe
 Heizöl	olej opałowy
 Helme	Helme
+Helme	kask
 Herrlichkeit	wspaniałość
 Heuschrecken	Orthoptera
 Hexaeder	heksaedr
@@ -25032,6 +25639,7 @@ Honigmond	miodowy miesiąc
 Horror	zgroza
 Hosentasche	kieszeń
 Hufe	łan
+Hufe	kopyto
 Durchlenzung	wychodzenie z zimowli
 Krume	okruch
 Schmelze	topnienie
@@ -25119,6 +25727,7 @@ Steuerung	sterowanie
 Stillstand	zastój
 Strippe	sznur kabel
 Störenfried	awanturnik
+Säle	sala
 Sülze	galareta z mięsem
 Themse	Tamiza
 Thermosflasche	termos
@@ -25134,6 +25743,7 @@ Verkehrsunfall	wypadek samochodowy
 Ärztekammer	izba lekarska
 Evaristus	imię męskie
 Hummeln	Bombus
+Hummeln	trzmiel
 Hungerstreik	strajk głodowy
 Hunne	Hun
 Hydrant	hydrant
@@ -25141,12 +25751,16 @@ Hydroxid	wodorotlenek
 Hyperon	hiperon
 Häme	szyderstwo
 Hämorrhagie	krwotok
+Hänge	zbocze
 Hängebrücke	most wiszący
 Häuten	linienie
+Häuten	skóra
 Hören	słuchanie
 Hörensagen	słyszenie
 Hörfunk	rozgłośnia
+Hörner	róg
 Hörspiel	słuchowisko
+Hörsäle	sala wykładowa
 Hühnerei	kurze jajo
 Ihres	Pani
 Illegalität	nielegalność
@@ -25183,7 +25797,9 @@ Wirtin	gospodyni
 Wählscheibe	tarcza numerowa
 Zahnradbahn	kolej zębata
 Zehntel	dziesiąta część
+angegriffen	atakować
 anhaltend	nieustanny
+anhaltend	przytrzymywać
 aufzählen	wyliczać
 auslöschen	wygaszać
 auslöschen	gasnąć
@@ -25258,6 +25874,7 @@ Besteller	zamawiający
 Bestimmtheit	stanowczość
 Bezugnahme	powoływanie się
 Bischkek	Biszkek
+Bistümer	biskupstwo
 Bitumen	bitum
 Bodenschatz	kopalina użyteczna
 Bollwerk	bastion
@@ -25300,6 +25917,7 @@ Flüchtigkeitsfehler	lapsus
 Fremdenführer	przewodnik turystyczny
 Frische	świeżość
 Funken	nadawanie sygnału
+Funken	iskra
 Furlanisch	friulski
 Fußballmannschaft	drużyna piłkarska
 Fußballspiel	mecz piłki nożnej
@@ -25316,9 +25934,11 @@ Geplauder	pogawędka
 Gerte	różdżka
 Geschirrschrank	szafa na naczynia
 Gesinde	czeladź
+Gesäße	pośladki
 Getümmel	tłok
 Gewehrlauf	lufa
 Goldbarren	sztabka złota
+Grade	stopień
 Grundzahl	liczba
 Gästezimmer	pokój gościnny
 Güterzug	pociąg towarowy
@@ -25374,6 +25994,7 @@ Kandare	munsztuk
 Kanonenfutter	mięso armatnie
 Kantersieg	wygrana spacerkiem
 Kanzlerin	kanclerz
+Kanäle	kanał
 Kapotte	kapotka
 Kapriole	kaprys
 Karbunkel	karbunkuł
@@ -25395,6 +26016,7 @@ Katzenauge	oko kota
 Katzenklo	toaleta dla kotów
 Kauffrau	handlowiec
 Kehlen	Kehlen
+Kehlen	gardło
 Kehre	zwrot
 Kehricht	zmiotki
 Kellergeschoss	suterena
@@ -25412,6 +26034,7 @@ Vertrauter	zob. Vertraute
 Seelenklempner	psycholog
 überbetrieblich	ponadzakładowy
 gesichert	zabezpieczony
+gesichert	zabezpieczać
 überbringen	przekazywać
 anheimfallen	popadać
 einsickern	wsiąkać
@@ -25438,6 +26061,7 @@ unterjährig	w trakcie roku
 Ostukraine	Ukraina Wschodnia
 Separatist	separatysta
 mehrmals	wielokrotnie
+Kaufhäuser	dom towarowy
 Komik	komizm
 Kommerz	komercja
 Kommilitone	kolega ze studiów
@@ -25473,6 +26097,7 @@ Kostenstelle	miejsce powstawania kosztów
 Kraftstoffverbrauch	zużycie paliwa
 Krampfader	żylak
 Kreiden	kreślenie kredą
+Kreiden	kreda
 Krematorium	krematorium
 Kreml	kreml
 Kren	chrzan
@@ -25484,7 +26109,7 @@ Mittellatein	łacina średniowieczna
 Spätlatein	łacina późna
 Vulgärlatein	łacina ludowa
 separatistisch	separatystyczny
-Häkchen	od
+Häkchen	haczyk
 oberschlesisch	górnośląski
 Smaragdring	pierścionek ze szmaragdem
 Progesteron	progesteron
@@ -25514,18 +26139,21 @@ Solist	solista
 Sonnenblumenöl	olej słonecznikowy
 Sportlerin	sportsmenka
 Südpol	biegun południowy
+Taschentücher	chustka do nosa
 Untersuchungshaft	areszt śledczy
 Versprecher	przejęzyczenie
 Vierteljahr	kwartał
 Volksmund	gwara
 Volksrepublik	republika ludowa
 Witzbold	kawalarz
+Würste	kiełbasa
 Zusammenbruch	załamanie
 aberwitzig	niedorzeczny
 allenthalben	wszędzie
 aufwärts	w górę
 bedrohlich	groźny
 bedrohlich	groźnie
+befestigt	mocować
 befindlich	znajdujący się
 bürgen	ręczyć
 daraus	z tego
@@ -25535,6 +26163,7 @@ Briefmarkenalbum	klaser
 dürsten	pragnąć
 einleiten	wszczynać
 einverstanden	zgadzający się
+erhöht	podwyższać
 flau	słaby
 fürchterlich	przerażający
 hetzen	ścigać
@@ -25562,39 +26191,47 @@ vergänglich	przemijający
 verschwören	sprzysięgać
 wimmeln	roić się
 überfällig	opóźniony
--lein	ek
 Allerlei	rozmaitości
+Ankünfte	przybycie
 Aufkommen	występowanie
 Auslieferung	wysłanie
+Bands	tom
 Morphinismus	morfinizm
 Morphiumsucht	uzależnienie od morfiny
 Morphinsucht	uzależnienie od morfiny
 Klamotten	ciuchy
 Klatsche	nadmuchana papierowa torebka
+Klatsche	trzask
 dumpf	stłumiony
 Morphinist	morfinista
 Morphinistin	morfinistka
 Amischer	amisz
+Banne	klątwa
 Banne	Banne
 Bergsteigen	wspinaczka górska
 Bibliothekarin	bibliotekarka
 Biologin	biolog
 Biozönose	biocenoza
+Brauen	brew
 Brüderlichkeit	braterstwo
 Dachzimmer	pokój na poddaszu
 Dateiname	nazwa pliku
 Direktion	dyrekcja
 Doppeldecker	dwupłat
+Drehbücher	scenariusz
 Edelweiss	zob. Edelweiß
 Ehren	honorowanie
+Ehren	honor
 Einmarsch	wkroczenie
 Emaille	emalia
+Erdnüsse	orzech ziemny
 Fiskus	fiskus
 Fragepronomen	zaimek pytajny
 Geigerin	skrzypaczka
 Gel	żel
 Glosse	komentarz
 Glycin	glicyna
+Großmütter	babcia
 Gärtnerin	ogrodniczka
 Hauptgericht	danie główne
 Heiligtum	sanktuarium
@@ -25619,18 +26256,22 @@ Krimtatarisch	krymskotatarski
 Kristallographie	krystalografia
 Kritikerin	krytyk
 Kronzeuge	świadek koronny
+Kräuter	zioło
 Krönung	koronowanie
 Krösus	krezus
 Krümel	okruch
 Kubanerin	Kubanka
 Kuckucksuhr	zegar z kukułką
 Kugeln	kulanie
+Kugeln	kula
 Kulanz	kulancja
 Kupon	kupon
 Kurator	kurator
 Kuriosum	kuriosum
 Kurzfassung	streszczenie
 Kurzschrift	stenografia
+Kälber	cielak
+Kämme	grzebień
 Kästchen	skrzynka
 Kölner	Kolończyk
 Kölner	koloński
@@ -25638,6 +26279,7 @@ Kölsch	gatunek jasnego piwa z Kolonii
 Königswasser	woda królewska
 Körperflüssigkeit	płyn ustrojowy
 Körpergeruch	zapach ciała
+voranschreitend	posuwać się naprzód
 voranschreitend	postępujący
 Zugezogene	nowa mieszkanka
 Zugezogene	zob. Zugezogener
@@ -25670,11 +26312,14 @@ Klick	kliknięcie
 Klimakatastrophe	katastrofa klimatyczna
 Klosett	klozet
 Klötze	Klötze
+Klötze	kloc
 Knackwurst	kiełbaska
 Knappheit	niedobór
 Knarren	trzeszczenie
+Knarren	spluwa
 Knochenmark	szpik kostny
 Knollen	mandat
+Knollen	bulwa
 Knäkente	Anas querquedula
 Koalitionsvertrag	umowa koalicyjna
 Kochen	gotowanie
@@ -25703,6 +26348,7 @@ Kücken	kurczak
 Kügelchen	kuleczka
 Kühle	chłód
 Kühlturm	chłodnia kominowa
+Künste	sztuka
 Kürass	kirys
 Küssen	całowanie
 Lagerstätte	złoże mineralne
@@ -25744,6 +26390,7 @@ Umsatzsteuer-Identifikationsnummer	numer identyfikacji podatkowej
 Scheckheft	książka serwisowa
 gezielt	celowy
 gezielt	celowo
+gezielt	mierzyć
 Herangehensweise	podejście
 pleite	splajtowany
 Medienbericht	doniesienie
@@ -25770,6 +26417,7 @@ Letzte	zob. Letzter
 Libido	libido
 Lichtquelle	źródło światła
 Lieben	kochanie
+Lieben	miłość
 Liebeskummer	kłopoty sercowe
 Liebeslied	piosenka miłosna
 Liebhaberei	amatorstwo
@@ -25777,13 +26425,16 @@ Liechtensteiner	Liechtensteińczyk
 Liechtensteiner	liechtensteiński
 Liechtensteinerin	Liechtensteinka
 Liegen	leżenie
+Liegen	leżanka
 Limette	lima
 Liquor	roztwór
 Litanei	litania
 Lithosphäre	litosfera
 Locken	wabienie
+Locken	lok
 Lohe	płomień
 Lotsen	pilotowanie
+Lotsen	pilot morski
 Luftbrücke	most powietrzny
 Luftfahrzeug	statek powietrzny
 Luftkrieg	walka powietrzna
@@ -25791,8 +26442,12 @@ Lurch	płaz
 Luzifer	Lucyfer
 Lysosom	lizosom
 Lächerlichkeit	śmieszność
+Lämmer	jagnię
+Längen	długość
+Läufe	bieg
 Löschfahrzeug	samochód gaśniczy
 Löss	less
+Lüfte	powietrze
 Machbarkeit	wykonalność
 Magensäure	kwas żołądkowy
 Magersucht	jadłowstręt psychiczny
@@ -25825,6 +26480,7 @@ Marokkanerin	Marokanka
 Maschinenbau	budowa maszyn
 Maserung	mazer
 Maskenball	bal maskowy
+Massenmedien	środek masowego przekazu
 Massenmörder	morderca masowy
 Massenzahl	liczba masowa
 Masseur	masażysta
@@ -25832,8 +26488,11 @@ Mathematikerin	matematyczka
 Matinee	poranek
 Mauern	murowanie
 Mauerwerk	murarstwo
+Maulkörbe	kaganiec
+Maulwürfe	kret
 Maure	Maur
 Mausklick	kliknięcie myszką
+Maße	miara
 Maße	miara
 Meeresfrüchte	owoce morza
 Meerkatze	koczkodan
@@ -25876,6 +26535,7 @@ Tirade	tyrada
 Tragen	noszenie
 Trauring	obrączka ślubna
 Tschetschenisch	czeczeński
+Tücher	chusta
 Unklarheit	niejasność
 Unternehmung	przedsięwzięcie
 Unzufriedenheit	niezadowolenie
@@ -25885,6 +26545,7 @@ Zwinger	międzymurze
 abhandeln	wyhandlować
 auffangen	chwytać
 auswirken	oddziaływać
+bittend	prosić
 brutzeln	smażyć
 durchziehen	przeciągać
 durchziehen	przemierzać
@@ -25909,6 +26570,7 @@ Pellet	pellet
 Errungenschaft	osiągnięcie
 Seuchenbekämpfung	zwalczanie chorób
 abdriften	zbaczać z kursu
+abgenommen	zdejmować
 Kunstunterricht	lekcje sztuki
 einrechnen	wliczać
 Existenzialist	egzystencjalista
@@ -25941,6 +26603,7 @@ ungebildet	niewykształcony
 ungeheuerlich	niesamowity
 verdreckt	zabrudzony
 verhexen	rzucać czar
+zögernd	zwlekać
 Abbuchung	obciążanie
 Abc	abecadło
 Abendandacht	nabożeństwo wieczorne
@@ -25971,6 +26634,7 @@ Chanson	chanson
 Chanson	chanson
 Chloroform	chloroform
 Erfrischung	odświeżenie
+Erträge	plon
 Fahrlehrer	instruktor nauki jazdy
 Fotokopie	fotokopia
 Gastwirtschaft	gospoda
@@ -25983,11 +26647,13 @@ Hiobsbotschaft	hiobowa wieść
 Hydrogen	wodór
 Molluske	mięczak
 Mollusken	Mollusca
+Mollusken	mięczak
 unbändig	nieokiełznany
 klarkommen	dawać sobie radę
 Pfänderspiel	gra w fanty
 Kündigungsfrist	okres wypowiedzenia
 Schemen	cień
+Schemen	schemat
 Durchgangszimmer	pokój przechodni
 erbaulich	budujący
 erbaulich	budująco
@@ -26003,16 +26669,20 @@ Leichenschauhaus	kostnica
 Logis	kwatera
 Luftloch	dziura powietrzna
 Luftpirat	pirat powietrzny
+Menüs	menu
 Misere	bieda
+Moose	mszaki
 Moose	mszaki
 Morbidität	zachorowalność
 Mordwaffe	mordercza broń
+Motorräder	motocykl
 Motorsport	sport motorowy
 Motorsäge	piła motorowa
 Mufflon	muflon
 Mundschenk	podczaszy
 Murks	fuszerka
 Murmeln	mruczenie
+Murmeln	szklana kulka
 Musical	musical
 Musikalität	muzykalność
 Musiklehrer	nauczyciel muzyki
@@ -26027,9 +26697,11 @@ Mutterliebe	matczyna miłość
 Mutterschaft	macierzyństwo
 Myriade	miriada
 Mythus	mit
+Mägde	dziewka
 Märchenbuch	księga bajek
 Märtyrerin	męczennica
 Märzenbecher	Leucojum vernum
+Mäuler	pysk
 Siegeskranz	wieniec zwycięzcy
 Letalität	letalność
 Inzidenz	incydencja
@@ -26057,6 +26729,7 @@ anteilig	proporcjonalny
 Räderwechsel	wymiana kół
 Melancholiker	melancholik
 Memorandum	memorandum
+Messen	targi
 Messen	mierzenie
 Messschieber	suwmiarka
 Meteorologe	meteorolog
@@ -26073,6 +26746,7 @@ Milchreis	ryż mleczny
 Milchshake	shake mleczny
 Millennium	milenium
 Mimik	mimika
+Mineralwässer	woda mineralna
 Minne	miłość
 Minorität	mniejszość
 Mischmasch	mieszanka
@@ -26109,6 +26783,7 @@ Haftungsbegrenzung	ograniczenie odpowiedzialności
 Klitterung	zlepek
 Nordafrika	Afryka Północna
 nordafrikanisch	północnoafrykański
+Mücken	komar
 Mücken	Nematocera
 Mückenstich	ukąszenie komara
 Mülldeponie	składowisko odpadów
@@ -26117,6 +26792,7 @@ Müllwagen	śmieciarka
 Münchner	Monachijczyk
 Münchner	monachijski
 Müßiggang	lenistwo
+Nachkommen	potomek
 Nachkommen	późniejsze przybycie
 Nachspiel	epilog
 Nachtlager	obóz nocny
@@ -26125,8 +26801,10 @@ Nachtmensch	nocny marek
 Nachtruhe	cisza nocna
 Nachtwächter	stróż nocny
 Nachwort	posłowie
+Nagetiere	gryzoń
 Nagetiere	Rodentia
 Narkosearzt	anestezjolog
+Narren	błazen
 Narren	mamienie
 Narwal	Monodon monoceros
 Nasenflöte	flet nosowy
@@ -26234,6 +26912,7 @@ Obstgarten	sad
 Obstsaft	sok owocowy
 Obstwein	wino owocowe
 Ohrfeigen	policzkowanie
+Ohrfeigen	uderzenie w policzek
 Ohrhörer	słuchawka
 Oktaeder	oktaedr
 Oktopus	ośmiornica
@@ -26284,14 +26963,19 @@ Parallele	paralela
 Pardon	ułaskawienie
 Parfum	perfum
 Parfümerie	perfumeria
+Parkplätze	parking
+Parks	park
 Parks	Parks
 Partitiv	partitivus
 Partnerin	partnerka
+Partys	party
 Parvenü	parweniusz
 Passus	fragment tekstu
 Pater	ojciec
 Pauschalpreis	cena ryczałtowa
+Paviane	pawian
 Paviane	Papio
+Peitschen	bat
 Peitschen	pejczowanie
 Penner	włóczęga
 Pentagramm	pentagram
@@ -26304,6 +26988,7 @@ Personalabbau	redukcja liczby zatrudnionych
 Perzeption	percepcja
 Pfefferkuchen	piernik
 Pferdefutter	karma dla koni
+Pferdeställe	stajnia
 Pfropfen	zatyczka
 Pfropfen	szczepienie
 Pfuhl	bajoro
@@ -26316,6 +27001,7 @@ Pipeline	rurociąg
 Pipi	siusiu
 Pixel	piksel
 Planwirtschaft	gospodarka planowa
+Platten	płyta
 Platten	guma
 Platten	płaszczenie
 Platzregen	ulewa
@@ -26337,6 +27023,7 @@ Postposition	poimek
 Praktikant	praktykant
 Pranger	pręgierz
 Prellung	stłuczenie
+Pressen	prasa
 Pressen	parcie
 Primel	prymulka
 Rechtsanwältin	adwokat
@@ -26362,11 +27049,16 @@ aus-	wy- +
 Pritsche	prycza
 Privatleben	życie prywatne
 abschließend	końcowy
+abschließend	zamykać na klucz
 abwechselnd	na zmianę
+abwechselnd	zmieniać się
 südkoreanisch	południowokoreański
 Schlagmann	bębniarz
 Lohnabrechnung	rozliczenie wynagrodzenia
 Gehaltsabrechnung	rozliczenie wynagrodzenia
+Reihenhäuser	dom szeregowy
+Treibhäuser	cieplarnia
+Treppenhäuser	klatka schodowa
 Verräterin	zdrajczyni
 Schottin	Szkotka
 Schönheitskönigin	miss piękności
@@ -26401,13 +27093,16 @@ Quäker	kwakier
 Radau	wrzawa
 Radau	Radau
 Radiator	radiator
+Radien	promień
 Radikale	radykał
 Radikale	zob. Radikaler
 Ramsch	tandeta
 Rappe	kary
 Rassel	grzechotka
+Rasten	odpoczynek
 Rasten	robienie przerwy
 Ration	racja
+Ratten	szczur
 südamerikanisch	południowoamerykański
 nordamerikanisch	północnoamerykański
 Pittsburgh	Pittsburgh
@@ -26421,10 +27116,12 @@ Rechenbrett	rachownica
 Rechtswissenschaft	prawoznawstwo
 Recycling	recykling
 Reden	mówienie
+Reden	mowa
 Reflexivpronomen	zaimek zwrotny
 Reformator	reformator
 Regenguss	ulewa
 Regenwetter	deszczowa pogoda
+Regenwälder	las deszczowy
 Regierungschef	szef rządu
 Rehabilitation	rehabilitacja
 Rehbock	kozioł
@@ -26432,6 +27129,8 @@ Rehkitz	koźlę
 Reigen	chorea
 Reihen	chorea
 Reihen	poszeregownie
+Reihen	rząd
+Reisepässe	paszport
 Reisfeld	pole ryżowe
 Reißnagel	pinezka
 Repressalie	środek przymusu
@@ -26453,6 +27152,7 @@ Sweatshirt	bluza
 Tauwetter	odwilż
 Tonbandgerät	magnetofon
 Tonerde	tlenek glinu
+Trachten	strój ludowy
 Trachten	staranie
 Urologie	urologia
 Weißkohl	Brassica oleracea var. capitata f. alba
@@ -26482,6 +27182,7 @@ unübersichtlich	nieprzejrzysty
 versinken	tonąć
 wetteifern	konkurować
 überwältigend	ogromy
+überwältigend	pokonywać
 Aufkleber	naklejka
 Ausrichtung	ukierunkowanie
 Behausung	domostwo
@@ -26501,6 +27202,8 @@ Einfassung	obramowanie
 Eingebung	natchnienie
 Elternhaus	dom rodzinny
 Erdung	uziemienie
+Erdäpfel	ziemniak
+Eulen	sowa
 Eulen	Strigiformes
 Extremismus	ekstremizm
 Falschgeld	fałszywy pieniądz
@@ -26527,6 +27230,7 @@ Interpret	interpretator
 Kameradschaft	koleżeństwo
 Kassel	Kassel
 Kiffer	jaracz
+Kindergärten	przedszkole
 Kittchen	kić
 Klagelied	pieśń żałobna
 Klappmesser	nóż składany
@@ -26564,15 +27268,20 @@ Regenfall	opad deszczu
 Reservierung	rezerwacja
 Rohrzucker	cukier trzcinowy
 Rollenspiel	odgrywanie ról
+Rollstühle	wózek inwalidzki
 Roséwein	wino różowe
+Rufe	reputacja
 Rufe	krusta
 Ruhepause	przerwa na odpoczynek
 Ruhetag	dzień wolny od pracy
 Rummel	rwetes
 Runden	zaokrąglanie
 Rundschreiben	okólnik
+Ränder	skraj
 Räumlichkeit	pomieszczenie
+Räusche	upojenie
 Röhren	ryczenie
+Röhren	rura
 Röntgenium	roentgen
 Röte	czerwone zabarwienie
 Rückschlag	porażka
@@ -26584,6 +27293,7 @@ Organogenese	organogeneza
 Sackpfeife	dudy
 Sadist	sadysta
 Sagen	powiedzenie
+Sagen	saga
 Salzwasserfisch	ryba morska
 Samenerguss	wytrysk nasienia
 Samenzelle	plemnik
@@ -26600,14 +27310,19 @@ Scharmützel	potyczka
 Schaschlik	szaszłyk
 Schattenseite	strona pozostająca w cieniu
 Scheiden	odchodzenie
+Scheiden	pochwa
 Scheideweg	rozdroże
 Scheißkerl	dupek
 Schenke	szynk
 Scherben	skorupa roztłuczonego naczynia
+Scherben	skorupa
 Schicksalsschlag	zrządzenie losu
 Schifahrer	narciarz
+Schiffbrüche	rozbicie statku
 Schiffsjunge	majtek
+Schildkröten	żółw
 Schindeln	pokrywać gontem
+Schindeln	gont
 Schirmherr	protektor
 Schisma	schizma
 Schlamperei	zła robota
@@ -26616,6 +27331,8 @@ Schleifpapier	papier ścierny
 Schleudern	wirowanie
 Schluß	zob. Schluss
 Schläfchen	drzemka
+Schläuche	wąż
+Schlüsse	koniec
 Schlüsselloch	dziurka od klucza
 Schmelz	polewa
 Schmelztiegel	tygiel
@@ -26627,12 +27344,15 @@ Hammelherde	stado skopów
 Selbstbehauptung	asertywność
 hochgradig	o wysokim poziomie
 hochgradig	w dużym stopniu
+Schneebälle	śnieżka
+Schneemänner	bałwan
 Schneeschuh	rakieta śnieżna
 Schnellzug	pociąg pospieszny
 Schnickschnack	bzdet
 Schnittpunkt	punkt przecięcia
 Schnittstelle	styk
 Schnorchel	rurka do oddychania pod wodą
+Schnurrbärte	wąs
 Schnürband	sznurowadło
 Schokoriegel	baton
 Schoppen	kwarta
@@ -26655,6 +27375,7 @@ Schwarzer	zob. Schwarze
 Schwarzhandel	nielegalny handel
 Schweinehund	drań
 Schweinerei	świństwo
+Schwellen	próg
 Schwellen	nabrzmiewanie
 Schwellenland	kraj rozwijający się
 Schwerelosigkeit	nieważkość
@@ -26663,14 +27384,20 @@ Schwinge	skrzydło
 Schwippschwager	szwagier
 Schwule	lesbijka
 Schwule	zob. Schwuler
+Schwämme	gąbka
 Schwämme	Porifera
+Schwärme	rój
 Schwärmerei	zachwyt
+Schwüre	przysięga
+Schätze	skarb
+Schüsse	strzał
 Seekarte	mapa morska
 Seelsorger	duszpasterz
 Seenot	niebezpieczeństwo na morzu
 Fotografin	fotograf
 Biosynthese	biosynteza
 bevölkerungsreich	gęsto zaludniony
+Sehenswürdigkeiten	osobliwość
 Seher	wróżbita
 Sehvermögen	wzrok
 Seifenblase	bańka mydlana
@@ -26682,15 +27409,18 @@ Selbstmordattentäter	zamachowiec samobójca
 Selbstsucht	samolubstwo
 Selbstverständlichkeit	oczywistość
 Selbstwertgefühl	poczucie własnej wartości
+Sensen	kosa
 Sensen	koszenie
 Seriennummer	numer serii
 Serotonin	serotonina
 Sexsymbol	symbol seksu
 Sicherheitsdienst	służba bezpieczeństwa
+Sichten	widok
 Sichten	przeglądanie
 Silberhochzeit	srebrne wesele
 Singultus	czkawka
 Snooker	snooker
+Socken	skarpeta
 Socken	skarpeta
 Sodomie	sodomia
 Somalisch	somalijski
@@ -26698,6 +27428,7 @@ Sonderling	dziwak
 Sonderzug	pociąg specjalny
 Sonnenstich	porażenie słoneczne
 Sonntagabend	niedziela wieczór
+Sorgen	troska
 Sorgen	troszczenie
 Sowjet	rada
 Sozius	socjusz
@@ -26706,11 +27437,13 @@ Spagat	szpagat
 Spam	spam
 Spange	spinka
 Spazierstock	laska
+Spechte	dzięcioł
 Spechte	Picidae
 Speisesalz	sól jadalna
 Spektroskop	spektroskop
 Spektrum	widmo
 Spenden	dawanie datku
+Spenden	datek
 Spengler	blacharz
 Sperrstunde	godzina zamknięcia
 Fruitarismus	frutarianizm
@@ -26729,7 +27462,8 @@ welches	które
 weiterleiten	przekazywać
 voraussetzen	zakładać
 Vasektomie	wazektomia
-vorausgesetzt	założywszy
+vorausgesetzt	zakładać
+ausgenommen	wyjmować
 ausgenommen	oprócz
 verabscheuungswürdig	odstręczający
 unflätig	nieprzyzwoity
@@ -26752,31 +27486,39 @@ hilfreich	pomocny
 hanebüchen	skandaliczny
 grandios	wspaniały
 gliedern	dzielić
-getötet	zabity
-geregelt	uregulowany
-genannt	zwany
+getötet	zabijać
+gestellt	stawiać
+geregelt	regulować
+genossen	delektować się
+genannt	nazywać
 gemustert	wzorzysty
+gemustert	badać
 gelungen	udany
-gelegt	złożony
+gelungen	udawać
+gelegt	kłaść
 gefügig	uległy
 gedrückt	przygnębiony
+gedrückt	cisnąć
 erkalten	stygnąć
 erbarmungslos	bezlitosny
 einstweilen	tymczasem
 blieb	zostawać
 bleibend	trwały
+bleibend	zostawać
 Hämaturie	hematuria
 ent-	od- +
-bezeichnet	określany
-benannt	nazywany
-begriffen	będący właśnie w trakcie
-befohlen	nakazany
-beeindruckt	pod wrażeniem
+bezeichnet	oznaczać
+benannt	nazywać
+begriffen	pojąć
+befohlen	rozkazywać
+beeindruckt	robić wrażenie
 barbusig	z odkrytą piersią
 ausladen	wyładowywać
 aufwenden	poświęcać
 anregend	podniecający
+anregend	zachęcać
 angewiesen	zdany
+angewiesen	polecić
 anfahren	podjeżdżać
 abwerten	zmniejszać wartość
 Kartograf	kartograf
@@ -26786,11 +27528,13 @@ Kartografin	kartograf
 kartografisch	kartograficzny
 Nachlass	spadek
 Steinmarder	Martes foina
+Stärken	siła
 Stärken	wzmacnianie
 Tenor	tenor
 Tragweite	zakres
 Weltmarkt	rynek światowy
 Wirtschaftlichkeit	ekonomiczność
+Wüsten	pustynia
 Wüsten	szastanie
 Triathlon	triathlon
 Wohnhaus	dom
@@ -26802,6 +27546,7 @@ cyber-	cyber
 Sphinx	sfinks
 Spielbrett	plansza
 Spielfigur	pionek
+Spielplätze	plac zabaw
 Spind	szafka
 Spinett	szpinet
 Spinner	prządnik
@@ -26816,6 +27561,7 @@ Sprößling	zob. Sprössling
 Spund	czop
 Staatsangehörige	obywatelka kraju
 Staatsangehörige	zob. Staatsangehöriger
+Staatsanwälte	prokurator
 Staatsexamen	egzamin państwowy
 Staatspräsident	prezydent państwa
 Stabhochsprung	skok o tyczce
@@ -26833,7 +27579,9 @@ Steak	stek
 Steckling	zrzez
 Steckrübe	Brassica napus subsp. rapifera
 Steig	stroma ścieżka
+Steinböcke	Koziorożec
 Stellungnahme	stanowisko
+Stelzen	szczudło
 Stelzen	chodzenie na szczudłach
 Sterbebett	łoże śmierci
 Sternsystem	system gwiezdny
@@ -26882,7 +27630,9 @@ Aalraupe	Lota lota
 Abschätzung	ocena
 Alant	Inula
 Anteilnahme	współczucie
+Arbeitsmärkte	rynek pracy
 Arthrose	choroba zwyrodnieniowa stawów
+Aufschläge	zderzenie
 Auftreten	pojawienie
 Bakterienkunde	nauka o bakteriach
 Bamberg	Bamberg
@@ -26890,6 +27640,7 @@ Besonnenheit	spokój
 Blutbild	morfologia krwi
 Bluter	chory na hemofilię
 Bremsen	hamowanie
+Bremsen	hamulec
 Brügge	Brugia
 Charaktereigenschaft	cecha charakteru
 Charakterisierung	charakteryzowanie
@@ -26897,6 +27648,7 @@ Dosimeter	dozymetr
 Dzongkha	dzongkha
 Echse	jaszczurka
 Einfalt	prostota
+Eisvögel	Alcedo atthis
 Entnahme	pobieranie
 Exhibitionismus	ekshibicjonizm
 Fatzke	bufon
@@ -26917,18 +27669,27 @@ Eisenoxid	tlenek żelaza
 auskundschaften	wywiadywać się
 Historikerin	historyczka
 Hit	hit
+Hochhäuser	wieżowiec
+Hyänen	hiena
 Hyänen	Hyaenidae
 Härten	hartowanie
+Härten	twardość
+Indizien	poszlaka
 Junker	junkier
 Kaffeelöffel	łyżeczka do kawy
+Kapellen	kaplica
 Kapellen	Kapellen
 Karsten	imię męskie
 Knochenfisch	ryba kostnoszkieletowa
 Kriegsberichterstatter	korespondent wojenny
+Kränze	wieniec
 Kuchengabel	widelczyk do ciasta
 Langmut	cierpliwość
+Laven	lawa
+Linsen	soczewka
 Linsen	podglądanie
 Manschette	mankiet
+Matrizen	macierz
 Mehrfamilienhaus	dom wielorodzinny
 Missgeschick	pechowy przypadek
 Moratorium	moratorium
@@ -26940,9 +27701,11 @@ Oblate	oblat
 Opernhaus	operalnia
 Pfandbrief	list zastawny
 Rasierapparat	maszynka do golenia
+Rathäuser	ratusz
 Raumkapsel	kapsuła statku kosmicznego
 Raureif	szron
 Refugium	refugium
+Regenbögen	tęcza
 Reparation	reparacja
 Routine	rutyna
 Ruderer	wioślarz
@@ -26950,6 +27713,7 @@ Räude	nużyca
 Salvadorianer	Salwadorczyk
 Sattler	siodlarz
 Schotten	twaróg
+Schranken	bariera
 Schranken	szlaban
 Emoticon	emotikon
 Skalpell	skalpel
@@ -26959,18 +27723,27 @@ Schularbeit	zadanie domowe
 Schwimmerin	pływaczka
 Selbstsicherheit	pewność siebie
 Silikon	silikon
+Soßen	sos
 Soßen	zaprawianie
 Spaghetti	spaghetti
 Spaßvogel	kawalarz
 Sprössling	latorośl
+Stadien	stadion
 Steuerberater	doradca podatkowy
 Steuerhinterziehung	uchylanie się od podatków
 Strahltriebwerk	silnik odrzutowy
+Studien	studium
+Stände	miejsce
 Störche	Ciconiidae
+Störche	Ciconia bocian
+Särge	trumna
+Süchte	nałóg
+Sümpfe	bagno
 Süßstoff	słodzik
 Süßwasserfisch	ryba słodkowodna
 T-Shirt	T-shirt
 Tabakpflanze	tytoń
+Tagebücher	pamiętnik
 Tagelöhner	robotnik dniówkowy
 Takelage	takielunek
 Taktik	taktyka
@@ -26995,6 +27768,7 @@ himmlisch	niebiański
 Stichwahl	drugie głosowanie
 Stiefeltern	rodzice przybrani
 Stierkampf	korrida
+Stimmen	głos
 Stimmen	strojenie
 Stoßstange	zderzak
 Strafraum	pole karne
@@ -27002,21 +27776,29 @@ Strafrecht	prawo karne
 Strapaze	wysiłek
 Strasse	zob. Straße
 Strauss	zob. Strauß
+Strecken	odcinek drogi
 Strecken	wyciąganie
 Streichholzschachtel	pudełko zapałek
+Streichhölzer	zapałka
 Streifenwagen	radiowóz
 Streikbrecher	łamistrajk
 Streu	ściółka
 Stringtheorie	teoria strun
 Stromquelle	źródło prądu
 Stromstärke	natężenie prądu
+Ströme	prąd
+Strümpfe	skarpeta
 Stummel	końcówka
 Stumpf	końcówka
 Stuten	chałka
+Stuten	klacz
+Ställe	stajnia
 Stößel	tłuczek
+Stützen	podpora
 Stützen	podpieranie
 Substitution	substytucja
 Suchmaschine	wyszukiwarka
+Summen	suma
 Summen	szumienie
 Superheld	super bohater
 Supraleiter	nadprzewodnik
@@ -27024,6 +27806,7 @@ Surrealismus	surrealizm
 Synthesizer	syntezator
 Szenario	scenariusz
 Säuberung	czyszczenie
+Säue	maciora
 Manifestant	manifestant
 Manifestation	manifestacja
 Manifestantin	manifestantka
@@ -27066,9 +27849,11 @@ bestenfalls	w najlepszym przypadku
 schmerzfrei	bez bólu
 schmerzlos	bezbolesny
 schmerzlos	bezboleśnie
+Urkunden	akt
 Urkunden	udokumentowanie
 Urlauber	urlopowicz
 Usus	uzus
+Utensilien	każdy z przyborów
 Vaginismus	pochwica
 Vakuole	wakuola
 Valuta	waluta
@@ -27110,9 +27895,10 @@ Hennegau	Hainaut
 Namur	Namur
 Wallonisch-Brabant	Brabancja Walońska
 Wallonien	Walonia
-überwiesen	przekazany
-angefangen	rozpoczęty
+überwiesen	przelewać
+angefangen	zaczynać
 angepasst	dopasowany
+angepasst	przystosowywać
 befahl	rozkazywać
 Defektivum	czasownik ułomny
 Westpommern	Pomorze Zachodnie
@@ -27146,12 +27932,14 @@ Trias	triada
 Trimester	trymestr
 Trinkglas	szklanka
 Tritium	tryt
+Triumphbögen	łuk triumfalny
 Trivialname	potoczna nazwa
 Trocknung	suszenie
 Trommelfell	bębenek
 Tropfsteinhöhle	jaskinia krasowa
 Trubel	zamieszanie
 Trugbild	ułuda
+Truthähne	Meleagris gallopavo
 Träumer	marzyciel
 Trödel	stare
 Trümmer	gruzy
@@ -27159,9 +27947,12 @@ Turnschuh	trampek
 Turnus	rotacja
 Tussi	laska
 Type	czcionka
+Töpfe	garnek
 Tücke	złośliwość
+Türken	Turek
 Türken	fałszowanie
 Türken	kukurydza
+Türme	wieża
 Uferschwalbe	Riparia riparia
 Uhrwerk	werk
 Umlaufbahn	orbita
@@ -27173,6 +27964,7 @@ Unmenge	mnóstwo
 Unterabteilung	pododdział
 Unterbau	podbudowa
 Unterbewusstsein	podświadomość
+Untergänge	zachód
 Untersuchungsausschuss	komisja śledcza
 Unvermögen	niezdolność
 Urbanisierung	urbanizacja
@@ -27188,6 +27980,7 @@ abscheiden	wydzielać
 anknüpfen	przywiązywać
 ausgemergelt	wygłodzony
 ausgestorben	wymarły
+ausgestorben	wymierać
 ausgiebig	obfity
 ausgiebig	obficie
 aussterben	wymierać
@@ -27202,15 +27995,21 @@ durchgeknallt	zwariowany
 einquartieren	zakwaterować
 einwandern	imigrować
 erfrischend	odświeżający
+erfrischend	odświeżyć
 erhören	wysłuchiwać
 fertigstellen	ukończyć
 gebräuchlich	przyjęty
 gefasst	opanowany
+gefasst	łapać
 gekrümmt	skrzywiony
+gekrümmt	krzywić
 genieren	krępować się
 gepunktet	w kropki
+gepunktet	zdobywać / zdobyć punkty
 gerundet	zaokrąglony
+gerundet	zaokrąglać
 geschätzt	szanowany
+geschätzt	szacować
 glaubte	wierzyć
 indigniert	oburzony
 innovativ	innowacyjny
@@ -27220,6 +28019,7 @@ kurieren	kurować
 lobenswert	godny pochwały
 mutwillig	umyślny
 nachfolgend	kolejny
+nachfolgend	podążać
 nachgiebig	ustępliwy
 ohrenbetäubend	ogłuszający
 panamaisch	panamski
@@ -27234,6 +28034,7 @@ Redakteurin	redaktorka
 Regisseurin	reżyserka
 Taxifahrerin	taksówkarka
 steigend	wzrastający
+steigend	rosnąć
 stärker	mocny
 telefonisch	telefoniczny
 tratschen	plotkować
@@ -27247,8 +28048,10 @@ verblassen	blednąć
 verhasst	znienawidzony
 verrosten	rdzewieć
 verschlossen	zamknięty
+verschlossen	zamykać na klucz
 verschlüsseln	kodować
 verwöhnt	rozpieszczony
+verwöhnt	rozpieszczać
 verzwickt	zawikłany
 vorrätig	w zapasie
 weißer	biały
@@ -27258,8 +28061,10 @@ zweifach	podwójny
 Abteilungsleiterin	kierowniczka działu
 Aerosol	aerozol
 Albinismus	albinizm
+Albträume	koszmar
 Allwissenheit	wszechwiedza
 Alphastrahlung	promieniowanie alfa
+Altstädte	starówka
 Zooplankton	zooplankton
 hierarchisch	hierarchiczny
 heuristisch	heurystyczny
@@ -27270,23 +28075,33 @@ kinderlos	bezdzietny
 kostspielig	kosztowny
 Andersartigkeit	odmienność
 Anklagen	oskarżanie
+Anklagen	oskarżenie
+Ansprüche	roszczenie
 Arbeitnehmerin	pracownica
 Ausbuchtung	wybrzuszenie
+Ausschüsse	komitet
 Bambusrohr	pęd bambusa
 Adventsliturgie	liturgia adwentowa
 Mauseloch	mysia nora
 Mäuseloch	mysia dziura
 Barhocker	stołek barowy
 Bassstimme	głos basowy
+Baumärkte	market budowlany
 Betriebsamkeit	wrąca praca
+Bienenstöcke	ul
+Bierbäuche	brzuszysko
 Bierdose	puszka piwa
+Biergärten	ogródek piwny
 Bimsstein	pumeks
+Blütenblätter	płatek kwiatowy
 Brailleschrift	alfabet Braille'a
 Brieföffner	nożyk do otwierania listów
 Brotkrume	okruch chleba
+Brotkästen	pojemnik na chleb
 Brotscheibe	kromka chleba
 Buchdruckerei	drukarnia
 Darbietung	przedstawienie
+Delfine	delfin
 Delfine	Delphinidae
 Dienststelle	urząd
 Discounter	dyskont
@@ -27294,6 +28109,7 @@ Drehzahl	prędkość obrotowa
 Dreschmaschine	młocarnia
 Einzahlung	wpłata
 Erzgebirge	Rudawy
+Ferngläser	lornetka
 Canossa	Kanossa
 anrechnen	zaliczać
 Volksstamm	plemię
@@ -27307,7 +28123,10 @@ Vorhut	awangarda
 Vorrede	przedmowa
 Vorstadt	przedmieście
 Vorstoß	uderzenie
+Vorträge	wykład
+Vorwürfe	zarzut
 Vorzimmer	przedpokój
+Völker	naród
 Völkerball	dwa ognie
 Wafer	wafel
 Waffenkammer	zbrojownia
@@ -27315,6 +28134,7 @@ Wahlergebnis	wynik wyborów
 Wahlkabine	kabina wyborcza
 Wahllokal	lokal wyborczy
 Walfang	wielorybnictwo
+Wangen	policzek
 Wangen	Wangen
 Wart	dozorca
 Wartesaal	poczekalnia
@@ -27331,8 +28151,10 @@ Wecken	bułka
 Wecken	budzenie
 Wehrdienst	służba wojskowa
 Weideland	pastwisko
+Weiden	Salix
 Weiden	pasienie
 Weiden	Weiden
+Weihnachtsbäume	choinka
 Weinkarte	karta win
 Weinstein	kamień winny
 Vanillezucker	cukier waniliowy
@@ -27342,8 +28164,10 @@ Hamburgerin	mieszkanka Hamburga
 Bodo	imię męskie
 diesen	m
 Findling	głaz narzutowy
+Flocken	płatek
 Flocken	płatkowanie
 Freihandel	wolny handel
+Fristen	termin
 Fristen	biedowanie
 Funker	operator radiowy
 Furnier	fornir
@@ -27354,8 +28178,10 @@ Gerichtsmedizin	medycyna sądowa
 Glycerin	gliceryna
 Gründen	dno
 Gründen	zakładanie
+Handflächen	dłoń
 Handkuss	pocałowanie ręki
 Hofnarr	błazen
+Hörbücher	książka mówiona
 Individualismus	indywidualizm
 Intrigant	intrygant
 Jugendzeit	okres młodości
@@ -27380,6 +28206,7 @@ Magenkrebs	rak żołądka
 Mauszeiger	kursor
 Mechatroniker	mechatronik
 Meeresboden	dno morskie
+Mehrfamilienhäuser	dom wielorodzinny
 Mostrich	musztarda
 Nebensache	sprawa nieistotna
 Nichtigkeit	nieważność
@@ -27399,6 +28226,7 @@ Posaunist	puzonista
 Prozentsatz	procent
 Päpstin	papieżyca
 Radioteleskop	radioteleskop
+Raubvögel	ptak drapieżny
 Rechtschaffenheit	prawość
 abbalgen	zmęczyć szarpaniną
 abbeeren	odszypułkować
@@ -27418,6 +28246,7 @@ Schiffer	szyper
 Schulranzen	tornister
 Schwarzbrot	ciemny chleb
 Schwarzfahrer	gapowicz
+Schwarzmärkte	czarny rynek
 Schöffe	ławnik
 Seehafen	port morski
 Seeteufel	Lophius piscatorius
@@ -27425,20 +28254,26 @@ Selbstbestimmung	samostanowienie
 Sexualwissenschaft	seksuologia
 Sprachfähigkeit	zdolność posługiwania się językiem
 Squash	squash
+Steinbutte	turbot
 Steinbutte	Scophthalmidae
 Steinigung	kamieniowanie
 Tiefkühltruhe	zamrażarka skrzyniowa
+Tierärzte	weterynarz
 Todesangst	śmiertelny strach
 Todesursache	przyczyna zgonu
 Todsünde	grzech śmiertelny
 Trakt	trakt
 Transplantation	transplantacja
 Transportmittel	środek transportu
+Traumata	trauma
+Traumen	trauma
 Treppenabsatz	podest
 Trio	trio
 Trockenheit	susza
 Trommelbremse	hamulec bębnowy
+Trommeln	bęben
 Trommeln	bębnienie
+Trompeten	trąba
 Trompeten	trąbienie
 Tropfstein	naciek jaskiniowy
 Truthenne	indyczka
@@ -27452,17 +28287,23 @@ Neuprägung	nowo nabyte zabarwienie
 Automarke	marka samochodu
 Typographie	typografia
 Umschreibung	opisywanie
+Umstände	okoliczność
 Unzahl	niezliczona ilość
 Vollkornbrot	chleb pełnoziarnisty
 Vorbote	zwiastun
 Wasserstand	poziom wody
 Wechseljahre	lata przejściowe
+Weisen	mędrzec
 Weisen	wskazywanie
+Weisheitszähne	ząb mądrości
 Weisung	wskazówka
+Weiten	szerokość
 Weiten	poszerzanie
 Weizenmehl	mąka pszenna
+Wellen	fala
 Wellen	falowanie
 Werken	pracowanie
+Werken	dzieło
 Wertpapier	papier wartościowy
 Wertsache	wartościowa rzecz
 Wertschätzung	szacunek
@@ -27487,6 +28328,7 @@ Wohnmobil	kamper
 Wolfsmilch	Euphorbia
 Wolga	Wołga
 Wolga	Wołga
+Wollen	wełna
 Wollen	chcenie
 Wotisch	wotycki
 Hunderasse	rasa psa
@@ -27496,31 +28338,42 @@ E-Gitarre	gitara elektryczna
 federn	sprężynować
 Wäldchen	lasek
 Wärter	dozorca
+Wörterbücher	słownik
 Sudetenland	Kraj Sudetów
 spätestens	najpóźniej
 Vollzug	egzekwowanie
+Wünsche	życzenie
+Würfe	rzut
 Xylem	ksylem
 Zahlensystem	system liczbowy
+Zahlwörter	liczebnik
 Zahncreme	pasta do zębów
+Zahnräder	koło zębate
 Zaunpfahl	słupek ogrodzeniowy
 Zeiteinheit	jednostka czasu
 Zeitreise	podróż w czasie
 Zentralamerika	Ameryka Centralna
 Zentralasien	Azja Centralna
+Zentren	centrum
 Zielgruppe	grupa docelowa
 Zierrat	ozdoba
 Zierat	zob. Zierrat
 Zinken	cynk
 Zivilschutz	ochrona cywilna
+Zufälle	przypadek
 Zupfinstrument	instrument szarpany
+Zusammenstöße	zderzenie
 Zwischenspiel	interludium
+Zwänge	przymus
 aberrieren	ulegać aberracji
 abfedern	odbijać
 abfließen	spływać
 abgabenfrei	wolny od opłat
 abgehalftert	pozbawiony stanowiska
+abgelegt	odkładać
 abgeneigt	nieskłonny
 abgespannt	zmęczony
+abgestanden	odstawać
 abgestanden	odstany
 verdenken	brać za złe
 andenken	zamyślać
@@ -27556,6 +28409,7 @@ abspritzen	opryskiwać
 abstammen	pochodzić
 abstumpfen	stępić
 abweichend	rozbieżny
+abweichend	odmaczać
 abwracken	złomować
 abzahlen	spłacać
 abzielen	zmierzać
@@ -27565,11 +28419,13 @@ abätzen	wytrawiać
 adaptiv	adaptatywny
 affizieren	wpływać
 aggregieren	agregować
+aktiviert	aktywować
 akzentuieren	akcentować
 aleatorisch	aleatoryczny
 allzeit	zawsze
 altbacken	czerstwy
 alternierend	przemienny
+alternierend	alternować
 altklug	przemądrzały
 anbinden	przywiązywać
 anbraten	przysmażać
@@ -27577,6 +28433,7 @@ andersherum	odwrotnie
 andrehen	przykręcać
 anfreunden	zaprzyjaźniać
 angewandt	stosowany
+angewandt	używać
 ankreiden	przypisywać winę
 anmuten	nastrajać
 annoncieren	anonsować
@@ -27586,6 +28443,7 @@ anschwellen	nadymać
 anspruchslos	niewymagający
 anstacheln	pobudzać
 anstarren	gapić się
+ansteigend	wzrastać
 Bungeespringen	skok na bungee
 Ölberg	Góra Oliwna
 bedrücken	przygnębiać
@@ -27601,10 +28459,14 @@ Preisgabe	rezygnacja
 Smoking	smoking
 Ungetüm	potwór
 begründet	uzasadniony
+begründet	uzasadniać
 belesen	oczytany
 besiegt	zwyciężony
+besiegt	pokonywać
 bestanden	zdany
+bestanden	składać się
 bewährt	wypróbowany
+bewährt	sprawdzać
 byzantinisch	bizantyjski
 datieren	datować
 degradieren	degradować
@@ -27612,15 +28474,22 @@ desinfizieren	dezynfekować
 durchlaufen	przebiec
 durchlaufen	przebiec
 einsichtig	wyrozumiały
+entfremdet	oddalać
 entlegen	odległy
 entzückend	zachwycający
+entzückend	zachwycać
 feindselig	wrogi
 fleischig	mięsisty
 gebühren	przystoić
 gefiedert	upierzony
+gehend	chodzić
 gelernt	wyuczony
+gelernt	uczyć się
 gelöscht	gaszony
+gelöscht	gasić
+gemalt	malować
 gerechtfertigt	uzasadniony
+gerechtfertigt	usprawiedliwiać
 getrost	spokojnie
 grübeln	dumać
 hausen	mieszkać
@@ -27650,6 +28519,7 @@ schikanieren	szykanować
 schlecken	lizać
 schlüssig	rozstrzygający
 schreiend	krzyczący
+schreiend	krzyknąć
 sinnlich	zmysłowy
 tafeln	ucztować
 tauglich	przydatny
@@ -27675,8 +28545,11 @@ zugegen	obecny
 äußerlich	zewnętrzny
 äußerlich	zewnętrznie
 Abblasventil	zawór nadmiarowy
+Abfragen	odpytanie
 Abfragen	odpytywanie
 Abgangszeugnis	świadectwo ukończenia bez egzaminu
+Abgründe	przepaść
+Abgänge	odejście
 Abonnentin	abonentka
 Gegenreformation	kontrreformacja
 Abblaseventil	zawór nadmiarowy
@@ -27688,15 +28561,20 @@ Anfechtung	podważenie
 Angina	angina
 Anmaßung	impertynencja
 Annäherungsversuch	próba zbliżenia
+Anrichten	kredens
 Anrichten	przyrządzanie
 Ansichtssache	sprawa zapatrywania
 Anstrich	malowanie
+Anstöße	uderzenie
 Anthologie	antologia
 Anwohner	mieszkaniec
+Anzüge	garnitur
 Atemnot	duszność
 Aufsichtsbehörde	organ nadzoru
 Aufstellung	zestawienie
+Aufwände	nakład
 Ausbesserung	naprawa
+Auskünfte	informacja
 Aussterben	wymieranie
 salvadorianisch	salwadorski
 antisemitisch	antysemicki
@@ -27737,10 +28615,12 @@ Baisse	bessa
 Ballaststoff	błonnik
 Banderole	banderola
 Bankette	pobocze
+Bankette	bankiet
 Bankraub	obrabowanie banku
 Beanstandung	kwestionowanie
 Beaufsichtigung	nadzór
 Beirat	rada
+Beiträge	składka
 Bekräftigung	potwierdzenie
 Bereitstellung	przygotowanie
 Beschwörung	zaklinanie
@@ -27749,6 +28629,7 @@ Bettstelle	rama łóżka
 Boshaftigkeit	złośliwość
 Bundesstraße	droga krajowa
 Butte	putton
+Butte	Bothidae
 Butte	Bothidae
 Cobalt	kobalt
 Dachfirst	kalenica
@@ -27780,9 +28661,13 @@ Entgiftung	odtrucie
 Entität	jednostka
 Entwaldung	wylesianie
 Erwägung	rozważanie
+Erzbischöfe	arcybiskup
+Faustschläge	kułak
 Festtag	święto
 Flerovium	flerow
+Folien	folia
 Freibeuter	korsarz
+Freibäder	kąpielisko
 Fäulnis	gnicie
 Gabelfrühstück	drugie śniadanie
 Gegenwind	wiatr czołowy
@@ -27795,6 +28680,7 @@ Gläubige	zob. Gläubiger
 Grossvater	zob. Großvater
 Gründling	Gobio gobio
 Gänserich	gąsior
+Hafenstädte	miasto portowe
 Homograph	homograf
 Jamaikaner	Jamajczyk
 Kalvinismus	kalwinizm
@@ -27830,6 +28716,7 @@ Stettiner	szczeciński
 Stettinerin	Szczecinianka
 Keratinozyt	keratynocyt
 Kriminologie	kryminologia
+Lemmata	lemma
 Lichte	wymiar w świetle
 Livermorium	liwermor
 Livree	liberia
@@ -27867,12 +28754,14 @@ aufbessern	poprawiać
 entziffern	odcyfrowywać
 erforschen	badać
 ausschweifend	przesadny
+ausschweifend	przesadnie oddawać się pewnej czynności
 ausschweifen	przesadnie oddawać się pewnej czynności
 lodern	płonąć
 Bober	Bóbr
 Smartphone	smartfon
 lugubre	lugubre
 Schwammerl	grzyb
+Schwäne	łabędź
 Singhalesisch	syngaleski
 Spielgefährte	kolega
 Statistiker	statystyk
@@ -27881,6 +28770,7 @@ Stimmzettel	karta do głosowania
 Streitaxt	topór bojowy
 Subspezies	podgatunek
 Südkoreaner	Koreańczyk
+Taufen	chrzest
 Taufen	chrzczenie
 Tunesierin	Tunezyjka
 Turkmene	Turkmenistańczyk
@@ -27889,8 +28779,10 @@ Umweltminister	minister środowiska
 Uneinigkeit	niezgoda
 Ungleichgewicht	nierównowaga
 Unkosten	wydatki
+Unkräuter	chwast
 Unterbringung	umieszczanie
 Unterfangen	przedsięwzięcie
+Unterkünfte	mieszkanie
 Unterwerfung	poddawanie
 Untätigkeit	bezczynność
 Unvernunft	nierozsądek
@@ -27930,6 +28822,8 @@ entwerten	pomniejszać wartość
 umwerten	przewartościowywać
 Kollektivierung	kolektywizacja
 Kollektivismus	kolektywizm
+reduziert	redukować
+Äxte	siekiera
 Überbleibsel	pozostałość
 Agronom	agronom
 Baumstumpf	pniak
@@ -27942,17 +28836,22 @@ Fernsehgerät	telewizor
 Kurzfilm	film krótkometrażowy
 Leberfleck	znamię
 Memoiren	wspomnienia
+Mängel	brak
 Siebeneck	siedmiokąt
 Stützpunkt	baza
 Suchen	szukanie
+Suchen	poszukiwanie
 Teppichklopfer	trzepaczka
 Tränengas	gaz łzawiący
 Wäscherei	pralnia
+Würmer	robak
 Zagel	ogon
 Zehneck	dziesięciokąt
+abgenutzt	zużywać
 ausschimpfen	nakrzyczeć
 auswärts	na zewnątrz
 beruhigend	uspokajający
+beruhigend	uspokajać
 bewegungslos	nieruchomy
 bodenlos	bezdenny
 designen	projektować
@@ -27963,13 +28862,17 @@ dösen	drzemać
 ein-	w-/we- +
 einbilden	wyobrazić
 eingehend	szczegółowy
+eingehend	wpływać
 entbinden	zwalniać
 entgegenkommend	uprzejmy
+entgegenkommend	wychodzić naprzeciw
 ergebnislos	bezowocny
 erregt	podniecony
+erregt	wzbudzać
 explizieren	eksplikować
 fliessen	zob. fließen
 flunkern	fantazjować
+gebeugt	zginać
 beifällig	przychylny
 beifällig	z uznaniem
 züngeln	wysuwać i chować język
@@ -27985,6 +28888,7 @@ einstoßen	wpychać
 laugen	ługować
 anstreichen	malować
 antiquiert	staroświecki
+arbeitend	pracować
 argwöhnen	podejrzewać
 argwöhnisch	podejrzliwy
 argwöhnisch	podejrzliwie
@@ -27992,13 +28896,16 @@ asozial	aspołeczny
 assoziativ	asocjacyjny
 aufdrängen	narzucać
 auffahren	najeżdżać
+aufgehoben	podnosić
 aufgeräumt	wesoły
+aufgeräumt	sprzątać
 aufgreifen	chwytać
 aufhetzen	podburzać
 auflassen	zostawiać otwarte
 aufnötigen	wmuszać
 aufreiben	obcierać /
 aufreibend	wykańczający
+aufreibend	obcierać /
 aufspringen	wskakiwać
 aufstoßen	pchnąć
 auftauen	roztapiać
@@ -28011,6 +28918,7 @@ ausreizen	licytować najwyżej
 ausschlaggebend	rozstrzygający
 ausspucken	wypluwać
 ausstehend	wymagający dokończenia
+ausstehend	znosić
 ausstoßen	wypychać
 Lateran	Lateran
 Udo	imię męskie Udo
@@ -28068,6 +28976,7 @@ peitschen	biczować
 peripher	peryferyjny
 pervers	perwersyjny
 rasend	zawrotny
+rasend	pędzić
 reibungslos	sprawny
 ruhelos	niespokojny
 seitlich	boczny
@@ -28076,10 +28985,12 @@ sonntags	każdej niedzieli
 spiegelglatt	gładki jak lustro
 spurlos	bez śladu
 spurlos	bez śladu
+stehend	stać
 steinreich	kamienisty
 sträuben	stroszyć
 trippeln	dreptać
 unerwünscht	niepożądany
+vereint	jednoczyć
 vereisen	zamrażać
 verewigen	uwieczniać
 vergolden	pozłacać
@@ -28087,7 +28998,9 @@ verordnen	ordynować
 vertretbar	akceptowalny
 wettmachen	nadrabiać
 widerstandsfähig	odporny
+Äbte	opat
 Äser	pysk
+Äser	padlina
 Schechina	Szechina
 Katzenminze	Nepeta
 Beskiden	Beskidy
@@ -28181,6 +29094,7 @@ abkarten	kartować
 hallen	rozbrzmiewać
 bäuchlings	na brzuchu
 konzentriert	skoncentrowany
+konzentriert	koncentrować
 planlos	bezplanowy
 unüberhörbar	nie do przesłyszenia
 immerwährend	ciągły
@@ -28319,6 +29233,7 @@ zackig	zębaty
 betulich	delikatny
 Eozän	eocen
 engen	ścieśniać
+engen	ciasny
 Rundtanz	taniec okrągły
 verhärmt	strapiony
 Schwarmverhinderung	zwalczanie rójki
@@ -28407,9 +29322,13 @@ Bestwin	Bestwina
 fehlerlos	bezbłędny
 innehaben	piastować
 unstet	niespokojny
+Vorgänge	przebieg
 Alligatoren	Alligatoridae
+Alligatoren	aligator
 exemplarisch	przykładowy
+Zustände	stan
 Knochenarbeit	ciężka praca
+dächte	myśleć
 Halterung	mocowanie
 anfällig	podatny
 Rüdiger	imię męskie
@@ -28455,6 +29374,7 @@ Brutwabe	plaster albo ramka z czerwiem
 Pollenwabe	plaster albo ramka z pyłkiem lub pierzgą
 Dispenser	automat wydający
 gelockt	kręcony
+gelockt	wabić
 Industrieller	przemysłowiec
 anläuten	zadzwonić
 Besoldung	żołd
@@ -28476,6 +29396,7 @@ unvoreingenommen	bezstronny
 verheerend	pustoszący
 vertrotteln	zdurnieć
 beheben	usuwać
+schrieb	pisać
 nichtsdestotrotz	jednak
 zetteln	zakładać osnowę
 Mäßigung	zwolnienie
@@ -28493,6 +29414,7 @@ Besamung	unasienianie
 fügsam	potulny
 verdrossen	markotny
 verdrossen	markotnie
+verdrossen	zezłościć
 angehend	przyszły
 städtebaulich	urbanistyczny
 Städtebau	budowa miast
@@ -28540,22 +29462,26 @@ Duldung	tolerowanie
 vornehmen	postanowić
 Animation	animacja
 ergonomisch	ergonomiczny
+Abbrüche	przerwanie
 Abdeckplane	plandeka
 Abriß	zob. Abriss
 Absetzung	dymisja
 Abstellgleis	tor postojowy
 Abstellraum	pomieszczenie gospodarcze
 Achten	uważanie
+Achten	cyfra 8
 Akkordlohn	wynagrodzenie za pracę na akord
 Alterserscheinung	objaw starości
 Ammonium	amon
 Amphibien	Amphibia
 Androhung	groźba
+Ankerplätze	kotwicowisko
 Ansprechpartner	osoba kontaktowa
 Anstiftung	podżeganie
 Apartment	apartament
 Archivar	archiwariusz
 Armaturenbrett	deska rozdzielcza
+Armbrüste	kusza
 Asylrecht	prawo azylu
 Aufbewahrung	przechowywanie
 Aufguss	napar
@@ -28575,6 +29501,7 @@ Befremden	zdziwienie
 Melchisedech	imię męskie Melchizedek
 Oberkellner	kelner
 Enzian	goryczka
+fallend	spadać
 klauben	wybierać
 Arierin	Aryjka
 Arier	Aryjczyk
@@ -28596,6 +29523,7 @@ knicken	zginać
 ungenau	niedokładny
 ungenau	niedokładnie
 quälend	dręczący
+quälend	męczyć
 Hundemarke	adresówka psa
 SSD	Stahlschiebedach → stalowy szyberdach
 schmierig	tłusty
@@ -28653,6 +29581,7 @@ Salmonelle	salmonella
 Ratgeber	doradca
 zunehmend	coraz bardziej
 zunehmend	wzmagający się
+zunehmend	przybierać
 zurücklassen	pozostawiać po sobie
 gammeln	psuć się
 Gammel	tandeta
@@ -28686,6 +29615,7 @@ stufenweise	stopniowo
 notwendigerweise	siłą rzeczy
 suchte	szukać
 wusste	wiedzieć
+zerstörte	niszczyć
 baute	budować
 brauchte	potrzebować
 erklärte	wyjaśniać
@@ -28729,6 +29659,7 @@ Geburtshelfer	położny
 muslimisch	muzułmański
 Gesichtsfarbe	cera
 Mieten	wynajmowanie
+Mieten	czynsz
 einfassen	otaczać
 Evaluation	ewaluacja
 Notenpult	pulpit
@@ -28736,6 +29667,7 @@ Lesepult	pulpit
 Schreibpult	pulpit
 Steuerpult	pulpit sterowniczy
 Gesichtspunkt	punkt widzenia
+Gewänder	szata
 Glöckchen	dzwonek
 Gummibaum	Ficus elastica
 Gärtnerei	ogrodnictwo
@@ -28772,6 +29704,7 @@ unwirksam	nieskuteczny
 einwirken	oddziaływać
 Funktionskleidung	ubranie funkcyjne
 angesagt	na topie
+Obstbäume	drzewo owocowe
 Vergehen	wykroczenie
 entstellen	zniekształcać
 vorstellbar	wyobrażalny
@@ -28816,6 +29749,7 @@ Magdala	Magdala
 nahebringen	przybliżyć / przybliżać
 Goldsucher	poszukiwacz złota
 Schneiden	krojenie
+Schneiden	ostrze
 Westafrika	Afryka Zachodnia
 Dolomiten	Dolomity
 Ostafrika	Afryka Wschodnia
@@ -28873,7 +29807,9 @@ wehrlos	bezbronny
 Torpedo	torpeda
 abschießen	odstrzelić
 Ohrenschmalz	woskowina
+begonnen	zaczynać
 bewohnt	zamieszkały
+bewohnt	zamieszkiwać
 jahrelang	kilkuletni
 jahrelang	latami
 Spionin	szpieg
@@ -28891,17 +29827,25 @@ Rorate	roraty
 Erbfolge	kolejność dziedziczenia
 andauernd	ciągły
 andauernd	ciągle
+andauernd	trwać
 gewinnend	ujmujący
+gewinnend	wygrywać
 leidend	cierpiący
+leidend	cierpieć
 packend	zajmujący
+packend	pakować
 schlafend	śpiący
+schlafend	spać
 störend	zakłócający
+störend	przeszkodzić
+vertrauend	ufać
 entehren	hańbić
 Pfandflasche	butelka zwrotna
 Schwarzfahrerin	gapowiczka
 besprengen	spryskiwać
 Tanzschule	szkoła tańca
 beschlossen	zawarty
+beschlossen	decydować
 Ermittler	śledczy
 Schachspieler	szachista
 Tüftler	kombinator
@@ -28911,6 +29855,7 @@ venezolanisch	wenezuelski
 peruanisch	peruwiański
 mitfühlen	współczuć
 glich	być podobnym
+geglichen	być podobnym
 Isidor	imię męskie Izydor
 begleichen	wyrównywać
 provokatorisch	prowokacyjny
@@ -29014,10 +29959,14 @@ Winterferien	zimowe wakacje
 Kartoffelferien	ferie karoflane
 Betriebsferien	przerwa urlopowa
 Schwächen	osłabianie
+Schwächen	słabość
 Spesen	dieta
 Stechmücken	Culicidae
+Stechmücken	komar
 Abdrücken	naciskanie
+Abdrücken	odcisk
 Abhängen	odwieszanie
+Abhängen	zbocze
 Achselzucken	wzruszanie ramionami
 Ansinnen	pretensja
 Asturien	Asturia
@@ -29094,7 +30043,11 @@ transkribieren	transkrybować
 triumphieren	tryumfować
 verbarrikadieren	barykadować
 gestört	zaburzony
+gestört	przeszkodzić
+geändert	zmieniać
+informiert	informować
 organisiert	zorganizowany
+organisiert	organizować
 Urkundenrolle	repertorium
 Trunkenheit	nietrzeźwość
 Vergessenheit	zapomnienie
@@ -29120,9 +30073,11 @@ Kahlkopf	łysina
 Kulturkampf	kulturkampf
 Umlauf	obieg
 aufgeklärt	poinformowany
+aufgeklärt	oświecać
 Schadstoff	szkodliwa substancja
 Flaggschiff	okręt flagowy
 betont	zaakcentowany
+betont	podkreślać
 durchbohren	przewiercać
 dörren	schnąć
 verkehren	kursować
@@ -29146,7 +30101,7 @@ Vorbeugung	zapobieganie
 Überführung	przewóz
 Überwindung	przezwyciężanie
 Abbezahlung	spłata
-schielend	zezowaty
+schielend	zezować
 schieläugig	zezowaty
 Abschaltung	wyłączanie
 Aufopferung	poświęcanie
@@ -29188,7 +30143,9 @@ Kefir	kefir
 auswerfen	wyrzucać
 befristet	terminowy
 benutzt	używany
+benutzt	używać
 bestätigt	potwierdzony
+bestätigt	potwierdzać
 arthritisch	artretyczny
 ablachen	bardzo się śmiać
 Tigerin	Panthera tigris
@@ -29218,6 +30175,7 @@ Plasma	plazma
 Aspermie	aspermia
 Kriegsbeil	topór wojenny
 Libretto	libretto
+Missbräuche	nadużycie
 Moderne	moderna
 Penisneid	zazdrość o członek
 Plagiator	plagiator
@@ -29253,6 +30211,7 @@ Roulette	ruletka
 Wanderschaft	wędrówka
 eindringlich	usilny
 verdorben	zepsuty
+verdorben	psuć
 Sonnenfleck	plama słoneczna
 aufsetzen	nastawiać
 kapitalistisch	kapitalistyczny
@@ -29342,6 +30301,7 @@ unbrauchbar	nieużyteczny
 unbrauchbar	nieużytecznie
 Schmälerung	uszczuplanie
 beleuchtet	oświetlony
+beleuchtet	oświetlać
 gebrauchsfertig	gotowy do użycia
 unparteiisch	niestronniczy
 Kirgisisch	kirgiski
@@ -29399,8 +30359,10 @@ aufsuchen	udawać się
 Übereinkunft	porozumienie
 austeilen	wydzielać
 abstoßend	odpychający
+abstoßend	odrzucać
 beisetzen	składać do grobu
 berauscht	upojony
+berauscht	upajać
 Tanorektikerin	tanorektyczka
 sänftigen	śmierzyć
 Tanorexie	tanoreksja
@@ -29433,6 +30395,7 @@ regelrecht	prawidłowy
 hellhäutig	jasnoskóry
 unartig	niegrzeczny
 Admiralität	admiralicja
+Mütter	matka
 stürmen	wiać
 Stumme	niema
 Stumme	zob. Stummer
@@ -29457,6 +30420,7 @@ koronar	wieńcowy
 Eingefäßerkrankung	choroba niedokrwienna serca
 auskehren	wymiatać
 entsetzt	przerażony
+entsetzt	przerażać
 verschränken	krzyżować
 anwerben	werbować
 Lothar	imię męskie
@@ -29513,6 +30477,7 @@ Erzdiözese	archidiecezja
 Suffraganbischof	biskup sufragan
 Suffragan	sufragan
 auffinden	znajdować
+beratend	naradzać się
 beratend	doradczy
 geistesabwesend	nieobecny duchem
 kennzeichnend	znamienny
@@ -29524,7 +30489,9 @@ Totemismus	totemizm
 Totem	totem
 egozentrisch	egocentryczny
 Proselytismus	prozelityzm
+bevorzugt	preferować
 gepflegt	zadbany
+gepflegt	pielęgnować
 norddeutsch	północnoniemiecki
 niederdeutsch	dolnoniemiecki
 ostdeutsch	wschodnioniemiecki
@@ -29560,6 +30527,7 @@ Bildwörterbuch	słownik obrazkowy
 Schober	stóg
 eklatant	uderzający
 Folgen	następowanie
+Folgen	skutek
 austragen	wynosić
 durchbrennen	przepalać
 durchbrennen	przepalać
@@ -29596,6 +30564,7 @@ hingehen	iść
 herzhaft	mocny
 flatterhaft	roztrzepany
 losgehen	ruszać
+hätte	mieć
 liberianisch	liberyjski
 Anarchopazifismus	anarchopacyfizm
 klammern	spinać
@@ -29791,6 +30760,7 @@ verschimmeln	spleśnieć
 verdampfen	parować
 verhüllen	zasłaniać
 aufgebracht	wzburzony
+aufgebracht	nakładać
 aufmuntern	rozweselać
 nachfolgen	podążać
 Programmiererin	programistka
@@ -29834,6 +30804,7 @@ Abduktor	abduktor
 Macher	twórca
 Marotte	berło błazna
 Miniatur	miniatura
+Nashörner	nosorożec
 Oberschicht	warstwa uprzywilejowana
 beschmieren	smarować
 Kodein	kodeina
@@ -29879,6 +30850,7 @@ bäuerlich	chłopski
 Rechnen	liczenie
 freigeben	uwalniać
 gedrungen	krępy i przysadzisty
+gedrungen	przenikać
 Ordensschwester	zakonnica
 gefühlvoll	uczuciowy
 kraftvoll	silny
@@ -29887,8 +30859,11 @@ hierhin	tu
 hinab	na dół
 unterordnen	podporządkowywać
 gewunden	zawiły
+gewunden	wiać
 erfunden	zmyślony
+erfunden	wynajdywać
 verschwunden	zaginiony
+verschwunden	znikać
 grazil	smukły
 instabil	niestabilny
 labil	labilny
@@ -29977,6 +30952,7 @@ langjährig	wieloletni
 geschäftlich	służbowy
 Gully	kratka ściekowa
 Hadsch	hadżdż
+Brände	pożar
 Erschütterung	wstrząs
 Sprengung	wysadzanie
 Baugenehmigung	zezwolenie na budowę
@@ -30035,7 +31011,9 @@ Kastilien	Kastylia
 plattmachen	zrównać z ziemią
 Schnipsel	strzępek
 angrenzend	przylegający
+angrenzend	graniczyć
 werdend	przyszły
+werdend	stać się
 Strebe	zastrzał
 Wettstreit	konkurencja
 einstürzen	zawalać
@@ -30057,6 +31035,7 @@ Kompasshaus	naktuz
 Kompasshäuschen	naktuz
 liebte	kochać
 erloschen	wygasły
+erloschen	gasnąć
 hemmungslos	niepohamowany
 selbstlos	bezinteresowny
 selbstlos	bezinteresownie
@@ -30172,6 +31151,7 @@ unverwechselbar	nie do pomylenia
 unzerstörbar	niezniszczalny
 verbissen	zaciekły
 verbittert	rozgoryczony
+verbittert	rozgoryczać
 verdichten	ścieśniać
 sandstrahlen	piaskować
 Sommernachtstraum	sen nocy letniej
@@ -30248,6 +31228,8 @@ verputzen	tynkować
 Plutokratie	plutokracja
 Plutokrat	plutokrata
 gereizt	rozdrażniony
+gereizt	drażnić
+unterstützt	wspierać
 letztens	ostatnio
 vorspielen	zagrać
 klemmen	zaciskać
@@ -30258,7 +31240,6 @@ erstmalig	pierwszorazowy
 folgerichtig	konsekwentny
 friedfertig	pokojowy
 kreuzweise	na krzyż
--weise	ie
 ausnahmsweise	wyjątkowo
 verstreuen	rozsypywać
 Abendmahlsfeier	celebracja wieczerzy Pańskiej
@@ -30307,6 +31288,7 @@ Schilddrüsenüberfunktion	nadczynność tarczycy
 vollbringen	dokonywać
 übereinstimmend	zgodny
 übereinstimmend	zgodnie
+übereinstimmend	zgadzać się
 schwenken	machać
 tabuisieren	robić tabu
 Aftershave	płyn po goleniu
@@ -30489,7 +31471,7 @@ durchschauen	patrzeć przez
 durchschauen	przejrzeć
 Carsten	imię męskie
 Ingeburg	imię żeńskie
-Ruthe	dawna pisownia od
+Ruthe	Rute
 My	my
 Nelson	nelson
 Sepp	imię męskie
@@ -31323,38 +32305,74 @@ Zeitmaschine	wehikuł czasu
 Zahnbelag	płytka nazębna
 Zehner	dziesiątka
 Zigarettenstummel	niedopałek
+abgearbeitet	odpracowywać
 ablehnend	odmowny
+ablehnend	odmawiać
+ausgestattet	zaopatrywać
 thermodynamisch	termodynamiczny
 berechnend	wyrachowany
+berechnend	obliczać
 besorgniserregend	budzący obawy
 besorgniserregend	niepokojąco
 bestimmend	decydujący
+bestimmend	ustalać
+lachend	śmiać się
 reißend	rwący
+reißend	drzeć
 stechend	kłujący
+stechend	kłuć
 strohblond	jasnoblond
 überzeugend	przekonujący
+überzeugend	przekonywać
+beschreibend	opisywać
 diskriminierend	dyskryminujący
+diskriminierend	dyskryminować
 drückend	przytłaczający
+drückend	cisnąć
 durchdringend	przenikliwy
+durchdringend	przenikać
 einnehmend	ujmujący
+einnehmend	przejmować
 empörend	oburzający
+empörend	oburzać
+erzählend	opowiadać
 faszinierend	fascynujący
+faszinierend	fascynować się
 gebührend	należny
+gebührend	przystoić
 irreführend	wprowadzający w błąd
+irreführend	wprowadzić w błąd
 lohnend	opłacalny
+lohnend	opłacać
 lärmend	hałaśliwy
+lärmend	hałasować
 mitfühlend	współczujący
+mitfühlend	współczuć
+neigend	pochylać
 nichtssagend	nic nie mówiący
+prüfend	sprawdzać
 rauschend	huczny
+rauschend	szumieć
 rührend	wzruszający
+rührend	poruszać
 schlagend	niezbity
+schlagend	uderzać
+seiend	być
 spielend	łatwy
 spielend	bez trudu
+spielend	grać
+stehlend	kraść
 täuschend	łudząco podobny
+täuschend	mylić
 verachtend	pogardliwy
+verachtend	gardzić
+verbessernd	polepszać
 verletzend	raniący
+verletzend	ranić
 verlockend	kuszący
+verlockend	zachęcać
 verwirrend	pogmatwany
+verwirrend	gmatwać
 vielversprechend	obiecujący
 vielversprechend	obiecująco
 beschönigen	przedstawiać w lepszym świetle
@@ -31381,7 +32399,9 @@ erzürnen	rozgniewać
 falzen	falcować
 feilbieten	wystawiać na sprzedaż
 geächtet	wygnany
+geächtet	skazywać na banicję
 vorbereitet	przygotowany
+vorbereitet	przygotowywać
 unvorbereitet	nieprzygotowany
 Lasern	Łazy
 Brexit	brexit
@@ -31396,6 +32416,8 @@ funktional	funkcjonalny
 kollegial	kolegialny
 Mesalliance	mezalians
 geachtet	szanowany
+geachtet	uważać
+gelähmt	paraliżować
 jungenhaft	chłopięcy
 mädchenhaft	dziewczęcy
 märchenhaft	bajkowy
@@ -31403,13 +32425,24 @@ schattenhaft	niewyraźny
 unbekleidet	nieubrany
 unterentwickelt	niedorozwinięty
 untergeordnet	podporządkowany
+untergeordnet	podporządkowywać
+verabredet	umawiać
 abgedreht	zwariowany
+abgedreht	odkręcać
+abgekürzt	skracać
+angestellt	przystawiać
 angestrengt	intensywny
+angestrengt	wytężać
 angezeigt	wskazany
+angezeigt	ogłaszać
 ausgewählt	doborowy
+ausgewählt	wybierać
 bedroht	zagrożony
+bedroht	zagrażać
+befriedigt	zaspokajać
 begütert	zamożny
 bekümmert	zatroskany
+bekümmert	martwić
 beleibt	tęgi
 bemitleidenswert	godny politowania
 Mercerie	pasmanteria
@@ -31457,6 +32490,7 @@ Trapper	traper
 Pilzkrankheit	grzybica
 Marderhund	Nyctereutes procyonoides
 geräuchert	wędzony
+geräuchert	wędzić
 Cluster	klaster
 Erlöser	zbawca
 Funkgerät	krótkofalówka
@@ -31538,6 +32572,7 @@ chillen	relaksować
 drängeln	pchać
 dröhnen	grzmieć
 ehelichen	poślubiać
+ehelichen	małżeński
 einhüllen	otulać
 Fairplay	czysta gra
 Mikroevolution	mikroewolucja
@@ -31556,12 +32591,14 @@ eingeboren	tubylczy
 einloggen	logować
 einlullen	usypiać
 entlehnen	zapożyczać
+Äste	gałąź
 Dortmunder	Dortmundczyk
 Dortmunder	dortmundzki
 Dortmunderin	Dortmundka
 Ruhrgebiet	Zagłębie Ruhry
 Ruhrpott	Zagłębie Ruhry
 entmutigt	zniechęcony
+entmutigt	odbierać odwagę
 Zwangsheirat	małżeństwo wymuszone
 Alpenschneehuhn	Lagopus muta
 Schneehuhn	pardwa
@@ -31591,18 +32628,28 @@ hintergehen	oszukiwać
 hintergehen	iść do tyłu
 frönen	oddawać się
 gesalzen	solony
+gesalzen	solić
 geschliffen	wygładzony
+geschliffen	szlifować
 geziert	sztuczny
+geziert	przystajać / przystroić
 alliiert	sojuszniczy
+alliiert	sprzymierzać jako alians
 bewandert	obeznany
 deprimiert	zdeprymowany
+deprimiert	deprymować
 erbittert	zacięty
+erbittert	rozgoryczać
 extravertiert	ekstrawertyczny
 gerührt	wzruszony
+gerührt	poruszać
 gesperrt	zablokowany
+gesperrt	blokować
 introvertiert	introwertyczny
 pensioniert	emerytowany
+pensioniert	przenosić na emeryturę
 strukturiert	strukturowany
+strukturiert	strukturyzować
 unterernährt	niedożywiony
 grauen	szarzeć
 Schuhcreme	pasta do butów
@@ -31697,6 +32744,7 @@ ernüchtern	otrzeźwiać
 farbecht	trwały w kolorze
 gelinde	niezbyt mocny
 gemeinnützig	użyteczności publicznej
+geschlagen	uderzać
 geschäftig	tętniący życiem
 glorreich	chwalebny
 heimzahlen	odpłacać
@@ -31712,6 +32760,7 @@ Reliquiar	relikwiarz
 Alogismus	alogizm
 Wochenfluss	odchody połogowe
 Futurismus	futuryzm
+worden	stać się
 Vulvodynie	wulwodynia
 Punk	punk rock
 Pferdedieb	koniokrad
@@ -31779,7 +32828,9 @@ Bockspringen	skok przez kozła
 Brachse	Abramis brama
 Hemikorporektomie	hemikorporektomia
 Erwärmung	ocieplanie
+gefroren	marznąć
 treffend	trafny
+treffend	spotykać
 Antinomie	antynomia
 Apoplexie	apopleksja
 Bure	Bur
@@ -31853,12 +32904,20 @@ Emulsion	emulsja
 Flittchen	puszczalska
 Flößer	flisak
 Heftigkeit	siła
+absorbierend	absorbować
 durchgehend	ciągły
+durchgehend	przechodzić
 anpassungsfähig	zdolny do przystosowania
 tragfähig	zdolny do pracy
 Schlüsselanhänger	brelok do kluczy
 Exarchat	egzarchat
 Fluid	płyn
+Säcke	wór
+Verträge	umowa
+Vorhänge	zasłona
+Flugblätter	ulotka
+Gräser	trawa
+Schulterblätter	łopatka
 Formation	formacja
 Ganglion	zwój nerwowy
 Gebinde	wiązka
@@ -31872,6 +32931,7 @@ Heftpflaster	plaster
 Heiland	Zbawca
 Hilfsbereitschaft	gotowość niesienia pomocy
 Bürgerschaft	ogół obywateli
+Götter	Bóg
 Geschichtswissenschaft	nauki historyczne
 Literaturwissenschaft	literaturoznawstwo
 Rezitation	recytacja
@@ -31948,10 +33008,12 @@ Wasserjungfer	ważka równoskrzydła
 Meereskunde	oceanografia
 Südasien	Azja Południowa
 Mutterboden	górna warstwa gleby
+Möpse	mops
 Möpse	cycki
 Raserei	wściekłość
 Reiterei	jazda konna
 Bierbrauerei	browar
+Schrecke	strach
 Schrecke	pasikonik
 Seidenfaden	jedwabna nić
 Sichtbarkeit	widoczność
@@ -32012,11 +33074,16 @@ nekrotisch	martwiczy
 Emetophobie	emetofobia
 aufbieten	zmobilizować
 behauptet	giełd. na stałym poziomie
+behauptet	utrzymywać
 beherrscht	opanowany
+beherrscht	opanować
 bergab	w dół góry
+beschrieben	opisywać
 bettlägerig	obłożnie chory
 bißchen	zob. bisschen
 Töff	motor
+empfohlen	polecać
+gebracht	przynosić
 Salpingektomie	salpingektomia
 blutjung	młodziutki
 bodenständig	rdzenny
@@ -32136,6 +33203,7 @@ menschenähnlich	człekopodobnie
 nachweislich	udowodniony
 naseweis	przemądrzały
 neunmalklug	przemądrzały
+käme	przybywać
 philologisch	filologiczny
 psychedelisch	psychodeliczny
 Psychoanalytiker	psychoanalityk
@@ -32162,6 +33230,7 @@ Enzyklika	encyklika
 be-	o- +
 Rojava	Rożawa
 Mönichhof	Mnisztwo
+definiert	definiować
 Lieferadresse	adres dostawy
 Hamsa	chamsa
 kühler	chłodny
@@ -32232,6 +33301,7 @@ unverzagt	nieustraszony
 unvollkommen	niedoskonały
 uruguayisch	urugwajski
 venerisch	weneryczny
+verblüfft	zadziwiać
 Rhodopen	Rodopy
 vergammelt	zepsuty
 Bartgeier	Gypaetus barbatus
@@ -32239,6 +33309,7 @@ Blockschrift	pismo drukowane pisane odręcznie
 Ersatzspieler	zawodnik rezerwowy
 Klavierspieler	pianista
 Balkanisierung	bałkanizacja
+geprüft	sprawdzać
 Geograph	geograf
 Gallone	galon
 Epigraf	epigraf
@@ -32252,15 +33323,23 @@ Feenkreis	czarcie koło
 Lichtbild	zdjęcie paszportowe
 Verfolgungswahn	urojenia prześladowcze
 gestaltet	ukształtowany
+gestaltet	kształtować
 gesundheitlich	zdrowotny
 Psychoakustik	psychoakustyka
 Luftpolsterfolie	folia bąbelkowa
 Sicherheitsglas	bezpieczne szkło
 tragend	nośny
+tragend	nieść
 vorausschauend	przewidujący
+wachsend	rosnąć
+abnehmend	zdejmować
+alarmierend	alarmować
+anfangend	zaczynać
 atemberaubend	zapierający dech
 aufreizend	ekscytujący
+aufreizend	rozdrażniać
 befremdend	zadziwiający
+befremdend	zdumiewać
 verbuchen	zaksięgować
 verjüngen	odmładzać
 verklagen	zaskarżać
@@ -32287,6 +33366,7 @@ Weihnachtszeit	okres Bożego Narodzenia
 dickflüssig	gęsty
 dünnflüssig	rzadki
 verwundet	ranny
+verwundet	ranić
 vielfältig	wieloraki
 Kommen	przyjście
 vorbeigehen	mijać
@@ -32335,10 +33415,12 @@ Drehmeißel	nóż tokarski
 Agio	agio
 Disagio	disagio
 Ahlen	Ahlen
+Ahlen	szydło
 Aktenmappe	teka
 Alkoholmissbrauch	nadużywanie alkoholu
 Alphateilchen	cząstka alfa
 Albatrosse	Diomedeidae
+Albatrosse	albatros
 Alu	glin
 Misanthropie	mizantropia
 Amaryllis	Amaryllis
@@ -32369,7 +33451,9 @@ Nachbardorf	sąsiednia wieś
 Weihnacht	Boże Narodzenie
 antiautoritär	antyautorytarny
 fundiert	gruntowny
+fundiert	gruntować
 gemäßigt	umiarkowany
+geschmiedet	kuć
 hessisch	heski
 stellvertretend	zastępujący
 umso	tym
@@ -32489,8 +33573,10 @@ Geschäftsfrau	kobieta interesu
 Verkleinerung	pomniejszanie
 Verkleinerungsform	zdrobnienie
 gemessen	dostojny
+gemessen	mierzyć
 repariert	reperować
 ungeschminkt	nieuszminkowany
+zerstörend	niszczyć
 überbieten	przebić
 Arzthelfer	asystent lekarza
 Beteuerung	zapewnianie
@@ -32500,6 +33586,7 @@ Lithiumchlorid	chlorek litu
 Alveole	pęcherzyk płucny
 Billardkugel	bila
 Binden	wiązanie
+Binden	bandaż
 Binnenschifffahrt	żegluga śródlądowa
 Küstenschifffahrt	żegluga przybrzeżna
 Seeschifffahrt	żegluga morska
@@ -32519,6 +33606,7 @@ Blütenpflanze	roślina nasienna
 Querschnittlähmung	paraplegia
 Bombenanschlag	zamach bombowy
 Bowlen	bowling
+Bowlen	poncz
 Vierbeiner	czworonóg
 Boxhandschuh	rękawica bokserska
 Brachsen	Abramis brama
@@ -32567,6 +33655,7 @@ Delegierter	zob. Delegierte
 Filmemacher	filmowiec
 Gutachter	rzeczoznawca
 Heiraten	żenienie się
+Heiraten	ożenek
 Blogger	bloger
 Bloggerin	blogerka
 kaukasisch	kaukaski
@@ -32575,8 +33664,10 @@ Ny	ni
 Reichen	podawanie
 Reichen	Rzesza
 Sperren	blokowanie
+Sperren	blokada
 charismatisch	charyzmatyczny
 exponentiell	wykładniczy
+Seeleute	marynarz
 Apfelrest	resztka jabłka
 bechern	popijać sobie
 Satertag	sobota
@@ -32593,7 +33684,7 @@ wogegen	podczas gdy
 Mastektomie	mastektomia
 durchkommen	przechodzić
 erheitern	rozweselać
-gezuckert	słodzony
+gezuckert	słodzić
 handfest	krzepki
 indessen	tymczasem
 indessen	podczas gdy
@@ -32605,6 +33696,8 @@ eiern	nierówno obracać
 Eiern	nierówne obracanie
 Eiern	jajo
 zermatschen	rozpaćkać
+Abaki	abakus
+Anleihen	pożyczka
 Anleihen	pożyczka
 Aspartam	aspartam
 Pyromanin	piromanka
@@ -32615,8 +33708,10 @@ Schilde	Schilde
 Schilde	Schilde
 Blitzen	błyśnięcie
 Blitzen	piorun
+Borken	kora
 Borken	Borken
 Brecher	grzywacz
+würde	stać się
 Brillenetui	futerał na okulary
 Baht	bat
 Achte	ósma
@@ -32655,11 +33750,13 @@ durchführbar	możliwy do przeprowadzenia
 handschriftlich	pisany odręcznie
 omnipräsent	wszechobecny
 Brusttasche	brustasza
+abgeleitet	odprowadzać
 abgeraten	schodzić
 Brustwirbel	kręg piersiowy
 Brustwirbelsäule	odcinek piersiowy kręgosłupa
 Halswirbelsäule	odcinek szyjny kręgosłupa
 Lendenwirbelsäule	odcinek lędźwiowy kręgosłupa
+abgesetzt	odstawiać
 abgesetzt	odsadzony
 Brösel	okruch
 Ranking	ranking
@@ -32694,6 +33791,7 @@ bleifrei	bezołowiowy
 egalitär	egalitarny
 entbrennen	rozgorzeć
 erleichtert	z ulgą
+erleichtert	ułatwiać
 Grüntee	zielona herbata
 Leichter	lichtuga
 irgendwer	ktoś
@@ -32900,6 +33998,7 @@ gleichseitig	równoboczny
 herrschsüchtig	żądny władzy
 holperig	wyboisty
 beschissen	gówniany
+beschissen	kantować
 binär	dwuskładnikowy
 blutarm	ubogi w krew
 einstecken	wtykać
@@ -32915,6 +34014,7 @@ Alleingang	działanie w pojedynkę
 Ausarbeitung	przygotowywanie
 Bahnstrecke	trasa kolejowa
 achtern	z tyłu
+adoptiert	adoptować
 allerorten	wszędzie
 alsdann	następnie
 Baumwollstoff	materiał bawełniany
@@ -32974,6 +34074,7 @@ tahitianisch	tahitański
 mineralogisch	mineralogiczny
 Photonik	fotonika
 Neuneck	dziewięciokąt
+Klöße	kluska
 Zeichentrickfilm	film rysunkowy
 Handlanger	niewykwalifikowany pomocnik
 Match	mecz
@@ -32994,6 +34095,7 @@ selbstbewusst	pewny siebie
 stillschweigend	milczący
 stämmig	krępy
 unweigerlich	nieunikniony
+verschuldet	zawinić
 verschuldet	zadłużony
 Prudnik	miasto Prudnik
 Lichenometrie	lichenometria
@@ -33067,6 +34169,7 @@ Kilt	kilt
 Ubiquist	eurybiont
 entgegenwirken	przeciwdziałać
 Forsten	uprawiać leśnictwo
+Forsten	las
 Weihbischof	biskup pomocniczy
 Multitasking	wielozadaniowość
 Fehlentscheidung	błędna decyzja
@@ -33078,6 +34181,7 @@ sphärisch	sferyczny
 Biom	biom
 Bokmål	bokmål
 verfliegen	przelatywać
+Flüche	przekleństwo
 Foton	foton
 Frechdachs	ancymon
 Freibrief	list wolny
@@ -33093,6 +34197,7 @@ Frühlingsrolle	sajgonka
 Halbfinale	półfinał
 Achtelfinale	1/8 finału
 Kanüle	igła do strzykawki
+Keile	klin
 Keile	cięgi
 Mittelschule	szkoła ponadpodstawowa
 Niqab	nikab
@@ -33117,19 +34222,29 @@ Hafergrütze	kasza owsiana
 Verstorbene	zmarła
 Verstorbene	zob. Verstorbener
 abweisend	odmowny
+abweisend	odrzucać
 beklemmend	przygnębiający
+beklemmend	przytłaczać
 beunruhigend	niepokojący
+beunruhigend	niepokoić
 erhebend	podniosły
+erhebend	wznosić
 führend	wiodący
+führend	przewodzić
 Kontrollleuchte	kontrolka
 zwingend	nieodparty
+zwingend	zmuszać
 ausweichend	wymijający
+ausweichend	unikać
 aufgeschlossen	otwarty
+aufgeschlossen	otwierać
 begutachten	oceniać
 beiwohnen	uczestniczyć
 Rgt.	Regiment → rgt
 beschädigt	uszkodzony
+beschädigt	uszkadzać
 besagt	rzeczony
+besagt	wyrażać
 Schrebergärtner	działkowiec
 durchfallen	przelatywać
 durchfallen	przelatywać
@@ -33137,12 +34252,22 @@ Stehlampe	lampa stojąca
 Nachttischlampe	lampka nocna
 bekleiden	ubierać
 bewiesen	udowodniony
+bewiesen	udowadniać
 dufte	berl. niesamowity
 einnicken	przysypiać
 einschieben	wsuwać
 Sauregurkenzeit	sezon ogórkowy
 bewertet	oceniony
+bewertet	oceniać
+geleistet	dokonywać
 verhaftet	uwięziony
+verhaftet	aresztować
+vernichtet	niszczyć
+aufgerichtet	prostować
+ausgerüstet	wyposażać
+ausgeschaltet	wyłączać
+belastet	obciążyć
+beobachtet	obserwować
 Assel	równonóg
 Assel	Isopoda
 Auflager	podpora
@@ -33162,15 +34287,21 @@ voraussagen	przepowiadać
 verleugnen	wypierać się
 eindämmen	obwałowywać
 erklärt	zdecydowany
+erklärt	wyjaśniać
 Putinisierung	putinizacja
 erprobt	wypróbowany
+erprobt	wypróbowywać
 gefärbt	farbowany
+gefärbt	farbować
 ausgefüllt	spełniony
+ausgefüllt	wypełniać
 versorgt	stroskany
 versorgt	zaopatrywać
 untertreiben	umniejszać
 zurückgeblieben	opóźniony
+zurückgeblieben	pozostawać
 gedämpft	stłumiony
+gedämpft	tłumić
 stöbern	szperać
 Kathole	katol
 Katholin	katolka
@@ -33178,6 +34309,7 @@ Fallstrick	pułapka
 Finderlohn	znaleźne
 Fuchsie	fuksja
 Fugen	fugowanie
+Fugen	fuga
 Fungizid	fungicyd
 Würzburg	Würzburg
 Funktionalismus	funkcjonalizm
@@ -33232,6 +34364,7 @@ Gastritis	zapalenie błony śluzowej żołądka
 Gauleiter	gauleiter
 Gebetbuch	modlitewnik
 Gebieten	nakazywanie
+Gebieten	obszar
 Geburtsurkunde	akt urodzenia
 Heidentum	pogaństwo
 himbeerfarbig	malinowy
@@ -33295,6 +34428,7 @@ Gesandte	wysłanniczka
 Gesandte	zob. Gesandter
 Geschwafel	gadanina
 Junia	imię żeńskie
+Geschäftsleute	ludzie interesu
 Geschützturm	wieża artyleryjska
 Gesetzmäßigkeit	prawidłowość
 Gesprächspartikel	wykrzyknik
@@ -33306,7 +34440,7 @@ Bergtapir	Tapirus pinchaque
 Wohnen	mieszkanie
 Butterfass	maselnica
 Gouvernante	guwernantka
--ling	o znaczeniu
+-ling	rzecz lub osoba posiadająca cechę wyrazu
 Durchschnittlichkeit	przeciętność
 Veranlassung	polecenie
 Standardsprache	język standardowy
@@ -33332,6 +34466,7 @@ Glasflasche	szklana butelka
 Glycolsäure	kwas glikolowy
 Feuerprobe	próba żelaza
 Gibbons	Hylobatidae
+Gibbons	gibon
 Menschenartige	człekokształtna
 Holzgas	gaz drzewny
 Gichtgas	gaz wielkopiecowy
@@ -33584,10 +34719,13 @@ bleiern	ołowiany
 blitzblank	czyściutki
 Hämoglobinurie	hemoglobinuria
 gewünscht	pożądany
+gewünscht	życzyć
 Milet	Milet
 gefühlt	odczuwany
+gefühlt	czuć
 folgenschwer	brzemienny w skutki
 aufsitzen	dosiadać
+Gänge	chód
 Haaresbreite	szerokość włosa
 Haarnetz	siatka na włosy
 Hafenbecken	basen portowy
@@ -33597,6 +34735,7 @@ feierte	świętować
 Linoleum	linoleum
 ankleiden	ubierać
 garantiert	na pewno
+garantiert	gwarantować
 schlief	spać
 vorankommen	posuwać się naprzód
 Tierchen	zwierzątko
@@ -33735,6 +34874,8 @@ enteignen	wywłaszczać
 erlernen	nauczyć się
 gebärden	zachowywać się
 gebärden	powiedzieć w języku migowym
+geheißen	nazywać się
+geschlafen	spać
 strotzen	być pełnyn
 untergraben	podkopywać
 untergraben	podkopywać
@@ -33795,8 +34936,10 @@ Hyperrealismus	hiperrealizm
 Büchsenmacher	rusznikarz
 positionieren	pozycjonować
 erledigt	załatwiony
+erledigt	załatwiać
 unerledigt	niezałatwiony
 imitiert	imitowany
+imitiert	imitować
 Mariologie	mariologia
 mariologisch	mariologiczny
 Zeitumstellung	przestawienie czasu
@@ -34451,6 +35594,7 @@ Zollbeamter	urzędnik celny
 anfügen	dołączać
 ballistisch	balistyczny
 bindend	wiążący
+bindend	wiązać
 Proustit	proustyt
 Annapurna	Annapurna
 Annapurna	Annapurna
@@ -34519,6 +35663,7 @@ Schneefegen	zamieć śnieżna niska
 Schneetreiben	zamieć śnieżna wysoka
 Nebeltreiben	mgła w płatach
 vermischt	zmieszany
+vermischt	mieszać
 Eisnadel	pył diamentowy
 Message	komunikat
 Pappschnee	śnieg lepki
@@ -34613,7 +35758,9 @@ Nachfahr	potomek
 Necessaire	kuferek
 Dialektologie	dialektologia
 gelöst	odprężony
+gelöst	rozpuszczać
 geschwächt	osłabiony
+geschwächt	osłabiać
 Haltbarkeit	trwałość
 Erdäquator	równik
 Himmelsäquator	równik niebieski
@@ -34668,6 +35815,7 @@ Tasmanien	Tasmania
 ungelogen	naprawdę
 anschlagen	przytwierdzać
 ausgemacht	uzgodniony
+ausgemacht	wyłączać
 beiliegen	być załączonym
 würfelförmig	w kształcie kostki
 -förmig	w kształcie
@@ -34692,6 +35840,7 @@ Hubschrauberträger	śmigłowcowiec
 Asperger-Syndrom	zespół Aspergera
 Hämatit	hematyt
 Hängen	wieszanie
+Hängen	zbocze
 Häppchen	od Happen - kąsek
 Hühnervögel	Galliformes
 Illustrierte	czasopismo ilustrowane
@@ -34713,6 +35862,7 @@ Universalsprache	język uniwersalny
 Inzucht	chów wsobny
 Ionisation	jonizacja
 Jucken	swędzenie
+Bodenschätze	kopalina użyteczna
 Karpfenteich	staw z karpiami
 Kaschemme	knajpa
 Katheder	katedra
@@ -34724,6 +35874,7 @@ Kitzel	drapanie
 Kleinbus	mikrobus
 Kleinlichkeit	małostkowość
 Klops	klops
+Klänge	dźwięk
 Klöppel	klocek
 Knacklaut	zwarcie krtaniowe
 Vollwinkel	kąt pełny
@@ -34767,6 +35918,7 @@ Gebirgskurort	uzdrowisko górskie
 Klimakurort	uzdrowisko klimatyczne
 Luftkurort	uzdrowisko
 Köpfen	ścinanie głowy
+Köpfen	głowa
 Küchenlatein	niepoprawna
 Label	etykieta
 Rachenmandel	migdałek gardłowy
@@ -34936,12 +36088,15 @@ Pizzeria	pizzeria
 Restauration	restauracja
 Sachbuch	książka popularnonaukowa
 Schellen	dzwonienie
+Schellen	dzwonek
 Schmuckstück	biżuteria
 Schwachsinn	bzdura
+Polymere	polimer
 Polymere	polimer
 Spießbürger	prostak
 Staatsgebiet	terytorium państwowe
 Stürmen	szturmowanie
+Stürmen	wichura
 Trunkenbold	pijak
 auseinandergehen	rozchodzić się
 einsatzbereit	gotowy
@@ -34950,6 +36105,7 @@ Reinigungskraft	sprzątacz
 Couperose	postać rumieniowa trądziku różowatego
 Strassenbahnhaltestelle	przystanek tramwajowy
 besucht	odwiedzany
+besucht	odwiedzać
 kundtun	obwieszczać
 Diopsid	diopsyd
 Prosopagnosie	prozopagnozja
@@ -35027,6 +36183,7 @@ Wahlfieber	gorączka przedwyborcza
 Kleinhirn	móżdżek
 Sparbuch	książeczka oszczędnościowa
 Schleifen	szlifowanie
+Schleifen	pętla
 Alleinherrschaft	jedynowładztwo
 überessen	przejadać
 überessen	przejadać
@@ -35113,6 +36270,7 @@ unklug	niemądry
 unklug	niemądrze
 außerstande	nie w stanie
 beleidigt	obrażony
+beleidigt	obrażać
 Abtönung	tonowanie
 eiszeitlich	z epoki lodowej
 Kulturveranstaltung	wydarzenie kulturalne
@@ -35138,6 +36296,7 @@ runtergehen	schodzić
 Paderborn	Paderborn
 Babysitterin	babysitterka
 Kaltblüter	zwierzę zmiennocieplne
+Kaltblüter	koń zimnokrwisty
 wechselwarm	zmiennocieplny
 Schaffen	tworzenie
 Hämodynamik	hemodynamika
@@ -35146,6 +36305,7 @@ Sensibilität	wrażliwość
 gleichwarm	stałocieplny
 Warmblut	koń gorącokrwisty
 Warmblüter	zwierzę stałocieplne
+Warmblüter	koń gorącokrwisty
 Samenkorn	nasionko
 Skifahren	narciarstwo
 Stadtrat	rada miejska
@@ -35621,6 +36781,7 @@ modenaisch	modeński
 Geisterstadt	miasto widmo
 Tivoli	Tivoli
 Nimmersatte	Mycteria
+Nimmersatte	Mycteria ibis
 Syrakus	Syrakuzy
 Syrakuser	Syrakuzanin
 Syrakuserin	Syrakuzanka
@@ -35698,6 +36859,7 @@ Gegengewicht	przeciwwaga
 Fischladen	sklep rybny
 Ladentisch	lada sklepowa
 Linden	Tilia
+Linden	Tilia
 Menschenfeind	mizantrop
 Morgenrock	szlafrok
 rechtsgerichtet	prawicowy
@@ -35765,6 +36927,7 @@ Damensattel	siodło damskie
 Kreuzgalopp	galop na krzyż
 Brauner	gniadosz
 synchronisiert	z dubbingiem
+synchronisiert	synchronizować
 Baruch	Baruch
 Terrier	terier
 Pinscher	pinczer
@@ -35802,8 +36965,10 @@ Obdachlosigkeit	bezdomność
 Belanglosigkeit	błahość
 Ernsthaftigkeit	powaga
 Narzissen	Narcissus
+Narzissen	Narcissus
 Petunie	Petunia
 Petunien	Petunie
+Petunien	Petunia
 Reiten	jazda na koniu
 Rinnsal	struga
 Leopardkatze	Prionailurus bengalensis Kerr
@@ -35845,6 +37010,7 @@ Zischlaut	głoska sycząca
 Baschar	imię męskie
 aufsehen	spoglądać do góry
 benommen	zamroczony
+benommen	zachowywać się
 beurlauben	udzielać urlopu
 einsammeln	zbierać
 eintreiben	spędzać
@@ -35970,6 +37136,7 @@ Burkhard	imię męskie
 freistellen	pozostawiać do wyboru
 grasen	paść się
 hervor	stamtąd
+gestrichen	gładzić
 hierauf	na tym
 glucksen	bulgotać
 hochkommen	iść do góry
@@ -36086,6 +37253,7 @@ Mikrochip	mikrochip
 unwissend	bezwiedny
 unwissend	bezwiednie
 drohend	grożący
+drohend	grozić
 Epikrise	epikryza
 urkundlich	oparty na dokumencie
 vertrauensvoll	pełen zaufania
@@ -36176,6 +37344,7 @@ leaken	udostępniać nielegalnie informacje
 Offshorebank	bank offshore
 Zahlfernsehen	telewizja płatna
 geleakt	nielegalnie udostępniony
+geleakt	udostępniać nielegalnie informacje
 szenisch	sceniczny
 autokratisch	autokratyczny
 barometrisch	barometryczny
@@ -36329,6 +37498,7 @@ Review	omówienie
 Review	przegląd
 Account	dostęp
 demütigend	upokarzający
+demütigend	upokarzać
 Missmut	posępność
 Wagemut	śmiałość
 Vorladung	wezwanie
@@ -36374,7 +37544,7 @@ Inselchen	wysepka
 Schiffchen	łódeczka
 Schweinchen	świnka
 Schätzchen	mały skarb
-Äffchen	zdrobn. od
+Äffchen	Affe
 Hippe	koser
 Holzschuh	drewniak
 Hundsfott	huncwot
@@ -36395,6 +37565,7 @@ fischfressend	rybożerny
 Lektin	lektyna
 Kindbett	połóg
 Wochenbett	połóg
+Wochen	tydzień
 Wochen	połóg
 brünett	brązowowłosy
 Misthaufen	gnojowisko
@@ -36417,6 +37588,7 @@ löchern	świdrować
 durchlöchern	dziurawić
 einspringen	wskakiwać
 erringen	wywalczać
+gedruckt	drukować
 gedruckt	drukowany
 hinreißend	porywający
 jungfräulich	dziewiczy
@@ -36466,6 +37638,7 @@ Biopic	film biograficzny
 Lader	ładowarka
 Polymerisation	polimeryzacja
 Raten	radzenie
+Raten	rata
 Verderben	zatracenie
 knospen	wypuszczać pąki
 rumpeln	turkotać
@@ -36473,6 +37646,7 @@ rumpeln	turkotać
 Atemstillstand	bezdech
 Silvesterabend	wieczór sylwestrowy
 Bankangestellte	urzędniczka bankowa
+Bankangestellte	urzędnik bankowy
 Bankangestellter	urzędnik bankowy
 Bankangestellter	zob. Bankangestellte
 Geheimzahl	kod PIN
@@ -36528,6 +37702,7 @@ Spielraum	pomieszczenie do gry
 Vorgeschmack	przedsmak
 Widerwille	niechęć
 Widerwillen	niechęć
+automatisiert	automatyzować
 automatisieren	automatyzować
 beikommen	radzić sobie
 versiegen	przestawać płynąć
@@ -36549,6 +37724,7 @@ Gute	zob. Guter
 Lesebuch	czytanka
 zurück-	z powrotem + czasownik
 Letten	glina
+Letten	Łotysz
 überschlagen	opuszczać
 überschlagen	koziołkować
 überschlagen	przerzucać
@@ -36571,6 +37747,7 @@ Leerdarm	jelito czcze
 Krummdarm	jelito kręte
 Menthol	mentol
 abgefallen	odpadnięty
+abgefallen	odpadać
 Schiefertafel	tabliczka łupkowa
 Realisierung	realizacja
 Farbenblindheit	ślepota barw
@@ -36603,7 +37780,9 @@ Mobiliar	wyposażenie mieszkania
 Mucke	grymasy
 Muttergesellschaft	spółka dominująca
 Mystiker	mistyk
+Nadeln	igła
 Nadeln	zrzucanie igieł
+Narben	blizna
 Narben	lico
 Narben	garbar. oczyszczanie skóry
 Algarobilla	algarobila
@@ -36641,6 +37820,7 @@ Schlichten	łagodzenie
 Schlichtspäne	drapowiny
 Rotholz	drewno brazylijskie
 Pfaffen	ducza
+Pfaffen	klecha
 Narbenteil	dwoina z licem
 Spaltteil	dwoina z mizdrą
 Juchtenöl	olej dziegciowy brzozowy
@@ -36730,6 +37910,7 @@ ennähtig	jednoszwowy
 zweinähtig	dwuszwowy
 zweigenäht	podwójnie zszywany
 genäht	szyty
+genäht	szyć
 rechtskräftig	prawomocny
 sehnsüchtig	tęskny
 sehnsüchtig	tęsknie
@@ -36759,6 +37940,7 @@ dekorativ	dekoracyjny
 konstruktiv	konstruktywny
 undicht	nieszczelny
 althergebracht	tradycyjny
+gemocht	lubić
 waagrecht	poziomy
 waagrecht	poziomo
 ungemütlich	nieprzyjemny
@@ -36791,6 +37973,7 @@ Bai	zatoka
 Einzelstück	pojedynczy egzemplarz
 Fehlbetrag	kwota brakująca
 Fluten	zalewanie
+Fluten	przypływ
 Gesichtskreis	pole widzenia
 Telekonferenz	telekonferencja
 Hausmaus	Mus musculus
@@ -36805,6 +37988,7 @@ tüfteln	kombinować
 Industriegebiet	park przemysłowy
 Kehrtwende	zwrot
 Klappen	składanie
+Klappen	klapa
 Touristin	turystka
 Karzinogenese	kancerogeneza
 Böse	zła
@@ -36850,7 +38034,9 @@ nachsetzen	pognać
 Leuchtkraft	intensywność
 Pechvogel	pechowiec
 Spitzen	ostrzenie
+Spitzen	wierzchołek
 heilend	leczniczy
+heilend	leczyć
 Intoleranz	nietolerancja
 Mob	banda
 Nachkommenschaft	potomstwo
@@ -36860,7 +38046,9 @@ Anwohnerin	mieszkanka
 Ureinwohnerin	pierwotna mieszkanka
 Neider	zazdrośnik
 Messern	wyrzynanie
+Messern	nóż
 Märzen	piwo marcowe
+Märzen	marzec
 Nein	nie
 Oberlicht	świetlik
 Wolfsbast	Daphne mezereum L. wilczełyko
@@ -36876,6 +38064,7 @@ Scharren	stragan
 Paternoster	Ojcze nasz
 Poliklinik	poliklinika
 Preisen	chwalenie
+Preisen	cena
 Pustel	krosta
 maledeien	przeklinać
 vermaledeien	przeklinać
@@ -36923,6 +38112,7 @@ Nachgeburt	popłód
 Zweirad	pojazd dwukołowy
 schneidend	przeszywający
 schneidend	przeszywająco
+schneidend	kroić
 Schneidebrett	deska do krojenia
 Podcaster	podkaster
 Podcasterin	podkasterka
@@ -36979,6 +38169,7 @@ Unterrichtsstunde	godzina lekcyjna
 Usbeke	Uzbekistańczyk
 Vergewaltiger	gwałciciel
 Vereinen	jednoczenie
+Vereinen	stowarzyszenie
 Vermesser	mierniczy
 Gegenvorschlag	kontrpropozycja
 Vermietung	wynajem
@@ -37009,6 +38200,7 @@ Vorlauf	przedbieg
 Widerstandsfähigkeit	odporność
 Widrigkeit	przeciwność
 wintern	zanosić się na zimę
+Wirbeltiere	kręgowiec
 Wirbeltiere	Vertebrata
 Wucherung	narośl
 abschäumen	odszumować
@@ -37026,6 +38218,7 @@ anfühlen	dotykać
 anfühlen	być w dotyku
 adde	adde
 angeschlossen	podłączony
+angeschlossen	przyłączać
 Flecktyphus	tyfus plamisty
 anklicken	kliknąć
 Nilgans	Alopochen aegyptiaca Linnaeus
@@ -37042,6 +38235,7 @@ ausschneiden	wycinać
 austreiben	wypędzać
 unbehandelt	nieprzetworzony
 behandelt	przetworzony
+behandelt	traktować
 unbehauen	nieociosany
 behauen	ociosywać
 behauen	ciosany
@@ -37232,7 +38426,9 @@ erhärten	twardnieć
 erleuchten	rozświetlać
 erregend	podniecający
 erregend	podniecająco
+erregend	wzbudzać
 motiviert	zmotywowany
+motiviert	motywować
 Altarbild	obraz ołtarzowy
 Grundierung	gruntowanie
 Pils	pilzner
@@ -37540,6 +38736,7 @@ EuGH	Europäischer Gerichtshof
 Gentilname	nazwisko rodowe
 Reibkäse	ser przeznaczony do tarcia
 gerieben	szczwany
+gerieben	ścierać
 Weichkäse	ser miękki
 Magerstufe	chudy
 Doppelrahmstufe	z tłustej śmietany
@@ -37738,7 +38935,9 @@ Rechnungswesen	rachunkowość
 Rufmord	zniesławienie
 Obmann	przewodniczący
 angespannt	napięty
+angespannt	napinać
 entspannt	odprężony
+entspannt	odprężać się
 Rechenschwäche	dyskalkulia
 kaltherzig	nieczuły
 kaltherzig	nieczule
@@ -37832,12 +39031,15 @@ aussichtsreich	obiecujący
 -gen	geniczny
 Finken	bambosz
 Finken	Fringillidae
+Finken	Fringillidae
 Parklet	parklet
 überarbeiten	opracowywać na nowo
+gesungen	śpiewać
 inaktiv	nieaktywny
 Telefonkonferenz	telekonferencja
 Telko	telekonferencja
 zehnmal	dziesięciokrotnie
+gewonnen	wygrywać
 klaffen	tworzyć szerokie bruzdy
 knoten	wiązać w supeł
 moslemisch	muzułmański
@@ -38205,6 +39407,7 @@ Oberflächenspannung	napięcie powierzchniowe
 nässen	moczyć
 vernässen	podmakać
 vernässt	podmokły
+vernässt	podmakać
 Mukoviszidose	mukowiscydoza
 Regenintensität	natężenie deszczu
 Niederschlagsintensität	natężenie opadu
@@ -38591,6 +39794,7 @@ Nutzpflanze	roślina użytkowa
 Silbermünze	srebrna moneta
 Kreuzverhör	przesłuchanie krzyżowe
 entartet	zwyrodniały
+entartet	wyrodnieć
 kernlos	bezpestkowy
 Graffitisprayer	grafficiarz
 zahllos	niezliczony
@@ -38677,6 +39881,7 @@ Prälat	prałat
 Öde	pustkowie
 Feuerpatsche	tłumica
 Patschen	bambosz
+Patschen	ręka
 Patsche	ręka
 Pediküre	pedikiur
 Fußpflegerin	pedikiurzystka
@@ -38863,6 +40068,7 @@ Bürgerschule	szkoła obywatelska
 Küsterschule	szkoła wiejska
 schweigend	milczący
 schweigend	milcząco
+schweigend	milczeć
 Fürstenschule	szkoła książęca
 Freischule	szkoła bezpłatna
 Oberlyzeum	liceum wyższe
@@ -39092,6 +40298,7 @@ vorhergehend	uprzedni
 vorhergehend	uprzednio
 einleitend	wstępny
 einleitend	wstępnie
+einleitend	wszczynać
 Predigerin	kaznodziejka
 Epidemiekurve	krzywa epidemiczna
 Abflachung	spłaszczanie
@@ -39108,6 +40315,7 @@ Rechtsmedizin	medycyna sądowa
 Waschen	mycie
 Händewaschen	mycie rąk
 Handwäsche	mycie ręczne
+Backwaren	pieczywo
 Rachenabstrich	wymaz z gardła
 Nasenabstrich	wymaz z nosa
 Antikörpertest	test na przeciwciała
@@ -39207,8 +40415,8 @@ Suhle	bajoro
 suhlen	tarzać
 Hangxiety	lęk przed kacem
 Unanständigkeit	nieprzyzwoitość
-vollbusig	o kobiecie
-dickbusig	o kobiecie
+vollbusig	z dużym biustem
+dickbusig	z dużym biustem
 Szintigrafie	scyntygrafia
 Nuklearmedizin	medycyna nuklearna
 Fotovoltaik	fotowoltaika
@@ -39256,6 +40464,7 @@ Präfekt	prefekt
 Selbstständigkeit	samodzielność
 Spalier	szpaler
 Sprechgesang	śpiew zbliżony do recytacji
+Täler	dolina
 umarbeiten	przerabiać
 verdrücken	pałaszować
 verdrücken	spływać
@@ -39286,6 +40495,7 @@ Azid	azydek
 Lanthanoid	lantanowiec
 Planetoid	planetoida
 begehrt	pożądany
+begehrt	pożądać
 as.	altsächsisch → starosaksoński
 asä.	altsächsisch → starosaksoński
 asächs.	altsächsisch → starosaksoński
@@ -39365,7 +40575,9 @@ geziemen	przystoi
 zurücknehmen	przyjmować zwrot
 erdrücken	przytłaczać
 erdrückend	przytłaczający
+erdrückend	przytłaczać
 erfüllt	spełniony
+erfüllt	wypełniać
 Gasflasche	butla gazowa
 Einwegflasche	butelka bezzwrotna
 Mehrwegflasche	butelka zwrotna
@@ -40794,15 +42006,20 @@ abfucken	wpierdalać
 abfühlen	wyczuwać
 Abbaside	Abbasyda
 abgeschlagen	utrącony
+abgeschlagen	odbijać
 Nihonium	nihon
 Pleuel	korbowód
 Hypatia	Hypatia
 Bitten	proszenie
+Bitten	prośba
 Allel	allel
 Algonkin	algonkiński
 Algonkin	Algonkin
 Algonkin	Algonkinka
 landläufig	obiegowy
+bezogen	obciągać
+abgeschnitten	odcinać
+geworfen	rzucać
 rüpelhaft	chamski
 Tomatensoße	sos pomidorowy
 Tiefdruck	niskie ciśnienie
@@ -40810,6 +42027,7 @@ Tiefdruck	niskie ciśnienie
 überdurchschnittlich	ponadprzeciętnie
 unnütz	daremny
 warmblütig	stałocieplny
+verschossen	wystrzelać
 verschossen	zabujany
 Antiquark	antykwark
 Äthan	etan
@@ -40818,7 +42036,9 @@ Zuber	balia
 Arztpraxis	praktyka lekarska
 Duo	duet
 erdenklich	możliwy
+angeboten	oferować
 angeboten	oferowany
+aufgegeben	porzucać
 darauffolgend	następny
 Drechsler	tokarz
 Dreckskerl	świnia
@@ -40890,6 +42110,7 @@ auktorial	auktorialny
 auktorial	auktorialnie
 Entwicklungsroman	powieść inicjacyjna
 abgetragen	znoszony
+abgetragen	znosić
 bevollmächtigen	udzielać pełnomocnictwa
 bevorschussen	udzielać zaliczki
 Bevorschussung	zaliczka
@@ -40919,6 +42140,7 @@ auseinandernehmen	rozkładać
 Bauchsammlerbiene	brzuchozbieraczka
 Beinsammlerbiene	pszczoła nogozbieraczka
 zugestanden	przyznany
+zugestanden	przysługiwać
 dastehen	stać
 unsittlich	nieprzyzwoity
 Boulevardjournalismus	dziennikarstwo brukowe
@@ -40948,6 +42170,7 @@ spätlateinisch	późnołaciński
 Drucken	drukowanie
 Drucken	nacisk
 angezogen	ubrany
+angezogen	wkładać
 auswischen	wycierać
 Fürchten	strach
 insgemein	ogólnie
@@ -40960,11 +42183,15 @@ nachaddieren	ponownie przeliczać
 Nachbarrecht	prawo sąsiedzkie
 Trumm	kawał
 zugelassen	dopuszczony
+zugelassen	dopuszczać
 approbiert	aprobowany
+approbiert	aprobować
 erholsam	relaksujący
 eingewachsen	wrośnięty
+eingewachsen	wrastać
 einleuchtend	jasny
 einleuchtend	jasno
+einleuchtend	trafiać do przekonania
 Begründetheit	zasadność
 altdeutsch	staroniemiecki
 Alternativmedizin	medycyna alternatywna
@@ -41014,6 +42241,7 @@ orangegelb	pomarańczowożółty
 orangegelb	pomarańczowożółto
 vernichtend	druzgocący
 vernichtend	druzgocąco
+vernichtend	niszczyć
 grausig	przerażający
 zugig	przewiewny
 zerfetzen	rozszarpywać
@@ -41042,9 +42270,11 @@ Vogelkäfig	klatka dla ptaków
 Mittelfranzösisch	średniofrancuski
 Milchdrüse	gruczoł mleczkowy
 Kolchose	kołchoz
+Kolchose	kołchoz
 aschgrau	popielaty
 aussäen	wysiewać wysiać
 durcharbeitet	przepracowany
+durcharbeitet	przepracować
 durcharbeiten	przepracować
 durcharbeiten	przepracować
 durchforsten	przetrzebiać
@@ -41079,6 +42309,7 @@ allseitig	wszechstronny
 allseitig	wszechstronnie
 Angemessenheit	stosowność
 eingestellt	nastawiony
+eingestellt	wstawiać
 Elektrokardiogramm	elektrokardiogram
 Halbierung	zmniejszanie o połowę
 Grundnahrungsmittel	podstawowy artykuł spożywczy
@@ -41097,6 +42328,7 @@ Dickmilch	zsiadłe mleko
 verchromen	chromować
 zutrauen	spodziewać się
 erkältet	przeziębiony
+erkältet	przeziębić
 ungepflegt	zaniedbany
 Disufidbrücke	mostek dwusiarczkowy
 Ionenbindung	wiązanie jonowe
@@ -41108,6 +42340,7 @@ nervtötend	wnerwiająco
 Überordnung	nadrzędność
 Teilordnung	infrarząd
 Krabben	krabowanie
+Krabben	Brachyura
 Krabben	Brachyura
 Kimchi	kimchi
 Verschwender	marnotrawca
@@ -41122,8 +42355,10 @@ Schlempe	wywar gorzelniany
 Mikroliteratursprache	mikrojęzyk literacki
 Bruttoinlandprodukt	produkt krajowy brutto
 entrüstet	oburzony
+entrüstet	oburzać
 Fahren	jeżdżenie
 fahrend	wędrowny
+fahrend	jechać
 Autofahren	jeżdżenie samochodem
 einspielen	zgrywać
 Saatgut	materiał siewny
@@ -41174,9 +42409,11 @@ Gasanstalt	gazownia
 Entgegenkommen	wychodzenie naprzeciw
 erniedrigend	poniżający
 erniedrigend	poniżająco
+erniedrigend	poniżać
 Generaldirektor	dyrektor generalny
 erschöpfend	wyczerpujący
 erschöpfend	wyczerpująco
+erschöpfend	wyczerpywać
 Halsabschneider	wyzyskiwacz
 Handelskammer	izba handlowa
 Herzkammer	komora serca
@@ -41187,6 +42424,7 @@ Fingerbreit	palec
 Fußbreit	szerokość stopy
 einladend	zapraszający
 einladend	zapraszająco
+einladend	zapraszać
 Pannacotta	panna cotta
 Haarbreit	szerokość włosa
 Handbreit	ręka
@@ -41304,6 +42542,7 @@ verwehren	zabraniać
 Anstreicher	malarz
 Götzendiener	bałwochwalca
 eingestrichen	jednokreślny
+eingestrichen	posmarować
 Treibhausgas	gaz cieplarniany
 Fluchen	klęcie
 unverfroren	bezczelny
@@ -41343,9 +42582,12 @@ Wolgafinnisch	wołżański
 versilbern	posrebrzać
 anreichern	wzbogacać
 Scheitern	niepowodzenie
+Scheitern	polano
 ausklammern	wyciągać przed nawias
 geplagt	nękany
+geplagt	nękać
 gequält	dręczony
+gequält	męczyć
 anspringen	naskakiwać
 Selbstverwaltung	samorząd
 Kammergericht	Wyższy Sąd Krajowy
@@ -41613,6 +42855,7 @@ Lusche	blotka
 Hohlbratze	jełop
 Straßenbelag	nawierzchnia drogowa
 abgewogen	wyważony
+abgewogen	rozważać
 absolutistisch	absolutystyczny
 unwissenschaftlich	nienaukowy
 unwiderruflich	nieodwołalny
@@ -41789,9 +43032,11 @@ Schollenmuskel	mięsień płaszczkowaty
 Kurtaxe	opłata klimatyczna
 Foligno	Foligno
 gegliedert	podzielony
+gegliedert	dzielić
 Automobilmarkt	rynek samochodowy
 Pachamama	Pachamama
 verstimmt	rozstrojony
+verstimmt	rozstrajać
 Vortragsanweisung	określenie wykonawcze
 Vortragsbezeichnung	oznaczenie interpretacyjne
 Einbrennsuppe	zupa na zasmażce
@@ -41809,6 +43054,7 @@ bergbaulich	górniczo
 Beißen	gryzienie
 Choreographie	choreografia
 Paddeln	wiosłowanie
+Paddeln	wiosło
 Röschen	różyczka
 Schelf	szelf
 Schelfwolke	wał szkwałowy
@@ -41818,6 +43064,7 @@ Feldspital	szpital polowy
 IEA	MAE
 Symmachus	imię męskie Symmachus
 gefälscht	sfałszowany
+gefälscht	fałszować
 Sauermehlsuppe	żur
 Nibelungentreue	bezwzględna wierność
 Personaldokument	dokument tożsamości
@@ -42031,6 +43278,7 @@ mephistophelisch	mefistofeliczny
 neunundzwanzigster	dwudziesty dziewiąty
 bekanntgeben	ogłaszać
 gespalten	rozszczepiony
+gespalten	łupać
 vierzigster	czterdziesty
 dreißigster	trzydziesty
 einunddreißigster	trzydziesty pierwszy
@@ -42060,6 +43308,7 @@ belichten	naświetlać
 Vagus	nerw błędny
 Wüstenstaat	państwo pustynnee
 geschwollen	opuchnięty
+geschwollen	puchnąć
 Akkusativobjekt	dopełnienie biernikowe
 Dativobjekt	dopełnienie celownikowe
 Verfettung	stłuszczenie
@@ -42147,6 +43396,7 @@ bibliothekswissenschaftlich	bibliotekoznawczy
 Torschlusspanik	strach
 hexadezimal	szesnastkowy
 Hüten	strzeżenie
+Hüten	kapelusz
 Isolationismus	izolacjonizm
 Kleine	mała
 Kleine	zob. Kleiner
@@ -42252,13 +43502,16 @@ Bienenkasten	ul
 Interfix	interfiks
 Zirkumfix	cyrkumfiks
 Erbsen	Pisum
+Erbsen	Pisum sativum
 Goldmine	kopalnia złota
 Erbgut	materiał genetyczny
 Imam	imam
 Blattern	ospa
+Blattern	krosta
 Blatter	krosta
 Bremsung	hamowanie
 integriert	zintegrowany
+integriert	integrować
 Wachhund	pies stróżujący
 Papierfabrik	papiernia
 Leckerei	smakołyk
@@ -42415,6 +43668,7 @@ Tiroler	tyrolski
 Freiberufler	wolny strzelec
 Pendler	osoba regularnie dojeżdżająca
 Tennisspieler	tenisista
+erworben	nabywać
 erworben	nabyty
 Kartenzahlungsbestätigung	potwierdzenie płatności kartą
 Mandatswahrnehmung	przyjęcie mandatu
@@ -42529,6 +43783,7 @@ Röntgenbild	zdjęcie rentgenowskie
 Jahresabschluss	roczne sprawozdanie finansowe
 Bauabzugsteuer	podatek budowlany
 Freistellung	zwolnienie
+ihrer	ona
 eiweißhaltig	białkowy
 Mutlosigkeit	zniechęcenie
 Magnetotaxis	magnetotaksja
@@ -42562,6 +43817,7 @@ Raffgier	chciwość
 Fruchtzucker	cukier owocowy
 Illyrien	Iliria
 Harfen	granie na harfie
+Harfen	harfa
 Rauminhalt	objętość
 Physiotherapeutin	fizjoterapeutka
 Hausärztin	lekarka rodzinny
@@ -42630,6 +43886,7 @@ Aufklärungsflugzeug	samolot rozpoznawczy
 Weinsäure	kwas winowy
 allnächtlich	conocny
 Spulen	nawijanie
+Spulen	szpulka
 Antipsychotikum	antypsychotyk
 stümpern	nieudolnie pracować
 stümperhaft	partacki
@@ -42647,6 +43904,7 @@ Tramper	autostopowicz
 Kick	kopnięcie
 aushorchen	podpytywać
 vereist	oblodzony
+vereist	zamrażać
 alliieren	sprzymierzać jako alians
 broschieren	broszurować
 deduzieren	dedukować
@@ -42708,11 +43966,14 @@ Potsdamer	poczdamski
 Potsdamerin	Poczdamka
 ASR	Antriebsschlupfregelung → TCS
 Mengen	mieszanie
+Mengen	ilość
 Auktionshaus	dom aukcyjny
 Badehaus	łaźnia
 Kühlhaus	chłodnia składowa
 Schauspielern	aktorzenie
+Schauspielern	aktor
 Schimpansen	Pan
+Schimpansen	przedstawiciel gatunku szympansów
 Rückreise	podróż powrotna
 wiederkehrend	okresowy
 wiederkehrend	okresowo
@@ -42726,6 +43987,7 @@ Kommissariat	komisariat
 Lumpenproletariat	lumpenproletariat
 Bürgerstand	stan mieszczański
 Seitenblickegesellschaft	społeczność prominentów
+Wiesen	łąka
 Wiesen	Wiesen
 Summenformel	wzór sumaryczny
 Strukturformel	wzór strukturalny
@@ -42800,6 +44062,7 @@ Interpunktionszeichen	znak interpunkcyjny
 auftanken	tankować
 Bötchen	łódeczka
 gezähmt	oswojony
+gezähmt	oswajać
 besaufen	upijać
 Fundsache	rzecz znaleziona
 worauf	na czym?
@@ -42918,6 +44181,7 @@ enteisen	rozmrażać
 entgiften	oczyszczać
 ersteigen	wejść
 gebacken	pieczony
+gebacken	piec
 gipfeln	kończyć się
 glitzern	błyszczeć
 herablassen	spuszczać
@@ -43003,7 +44267,9 @@ botanisieren	botanizować
 Briefgeheimnis	tajemnica korespondencji
 Postgeheimnis	tajemnica pocztowa
 Fernmeldegeheimnis	tajemnica telekomunikacyjna
+Abstände	odstęp
 Beizen	bejcownie
+Beizen	bejca
 Brisanz	kruszność
 einförmig	jednostajny
 einkreisen	okrążać
@@ -43012,6 +44278,7 @@ Arbeiterpartei	partia robotnicza
 Bauernpartei	partia chłopska
 entmannen	pozbawiać męskości
 Feilen	piłowanie
+Feilen	pilnik
 Feuern	opalanie
 Feuern	zob. Feuer
 Fluggast	pasażer samolotu
@@ -43483,6 +44750,7 @@ Zweigelt	zweigelt
 Dornfelder	dornfelder
 Elbling	elbling
 gefährdet	zagrożony
+gefährdet	zagrażać
 Steuerart	typ podatku
 Hundesteuer	podatek od posiadania psa
 unveröffentlicht	nieopublikowany
@@ -43534,6 +44802,8 @@ Neoklassizismus	neoklasycyzm
 Abtönungspartikel	partykuła afektująca
 lüsten	pragnąć
 Lüsten	pragnienie
+Lüsten	ochota
+Wünschen	życzenie
 Wünschen	życzenie
 Antillen	Antyle
 Übergangspräsident	tymczasowy prezydent
@@ -43659,7 +44929,9 @@ Casting	casting
 Rollenbesetzung	obsadzanie ról
 Rollenverteilung	przydzielanie ról
 Schminken	szminkowanie
+Schminken	kosmetyk kolorowy
 Filmen	filmowanie
+Filmen	film
 Synchronisation	synchronizacja
 Tonung	tonowanie
 Neuvertonung	udźwiękowienie na nowo
@@ -43741,6 +45013,7 @@ Festpreis	cena ustalona niepodlegająca negocjacji
 Freisprechanlage	zestaw głośnomówiący
 Garagenfahrzeug	pojazd garażowany
 getönt	stonowany
+getönt	rozbrzmiewać
 Glasschiebedach	szklany szyberdach
 Hecklampe	tylna lampa
 höhenverstellbar	mający możliwość regulowania wysokości
@@ -43831,6 +45104,7 @@ Schraubenfeder	sprężyna śrubowa
 Scheibenbremse	hamulec tarczowy
 scheckheftgepflegt	serwisowany
 Festspiele	festiwal
+Festspiele	przedstawienie okolicznościowe
 Schaltgetriebe	skrzynia biegów
 Rücksitz	tylne siedzenie
 Reserverad	koło zapasowe
@@ -44215,12 +45489,11 @@ Zoonym	zoonim
 Dendronym	dendronim
 Demonym	demonim
 Theonym	teonim
--ern	ny
 -haft	…tworzący przymiotników z czasowników
 -mäßig	…tworzący przymiotniki z rzeczowników
 -sam	…wyrażający
 -gemäß	… wyrażajacy
--ler	arz
+-ler	osoba lub rzecz
 Flavonoid	flawonoid
 -ner	…używany do tworzenia nazw osobowych
 Amira	imię żeńskie
@@ -44382,6 +45655,7 @@ Niueanerin	Niueanka
 Hochlauf	rozruch
 Fahrradbox	boks na rower
 Wassern	wodowanie
+Wassern	woda
 Salzwasserhöhle	grota solankowa
 Speläologie	speleologia
 Agranulozytose	agranulocytoza
@@ -44401,6 +45675,7 @@ Serotyp	serotyp
 angucken	przyglądać się
 Brautpaar	młoda para
 aufgelegt	skory
+aufgelegt	nakładać
 Holzteer	dziegieć
 Klosterpförtner	furtian
 Assyrisch	asyryjski
@@ -44515,7 +45790,6 @@ Hefezopf	chałka
 Quiche	kisz
 Tartelette	tartaletka
 Paletot	paletot
--arm	nisko
 Milliardärin	miliarderka
 Mannesstamm	plemię
 väterlicherseits	ze strony ojca
@@ -44525,6 +45799,7 @@ kanariengelb	kanarkowy
 kanariengelb	kanarkowo
 Nützbarkeit	użyteczność
 Nutzerin	użytkowniczka
+angeführt	przyjmować
 angeführt	podany
 mehrteilig	wieloczęściowy
 -teilig	częściowy
@@ -44646,7 +45921,7 @@ Eisenbahnzug	kolej
 Tagelohn	dniówka
 Granulozyt	granulocyt
 Halbsuffix	półprzyrostek
--fest	odporny o znaczeniu
+-fest	odporny
 Waschfrau	praczka
 Blanchieren	blanszowanie
 Braisieren	duszenie
@@ -44775,6 +46050,7 @@ Feminativum	feminatyw
 Docke	rodzaj tralki
 emendieren	emendować
 Faultiere	Folivora
+Faultiere	leniwiec
 Grundmöräne	morena denna
 Moränenhochfläche	wysoczyzna morenowa
 Grundmoränenplatte	wysoczyzna moreny dennej

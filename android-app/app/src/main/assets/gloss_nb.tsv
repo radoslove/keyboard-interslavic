@@ -34,6 +34,7 @@ vest	zachód
 vest	na zachód
 vi	my
 vid	szeroki
+vil	chcieć
 vin	wino
 vind	wiatr
 vokal	samogłoska
@@ -95,11 +96,13 @@ elefant	słoń
 en	zwykle nie tłumaczy się na język polski
 en	jeden
 en	ktoś
+er	być
 et	zwykle nie tłumaczy się na język polski
 fabel	bajka
 falk	sokół
 far	ojciec
 fart	szybkość
+fart	niebezpieczeństwo
 fest	zabawa
 fil	pilnik
 flat	płaski
@@ -130,6 +133,7 @@ is	lód
 ja	tak
 kamel	wielbłąd
 kamp	walka
+kan	móc
 kant	krawędź
 kar	naczynie
 kart	mapa
@@ -842,6 +846,8 @@ arrestere	aresztować
 argentiner	Argentyńczyk
 argentinsk	argentyński
 skrev	pisać
+skrevet	pisać
+drukket	pić
 forelder	rodzic
 kone	żona
 onkel	wujek
@@ -868,6 +874,7 @@ lære	uczyć
 øye	oko
 kinn	policzek
 tann	ząb
+tenner	ząb
 tunge	język
 kjeve	szczęka
 leppe	warga
@@ -923,6 +930,7 @@ jordskjelv	trzęsienie ziemi
 flodhest	hipopotam
 etasje	piętro
 rygg	plecy
+tær	palec u nogi
 langfinger	palec środkowy
 lillefinger	mały palec
 pekefinger	palec wskazujący
@@ -942,10 +950,12 @@ hage	ogród
 celle	komórka
 fengselscelle	cela więzienna
 veps	osa
+vært	być
 sannhet	prawda
 sann	prawdziwy
 tvile	wątpić
 tvil	wątpliwość
+trær	drzewo
 åtte	osiem
 åtte	posiadać
 dessverre	niestety
@@ -991,6 +1001,7 @@ sytti	siedemdziesiąt
 nitti	dziewięćdziesiąt
 hundre	sto
 begravelse	pogrzeb
+netter	noc
 blad	liść
 knivblad	ostrze noża
 dameblad	czasopismo dla kobiet
@@ -1028,6 +1039,8 @@ medisin	medycyna
 forstå	rozumieć
 hva	co
 gjøre	robić
+gjorde	robić
+gjort	robić
 snakke	mówić
 sykdom	choroba
 stolt	dumny
@@ -1036,6 +1049,7 @@ leketøy	zabawka
 kjøpe	kupować
 selge	sprzedawać
 solgte	sprzedawać
+solgt	sprzedawać
 tinning	skroń
 oransje	pomarańczowy
 genser	sweter
@@ -1052,6 +1066,7 @@ hvile	odpoczywać
 maler	malarz
 hotell	hotel
 miste	gubić
+bøker	książka
 bebreide	wyrzucać
 kreft	rak
 brystkreft	rak piersi
@@ -1063,6 +1078,7 @@ fyrstikk	zapałka
 sigar	cygaro
 tobakk	tytoń
 frokost	śniadanie
+døtre	córka
 sopp	grzyb
 soloppgang	wschód słońca
 solnedgang	zachód słońca
@@ -1116,6 +1132,7 @@ musikk	muzyka
 musiker	muzyk
 komponist	kompozytor
 komponere	komponować
+ender	kaczka
 gås	gęś
 flaggermus	nietoperz
 kalkun	Meleagris gallopavo
@@ -1170,6 +1187,7 @@ før	zanim
 før	kiedyś
 lett	lekki
 lett	lekko
+lett	szukać
 nå	teraz
 nå	docierać do
 grense	granica
@@ -1199,6 +1217,7 @@ biolog	biolog
 biologisk	biologiczny
 tyttebær	borówka brusznica
 bjørk	brzoza
+bukser	spodnie
 løk	cebula
 gressløk	szczypiorek
 hvitløk	czosnek
@@ -1274,6 +1293,7 @@ drømme	śnić
 sjef	szef
 fornøyd	zadowolony
 misfornøyd	niezadowolony
+døtrer	córka
 snegl	ślimak
 padde	ropucha
 elg	Alces alces
@@ -1317,6 +1337,7 @@ sunn	zdrowy
 hår	włos
 finne	Fin
 finne	znajdować
+funnet	Fin
 nøkkel	klucz
 pike	dziewczyna
 vakker	piękny
@@ -1582,6 +1603,7 @@ jord	jorden lub jorda → Ziemia
 vann	woda
 puste	oddychać
 brille	okulary
+briller	okulary
 skjørt	spódnica
 kjeller	piwnica
 dagsnytt	wiadomości
@@ -1845,6 +1867,7 @@ stengel	łodyga
 skar	rozpadlina
 skar	sroka
 skåret	cięty
+skåret	sroka
 purre	por
 poppel	Populus L
 drue	winogrono
@@ -1860,6 +1883,7 @@ bekreftelse	potwierdzenie
 bestille	zamawiać
 billett	bilet
 konsert	koncert
+blitt	zostawać
 møbel	mebel
 ingen	nikt
 løse	rozwiązywać
@@ -1904,6 +1928,7 @@ gresk	grecki
 gresk	grecki
 fløy	skrzydło
 fløy	samolot
+fløyet	samolot
 nøtteskrike	sójka
 kaie	kawka
 kalv	cielak
@@ -1962,6 +1987,9 @@ demokrati	demokracja
 demokratisk	demokratyczny
 demokratisere	demokratyzować
 demokrat	demokrata
+spør	pytać
+spurte	pytać
+spurt	pytać
 blotter	ekshibicjonista
 demonisk	demoniczny
 deodorant	dezodorant
@@ -1986,6 +2014,7 @@ diabetes	cukrzyca
 jordbruk	rolnictwo
 jordbruker	rolnik
 bonde	chłop
+bønder	chłop
 gjødsel	nawóz
 greip	widły
 grådighet	chciwość
@@ -2081,6 +2110,7 @@ pungdyr	torbacz
 gjøk	kukułka
 filologi	filologia
 legge	kłaść
+lagt	kłaść
 hals	szyja
 begynnelse	początek
 vampyr	wampir
@@ -2139,11 +2169,14 @@ høytid	święto
 oppstandelse	zmartwychwstanie
 sval	chłodny
 disse	ci
+sagt	mówić
 virkelig	prawdziwy
 virkelig	naprawdę
 virkelighet	rzeczywistość
 tilbringe	spędzać
 bringe	przynosić
+brakte	przynosić
+brakt	przynosić
 skuddår	rok przestępny
 studieår	rok akademicki
 skoleår	rok szkolny
@@ -3351,7 +3384,7 @@ veke	tydzień
 andre	drugi
 skau	las
 arve	dziedziczyć
-ete	o zwięrzetach
+ete	pożerać
 ete	lub jedzenie
 hore	dziwka
 bønn	modlitwa

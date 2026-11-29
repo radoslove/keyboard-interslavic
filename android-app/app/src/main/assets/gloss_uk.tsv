@@ -240,7 +240,7 @@
 небо	niebo
 народ	naród
 напад	napad
-на	…wyrażający lokalizację przestrzenną
+на	na
 над	nad
 мускул	mięsień
 муха	mucha
@@ -329,6 +329,7 @@
 експеримент	eksperyment
 жертва	ofiara
 жила	żyła
+жила	żyć
 журнал	magazyn
 забава	zabawa
 завод	zakład
@@ -505,7 +506,7 @@
 фрукт	owoc
 кафе	kawiarnia
 гал	galas
-за	…opisujący pozycję omawianego elementu
+за	za
 буря	burza
 адресат	adresat
 воля	wola
@@ -753,8 +754,8 @@
 тінь tìnʹ	cień
 говорити	mówić
 думати dumati	myśleć
-під pìd	…wyrażający lokalizację przestrzenną
-про	…tworzący wyrażenia oznaczające treść
+під pìd	pod
+про	o
 дітвора dìtvora	dzieciarnia
 американка	Amerykanka
 кореянка	Koreanka
@@ -765,7 +766,7 @@
 ніж nìž	niż
 ртуть	rtęć
 сіль sìlʹ	sól
-від vìd	…opisujący źródło
+від vìd	od
 корзина	kosz
 аврал	hałas
 смерть	śmierć
@@ -972,7 +973,7 @@
 олія olìâ	olej
 хата	chata
 рубель	rubel
-з	…opisujący punkt
+з	z
 мара	mara
 метр	metr
 часник časnik	Allium sativum
@@ -1245,7 +1246,7 @@
 банка	bańka
 браслет	bransoletka
 сорок	czterdzieści
-сорок	dawna jednostka miary
+сорок	40 sztuk czegoś
 буфет	bufet
 триста	trzysta
 француз	Francuz
@@ -1322,6 +1323,7 @@
 лікарка lìkarka	lekarka
 вагітність vagìtnìstʹ	ciąża
 вагітна vagìtna	ciężarna
+вагітна vagìtna	ciężarny
 українка ukraїnka	Ukrainka
 вік	wiek
 перукар perukar	fryzjer
@@ -2127,6 +2129,7 @@
 атака	atak
 атакувати atakuvati	atakować
 атакуючий atakuûčij	atakujący
+атакуючий atakuûčij	atakować
 авіаносець avìanosecʹ	lotniskowiec
 атеїзм ateїzm	ateizm
 атеїст ateїst	ateista
@@ -3124,7 +3127,7 @@
 кандидатура	kandydatura
 каприз	kaprys
 караван	karawana
-карамболь	w bilardzie
+карамболь	karambol
 карась	Carassius Nilsson
 жало	żądło
 посольство	ambasada
@@ -3795,6 +3798,7 @@
 методика	metodyka
 ментол	mentol
 автотранспорт	transport samochodowy
+книго-	książkowy
 комунікація	komunikacja
 коментар	komentarz
 самотник	samotnik
@@ -4211,7 +4215,7 @@
 цап cap	cap
 матеріал	materiał
 бджілка bdžìlka	pszczółka
-кислий kislij	o smaku
+кислий kislij	kwaśny
 кордон	granica
 воша	Phthiraptera
 товариш tovariš	towarzysz
@@ -4302,6 +4306,7 @@
 комунізм komunìzm	komunizm
 горіти gorìti	palić się
 окуляри okulâri	okulary
+окуляри okulâri	okular
 інженер ìnžener	inżynier
 імунологія ìmunologìâ	immunologia
 цілісність cìlìsnìstʹ	integralność
@@ -5968,6 +5973,7 @@
 цеглина ceglina	cegła
 звір zvìr	zwierz
 батьки batʹki	rodzice
+батьки batʹki	ojciec
 борг borg	dług
 всесвіт vsesvìt	wszechświat
 значення značennâ	znaczenie
@@ -6556,8 +6562,10 @@
 андоррський andorrsʹkij	andorski
 багамський bagamsʹkij	bahamski
 минуле minule	przeszłość
+минуле minule	miniony
 конституційний konstitucìjnij	konstytucyjny
 дарований darovanij	darowany
+дарований darovanij	darować
 даховий dahovij	dachowy
 піддашшя pìddaššâ	poddasze
 дверний dvernij	drzwiowy
@@ -6636,6 +6644,7 @@
 глобальний globalʹnij	globalny
 галактичний galaktičnij	galaktyczny
 газований gazovanij	gazowany
+газований gazovanij	gazować
 радіоприймач radìoprijmač	radioodbiornik
 рапорт	raport
 суничний suničnij	poziomkowy
@@ -6872,6 +6881,7 @@
 занудний zanudnij	nudny
 змінний zmìnnij	zmienny
 знаний znanij	znany
+знаний znanij	znać
 славетний slavetnij	sławetny
 абстрактно	abstrakcyjnie
 агресивно agresivno	agresywnie
@@ -8466,9 +8476,11 @@
 ефектний efektnij	efektowny
 таємничий taêmničij	tajemniczy
 пряма prâma	prosta
+пряма prâma	prosty
 таїна taїna	tajemnica
 манера manera	maniera
 знищений zniŝenij	zniszczony
+знищений zniŝenij	zniszczyć
 тяжкий	ciężki
 розважливість rozvažlivìstʹ	rozwaga
 приємний priêmnij	przyjemny
@@ -8482,6 +8494,7 @@
 поразка porazka	porażka
 враження vražennâ	wrażenie
 сидячий sidâčij	siedzący
+сидячий sidâčij	siedzieć
 страйкування strajkuvannâ	strajkowanie
 емоціональність emocìonalʹnìstʹ	emocjonalność
 емоційний emocìjnij	emocjonalny
@@ -9135,6 +9148,7 @@
 догідний dogìdnij	dogodny
 додатний dodatnij	dodatni
 дозволений dozvolenij	dozwolony
+дозволений dozvolenij	pozwolić
 дозвуковий dozvukovij	poddźwiękowy
 дозиметричний dozimetričnij	dozymetryczny
 доковий dokovij	dokowy
@@ -9534,6 +9548,7 @@
 рикошетний rikošetnij	rykoszetowy
 римарський rimarsʹkij	rymarski
 римований rimovanij	rymowany
+римований rimovanij	rymować
 ринковий rinkovij	rynkowy
 рискований riskovanij	ryzykowny
 рисовий risovij	ryżowy
@@ -10677,7 +10692,7 @@
 бездохідний bezdohìdnij	niedochodowy
 бездощовий bezdoŝovij	bezdeszczowy
 бездумний bezdumnij	bezmyślny
-бездушний bezdušnij	o człowieku
+бездушний bezdušnij	bezduszny
 беззмінний bezzmìnnij	niezmienny
 безкарний bezkarnij	bezkarny
 безкласовий bezklasovij	bezklasowy
@@ -11961,7 +11976,7 @@
 капельмейстерський kapelʹmejstersʹkij	kapelmistrzowski
 капелюшковий kapelûškovij	kapelusikowy
 каперський kapersʹkij	kaperski
-каправий kapravij	o oku
+каправий kapravij	kaprawy
 капральський kapralʹsʹkij	kapralski
 капризний kapriznij	kapryśny
 капроновий kapronovij	kapronowy
@@ -15030,6 +15045,7 @@
 молодожон molodožon	nowożeniec
 молодожони molodožoni	nowożeńcy
 молода moloda	panna młoda
+молода moloda	młody
 молодшати molodšati	młodnieć
 карткувати kartkuvati	kartkować
 карткування kartkuvannâ	kartkowanie
@@ -16729,6 +16745,7 @@
 сліпець slìpecʹ	ślepiec
 головач	grzyb z rzędu Calvatia
 сліпа slìpa	ślepa
+сліпа slìpa	ślepy
 нотифікація notifìkacìâ	notyfikacja
 нотифікувати notifìkuvati	notyfikować
 ноу-хау nou-hau	know-how
@@ -16920,6 +16937,7 @@
 нерентабельно nerentabelʹno	nierentownie
 нерентабельність nerentabelʹnìstʹ	nierentowność
 німа nìma	niema
+німа nìma	niemy
 нескладно neskladno	nieskładnie
 нескладний neskladnij	nieskładny
 нескромно	nieskromnie
@@ -17036,6 +17054,7 @@
 багнетний bagnetnij	bagnetowy
 багатофазний bagatofaznij	wielofazowy
 бажаючий bažaûčij	chętny
+бажаючий bažaûčij	pragnąć
 бадмінтон	badminton
 бадмінтоніст badmìntonìst	badmintonista
 бадмінтоністка badmìntonìstka	badmintonistka
@@ -17117,6 +17136,7 @@
 м'якун m'âkun	mięczak
 земноводний zemnovodnij	ziemnowodny
 земноводні zemnovodnì	płazy
+земноводні zemnovodnì	ziemnowodny
 рептилія reptilìâ	gad
 плазун plazun	gad
 сонячно sonâčno	słonecznie
@@ -18023,6 +18043,7 @@
 мазут	mazut
 мазутовий mazutovij	mazutowy
 майбутнє majbutnê	przyszłość
+майбутнє majbutnê	przyszły
 майбутність majbutnìstʹ	przyszłość
 майбуття majbuttâ	przyszłość
 майбуть majbutʹ	przyszłość
@@ -18093,6 +18114,7 @@
 мурувати muruvati	murować
 мурування muruvannâ	murowanie
 мурований murovanij	murowany
+мурований murovanij	murować
 мурманський murmansʹkij	murmański
 мурза murza	mirza
 мурин murin	Murzyn
@@ -18180,6 +18202,7 @@
 монтувальниця montuvalʹnicâ	monterka
 монтування montuvannâ	montowanie
 монтажна montažna	montażownia
+монтажна montažna	montażowy
 монтувати montuvati	montować
 монофтонгічний monoftongìčnij	monoftongiczny
 монофтонгізація monoftongìzacìâ	monoftongizacja
@@ -18255,6 +18278,7 @@
 окріп okrìp	wrzątek
 гардеробний garderobnij	garderobiany
 гардеробна garderobna	szatnia
+гардеробна garderobna	garderobiany
 гардеробник garderobnik	szatniarz
 гардеробниця garderobnicâ	szatniarka
 флорентійка florentìjka	florentynka
@@ -18663,6 +18687,7 @@
 привілейований privìlejovanij	uprzywilejowany
 привілейований privìlejovanij	uprzywilejowany
 привілейована privìlejovana	uprzywilejowana
+привілейована privìlejovana	uprzywilejowany
 прямокутник prâmokutnik	prostokąt
 простодушно	prostodusznie
 пропонування proponuvannâ	proponowanie
@@ -19069,7 +19094,7 @@
 двохосьовий dvohosʹovij	dwuosiowy
 двовладдя dvovladdâ	dwuwładza
 двогодинний dvogodinnij	dwugodzinny
-двобортний dvobortnij	o ubraniu
+двобортний dvobortnij	dwurzędowy
 двоелементний dvoelementnij	dwuelementowy
 двохелементний dvohelementnij	dwuelementowy
 двоборство dvoborstvo	dwubój
@@ -19167,6 +19192,7 @@
 дистилювати distilûvati	destylować
 дистилювання distilûvannâ	destylowanie
 дистильований distilʹovanij	destylowany
+дистильований distilʹovanij	destylować
 дистрибуція distribucìâ	dystrybucja
 дистрофія distrofìâ	dystrofia
 дисидент	dysydent
@@ -19244,6 +19270,7 @@
 дозрівати dozrìvati	dojrzewać
 дозрівання dozrìvannâ	dojrzewanie
 дозрілий dozrìlij	dojrzały
+дозрілий dozrìlij	dojrzeć
 дотепник dotepnik	dowcipniś
 доходний dohodnij	dochodowy
 доходність dohodnìstʹ	dochodowość
@@ -19979,6 +20006,7 @@
 протегування proteguvannâ	protegowanie
 протегувати proteguvati	protegować
 протегований protegovanij	protegowany
+протегований protegovanij	protegować
 професіональний profesìonalʹnij	profesjonalny
 професійний profesìjnij	profesjonalny
 професіоналізація profesìonalìzacìâ	profesjonalizacja
@@ -20035,6 +20063,7 @@
 орнітологічний ornìtologìčnij	ornitologiczny
 електроліт elektrolìt	elektrolit
 безробітна bezrobìtna	bezrobotna
+безробітна bezrobìtna	bezrobotny
 прасування prasuvannâ	prasowanie
 представниця predstavnicâ	przedstawicielka
 представництво predstavnictvo	przedstawicielstwo
@@ -20247,6 +20276,7 @@
 хроноскоп hronoskop	chronoskop
 хроноскопічний hronoskopìčnij	chronoskopowy
 хвора hvora	chora
+хвора hvora	chory
 організувати organìzuvati	zorganizować
 організувати organìzuvati	organizować
 організовувати organìzovuvati	organizować
@@ -20405,6 +20435,7 @@
 приїжджий priїždžij	przyjezdny
 приїжджий priїždžij	przyjezdny
 приїжджа priїždža	przyjezdna
+приїжджа priїždža	przyjezdny
 прихильниця prihilʹnicâ	zwolenniczka
 прихильно prihilʹno	przychylnie
 привезти privezti	przywieźć
@@ -20664,6 +20695,7 @@
 родилка rodilka	porodówka
 родителька roditelʹka	rodzicielka
 родителі roditelì	rodzice
+родителі roditelì	rodzic
 роди rodi	poród
 родини rodini	poród
 родиво rodivo	poród
@@ -20705,7 +20737,7 @@
 медаліст medalìst	medalista
 медалістка medalìstka	medalistka
 медіумічний medìumìčnij	mediumistyczny
-медіум medìum	w spirytyzmie
+медіум medìum	medium
 масово	masowo
 медіана medìana	mediana
 водопровід vodoprovìd	wodociąg
@@ -21317,6 +21349,7 @@
 занурятися zanurâtisâ	zanurzać się
 зануритися zanuritisâ	zanurzyć się
 відданий vìddanij	oddany
+відданий vìddanij	oddać
 бельетаж belʹetaž	piano nobile
 амонійний amonìjnij	amonowy
 амонієвий amonìêvij	amonowy
@@ -21681,6 +21714,7 @@
 піший pìšij	pieszy
 піший pìšij	pieszy
 піша pìša	piesza
+піша pìša	pieszy
 пішак pìšak	pionek
 піхотою pìhotoû	pieszo
 піхота pìhota	piechota
@@ -21745,6 +21779,7 @@
 проїжджий proїždžij	przejezdny
 проїжджий proїždžij	przejezdny
 проїжджа proїždža	przejezdna
+проїжджа proїždža	przejezdny
 проїжджати proїždžati	przejeżdżać
 проїздити proїzditi	przejeżdżać
 проїхати proїhati	przejechać
@@ -21993,6 +22028,7 @@
 подорожній podorožnìj	podróżny
 подорожній podorožnìj	podróżny
 подорожня podorožnâ	podróżna
+подорожня podorožnâ	podróżny
 подорожування podorožuvannâ	podróżowanie
 пожежище požežiŝe	pogorzelisko
 пожежня požežnâ	remiza
@@ -22029,6 +22065,7 @@
 померти pomerti	umrzeć
 померлий pomerlij	umarły
 померлий pomerlij	umarły
+померлий pomerlij	umrzeć
 помилковий pomilkovij	pomyłkowy
 помилково pomilkovo	pomyłkowo
 порадити poraditi	poradzić
@@ -22043,6 +22080,7 @@
 розпестити rozpestiti	rozpieścić
 розпещувати rozpeŝuvati	rozpieszczać
 розпещений rozpeŝenij	rozpieszczony
+розпещений rozpeŝenij	rozpieścić
 псалтир psaltir	psałterz
 після pìslâ	potem
 після pìslâ	po
@@ -22209,7 +22247,7 @@
 раптово raptovo	raptownie
 раптовість raptovìstʹ	raptowność
 махіст mahìst	machista
-є ê	od
+є ê	бути
 низка nizka	coś nanizane na sznurek
 поєднання poêdnannâ	połączenie
 руйнування rujnuvannâ	rujnowanie
@@ -22268,6 +22306,7 @@
 русистка rusistka	rusycystka
 русистський rusistsʹkij	rusycystyczny
 руська rusʹka	Rosjanka
+руська rusʹka	rosyjski
 рівень rìvenʹ	poziom
 розчин rozčin	roztwór
 спіритизм spìritizm	spirytyzm
@@ -22833,6 +22872,7 @@
 слизь	śluz
 слизовий slizovij	śluzowy
 слизова slizova	śluzówka
+слизова slizova	śluzowy
 рукавиця rukavicâ	rękawica
 рукавичник rukavičnik	rękawicznik
 євангелістка êvangelìstka	ewangeliczka
@@ -23080,6 +23120,7 @@
 неповнолітній nepovnolìtnìj	niepełnoletni
 неповнолітній nepovnolìtnìj	niepełnoletni
 неповнолітня nepovnolìtnâ	niepełnoletnia
+неповнолітня nepovnolìtnâ	niepełnoletni
 чотирилітній čotirilìtnìj	czteroletni
 чотирирічний čotirirìčnij	czteroletni
 чотириметровий čotirimetrovij	czterometrowy
@@ -23714,6 +23755,7 @@
 туберкульозник tuberkulʹoznik	lekarz leczący gruźlicę
 туберкульозниця tuberkulʹoznicâ	gruźliczka
 туберкульозна tuberkulʹozna	gruźliczka
+туберкульозна tuberkulʹozna	gruźliczy
 туземець tuzemecʹ	tuziemiec
 туземка	tuziemka
 туземний tuzemnij	tuziemczy
@@ -24344,7 +24386,7 @@
 заявити zaâviti	ogłosić
 плата	opłata
 абонований abonovanij	abonowany
-абонований abonovanij	przymiotnikowy bierny od
+абонований abonovanij	абонувати
 орден	zakon
 скрипух skripuh	Lactarius torminosus
 мохначка mohnačka	Lactarius torminosus
@@ -24384,7 +24426,7 @@
 заніміти zanìmìti	oniemieć
 лютувати lûtuvati	srożyć się
 марець marecʹ	marzec
-взутий vzutij	przymiotnikowy bierny od
+взутий vzutij	взути → wzuty
 кусати kusati	kąsać
 здійснюватися zdìjsnûvatisâ	urzeczywistniać się
 поділ podìl	podział
@@ -25226,7 +25268,7 @@
 качим kačim	Gypsophila L
 аустроциліндропунція austrocilìndropuncìâ	Austrocylindropuntia Backeb
 білоголовник bìlogolovnik	Achillea submillefolium
-кашка kaška	od
+кашка kaška	drobne kwiaty
 кривавник krivavnik	Achillea submillefolium
 серпоріз serporìz	Achillea submillefolium
 горностаївський gornostaїvsʹkij	hornostajiwski
@@ -26067,7 +26109,7 @@
 гогозки gogozki	Vaccinium vitis-idaea L
 гогозник gogoznik	Vaccinium vitis-idaea L
 голозник goloznik	Vaccinium vitis-idaea L
-голубець golubecʹ	od
+голубець golubecʹ	krok w tańcu
 грушпан grušpan	Vaccinium vitis-idaea L
 кам'янка kam'ânka	Vaccinium vitis-idaea L
 камінки kamìnki	Vaccinium vitis-idaea L
@@ -26196,7 +26238,7 @@
 головашник golovašnik	Coronilla varia L
 грабельки grabelʹki	Coronilla varia L
 киця kicâ	kicia
-кішечка kìšečka	koteczka
+кішечка kìšečka	Coronilla varia L
 кудрявчик kudrâvčik	Coronilla varia L
 кукільниця kukìlʹnicâ	Coronilla varia L
 много-цвіт mnogo-cvìt	Coronilla varia L
@@ -26811,6 +26853,7 @@
 дзиґа dzig̀a	bąk
 рушниця rušnicâ	strzelba
 бензопила	pilarka łańcuchowa
+яку âku	jaki
 звичайно zvičajno	zwykle
 звичайно zvičajno	oczywiście
 по-селянськи po-selânsʹki	po wiejsku
@@ -26859,6 +26902,7 @@
 ампер-виток	amperozwój
 рівночасно rìvnočasno	równocześnie
 князів knâzìv	książęcy
+князів knâzìv	książę
 хадж	hadżdż
 йодид	jodek
 рок-опера rok-opera	rock-opera
@@ -26892,6 +26936,7 @@
 мозгойобка mozgojobka	natręt
 одразу odrazu	od razu
 світом svìtom	o świcie
+світом svìtom	świat
 тренуватися trenuvatisâ	trenować siebie samego
 підопічний pìdopìčnij	podopieczny
 підопічний pìdopìčnij	podopieczny
@@ -26899,6 +26944,7 @@
 водевіліст vodevìlìst	wodewilista
 писклятко pisklâtko	pisklątko
 днями dnâmi	na dniach
+днями dnâmi	dzień
 низькопідлоговий nizʹkopìdlogovij	niskopodłogowy
 мандрівничий mandrìvničij	podróżniczy
 марафонка marafonka	maratonka
@@ -26982,10 +27028,10 @@
 некорисний nekorisnij	niekorzystny
 західняк zahìdnâk	mieszkaniec zachodu Ukrainy
 східняк shìdnâk	mieszkaniec wschodu Ukrainy
-сметанка smetanka	od
+сметанка smetanka	śmietanka
 сажотрус sažotrus	kominiarz
 засмучений zasmučenij	smutny
-засмучений zasmučenij	od
+засмучений zasmučenij	засмути́ти
 качатина kačatina	mięso kacze
 лохина lohina	łochynia
 пандемія pandemìâ	pandemia
@@ -26994,7 +27040,7 @@
 веломобіль velomobìlʹ	welomobil
 вудка vudka	wędka
 вудкар vudkar	wędkarz
-кавунище kavuniŝe	od
+кавунище kavuniŝe	кавун
 ядерка âderka	broń nuklearna
 дрес-код dres-kod	dress code
 першість peršìstʹ	pierwszeństwo
@@ -27023,14 +27069,14 @@
 добриво dobrivo	nawóz
 тремпель	gw. wieszak na ubranie
 зацікавлений zacìkavlenij	zaciekawiony
-зацікавлений zacìkavlenij	od
+зацікавлений zacìkavlenij	заціка́вити
 скат	płaszczka
 клинопис	pismo klinowe
 покійник pokìjnik	nieboszczyk
 психосоматичний psihosomatičnij	psychosomatyczny
 підніжка pìdnìžka	schodki wejściowe w wagonie
 втома vtoma	zmęczenie
-одержав oderžav	m od
+одержав oderžav	оде́ржати
 страшенно strašenno	strasznie
 музика-любитель muzika-lûbitelʹ	muzyk bez muzycznego wykształcenia
 голодомор golodomor	sztuczna klęska głodu
@@ -27060,7 +27106,7 @@
 нейрохірургія nejrohìrurgìâ	neurochirurgia
 переддень pereddenʹ	wigilia
 ягниця âgnicâ	młoda owieczka
-ягничка âgnička	od
+ягничка âgnička	ягниця
 овечка ovečka	owca
 щебетати ŝebetati	szczebiotać
 полова polova	plewa
@@ -27160,7 +27206,7 @@
 вутя vutâ	kaczę
 колісний kolìsnij	dotyczący kół dla pojazdów
 коліща kolìŝa	małe koło
-коліщатко kolìŝatko	od
+коліщатко kolìŝatko	коліща
 нокаутувати nokautuvati	znokautować
 спортбаза sportbaza	baza sportowa
 коїтися koїtisâ	dziać się
@@ -27178,6 +27224,7 @@
 нітратний nìtratnij	azotanowy
 кібербезпека kìberbezpeka	cyberbezpieczeństwo
 ведмежа vedmeža	niedźwiedzię
+ведмежа vedmeža	niedźwiedzi
 грінка grìnka	grzanka
 лях lâh	Polak
 грайливий grajlivij	swawolny
@@ -27187,6 +27234,7 @@
 младенець mladenecʹ	niemowlę
 вподобайка vpodobajka	lajk
 верблюжа verblûža	wielbłądzię
+верблюжа verblûža	wielbłądzi
 рухатися ruhatisâ	ruszać się
 вомбат vombat	wombat
 родич rodič	krewny
@@ -27226,7 +27274,7 @@
 центризм centrizm	centryzm
 завчасно zavčasno	zawczasu
 переляканий perelâkanij	zlękniony
-переляканий perelâkanij	od
+переляканий perelâkanij	переляка́ти
 екотуризм ekoturizm	ekoturystyka
 лихословити lihosloviti	używać obraźliwych
 вкупі vkupì	w kupie
@@ -27240,18 +27288,18 @@
 несмак nesmak	niesmak
 прісний prìsnij	słodki
 писок pisok	twarz
-горобчик gorobčik	wróbelek
+горобчик gorobčik	горобець
 жіноцтво žìnoctvo	kobiety
 городина gorodina	warzywa
 майданити majdaniti	protestować przeciw czynów władzi
 напідпитку napìdpitku	będąc podpitym
 бичачий bičačij	byczy
 москаль moskalʹ	żołnierz armii Cesarstwa Rosyjskiego
-москалик moskalik	od
+москалик moskalik	Pyrrhocoris apterus L
 московка moskovka	żona Rosjanina
 розпродаж rozprodaž	wyprzedaż
 доня donâ	córunia
-оченя očenâ	od
+оченя očenâ	око
 цікавинка cìkavinka	ciekawostka
 ешелонувати ešelonuvati	eszelonować
 шарлатанити šarlataniti	szarlatanić
@@ -27325,7 +27373,7 @@
 бройлер brojler	brojler
 шампіньйон šampìnʹjon	Agaricus L
 бенкетувати benketuvati	bankietować
-юшити ûšiti	o krwi
+юшити ûšiti	bardzo lać się
 сусло suslo	brzeczka
 кошенятко košenâtko	kociątko
 лій lìj	łój
@@ -27370,9 +27418,9 @@
 джезва džezva	dżezwa
 пошесть pošestʹ	zaraza
 колгоспний kolgospnij	kolchoźny
-кавуся kavusâ	kawusia
+кавуся kavusâ	кава
 кабальєро kabalʹêro	caballero
-щучка ŝučka	szczupaczek
+щучка ŝučka	щука
 манатки manatki	manatki
 божевільний boževìlʹnij	chory psychicznie
 божевільний boževìlʹnij	szaleniec
@@ -27436,7 +27484,7 @@
 бориспільський borispìlʹsʹkij	boryspolski
 годинничок godinničok	zegareczek
 оксидант oksidant	utleniacz
-джмелик džmelik	od
+джмелик džmelik	джміль
 куріпка kurìpka	kuropatwa
 біоенерготерапевт bìoenergoterapevt	bioenergoterapeuta
 біоенерготерапія bìoenergoterapìâ	bioenergoterapia
@@ -27454,8 +27502,8 @@
 дизель-поїзд dizelʹ-poїzd	pociąg spalinowy
 кухарчук kuharčuk	kuchcik
 рахівниця rahìvnicâ	liczydło
-овечечка ovečečka	od
-скрипочка skripočka	od
+овечечка ovečečka	овечка
+скрипочка skripočka	скрипка
 солунський solunsʹkij	sołuński
 духмяний duhmânij	aromatyczny
 ригати rigati	rzygać
@@ -27503,6 +27551,7 @@
 повсть povstʹ	filc
 пломбір plombìr	plombir
 грабування grabuvannâ	rabowanie
+матір matìr	matka
 матір matìr	matka
 поріг porìg	próg
 благоволити blagovoliti	błogosławić

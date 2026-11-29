@@ -204,6 +204,7 @@ propaganda	propaganda
 žena	kobieta
 večer	wieczór
 leto	rok
+limon	cytryna
 limonada	lemoniada
 luna	księżyc
 malo	mało
@@ -215,7 +216,7 @@ med	miód
 novator	nowator
 operator	operator
 pantomima	pantomima
-peder	o geju
+peder	pedał
 plagiator	plagiator
 cesta	droga
 cigareta	papieros
@@ -341,6 +342,7 @@ zlato	złoto
 železo	żelazo
 bejba	dziewczyna
 simbol	symbol
+psi	pies
 gramatika	gramatyka
 kemijski	chemiczny
 planet	planeta
@@ -522,6 +524,7 @@ mačka	kot
 sova	sowa
 podgana	szczur
 ženska	kobieta
+ženska	żeński
 jesen	jesień
 pomlad	wiosna
 šach	szach
@@ -562,6 +565,7 @@ zvezda	gwiazda
 razgovor	rozmowa
 polemika	polemika
 bogat	bogaty
+bele	biały
 abdomen	brzuch
 agent	agent
 analfabet	analfabeta
@@ -613,7 +617,7 @@ aroma	aromat
 anamneza	anamneza
 let	lot
 akronim	akronim
-bela	biała
+bela	blada
 hrast	dąb
 bazilika	bazylika
 akademija	akademia
@@ -724,6 +728,7 @@ znoj	pot
 čokolada	czekolada
 duša	dusza
 dobro	dobrze
+dobro	dobry
 trideset	trzydzieści
 osa	Vespula
 čist	czysty
@@ -796,6 +801,7 @@ roj	rój
 jurist	prawnik
 atmosfera	atmosfera
 tiranka	tyranka
+wem	wiedzieć
 politika	polityka
 fotograf	fotograf
 toaster	toster
@@ -803,6 +809,7 @@ majoneza	majonez
 sraka	sroka
 količina	ilość
 površina	powierzchnia
+cone	strefa
 ekspert	ekspert
 šalica	filiżanka
 arabski	arabski
@@ -1270,6 +1277,7 @@ ionosfera	jonosfera
 zlo	zło
 kalif	kalif
 bojkot	bojkot
+dobra	dobry
 saboter	sabotażysta
 tuberkuloza	gruźlica
 vrtnica	róża
@@ -1292,6 +1300,7 @@ funkcija	funkcja
 filozofija	filozofia
 osteoporoza	osteoporoza
 regulator	regulator
+lepa	piękny
 iskra	iskra
 egiptolog	egiptolog
 despotka	despotka
@@ -1365,6 +1374,7 @@ ekonomija	ekonomia
 meteorologija	meteorologia
 agnostik	agnostyk
 biokemija	biochemia
+sina	syn
 pederast	pederasta
 samostalnik	rzeczownik
 analitik	analityk
@@ -1508,7 +1518,7 @@ erozija	erozja
 sebičen	samolubny
 makedonščina	język macedoński
 praktičen	praktyczny
-deževati	o deszczu
+deževati	padać
 blizu	blisko
 nosečnost	ciąża
 kapsula	kapsułka
@@ -2097,7 +2107,7 @@ farmakologija	farmakologia
 strupen	trujący
 astrologija	astrologia
 jablana	jabłoń
-alkoholno	n od
+alkoholno	alkoholni
 genealogija	genealogia
 skuša	makrela
 predlog	przyimek
@@ -2610,6 +2620,7 @@ samomor	samobójstwo
 dogmatik	dogmatyk
 glikogen	glikogen
 humanistka	humanistka
+bodo	być
 heretik	heretyk
 paranoja	paranoja
 paranoik	paranoik
@@ -4896,7 +4907,7 @@ homonimen	homonimiczny
 seksualizirati	seksualizować
 psihoseksualen	psychoseksualny
 razvoj	rozwój
-buzarant	o geju
+buzarant	pedał
 ekshibicionist	ekshibicjonista
 fetišist	fetyszysta
 fetišizem	fetyszyzm
