@@ -592,16 +592,21 @@ class KeyboardView(
         invalidate()
     }
 
-    /** The cell under the finger - the nearest one when it strays outside the
-     *  list, so the pick does not need to be precise. [x] [y] in the key's
-     *  coordinates. */
+    /** The cell under the finger, or none when the finger is not on the list:
+     *  lifting on the key or beside the list does nothing (owner 261129 - it
+     *  used to take the nearest cell, so a hold released at the bottom
+     *  switched the language or the alphabet). [x] [y] in the key's coordinates. */
     private fun moveLangList(tv: TextView, x: Float, y: Float) {
         val items = langItems ?: return
         val row = tv.parent as? android.view.View ?: return
         val cols = (items.size + langRows - 1) / langRows
-        val col = ((row.left + tv.left + x - langLeft) / langColW).toInt().coerceIn(0, cols - 1)
-        val r = ((row.top + tv.top + y - langTop) / langRowH).toInt().coerceIn(0, langRows - 1)
-        val i = minOf(col * langRows + r, items.size - 1)
+        val fx = row.left + tv.left + x
+        val fy = row.top + tv.top + y
+        val inside = fx >= langLeft && fx <= langLeft + langColW * cols &&
+            fy >= langTop - dp(12) && fy <= langTop + langRowH * langRows + dp(2)
+        val col = ((fx - langLeft) / langColW).toInt().coerceIn(0, cols - 1)
+        val r = ((fy - langTop) / langRowH).toInt().coerceIn(0, langRows - 1)
+        val i = if (!inside) -1 else minOf(col * langRows + r, items.size - 1)
         if (i != langSel) { langSel = i; invalidate() }
     }
 
@@ -634,8 +639,6 @@ class KeyboardView(
     private var popupSel = 0
     /** The strip shows its items as they are (emoticons), not through the script. */
     private var popupRaw = false
-    /** The finger has left the key since the strip opened (see [movePopup]). */
-    private var popupLeftKey = false
     /** The strip shows the items mirrored: first one on the right, over a key
      *  on the right half (iOS 0.5.1). */
     private var popupMirrored = false
@@ -652,7 +655,8 @@ class KeyboardView(
      *  mark keys ask for it, so holding a LETTER still lays every variant out on
      *  one side, the way the thumb learned it. */
     private fun showPopup(tv: TextView, items: List<String>, fingerX: Float,
-                          mayOverhang: Boolean = false, raw: Boolean = false) {
+                          mayOverhang: Boolean = false, raw: Boolean = false,
+                          stripOnly: Boolean = false) {
         popupRaw = raw
         val row = tv.parent as? android.view.View ?: return
         hideKeyPreview()
@@ -711,8 +715,8 @@ class KeyboardView(
         popupTop = popupBottom - dp(52)
         if (popupTop < 0f) { popupTop = 0f; popupBottom = dp(52).toFloat() }   // top row: overlap, stay visible
         popupItems = items
-        popupLeftKey = false
-        popupSel = popupIndex(keyLeft + fingerX)
+        // A strip that selects only on itself opens with nothing chosen.
+        popupSel = if (stripOnly) -1 else popupIndex(keyLeft + fingerX)
         (tv.parent as? android.view.ViewGroup)?.requestDisallowInterceptTouchEvent(true)
         invalidate()
     }
@@ -725,32 +729,21 @@ class KeyboardView(
     }
 
     /** Finger moved while the popup is up; [x] in the key's coordinates.
-     *  With [y] the strip can be LEFT: a finger that slides off the icons -
-     *  past either end, above the strip, or below the key it started on -
-     *  selects nothing, and lifting there cancels (owner 261129: the globe's
-     *  hold had no way out but the picker or the app). Used by the globe and
-     *  `123`; letter strips keep picking the nearest item. */
+     *  With [y] (the globe, `123`, the emoji key) ONLY the strip selects: the
+     *  finger has to go up onto an icon, and lifting anywhere else - on the
+     *  key, along the row, off to the side - does nothing (owner 261129:
+     *  "it stays at the bottom, I let go, and something from the top jumps
+     *  in anyway"). Letter strips keep picking the nearest item. */
     private fun movePopup(tv: TextView, x: Float, y: Float? = null) {
         val row = tv.parent as? android.view.View ?: return
         val kx = row.left + tv.left + x
         var i = popupIndex(kx)
         if (y != null) {
-            // The band selects: from above the strip down to the bottom of
-            // the key's row, as wide as the strip - so a slide sideways along
-            // the row still picks, as on the letter strips. The key itself
-            // selects only until the finger first leaves it: sliding off and
-            // back down onto the globe used to open the keyboard picker anyway
-            // (owner 261129); now that is a cancel.
             val ky = row.top + tv.top + y
-            val kl = (row.left + tv.left).toFloat()
-            val kt = (row.top + tv.top).toFloat()
             val w = popupCell * popupOrder.size
-            val half = popupCell / 2f
-            val inKey = kx >= kl && kx <= kl + tv.width && ky >= kt && ky <= kt + tv.height + touchSlop
-            val inBand = kx >= popupLeft - half && kx <= popupLeft + w + half &&
-                ky >= popupTop - half && ky <= kt + tv.height + touchSlop
-            if (!inKey) popupLeftKey = true
-            if (!inBand || (inKey && popupLeftKey)) i = -1
+            val inStrip = kx >= popupLeft && kx <= popupLeft + w &&
+                ky >= popupTop - dp(12) && ky <= popupBottom + dp(2)
+            if (!inStrip) i = -1
         }
         if (i != popupSel) { popupSel = i; invalidate() }
     }
@@ -1104,7 +1097,7 @@ class KeyboardView(
             // A drawn face instead of the colour 😀 (iOS d8538ba).
             it.foreground = SmileyIcon(context, dark, cText)
             it.contentDescription = "Emoji"
-            holdStrip(it, EMOTICONS) { e -> tapEmoji(e, remember = false) }
+            holdStrip(it, EMOTICONS) { e -> tapEmoji(e, remember = false, raw = true) }
         })
         b.addView(spaceKey(if (scripts) 3.45f else 4.65f))
         b.addView(symbolKey('.', 0.9f, Layout.periodHold(Lang.current(context))))
@@ -1122,7 +1115,7 @@ class KeyboardView(
         var downX = 0f
         var downY = 0f
         var held = false
-        val longPress = Runnable { held = true; showPopup(tv, items, downX, raw = true); tv.isPressed = false }
+        val longPress = Runnable { held = true; showPopup(tv, items, downX, raw = true, stripOnly = true); tv.isPressed = false }
         tv.setOnTouchListener { _, e ->
             when (e.actionMasked) {
                 MotionEvent.ACTION_DOWN -> {
@@ -1172,7 +1165,7 @@ class KeyboardView(
         var downY = 0f
         // Beside the gear, the app's own icon - the same shortcut the globe's
         // hold has (owner 261129).
-        val longPress = Runnable { showPopup(tv, listOf(gear, APP_ITEM), downX); tv.isPressed = false }
+        val longPress = Runnable { showPopup(tv, listOf(gear, APP_ITEM), downX, stripOnly = true); tv.isPressed = false }
         tv.setOnTouchListener { _, e ->
             when (e.actionMasked) {
                 MotionEvent.ACTION_DOWN -> {
@@ -1293,7 +1286,7 @@ class KeyboardView(
         header("↕")
         val pct = sizePct()
         choices(SIZES.map { s ->
-            Triple("$s %", s == pct, {
+            Triple(SIZE_NAMES.getValue(s), s == pct, {
                 context.getSharedPreferences("isv_collector", Context.MODE_PRIVATE)
                     .edit().putInt(SIZE_KEY, s).apply()
                 service.rebuildView(true)
@@ -1439,10 +1432,13 @@ class KeyboardView(
     }
 
     /** After a glide the owed space comes first: `pisem 😀`, not `pisem😀`. */
-    private fun tapEmoji(e: String, remember: Boolean = true) {
+    private fun tapEmoji(e: String, remember: Boolean = true, raw: Boolean = false) {
         glagWord = null
         feedback()
-        val ic = conn ?: return
+        // [raw]: straight into the field, past Morse and the runes - an
+        // emoticon held on the emoji key is `:D`, not `−−−··· −··` (owner
+        // 261129). The journal stays, so ↶ still takes it back.
+        val ic = (if (raw) service.currentInputConnection?.let { Journal(it) } else conn) ?: return
         if (pendingSpace) {
             ic.commitText(" ", 1)
             afterSelfEdit(1)
@@ -1638,7 +1634,7 @@ class KeyboardView(
         tv.isLongClickable = false
         var downX = 0f
         var downY = 0f
-        val longPress = Runnable { showPopup(tv, listOf(picker, gear), downX); tv.isPressed = false }
+        val longPress = Runnable { showPopup(tv, listOf(picker, gear), downX, stripOnly = true); tv.isPressed = false }
         tv.setOnTouchListener { _, e ->
             when (e.actionMasked) {
                 MotionEvent.ACTION_DOWN -> {
@@ -4292,6 +4288,8 @@ class KeyboardView(
     private val keyH: Int get() = dp(52) * sizePct() / 100
     private val SIZE_KEY: String get() = "kb_size"   // getters: these are read while the view is built in init, before property initialisers below run (see APP_ITEM)
     private val SIZES: List<Int> get() = listOf(100, 90, 80)
+    /** Owner 261129: words, not per cent. */
+    private val SIZE_NAMES: Map<Int, String> get() = mapOf(100 to "max", 90 to "med", 80 to "min")
     /** Held on the emoji key (owner 261129): text emoticons, then signs. */
     private val EMOTICONS: List<String> get() = listOf(":)", ";)", ":D", ":(", ":P", "<3", "✓", "★", "♥")
 
