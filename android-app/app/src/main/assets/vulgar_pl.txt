@@ -17,3 +17,10 @@
 ^ciot(?!k|ecz|uch|un|ce)
 ^cwel
 ^dziwk
+# Added 261130 after review (slawista): ruchać/dymać without ruchami,
+# uruchamia, dymami; kurew-; pedzio; ciul without ciułać.
+^(?:wy|prze|za|po|na)?rucha(?:ć|ł|ła|li|j|m$|sz|ją|ni[ea])
+^kurew
+^pedzi[oaeu]
+^(?:wy|prze|za|po)?dyma(?:ć|ł|ła|li|n[yae]|nie)
+^ciul(?!ł)

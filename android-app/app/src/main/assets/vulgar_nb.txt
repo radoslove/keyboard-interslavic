@@ -1,15 +1,18 @@
 # nb: words the keyboard does not offer while the swearing switch is off
 # (owner 261130; off by default for a 13+ rating). One regular expression per
 # line, matched against the lowercase word AS STORED in main_nb.combined.
-# Measured 261130: 64 of 35835 forms.
-^faen|^fanden|^fy faen
-^helvete
-^jævl
-^fitte
+# Measured 261130: 86 of 35835 forms.
+^faen|^fanden
+^helvete(?!sild)
+^jævel|^jævl
+^fitt(?:e|a)
 ^kuk(?:en|er|ene)?$
 ^pikk(?:en|er|ene)?$
 ^hor(?:e|a|en|er|ene)$|^horunge
-^dritt
+^dritt(?!lei)
 ^knull
-^rævhol|^rasshøl
+^rævhøl|^rasshøl
 ^satan(?:s|sk)$
+^pul(?:e|er|es|a)$
+^shit$
+^neger$|^negre|^nigger|^pakkis|^svarting

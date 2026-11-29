@@ -3,14 +3,22 @@
 # Left out on purpose: words with an innocent everyday sense (cock, dick,
 # pussy, bastard, piss, retard, damn, hell).
 fuck
-^(?:bull|horse|dip|chicken|apes|holy)?shit(?!ake)
+^(?:bull|horse|dip|chicken|apes|holy|bat|dog|jack)?shit(?!ake)
 ^cunt
 ^bitch
 ^(?:ass|arse)hole
 ^dickhead
 ^twat
-^wank
+^wank(?!el)
 ^slut
 ^whore
 ^fag(?:s|got|gots)?$
-^nigg(?:er|ers|a|as)$
+^nigg(?:er|ers|a|as|az)$
+# Added 261130 after review (tutor-angielski).
+^cocksuck
+^blowjobs?$
+^handjobs?$
+^jizz
+^kikes?$
+^wetbacks?$
+^spics?$

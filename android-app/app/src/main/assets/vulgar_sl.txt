@@ -2,11 +2,14 @@
 # (owner 261130; off by default for a 13+ rating). One regular expression per
 # line, matched against the lowercase word AS STORED in main_sl.combined.
 # Measured 261130: 4 of 40725 forms.
-^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|pri|ras|is|uz|zaje|sje|odje|poje|naje|izje)?jeb
-^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|pri|ras|is|uz|zaje|sje|odje|poje|naje|izje)?pizd|^pičk
+^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|ras|is|uz|zaje|sje|odje|poje|naje|izje)?jeb
+^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|ras|is|uz|zaje|sje|odje|poje|naje|izje)?pizd|^pičk
 ^kurac|^kurc|^kurč
 ^kurb
 ^drek
 ^sranj|^posran|^zasran|^usran
-^fuk(?:a|al|ati)
+^(?:po|za|u|na|o)?sra(?:ti|l|la|lo|li)$
+^(?:po|na|za)?fuk(?:a|al|ati|an)
+^fafa
 ^peder
+^čefur

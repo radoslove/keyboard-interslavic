@@ -1,15 +1,21 @@
 # fr: words the keyboard does not offer while the swearing switch is off
 # (owner 261130; off by default for a 13+ rating). One regular expression per
 # line, matched against the lowercase word AS STORED in main_fr.combined.
-# Measured 261130: 67 of 39519 forms.
+# Measured 261130: 85 of 39519 forms.
 ^putain|^pute
 ^merd(?:e|es|eux|euse|ique)$
 ^connard|^conasse|^connasse|^con$|^cons$|^conne$|^connes$
 ^encul
-^salop
+^salop(?:e|es|ard|ards|erie|eries)$
 ^niqu
 ^bite$|^bites$
 ^chi(?:er|é|ée|és|e$|es$|ent$|ait$|ant$|ante$|asse)$|^chiant(?:e|s|es)?$
 ^fout(?:re|u|ue|us|ues|ent|ait|ez|oir)$|^foutr
 ^couill
 ^pédé|^pd$|^tapette
+^enfoir
+^salaud
+^branl
+^gouine
+^bougnoul
+^nègre

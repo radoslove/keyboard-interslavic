@@ -1,15 +1,20 @@
 # it: words the keyboard does not offer while the swearing switch is off
 # (owner 261130; off by default for a 13+ rating). One regular expression per
 # line, matched against the lowercase word AS STORED in main_it.combined.
-# Measured 261130: 63 of 37244 forms.
-^cazz
+# Measured 261130: 71 of 37244 forms.
+^cazz(?!uol)
 ^minchi
 ^stronz
 ^(?:vaf|f)fanculo$|^culo$|^culi$
 ^merd(?:a|e|oso|osa)$
-^puttan
-^coglion
+^puttan(?!esc)
+coglion
 ^incazz
 ^fott(?:e|i|o|uto|uta)
 ^froci
 ^troia$|^troie$|^zoccol[ae]$
+^fig(?:a|he)$
+^mignott
+^pompin[oi]$
+^ricchion
+^porcodio|^diocane

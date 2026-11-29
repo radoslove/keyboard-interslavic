@@ -1,13 +1,19 @@
 # bs: words the keyboard does not offer while the swearing switch is off
 # (owner 261130; off by default for a 13+ rating). One regular expression per
 # line, matched against the lowercase word AS STORED in main_bs.combined.
-# Measured 261130: 41 of 33244 forms.
-^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|pri|ras|is|uz|zaje|sje|odje|poje|naje|izje)?jeb
-^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|pri|ras|is|uz|zaje|sje|odje|poje|naje|izje)?pizd|^pičk|^picka
+# Measured 261130: 42 of 33244 forms.
+^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|ras|is|uz|zaje|sje|odje|poje|naje|izje)?jeb
+^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|ras|is|uz|zaje|sje|odje|poje|naje|izje)?pizd|^pičk|^picka
 ^kurac|^kurc|^kurč
 ^kurv
 ^govn
-^sranj|^posran|^zasran|^usran|^sere[šm]?$|^serem
+^sranj|^posran|^zasran|^usran|^sere[šm]?$|^serem|^seru$
+^(?:po|za|u|na|is|o)?sra(?:ti|t|o|la|lo|li)$
 ^drka|^drkat
 ^peder
 ^šupak
+^drolj
+^seronj
+^mud[ao]$
+^šiptar
+^balij[ae]?$

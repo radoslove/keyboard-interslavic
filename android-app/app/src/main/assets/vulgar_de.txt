@@ -1,7 +1,7 @@
 # de: words the keyboard does not offer while the swearing switch is off
 # (owner 261130; off by default for a 13+ rating). One regular expression per
 # line, matched against the lowercase word AS STORED in main_de.combined.
-# Measured 261130: 52 of 102692 forms.
+# Measured 261130: 64 of 102692 forms.
 fick
 scheiß|scheiss
 ^arsch(?:loch|löcher|geige|kriecher|ficker)?$|^arschloch
@@ -11,3 +11,11 @@ wichser|^wichs(?:en|t)$
 ^schlampe(?:n)?$
 ^verpiss
 ^miststück
+^nutte
+^titten$
+^möse
+^schwuchtel
+^neger(?:n)?$
+^kanake
+^spast(?:i|en|is)?$
+^missgeburt

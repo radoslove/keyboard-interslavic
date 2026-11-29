@@ -1,14 +1,20 @@
 # sk: words the keyboard does not offer while the swearing switch is off
 # (owner 261130; off by default for a 13+ rating). One regular expression per
 # line, matched against the lowercase word AS STORED in main_sk.combined.
-# Measured 261130: 18 of 40474 forms.
-^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|pri|ras|is|uz|zaje|sje|odje|poje|naje|izje)?jeb
-^piča|^pič(?:ou|i$|e$|us)
-^kurv|^kurev
+# Measured 261130: 43 of 40474 forms.
+^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|ras|is|uz|zaje|sje|odje|poje|naje|izje)?jeb
+^piča|^pič(?:ou|i$|e$|us)|^pičov
+^kurv|^kurev|^(?:s|z|vy|po|na)kurv
 ^hovn
-^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|pri|ras|is|uz|zaje|sje|odje|poje|naje|izje)?sr(?:ať|al|ač|aní|ieš|iem)
+^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|ras|is|uz|zaje|sje|odje|poje|naje|izje)?sr(?:ať|al|ač|aní|ieš|iem)
 ^kokot
 ^chuj
 ^čurák
 ^zmrd
 ^buzerant|^buzna
+^prdel
+^(?:vy|po|na|za|o|pre)?šuk(?:ať|al|á|aj)
+^(?:vy|po|na|za|o|pre)?mrd(?:ať|al|á|aj|ka)
+^(?:vy|po|na|za|o)?trtk
+^šľapk
+^negr

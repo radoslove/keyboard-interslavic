@@ -1,25 +1,35 @@
 # uk: words the keyboard does not offer while the swearing switch is off
 # (owner 261130; off by default for a 13+ rating). One regular expression per
 # line, matched against the lowercase word AS STORED in main_uk.combined.
-# Measured 261130: 20 of 29209 forms.
+# Measured 261130: 44 of 29209 forms.
 # Written in Cyrillic, converted to this list's internal Latin; source line above each.
-# ^(?:за|вы|ви|по|на|от|од|від|до|у|об|раз|роз|про|пере|под|під|при|с|съ|въ|из|із)?ху[йяєїю]
-^(?:za|vы|vy|po|na|ot|od|vid|do|u|ob|raz|roz|pro|pere|pod|pid|pry|s|sъ|vъ|yz|iz)?xu[jqêïü]
-# ^(?:за|вы|ви|по|на|от|од|від|до|у|об|раз|роз|про|пере|под|під|при|с|съ|въ|из|із)?пизд
-^(?:za|vы|vy|po|na|ot|od|vid|do|u|ob|raz|roz|pro|pere|pod|pid|pry|s|sъ|vъ|yz|iz)?pyzd
-# ^(?:за|вы|ви|по|на|от|од|від|до|у|об|раз|роз|про|пере|под|під|при|с|съ|въ|из|із)?[єїй]?[еєї]б(?:а|у|ал|ну|ан)|^йоб
-^(?:za|vы|vy|po|na|ot|od|vid|do|u|ob|raz|roz|pro|pere|pod|pid|pry|s|sъ|vъ|yz|iz)?[êïj]?[eêï]b(?:a|u|al|nu|an)|^job
-# ^бля[дт]
-^blq[dt]
+# ^(?:за|ви|по|на|від|до|у|роз|про|пере|під|при|з)?ху[йяєїю]
+^(?:za|vy|po|na|vid|do|u|roz|pro|pere|pid|pry|z)?xu[jqêïü]
+# ^о?ху[йєїя]
+^o?xu[jêïq]
+# ^(?:за|ви|по|на|від|до|у|роз|про|пере|під|при|з)?пизд
+^(?:za|vy|po|na|vid|do|u|roz|pro|pere|pid|pry|z)?pyzd
+# ^(?:за|ви|по|на|від|до|у|роз|про|пере|під|при|з)?[єїй]?[еєї]б(?:а|у|ал|ну|ан)|^йоб|^з'їб
+^(?:za|vy|po|na|vid|do|u|roz|pro|pere|pid|pry|z)?[êïj]?[eêï]b(?:a|u|al|nu|an)|^job|^z'ïb
+# ^бля[дт]|^бля$
+^blq[dt]|^blq$
 # ^сук(?:а|и|о|у|ою)$
 ^suk(?:a|y|o|u|oü)$
 # ^гівн
 ^hivn
-# ^лайн
-^lajn
-# ^(?:за|вы|ви|по|на|от|од|від|до|у|об|раз|роз|про|пере|под|під|при|с|съ|въ|из|із)?сра(?:т|в|н)
-^(?:za|vы|vy|po|na|ot|od|vid|do|u|ob|raz|roz|pro|pere|pod|pid|pry|s|sъ|vъ|yz|iz)?sra(?:t|v|n)
+# ^лайн(?:о|а|і|ом|у)$
+^lajn(?:o|a|i|om|u)$
+# ^(?:за|ви|по|на|від|до|у|роз|про|пере|під|при|з)?сра(?:т|в|н)
+^(?:za|vy|po|na|vid|do|u|roz|pro|pere|pid|pry|z)?sra(?:t|v|n)
 # ^підор|^педик(?!ю)
 ^pidor|^pedyk(?!ü)
 # ^шльондр|^курв
 ^wlḃondr|^kurv
+# ^шлюх
+^wlüx
+# ^мудак
+^mudak
+# ^(?:по|за|від)?трах(?:а|н)
+^(?:po|za|vid)?trax(?:a|n)
+# ^мінет
+^minet

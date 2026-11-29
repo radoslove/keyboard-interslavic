@@ -1,10 +1,10 @@
 # es: words the keyboard does not offer while the swearing switch is off
 # (owner 261130; off by default for a 13+ rating). One regular expression per
 # line, matched against the lowercase word AS STORED in main_es.combined.
-# Measured 261130: 54 of 38133 forms.
+# Measured 261130: 63 of 38133 forms.
 ^put(?:a|o|as|os)$|^putada|^hij[oa]putas?$|^hijueputa
 ^jod(?:er|ido|ida|idos|idas|e$|es$|en$|a$|o$|iendo)
-^coño
+^coño|^coñazo
 ^cabr[oó]n|^cabrona
 ^mierd
 ^gilipoll
@@ -14,3 +14,9 @@
 ^culo$|^culos$
 ^ching
 ^pendej
+^pollas?$
+^vergas?$
+^puñet
+^sudaca
+^negrata
+^jotos?$

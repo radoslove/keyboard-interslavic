@@ -1,16 +1,23 @@
 # cs: words the keyboard does not offer while the swearing switch is off
 # (owner 261130; off by default for a 13+ rating). One regular expression per
 # line, matched against the lowercase word AS STORED in main_cs.combined.
-# Measured 261130: 65 of 40959 forms.
-^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|pri|ras|is|uz|zaje|sje|odje|poje|naje|izje)?jeb
+# Measured 261130: 97 of 40959 forms.
+^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|ras|is|uz|zaje|sje|odje|poje|naje|izje)?jeb
 ^(?:vy|za|po|na|o)?píč|^pič(?!in)
-^kurv|^kurev
+^kurv|^kurev|^(?:z|vy|po|na|za|roz)kurv
 ^hovn
-^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|pri|ras|is|uz|zaje|sje|odje|poje|naje|izje)?sr(?:át|at|al|ač|anec|ačk|eš|u$|aní)
+^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|ras|is|uz|zaje|sje|odje|poje|naje|izje)?sr(?:át|at|al|ač|anec|ačk|eš|u$|aní)
 ^prdel
 ^čurák
 ^zmrd
-^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|pri|ras|is|uz|zaje|sje|odje|poje|naje|izje)?šuk(?:at|al|á|ej)
-^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|pri|ras|is|uz|zaje|sje|odje|poje|naje|izje)?mrd(?:at|al|á|ej|ka)
+^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|ras|is|uz|zaje|sje|odje|poje|naje|izje)?šuk(?:at|al|á|ej)
+^(?:za|vy|po|na|o|ob|od|do|pro|pře|při|roz|s|u|z|v|ze|vz|pre|pri|iz|raz|nad|pod|ras|is|uz|zaje|sje|odje|poje|naje|izje)?mrd(?:at|al|á|ej|ka)
 ^kokot
 ^buzerant|^buzna
+^děvk
+^kund(?:a|y|u|o|ou|ička)$
+^(?:vy|o|po|na|za)?šoust
+^(?:vy|o|po|na|za)?prc(?:at|al|á|ej|nout|ání)
+^teplouš
+^negr
+^šlapk

@@ -3,15 +3,21 @@
 # line, matched against the lowercase word AS STORED in main_be.combined.
 # Measured 261130: 0 of 40279 forms.
 # Written in Cyrillic, converted to this list's internal Latin; source line above each.
-# ^(?:за|вы|ви|по|на|от|од|від|до|у|об|раз|роз|про|пере|под|під|при|с|съ|въ|из|із)?ху[йяеёію]
-^(?:za|wy|wи|po|na|ot|od|wid|do|u|ob|raz|roz|pro|pere|pod|pid|prи|s|sъ|wъ|иz|iz)?hu[jqeëiü]
-# ^(?:за|вы|ви|по|на|от|од|від|до|у|об|раз|роз|про|пере|под|під|при|с|съ|въ|из|із)?пізд
-^(?:za|wy|wи|po|na|ot|od|wid|do|u|ob|raz|roz|pro|pere|pod|pid|prи|s|sъ|wъ|иz|iz)?pizd
-# ^бля[дт]
-^blq[dt]
+# ^(?:за|вы|па|на|ад|раз)?ху[йяеёію]
+^(?:za|wy|pa|na|ad|raz)?hu[jqeëiü]
+# ^а?ху[йеё]
+^a?hu[jeë]
+# ^(?:за|вы|па|на|ад|раз)?пізд
+^(?:za|wy|pa|na|ad|raz)?pizd
+# ^(?:за|вы|па|на|ад|раз)?[её]б(?:а|у|л|ан|ну)
+^(?:za|wy|pa|na|ad|raz)?[eë]b(?:a|u|l|an|nu)
+# ^бля[дт]|^бля$
+^blq[dt]|^blq$
 # ^сук(?:а|і|у|ай)$
 ^suk(?:a|i|u|aj)$
 # ^гаўн
 ^gaŭn
-# ^(?:за|вы|ви|по|на|от|од|від|до|у|об|раз|роз|про|пере|под|під|при|с|съ|въ|из|із)?сра(?:ць|л|н)
-^(?:za|wy|wи|po|na|ot|od|wid|do|u|ob|raz|roz|pro|pere|pod|pid|prи|s|sъ|wъ|иz|iz)?sra(?:cx|l|n)
+# ^(?:за|вы|па|на|ад|раз)?сра(?:ць|л|н)
+^(?:za|wy|pa|na|ad|raz)?sra(?:cx|l|n)
+# ^курв
+^kurw
