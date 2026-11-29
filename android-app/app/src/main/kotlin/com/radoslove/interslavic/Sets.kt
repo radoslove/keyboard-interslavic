@@ -126,13 +126,14 @@ object Alphabets {
 
     /**
      * Cards from script [from] to [to]: the letter in [to] on the front, in
-     * [from] as the answer. Letters sharing one sign (runic ᛁ = e i j, Morse
-     * c = č) make one card with every letter in the answer.
+     * [from] as the answer. Letters sharing one sign (runic ᛁ = e i j) make
+     * one card with ONE letter as the answer.
      */
     fun pair(lang: String, from: Script.Mode, to: Script.Mode): List<Pair<String, String>> {
         val letters = LETTERS[lang]?.split(' ') ?: return emptyList()
         if (from == to) return emptyList()
-        val by = LinkedHashMap<String, MutableList<String>>()
+        val by = LinkedHashMap<String, String>()
+        val row = Script.runeRow(to)
         // A letter with an accent that only borrows its base letter's sign
         // (runes: ą = ᛆ as a) is left out: "ᛆ a", not "ᛆ a / ą" (owner 261127:
         // no Polish diacritics). One with a sign of its own (Morse ą, the
@@ -147,10 +148,13 @@ object Alphabets {
             if (bl != l && bl in letters && render(bl, to, lang) == f) continue
             val b = render(l, from, lang) ?: continue
             if (f == b) continue
-            val list = by.getOrPut(f) { ArrayList() }
-            if (b !in list) list.add(b)
+            // One answer per sign, never "o / å" (owner 261129): a rune shared
+            // by several letters answers with the letter the keyboard reads it
+            // back as (young ᚬ = o, ᛁ = i), any other shared sign with its first.
+            val back = row?.let { Runes.decodeLossy(f, it) }
+            if (f !in by || (back != f && back == l)) by[f] = b
         }
-        return by.map { (f, bs) -> f to bs.joinToString(" / ") }
+        return by.toList()
     }
 
     /** For [lang]: (title, [(letter in the other script, letter)]) per script. */

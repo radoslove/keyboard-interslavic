@@ -374,7 +374,9 @@ internal fun SetupActivity.addScriptRow(root: LinearLayout, box: android.widget.
         Script.Mode.RUNES_E, Script.Mode.RUNES_B, Script.Mode.RUNES_A, Script.Mode.RUNES_F, Script.Mode.MORSE)
     val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
     val buttons = ArrayList<Button>()
-    fun shade(m: Script.Mode, on: Script.Mode) = if (m == on) 1f else if (m in own) 0.55f else 0.3f
+    // Every alphabet looks equally at hand (owner 261129: futhorc on Polish
+    // looked blocked); one the language lacks still switches the language.
+    fun shade(m: Script.Mode, on: Script.Mode) = if (m == on) 1f else 0.55f
     // The script the box is written in now; the text is rewritten from it.
     var shown = Script.chosen(this, lang)
     fun rewrite(to: Script.Mode) {
