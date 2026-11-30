@@ -102,6 +102,7 @@
   },
   "capitals": {
    "platforms": [
+    "android",
     "ios"
    ],
    "isv": "Velike litery: najprvo Shift, potom drži.",
@@ -204,6 +205,7 @@
   },
   "hold": {
    "platforms": [
+    "android",
     "ios"
    ],
    "isv": "drži",
@@ -367,6 +369,7 @@
   },
   "letters_head": {
    "platforms": [
+    "android",
     "ios"
    ],
    "isv": "Litery",
@@ -616,9 +619,10 @@
   },
   "on_head": {
    "platforms": [
+    "android",
     "ios"
    ],
-   "isv": "Vklučenje",
+   "isv": "Vključenje",
    "en": "Turn it on",
    "pl": "Włączenie",
    "nb": "Slå på tastaturet",
@@ -719,6 +723,7 @@
   },
   "privacy_head": {
    "platforms": [
+    "android",
     "ios"
    ],
    "isv": "Privatnost",
@@ -901,6 +906,7 @@
   },
   "script_pick": {
    "platforms": [
+    "android",
     "ios"
    ],
    "isv": "Latinica, kirilica ili glagolica",
@@ -1484,6 +1490,7 @@
   },
   "theme_pick": {
    "platforms": [
+    "android",
     "ios"
    ],
    "isv": "Tema klaviatury",
@@ -2566,6 +2573,86 @@
    "uk": "Торкнися слова, щоб його вчити:",
    "bg": "Докосни дума, за да я учиш:",
    "be": "Націсні на слова, каб яго вучыць:"
+  },
+  "step1_android": {
+   "platforms": [
+    "android"
+   ],
+   "isv": "Vključi Interslove v spisu klaviatur telefona",
+   "en": "Turn on Interslove in the phone's keyboard list",
+   "pl": "Włącz Interslove na liście klawiatur telefonu",
+   "nb": "Slå på Interslove i telefonens tastaturliste",
+   "cs": "Zapni Interslove v seznamu klávesnic telefonu",
+   "sk": "Zapni Interslove v zozname klávesníc telefónu",
+   "sl": "Vklopi Interslove na seznamu tipkovnic telefona",
+   "hr": "Uključi Interslove na popisu tipkovnica telefona",
+   "sr": "Uključi Interslove na listi tastatura telefona",
+   "bs": "Uključi Interslove na listi tastatura telefona",
+   "mk": "Вклучи го Interslove во листата со тастатури на телефонот",
+   "ru": "Включи Interslove в списке клавиатур телефона",
+   "uk": "Увімкни Interslove у списку клавіатур телефону",
+   "bg": "Включи Interslove в списъка с клавиатури на телефона",
+   "be": "Уключы Interslove у спісе клавіятур тэлефона"
+  },
+  "step2_android": {
+   "platforms": [
+    "android"
+   ],
+   "isv": "V polju za pisanje prěključi klaviaturu na Interslove",
+   "en": "In any text field switch the keyboard to Interslove",
+   "pl": "W dowolnym polu tekstowym przełącz klawiaturę na Interslove",
+   "nb": "Bytt til Interslove i et hvilket som helst tekstfelt",
+   "cs": "V libovolném textovém poli přepni klávesnici na Interslove",
+   "sk": "V ľubovoľnom textovom poli prepni klávesnicu na Interslove",
+   "sl": "V poljubnem besedilnem polju preklopi tipkovnico na Interslove",
+   "hr": "U bilo kojem tekstnom polju prebaci tipkovnicu na Interslove",
+   "sr": "U bilo kom polju za tekst prebaci tastaturu na Interslove",
+   "bs": "U bilo kojem polju za tekst prebaci tastaturu na Interslove",
+   "mk": "Во кое било поле за текст префрли ја тастатурата на Interslove",
+   "ru": "В любом текстовом поле переключи клавиатуру на Interslove",
+   "uk": "У будь-якому текстовому полі перемкни клавіатуру на Interslove",
+   "bg": "Във всяко текстово поле превключи клавиатурата на Interslove",
+   "be": "У любым тэкставым полі пераключы клавіятуру на Interslove"
+  },
+  "btn_ime_list": {
+   "platforms": [
+    "android"
+   ],
+   "isv": "Spis klaviatur",
+   "en": "Keyboard list",
+   "pl": "Lista klawiatur",
+   "nb": "Tastaturlisten",
+   "cs": "Seznam klávesnic",
+   "sk": "Zoznam klávesníc",
+   "sl": "Seznam tipkovnic",
+   "hr": "Popis tipkovnica",
+   "sr": "Lista tastatura",
+   "bs": "Lista tastatura",
+   "mk": "Листа со тастатури",
+   "ru": "Список клавиатур",
+   "uk": "Список клавіатур",
+   "bg": "Списък с клавиатури",
+   "be": "Спіс клавіятур"
+  },
+  "btn_ime_pick": {
+   "platforms": [
+    "android"
+   ],
+   "isv": "Izberi klaviaturu",
+   "en": "Choose the keyboard",
+   "pl": "Wybierz klawiaturę",
+   "nb": "Velg tastatur",
+   "cs": "Vyber klávesnici",
+   "sk": "Vyber klávesnicu",
+   "sl": "Izberi tipkovnico",
+   "hr": "Odaberi tipkovnicu",
+   "sr": "Izaberi tastaturu",
+   "bs": "Odaberi tastaturu",
+   "mk": "Избери тастатура",
+   "ru": "Выбери клавиатуру",
+   "uk": "Вибери клавіатуру",
+   "bg": "Избери клавиатура",
+   "be": "Выберы клавіятуру"
   }
  }
 }

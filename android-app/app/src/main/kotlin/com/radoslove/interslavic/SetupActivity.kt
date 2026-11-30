@@ -41,6 +41,26 @@ class SetupActivity : Activity() {
     private lateinit var logBox: LinearLayout
     private lateinit var logCount: TextView
     private var versionTaps = 0
+    private var stepOn: TextView? = null
+    private var stepPick: TextView? = null
+
+    /** The two steps of turning the keyboard on, ✓ when the system says so. */
+    private fun refreshOn() {
+        val on1 = stepOn ?: return
+        // Through the InputMethodManager: since targetSdk 34 the raw setting
+        // `enabled_input_methods` throws SecurityException (3.12.72 crashed).
+        val imm = getSystemService(INPUT_METHOD_SERVICE) as android.view.inputmethod.InputMethodManager
+        val enabled = try { imm.enabledInputMethodList.any { it.packageName == packageName } }
+            catch (_: Exception) { false }
+        val picked = try {
+            if (android.os.Build.VERSION.SDK_INT >= 34)
+                imm.currentInputMethodInfo?.packageName == packageName
+            else (android.provider.Settings.Secure.getString(contentResolver,
+                android.provider.Settings.Secure.DEFAULT_INPUT_METHOD) ?: "").startsWith("$packageName/")
+        } catch (_: Exception) { false }
+        on1.text = "1. ${t("step1_android")}" + if (enabled) "  ✓" else ""
+        stepPick?.text = "2. ${t("step2_android")}" + if (picked) "  ✓" else ""
+    }
     private lateinit var ui: String
 
     /** The screen follows the SAME choice the keyboard draws by, not the
@@ -94,10 +114,144 @@ class SetupActivity : Activity() {
         // four screen languages, and the `.debug` suffix is itself the answer to
         // "is this the test build or the published one?".
 
-        section(root, "title", null)
-        root.addView(body(t("intro")))
-        glossOf("intro")?.let { root.addView(gloss(it)) }
+        // The order of iOS 1.0 (5) (owner 261130: everything as on the
+        // iPhone where Android allows it): the letters under a hold, Polish
+        // in Glagolitic, one block of pickers, collecting words; what only
+        // Android has (languages ticked here, QWERTZ, sounds, the space,
+        // capitals) after it; privacy last. No title or intro on top: the
+        // tab's name is already in the bar.
+        val prefs = getSharedPreferences("isv_collector", MODE_PRIVATE)
+        val hasScripts = Lang.ISV in Lang.ALL
 
+        // Turning it on, first as on iOS (`on_head`), in Android's two steps:
+        // on in the phone's keyboard list, then picked in a text field. Each
+        // step has its button and gets a ✓ once done (`refreshOn`).
+        if (t("step1_android") != "step1_android") {
+            section(root, "on_head", null)
+            stepOn = body("")
+            root.addView(stepOn)
+            root.addView(Button(this).apply {
+                text = t("btn_ime_list")
+                setOnClickListener {
+                    try { startActivity(Intent(android.provider.Settings.ACTION_INPUT_METHOD_SETTINGS)) }
+                    catch (_: android.content.ActivityNotFoundException) {}
+                }
+            })
+            stepPick = body("")
+            root.addView(stepPick)
+            root.addView(Button(this).apply {
+                text = t("btn_ime_pick")
+                setOnClickListener {
+                    (getSystemService(INPUT_METHOD_SERVICE) as android.view.inputmethod.InputMethodManager)
+                        .showInputMethodPicker()
+                }
+            })
+            refreshOn()
+        }
+
+        // Letters with a mark sit under the plain letter (iOS `letters_head`).
+        if (hasScripts && t("letters_head") != "letters_head") {
+            section(root, "letters_head", null)
+            for ((base, marked) in listOf("c" to "č", "s" to "š", "z" to "ž", "e" to "ě",
+                                          "d" to "dž", "l" to "lj", "n" to "nj")) {
+                root.addView(LinearLayout(this).apply {
+                    orientation = LinearLayout.HORIZONTAL
+                    gravity = Gravity.CENTER_VERTICAL
+                    addView(TextView(this@SetupActivity).apply {
+                        text = "${t("hold")} $base"
+                        typeface = android.graphics.Typeface.MONOSPACE
+                        textSize = 17f
+                        setTextColor(cText)
+                    }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+                    addView(TextView(this@SetupActivity).apply {
+                        text = marked
+                        textSize = 24f
+                        typeface = android.graphics.Typeface.DEFAULT_BOLD
+                        setTextColor(cText)
+                    })
+                })
+            }
+            root.addView(body(t("capitals")))
+        }
+
+        // Polish in Glagolitic: how the add-on alphabet types (iOS 0.6.30). The
+        // text exists in Polish only, so the section shows on a Polish screen.
+        if (ui == "pl" && Lang.PL in Lang.ALL && t("glag_pl_head") != "glag_pl_head") {
+            section(root, "glag_pl_head", "glag_pl_body")
+        }
+
+        // One block, as on iOS: the app's language, the script, the theme -
+        // each a row with its value and a mark on the right, a list on tap.
+        if (Ui.PICK.isNotEmpty()) {
+            val now = Ui.chosen(this)
+            val codes = listOf("") + Ui.PICK.map { it.first }
+            val names = listOf(t("theme_auto")) + Ui.PICK.map { it.second }
+            root.addView(pickRow(t("ui_lang_pick"), names, codes.indexOf(now).coerceAtLeast(0)) { k ->
+                if (codes[k] != now) { Ui.choose(this, codes[k]); recreate() }
+            })
+        }
+        if (hasScripts) {
+            val modes = listOf(Script.Mode.LATIN to "s_latin", Script.Mode.CYRILLIC to "s_cyrillic",
+                               Script.Mode.GLAGOLITIC to "s_glagolitic")
+            val cur = prefs.getString("script", "latin")
+            root.addView(pickRow(t("script_pick"), modes.map { t(it.second) },
+                modes.indexOfFirst { it.first.name.lowercase() == cur }.coerceAtLeast(0)) { k ->
+                Script.setMode(this, modes[k].first)
+            })
+        }
+        val themes = listOf(Theme.AUTO to "theme_auto", Theme.LIGHT to "theme_light", Theme.DARK to "theme_dark")
+        root.addView(pickRow(t("theme_pick"), themes.map { t(it.second) },
+            themes.indexOfFirst { it.first == Theme.choice(this) }.coerceAtLeast(0)) { k ->
+            Theme.set(this, themes[k].first)
+            // The screen is drawn from `dark`, read in onCreate: without this
+            // the keyboard went dark and the screen around it stayed light.
+            if (Theme.isDark(this) != dark) recreate()
+        })
+
+        // Collecting words: one section, both switches with their notes, the
+        // queue and the two buttons (iOS).
+        section(root, "collect_head", null)
+        root.addView(Switch(this).apply {
+            text = labelled("collect_sw")
+            textSize = 17f
+            isChecked = Collector.isEnabled(this@SetupActivity)
+            setOnCheckedChangeListener { _, on ->
+                Collector.setEnabled(this@SetupActivity, on)
+                refreshStatus()
+            }
+        })
+        root.addView(body(t("collect_body")))
+        glossOf("collect_body")?.let { if (it != t("collect_body")) root.addView(gloss(it)) }
+        root.addView(Switch(this).apply {
+            text = labelled("pop_sw")
+            textSize = 17f
+            isChecked = Popularity.isEnabled(this@SetupActivity)
+            setOnCheckedChangeListener { _, on ->
+                Popularity.setEnabled(this@SetupActivity, on)
+                refreshStatus()
+            }
+        })
+        root.addView(body(t("pop_body")))
+        glossOf("pop_body")?.let { if (it != t("pop_body")) root.addView(gloss(it)) }
+        status = body("")
+        root.addView(status)
+
+        root.addView(Button(this).apply {
+            text = button("btn_batch")
+            setOnClickListener { exportBatch() }
+        })
+        root.addView(Button(this).apply {
+            text = labelled("btn_clear")
+            setOnClickListener {
+                Collector.clear(this@SetupActivity)
+                refreshStatus()
+                toast(t("t_cleared"))
+            }
+        })
+
+
+        // Only on Android: the languages ticked here, QWERTY or QWERTZ, the
+        // marks counted, sounds, the space, capitals.
         // Languages: ticked HERE (and in the keyboard's own panel), one
         // keyboard in the system (parity with iOS 0.6.3).
         // At least one stays ticked.
@@ -119,101 +273,6 @@ class SetupActivity : Activity() {
             langBoxes[lang] = box
             root.addView(box)
         }
-
-        // The app's own language: the screen everything else is read in (iOS
-        // 261118). "Automatic" keeps the old way: the keyboard's language, else the phone's.
-        if (Ui.PICK.isNotEmpty()) {
-            section(root, "ui_lang_pick", null)
-            val now = Ui.chosen(this)
-            root.addView(Button(this).apply {
-                isAllCaps = false
-                textSize = 17f
-                gravity = Gravity.START or Gravity.CENTER_VERTICAL
-                text = (Ui.PICK.firstOrNull { it.first == now }?.second ?: t("theme_auto")) + "  ▾"
-                setOnClickListener {
-                    val codes = listOf("") + Ui.PICK.map { it.first }
-                    val labels = (listOf(t("theme_auto")) + Ui.PICK.map { it.second }).toTypedArray()
-                    android.app.AlertDialog.Builder(this@SetupActivity)
-                        .setSingleChoiceItems(labels, codes.indexOf(now).coerceAtLeast(0)) { dlg, k ->
-                            dlg.dismiss()
-                            if (codes[k] != now) { Ui.choose(this@SetupActivity, codes[k]); recreate() }
-                        }.show()
-                }
-            })
-        }
-
-        val hasScripts = Lang.ISV in Lang.ALL
-        if (hasScripts) section(root, "script_head", "script_body")
-        val scripts = listOf(
-            Script.Mode.LATIN to "s_latin",
-            Script.Mode.CYRILLIC to "s_cyrillic",
-            Script.Mode.GLAGOLITIC to "s_glagolitic",
-        )
-        val prefs = getSharedPreferences("isv_collector", MODE_PRIVATE)
-        val current = prefs.getString("script", "latin")
-        if (hasScripts) root.addView(RadioGroup(this).apply {
-            for ((mode, key) in scripts) {
-                addView(RadioButton(this@SetupActivity).apply {
-                    id = android.view.View.generateViewId()
-                    text = labelled(key)
-                    textSize = 17f
-                    isChecked = mode.name.lowercase() == current
-                    setOnClickListener { Script.setMode(this@SetupActivity, mode) }
-                })
-            }
-        })
-
-        // Polish in Glagolitic: how the add-on alphabet types (iOS 0.6.30). The
-        // text exists in Polish only, so the section shows on a Polish screen.
-        if (ui == "pl" && Lang.PL in Lang.ALL && t("glag_pl_head") != "glag_pl_head") {
-            section(root, "glag_pl_head", "glag_pl_body")
-        }
-
-        section(root, "collect_head", "collect_body")
-        root.addView(Switch(this).apply {
-            text = labelled("collect_sw")
-            textSize = 17f
-            isChecked = Collector.isEnabled(this@SetupActivity)
-            setOnCheckedChangeListener { _, on ->
-                Collector.setEnabled(this@SetupActivity, on)
-                refreshStatus()
-            }
-        })
-
-        section(root, "pop_head", "pop_body")
-        root.addView(Switch(this).apply {
-            text = labelled("pop_sw")
-            textSize = 17f
-            isChecked = Popularity.isEnabled(this@SetupActivity)
-            setOnCheckedChangeListener { _, on ->
-                Popularity.setEnabled(this@SetupActivity, on)
-                refreshStatus()
-            }
-        })
-
-        // The user's own words (the `＋ word` chip) moved to the learning tab:
-        // they gather where they are reviewed.
-
-        // Light or dark keyboard; automatic follows the phone.
-        section(root, "theme_head", null)
-        val theme = Theme.choice(this)
-        root.addView(RadioGroup(this).apply {
-            for ((value, key) in listOf(Theme.AUTO to "theme_auto", Theme.LIGHT to "theme_light", Theme.DARK to "theme_dark")) {
-                addView(RadioButton(this@SetupActivity).apply {
-                    id = android.view.View.generateViewId()
-                    text = labelled(key)
-                    textSize = 17f
-                    isChecked = value == theme
-                    setOnClickListener {
-                        Theme.set(this@SetupActivity, value)
-                        // The screen is drawn from `dark`, which is read in
-                        // onCreate - without this the keyboard went dark and
-                        // the screen around the radio stayed light.
-                        if (Theme.isDark(this@SetupActivity) != dark) recreate()
-                    }
-                })
-            }
-        })
 
         // QWERTY or QWERTZ per language; the default is that language's own
         // keyboards. Read when the keyboard next draws.
@@ -270,25 +329,10 @@ class SetupActivity : Activity() {
             }
         })
 
-        status = body("")
-        root.addView(status)
-
-        root.addView(Button(this).apply {
-            text = button("btn_batch")
-            setOnClickListener { exportBatch() }
-        })
-        root.addView(Button(this).apply {
-            text = labelled("btn_clear")
-            setOnClickListener {
-                Collector.clear(this@SetupActivity)
-                refreshStatus()
-                toast(t("t_cleared"))
-            }
-        })
-
         // The privacy policy, linked from inside the app as Google Play asks
         // ("on your store listing and within your app", 2026-11-18). The page
         // opens in the browser: the keyboard itself has no network permission.
+        section(root, "privacy_head", null)
         root.addView(Button(this).apply {
             text = t("privacy_link")
             setOnClickListener { openPrivacyPolicy() }
@@ -441,6 +485,7 @@ class SetupActivity : Activity() {
             Popularity.clear(this)
         }
         refreshStatus()
+        refreshOn()
         refreshLangs()
         learnRefresh()
         refreshLog()
@@ -465,6 +510,41 @@ class SetupActivity : Activity() {
     private fun glossOf(key: String) = Ui.gloss(ui, key)
 
     /** `ms` shows `Interslavic (English)`, the other languages their text alone. */
+    /** A row as an iOS Picker: label left, value and a mark right; a tap
+     *  opens the list (owner 261130: the script "with the slider on the right"). */
+    private fun pickRow(label: String, values: List<String>, at: Int, onPick: (Int) -> Unit): View {
+        var sel = at
+        val pad = (12 * resources.displayMetrics.density).toInt()
+        val value = TextView(this).apply {
+            text = values[sel] + "  ▾"
+            textSize = 17f
+            setTextColor(cBody)
+        }
+        return LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            setPadding(0, pad, 0, pad)
+            isClickable = true
+            val tv = android.util.TypedValue()
+            context.theme.resolveAttribute(android.R.attr.selectableItemBackground, tv, true)
+            setBackgroundResource(tv.resourceId)
+            addView(TextView(this@SetupActivity).apply {
+                text = label
+                textSize = 17f
+                setTextColor(cText)
+            }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+            addView(value)
+            setOnClickListener {
+                android.app.AlertDialog.Builder(this@SetupActivity)
+                    .setTitle(label)
+                    .setSingleChoiceItems(values.toTypedArray(), sel) { dlg, k ->
+                        dlg.dismiss()
+                        if (k != sel) { sel = k; value.text = values[k] + "  ▾"; onPick(k) }
+                    }.show()
+            }
+        }
+    }
+
     private fun labelled(key: String, sep: String = " "): String =
         glossOf(key)?.let { "${t(key)}$sep($it)" } ?: t(key)
 
