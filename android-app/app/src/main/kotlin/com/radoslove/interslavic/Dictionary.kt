@@ -343,6 +343,10 @@ object Dictionary {
     // has no case: read the letter case-blind, German only, so nothing
     // changes for the languages that were here before (2026-11-14).
     val c = if (current in Lang.CASED) c0.lowercaseChar() else c0
+    // ЙЦУКЕН (261201): a letter with a key of its own there stays itself, and
+    // a few held letters sit on another key than in the phonetic grid.
+    foldOverride[c]?.let { return it }
+    if (c in ownKeys) return c
     return when (c) {
         'č', 'ć' -> 'c'; 'š', 'ś' -> 's'; 'ž', 'ż', 'ź' -> 'z'; 'ě', 'ę', 'é', 'è', 'ê' -> 'e'
         'ą', 'à', 'á' -> 'a'; 'ł', 'ľ', 'ĺ' -> 'l'; 'ń', 'ň' -> 'n'; 'ó', 'ò', 'ô' -> 'o'
@@ -529,14 +533,22 @@ object Dictionary {
      * gate anyway, so walking them in index order gives the same candidates in
      * the same order.
      */
-    private class StartIndex(val list: Array<Entry>, val digraphs: Boolean, val ja: Boolean, val byKey: Map<Char, IntArray>)
+    private class StartIndex(val list: Array<Entry>, val digraphs: Boolean, val ja: Boolean,
+                             val own: Set<Char>, val byKey: Map<Char, IntArray>)
+
+    /** ЙЦУКЕН (261201, set by KeyboardView): the keys of the grid in force -
+     *  only for a national Cyrillic grid, empty for every phonetic one - and
+     *  the held letters that fold elsewhere there (Russian ъ on ь, Ukrainian ґ
+     *  on г). [foldBase] reads both; the start index is rebuilt when they change. */
+    @Volatile var ownKeys: Set<Char> = emptySet()
+    @Volatile var foldOverride: Map<Char, Char> = emptyMap()
     /** One per loaded list (arrays hash by identity), so switching languages
      *  with the space bar never rebuilds; built on the load thread. */
     private val startIndexes = java.util.Collections.synchronizedMap(HashMap<Array<Entry>, StartIndex>())
 
     private fun startIndexFor(arr: Array<Entry>): StartIndex {
         val have = startIndexes[arr]
-        if (have != null && have.digraphs == digraphKeys && have.ja == jaKey) return have
+        if (have != null && have.digraphs == digraphKeys && have.ja == jaKey && have.own == ownKeys) return have
         val tmp = HashMap<Char, ArrayList<Int>>()
         for (i in arr.indices) {
             val w = arr[i].word
@@ -550,7 +562,7 @@ object Dictionary {
                 if (u != a && u != b) tmp.getOrPut(u) { ArrayList() }.add(i)
             }
         }
-        val built = StartIndex(arr, digraphKeys, jaKey, tmp.mapValues { it.value.toIntArray() })
+        val built = StartIndex(arr, digraphKeys, jaKey, ownKeys, tmp.mapValues { it.value.toIntArray() })
         startIndexes[arr] = built
         return built
     }

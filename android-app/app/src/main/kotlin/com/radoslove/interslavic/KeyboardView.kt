@@ -1086,6 +1086,10 @@ class KeyboardView(
         // over l/n, v over button w ([computeCenters]).
         isvGlag = Layout.isvGlag(script, lang)
         Dictionary.jaKey = isvGlag
+        // ЙЦУКЕН (261201): the decoder folds onto the national grid's keys.
+        val national = qwertz && Layout.jcukenOffered(lang)
+        Dictionary.ownKeys = if (national) Layout.jcukenKeys(lang) else emptySet()
+        Dictionary.foldOverride = if (national) Layout.jcukenFold(lang) else emptyMap()
         Layout.letterRows(lang, script, qwertz).forEachIndexed { index, row ->
             val rv = makeRow()
             val pad = (full[index].length - row.length) / 2f
@@ -1398,7 +1402,7 @@ class KeyboardView(
             header(pt("layout_head"))
             val z = KeyRows.isQwertz(context, lang)
             choices(listOf(
-                Triple("QWERTY", !z, { KeyRows.set(context, lang, false); render() }),
+                Triple(KeyRows.defaultName(lang), !z, { KeyRows.set(context, lang, false); render() }),
                 Triple(KeyRows.nationalName(lang), z, { KeyRows.set(context, lang, true); render() }),
             ))
         }
@@ -1846,7 +1850,8 @@ class KeyboardView(
             (latin && Script.offered(lang).contains(Script.Mode.CYRILLIC) && Script.runes(context) == null &&
                 !Script.morse(context))
         fun holdItems(up: Boolean): List<String> =
-            Layout.variants(ch, up, lang, latin, titlo, Script.runes(context)) +
+            Layout.variants(ch, up, lang, latin, titlo, Script.runes(context),
+                KeyRows.isQwertz(context, lang)) +
                 (if (oldCyr) Layout.oldCyrillic(Script.out(context, ch.toString()), up) else emptyList())
         val holds = holdItems(false).isNotEmpty()
         val flickThreshold = dp(22)

@@ -232,7 +232,12 @@ object Layout {
 
     /** Width of shift and of backspace in the third letter row. */
     fun row3Side(lang: String, national: Boolean): Float =
-        if (lang == Lang.FR && national) 2f else 1.5f
+        when {
+            lang == Lang.FR && national -> 2f
+            // ЙЦУКЕН: 1 + 9 + 1 = 11, the width of the rows above.
+            national && jcukenOffered(lang) -> 1f
+            else -> 1.5f
+        }
 
     private val deQwertzRows: List<String> = listOf(
         "qwertzuiopü",
@@ -394,11 +399,59 @@ object Layout {
         "yxcvbnm",
     )
 
+    /**
+     * ЙЦУКЕН, the national grid (owner 261201), a second layout next to the
+     * phonetic one for Russian, Ukrainian and Belarusian. Rows from
+     * xkeyboard-config `symbols/ru`, `ua`, `by` (basic blocks), 11 / 11 / 9:
+     * the 12th column a phone has no room for goes under the hold of its
+     * analogous letter (owner: "pod analogicznymi literami") - Russian ъ under
+     * ь, Ukrainian ї under і, Belarusian ' under ь; ё under е and Ukrainian ґ
+     * under г as on every national keyboard. Written in Cyrillic and turned
+     * into the keyboard's internal Latin through the language's own table, so
+     * the wordlist, the decoder and [keyText] see the same letters as in the
+     * phonetic grid - only the key positions differ.
+     */
+    private val JCUKEN_CYR: Map<String, List<String>> = mapOf(
+        Lang.RU to listOf("йцукенгшщзх", "фывапролджэ", "ячсмитьбю"),
+        Lang.UK to listOf("йцукенгшщзх", "фівапролджє", "ячсмитьбю"),
+        Lang.BE to listOf("йцукенгшўзх", "фывапролджэ", "ячсмітьбю"),
+    )
+    /** Held letters of the national grid, in Cyrillic: key letter -> holds. */
+    private val JCUKEN_HOLDS_CYR: Map<String, Map<String, List<String>>> = mapOf(
+        Lang.RU to mapOf("е" to listOf("ё"), "ь" to listOf("ъ")),
+        Lang.UK to mapOf("і" to listOf("ї"), "г" to listOf("ґ"), "ь" to listOf("'")),
+        Lang.BE to mapOf("е" to listOf("ё"), "ь" to listOf("'")),
+    )
+
+    fun jcukenOffered(lang: String) = lang in JCUKEN_CYR
+
+    private fun internal(cyr: String, lang: String) =
+        if (cyr == "'") cyr else Script.back(cyr, Script.Mode.CYRILLIC, lang)
+
+    private val jcukenRowsCache = HashMap<String, List<String>>()
+    fun jcukenRows(lang: String): List<String> = synchronized(jcukenRowsCache) {
+        jcukenRowsCache.getOrPut(lang) { JCUKEN_CYR.getValue(lang).map { internal(it, lang) } }
+    }
+
+    /** Internal key -> its holds in the national grid. */
+    fun jcukenHolds(lang: String): Map<Char, List<String>> =
+        JCUKEN_HOLDS_CYR[lang].orEmpty().entries.associate { (k, v) ->
+            internal(k, lang).single() to v.map { internal(it, lang) }
+        }
+
+    /** What the decoder needs for the national grid: its keys, and each held
+     *  letter folded onto the key it is held on. */
+    fun jcukenKeys(lang: String): Set<Char> = jcukenRows(lang).joinToString("").toSet()
+    fun jcukenFold(lang: String): Map<Char, Char> = buildMap {
+        for ((k, hs) in jcukenHolds(lang)) for (h in hs) if (h.length == 1 && h != "'") put(h[0], k)
+    }
+
     fun letterRows(
         lang: String,
         script: Script.Mode = Script.Mode.LATIN,
         qwertz: Boolean = false,
     ): List<String> = when {
+        qwertz && jcukenOffered(lang) -> jcukenRows(lang)
         lang == Lang.DE -> if (qwertz) deQwertzRows else deQwertyRows
         lang == Lang.ES -> esRows
         lang == Lang.FR -> if (qwertz) frAzertyRows else latinRows
@@ -532,7 +585,8 @@ object Layout {
      * Latin letters in the middle of the other script.
      */
     fun variants(key: Char, uppercase: Boolean, lang: String, latin: Boolean,
-                 titlo: Boolean = false, runes: Runes.Row? = null): List<String> {
+                 titlo: Boolean = false, runes: Runes.Row? = null,
+                 national: Boolean = false): List<String> {
         // Runes (261201): the row's own held runes first, then the letters -
         // but a letter that comes out as the key's own rune (é è ê on `e` are
         // all ᛖ) or as a rune already offered is the same sign twice: dropped.
@@ -549,7 +603,10 @@ object Layout {
             return polishGlagHolds[key].orEmpty().map { cased(it, uppercase) } +
                 titloItems(key, uppercase, lang, titlo)
         }
-        val mine = own(lang)[key].orEmpty()
+        // ЙЦУКЕН: its own holds - in the phonetic grid щ э ь sit under ш е б,
+        // here they are keys (261201).
+        val mine = if (national && jcukenOffered(lang)) jcukenHolds(lang)[key].orEmpty()
+            else own(lang)[key].orEmpty()
         if (!latin && titlo && key.isLetter()) {
             // Interslavic Glagolitic 261124 (iOS 0593919): lj nj first under l n,
             // dzelo first under d, ḍ (a d that stays apart from a z) last.
@@ -628,11 +685,21 @@ object KeyRows {
 
     /** The name of the NATIONAL layout the switch turns on: QWERTZ, or AZERTY
      *  for French. The stored flag stays "qwertz" - it means "national". */
-    fun nationalName(lang: String) = if (lang == Lang.FR) "AZERTY" else "QWERTZ"
+    fun nationalName(lang: String) = when {
+        lang == Lang.FR -> "AZERTY"
+        Layout.jcukenOffered(lang) -> "ЙЦУКЕН"
+        else -> "QWERTZ"
+    }
 
-    /** Languages where the choice exists at all. */
+    /** The phonetic grid's name where the other choice is ЙЦУКЕН. */
+    /** ...named after its own first six keys: ЯШЕРТЫ (ru), ЯШЕРТИ (uk), ЯВЕРТЫ (be). */
+    fun defaultName(lang: String) =
+        if (Layout.jcukenOffered(lang)) Script.convert("qwerty", Script.Mode.CYRILLIC, lang).uppercase() else "QWERTY"
+
+    /** Languages where the choice exists at all (ЙЦУКЕН: ru uk be, 261201). */
     fun offered(lang: String) =
-        lang != Lang.NB && lang != Lang.ISC && lang != Lang.ES && lang !in Lang.SINGLE_LETTER_KEYS
+        lang != Lang.NB && lang != Lang.ISC && lang != Lang.ES &&
+            (lang !in Lang.SINGLE_LETTER_KEYS || Layout.jcukenOffered(lang))
 
     private const val PREFS = "isv_collector"
     private fun key(lang: String) = "qwertz_$lang"

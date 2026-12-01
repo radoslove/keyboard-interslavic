@@ -126,9 +126,34 @@ ROWS = (["qwertzuiop", "asdfghjkl", "xcvbnm"] if MK
         else ["qwertzuiop", "asdfghjkl", "xcvbnm"] if SR_CYRL
         else ["qwertyuiop", "asdfghjkl", "zcvbnm"])
 
+# ЙЦУКЕН (261201, SWIPE_ROWS=jcuken, ru uk be): the national grid, 11 / 11 / 9,
+# written in Cyrillic and turned into the internal Latin through the language's
+# own table - mirrors Layout.JCUKEN_CYR / JCUKEN_HOLDS_CYR. Every letter on its
+# own key except the held ones (ё on е, ъ on ь, ї on і, ґ on г).
+JCUKEN = RU and os.environ.get("SWIPE_ROWS", "") == "jcuken"
+JCUKEN_CYR = {
+    "ru": ["йцукенгшщзх", "фывапролджэ", "ячсмитьбю"],
+    "uk": ["йцукенгшщзх", "фівапролджє", "ячсмитьбю"],
+    "be": ["йцукенгшўзх", "фывапролджэ", "ячсмітьбю"],
+}
+JCUKEN_HELD = {"ru": {"ё": "е", "ъ": "ь"}, "uk": {"ї": "і", "ґ": "г"}, "be": {"ё": "е"}}
+if JCUKEN:
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import build_cyrillic_wordlist as _bcw
+    _T = _bcw.TABLES[LANG]
+    ROWS = ["".join(_T[c] for c in row) for row in JCUKEN_CYR[LANG]]
+
 
 def build_centers():
     c = {}
+    if JCUKEN:
+        # 11 keys fill rows 0 and 1; row 2 is shift 1 + 9 + backspace 1 = 11.
+        for r, row in enumerate(ROWS[:2]):
+            for i, ch in enumerate(row):
+                c[ch] = ((i + 0.5) * BOARD_W / 11.0, (r + 0.5) * KEY_H)
+        for i, ch in enumerate(ROWS[2]):
+            c[ch] = ((1.0 + i + 0.5) * BOARD_W / 11.0, 2.5 * KEY_H)
+        return c
     if DE or ES or (FR and AZERTY):
         side = 2.0 if FR else 1.5
         for r, row in enumerate(ROWS[:2]):
@@ -201,6 +226,15 @@ if LANG == "de":
     for _ch in "äöü":
         _FOLD[_ch] = _ch
     _FOLD["ß"] = "s"
+
+
+if JCUKEN:
+    # A letter with a key of its own stays itself; a held one folds onto the
+    # key it is held on (mirrors Dictionary.ownKeys / foldOverride).
+    for _ch in "".join(ROWS):
+        _FOLD[_ch] = _ch
+    for _held, _on in JCUKEN_HELD[LANG].items():
+        _FOLD[_T[_held]] = _T[_on]
 
 
 def fold(ch):
