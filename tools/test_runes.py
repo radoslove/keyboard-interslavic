@@ -13,6 +13,9 @@ Checks, row by row:
 * back       every single rune a row writes has a letter in BACK_ORDER, so
              text the keyboard did not write reads back as letters;
 * labels     the row labels differ from each other;
+* holds      the futhorc's held runes (Runes.FUTHORC_HOLDS) equal the canon's
+             "Holds" table, are in the block, and none of them is already a
+             letter's rune in that row (it would be the same sign twice);
 * parity     Kotlin and Swift tables, labels and back orders are identical for
              every row both have; a row only Kotlin has must be listed in
              IOS_PENDING (and the gate fails once Swift has it but differs).
@@ -59,7 +62,12 @@ def kt_data(src):
             tables[r] = dict(re.findall(r"'(.)' to \"([^\"]+)\"", m.group(1)))
     labels = {r.lower(): v for r, v in re.findall(r"Row\.([A-Z]+) -> \"([^\"]+)\"", src)}
     back = {r.lower(): v for r, v in re.findall(r"Row\.([A-Z]+) to \"([^\"]+)\"", src)}
-    return {"tables": tables, "labels": labels, "back": back}
+    holds = {}
+    m = re.search(r"private val FUTHORC_HOLDS = mapOf\((.*?)\n    \)", src, re.S)
+    if m:
+        for k, lst in re.findall(r"'(.)' to listOf\(([^)]*)\)", m.group(1)):
+            holds[k] = re.findall(r'"([^"]+)"', lst)
+    return {"tables": tables, "labels": labels, "back": back, "holds": holds}
 
 
 def swift_data(src):
@@ -80,7 +88,14 @@ def canon_data(texts):
         rows = {}
         for part in re.split(r"^## Row `", text, flags=re.M)[1:]:
             name = part.split("`", 1)[0]
-            rows[name] = dict(re.findall(r"^\| (\S) \| (\S+) \| U\+", part, re.M))
+            body = part.split("\n## ", 1)[0]   # the row's own table, not the Holds after it
+            rows[name] = dict(re.findall(r"^\| (\S) \| (\S+) \| U\+", body, re.M))
+        for part in re.split(r"^## Holds `", text, flags=re.M)[1:]:
+            name = part.split("`", 1)[0]
+            h = {}
+            for k, r in re.findall(r"^\| (\S) \| (\S) \| U\+", part.split("\n## ", 1)[0], re.M):
+                h.setdefault(k, []).append(r)
+            rows["holds_" + name] = h
         out[lang] = rows
     return out
 
@@ -121,6 +136,16 @@ def check(kt, sw, canon):
             elif c != t.get(r):
                 diff = sorted(k for k in set(c) | set(t.get(r, {})) if c.get(k) != t.get(r, {}).get(k))
                 errs.append(f"canon {lang} {r}: code differs at {''.join(diff)}")
+    holds = kt.get("holds", {})
+    if holds != canon.get("en", {}).get("holds_futhorc"):
+        errs.append(f"holds: kotlin {holds} != canon {canon.get('en', {}).get('holds_futhorc')}")
+    letter_runes = set(t.get("futhorc", {}).values())
+    for k, runes in holds.items():
+        for h in runes:
+            if len(h) != 1 or not 0x16A0 <= ord(h) <= 0x16EA:
+                errs.append(f"holds block: {k} -> {h!r}")
+            if h in letter_runes:
+                errs.append(f"holds: {h} under {k} is already a letter's rune in futhorc")
     for r in ROWS:
         if r not in sw["tables"]:
             if r not in IOS_PENDING:
@@ -145,8 +170,13 @@ def negative(kt, sw, canon):
     def m_parity(k, s, c): s["tables"]["elder"]["j"] = "ᛄ"
     def m_canon(k, s, c): c["en"]["futhorc"]["j"] = "ᛄ"
     def m_pending(k, s, c): s["tables"]["futhorc"] = dict(k["tables"]["futhorc"], j="ᛄ")
+    def m_hold_canon(k, s, c): k["holds"]["t"] = ["ᛞ"]
+    def m_hold_dup(k, s, c):
+        k["holds"]["a"] = ["ᚪ"]
+        c["en"]["holds_futhorc"]["a"] = ["ᚪ"]
     missed = []
-    for f in (m_remove, m_block, m_collide, m_back, m_label, m_parity, m_canon, m_pending):
+    for f in (m_remove, m_block, m_collide, m_back, m_label, m_parity, m_canon, m_pending,
+              m_hold_canon, m_hold_dup):
         k, s, c = copy.deepcopy(kt), copy.deepcopy(sw), copy.deepcopy(canon)
         f(k, s, c)
         if not check(k, s, c):
@@ -169,7 +199,8 @@ def main():
         print("note: iOS still lacks", ", ".join(pend), "(port due on iOS)")
     if errs or missed:
         sys.exit(1)
-    print(f"ok runes: {len(kt['tables'])} rows, canon {sorted(LANG_ROWS)}, 8/8 negative controls fired")
+    print(f"ok runes: {len(kt['tables'])} rows, canon {sorted(LANG_ROWS)}, 10/10 negative controls fired, "
+          f"{sum(map(len, kt['holds'].values()))} held runes")
 
 
 if __name__ == "__main__":

@@ -94,6 +94,31 @@ Anglo-Saxon futhorc, c. 400-1100.
 | ä | ᚫ | U+16AB | AESC |
 | ö | ᚯ | U+16AF | OE |
 
+## Holds `futhorc`
+
+Futhorc runes that stand for no single modern letter (owner 2026-12-01). They sit
+under the hold of the key of their main letter, are typed as themselves, never take
+part in a glide or the word list, and read back as themselves (no Latin letter).
+Two under one key are listed in the order the hold popup shows them.
+
+| key | rune | code point | Unicode name |
+|---|---|---|---|
+| t | ᚦ | U+16A6 | THURISAZ THURS THORN |
+| n | ᛝ | U+16DD | ING |
+| e | ᛠ | U+16E0 | EAR |
+| e | ᛇ | U+16C7 | IWAZ EOH |
+| i | ᛡ | U+16E1 | IOR |
+| o | ᛟ | U+16DF | OTHALAN ETHEL O |
+| s | ᛥ | U+16E5 | STAN |
+| s | ᛋ | U+16CB | SIGEL LONG-BRANCH-SOL S |
+| g | ᚸ | U+16B8 | GAR |
+| x | ᛉ | U+16C9 | ALGIZ EOLHX |
+
+- ⚠ ᛟ is `o` in the elder row and ᛉ is `z` there; here they are ethel (`oe`) and
+  eolhx (`x`). Held runes are the one place where a rune means something else than in
+  another row, because they are the futhorc's own values.
+- With these the row's label ᚣᛠᛡ can be typed in full: ᚣ `y`, ᛠ hold `e`, ᛡ hold `i`.
+
 ## Notes
 
 - Futhorc (owner 2026-11-29): one rune per letter, 29 runes, no shared rune except

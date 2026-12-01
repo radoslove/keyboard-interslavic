@@ -94,6 +94,20 @@ object Runes {
         'y' to "ᚣ", 'z' to "ᛎ", 'æ' to "ᚫ", 'ø' to "ᚯ", 'å' to "ᚪᚪ", 'ä' to "ᚫ", 'ö' to "ᚯ",
     )
 
+    /** Futhorc runes for no single modern letter, under the hold of the key of
+     *  their main letter (owner 261201; canon docs/runic-table-en.md "Holds").
+     *  Typed as themselves: no table maps them, so [rune] passes them through,
+     *  they read back as themselves and never reach a glide. ⚠ ᛟ and ᛉ are
+     *  `o` and `z` in the elder row; here they are ethel and eolhx. */
+    private val FUTHORC_HOLDS = mapOf(
+        't' to listOf("ᚦ"), 'n' to listOf("ᛝ"), 'e' to listOf("ᛠ", "ᛇ"), 'i' to listOf("ᛡ"),
+        'o' to listOf("ᛟ"), 's' to listOf("ᛥ", "ᛋ"), 'g' to listOf("ᚸ"), 'x' to listOf("ᛉ"),
+    )
+
+    /** The runes the hold of [key] offers before its letters in row [r]. */
+    fun holds(r: Row, key: Char): List<String> =
+        if (r == Row.FUTHORC) FUTHORC_HOLDS[key].orEmpty() else emptyList()
+
     private fun table(r: Row) = when (r) {
         Row.ELDER -> ELDER
         Row.YOUNG -> YOUNG

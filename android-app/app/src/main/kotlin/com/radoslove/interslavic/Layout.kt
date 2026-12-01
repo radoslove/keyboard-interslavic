@@ -457,17 +457,18 @@ object Layout {
             'x' -> "ẑ"
             else -> ch.toString()
         }
+        // Macedonian: one letter per key, no digraphs - the wordlist carries
+        // `ǉ ǌ ǆ` as single characters. BEFORE the q/w digraph rule below:
+        // standing after it, q and w wrote лј нј (owner on a55, 261201).
+        lang == Lang.MK && ch == 'q' -> "ǉ"
+        lang == Lang.MK && ch == 'w' -> "ǌ"
+        lang == Lang.MK && ch == 'x' -> "ǆ"
         ch == 'q' -> "lj"
         ch == 'w' -> "nj"
         // Serbian only: `џ` is one letter there and has the `x` position in the
         // national layout. Interslavic writes the same sound `дж`, two letters,
         // and has no `x` key at all, so nothing changes for it.
         ch == 'x' && lang == Lang.SR -> "dž"
-        // Macedonian: one letter per key, no digraphs - the wordlist carries
-        // `ǉ ǌ ǆ` as single characters.
-        lang == Lang.MK && ch == 'q' -> "\u01c9"
-        lang == Lang.MK && ch == 'w' -> "\u01cc"
-        lang == Lang.MK && ch == 'x' -> "\u01c6"
         else -> ch.toString()
     }
 
@@ -476,11 +477,14 @@ object Layout {
      *  and `!` are right next to backspace, nearest the thumb. */
     /** Third row: `,` sits at the right end, over the space bar's right
      *  half where the thumb already is after a held `.` (owner 261129:
-     *  "przecinek blisko kciuka"); the other four moved one step left. */
+     *  "przecinek blisko kciuka"); the other four moved one step left.
+     *  261201 (owner): a comma at BOTH ends - the left one is where it stood
+     *  before the move and the hand still went there. The `.` that stood at
+     *  the left end left the row: the bottom row's `.` is enough. */
     val numericRows: List<String> = listOf(
         "1234567890",
         "-/:;()€&@\"",
-        ".'!?,",
+        ",'!?,",
     )
 
     /** `#+=` page, second symbol page as on iOS. The third row used to
@@ -528,7 +532,17 @@ object Layout {
      * Latin letters in the middle of the other script.
      */
     fun variants(key: Char, uppercase: Boolean, lang: String, latin: Boolean,
-                 titlo: Boolean = false): List<String> {
+                 titlo: Boolean = false, runes: Runes.Row? = null): List<String> {
+        // Runes (261201): the row's own held runes first, then the letters -
+        // but a letter that comes out as the key's own rune (é è ê on `e` are
+        // all ᛖ) or as a rune already offered is the same sign twice: dropped.
+        if (runes != null) {
+            val base = variants(key, uppercase, lang, latin, titlo)
+            val keyRune = Runes.encode(key.toString(), runes)
+            return (Runes.holds(runes, key) + base)
+                .distinctBy { Runes.encode(it.lowercase(), runes) }
+                .filter { Runes.encode(it.lowercase(), runes) != keyRune }
+        }
         // Polish Glagolitic: every letter Polish writes with more than one key
         // sits under the key it starts with (layout v04, iOS `glagHolds`).
         if (!latin && lang == Lang.PL) {
@@ -550,6 +564,26 @@ object Layout {
         val extra = foreign[key].orEmpty() + if (lang == Lang.PL) isvOnPl[key].orEmpty() else emptyList()
         return (mine + extra.filter { it !in mine }).distinct().map { cased(it, uppercase) }
     }
+
+    /** Letters of the old Cyrillic orthographies (owner 261201): ѣ jat, ѫ big
+     *  yus, ѳ fita, ѵ izhitsa, under the hold of the ANALOGOUS letter, and of
+     *  two when the reading is ambiguous (owner: "pod analogicznymi literami,
+     *  a w razie wątpliwości pod dwoma"): ѣ read e or ja, ѫ u (Russian) or the
+     *  nasal o, ѳ f or th, ѵ i or v. Keyed by the key's CYRILLIC label, so it
+     *  holds for every Cyrillic language whatever Latin key the letter sits on.
+     *  Typed only: no wordlist knows them, a glide never produces them. */
+    private val OLD_CYRILLIC = mapOf(
+        "е" to "ѣ", "я" to "ѣ", "у" to "ѫ", "о" to "ѫ",
+        "ф" to "ѳ", "т" to "ѳ", "и" to "ѵ", "і" to "ѵ", "в" to "ѵ",
+        // In Latin too (owner 261201: "w łacince też, zamiast żeby były puste,
+        // zgodnie z koncepcją" - more ways to a sign), for the languages that
+        // also write Cyrillic (isv, sr): the same letters under the Latin keys.
+        "e" to "ѣ", "u" to "ѫ", "o" to "ѫ", "f" to "ѳ", "t" to "ѳ", "i" to "ѵ", "v" to "ѵ",
+    )
+
+    /** The old letters held on the key labelled [label] (its Cyrillic letter). */
+    fun oldCyrillic(label: String, uppercase: Boolean): List<String> =
+        OLD_CYRILLIC[label.lowercase()]?.let { listOf(if (uppercase) it.uppercase() else it) } ?: emptyList()
 
     /** Interslavic in Glagolitic: layout 261124 (q ja, w v, v soft yer, x dzelo). */
     fun isvGlag(script: Script.Mode, lang: String) = lang == Lang.ISV && script == Script.Mode.GLAGOLITIC

@@ -424,6 +424,7 @@ class KeyboardView(
     private fun c(light: String, night: String) = Color.parseColor(if (dark) night else light)
     private val cBoard = c("#ECEFF1", "#1B1F22")
     private val cKey = c("#FFFFFF", "#3A3F44")
+    private val cKeyPressed = c("#B0BEC5", "#68737C")
     private val cText = c("#1C2529", "#E8EAED")
     private val cStrip = c("#E0E4E7", "#24292D")
     private val cChipOn = c("#DCE3E7", "#3A444B")
@@ -445,15 +446,20 @@ class KeyboardView(
         style = Paint.Style.STROKE
         strokeCap = Paint.Cap.ROUND
         strokeJoin = Paint.Join.ROUND
-        color = 0x904FC3F7.toInt()   // semi-transparent light blue smudge
+        // 261201 (owner: "delikatniejsza smuga, a nie niebieska kreska"): the
+        // theme's text colour, thin, and fading out behind the finger
+        // (TRAIL_FADE_MS) instead of a fixed 9 dp light-blue line.
+        color = cText
     }
+    private val TRAIL_FADE_MS = 450f
+    private val TRAIL_ALPHA = 0x70
 
     init {
         orientation = VERTICAL
         setBackgroundColor(cBoard)
         setPadding(dp(3), dp(6), dp(3), dp(6))
         setWillNotDraw(false)        // a ViewGroup must be told to draw
-        trailPaint.strokeWidth = dp(9).toFloat()
+        trailPaint.strokeWidth = dp(4).toFloat()
         // A theme chosen in the panel rebuilds the whole view; come back to the
         // panel, not to the letters, or the choice looks like it closed itself.
         if (service.reopenSettings) { service.reopenSettings = false; settingsOpen = true }
@@ -464,13 +470,22 @@ class KeyboardView(
         super.dispatchDraw(canvas)
         previewTxt.typeface = face
         if (swiping && trailPts.size >= 6) {
-            trailPath.reset()
-            trailPath.moveTo(trailPts[0], trailPts[1])
+            // Segment by segment: the newest are thickest and most opaque, the
+            // oldest fade to nothing over TRAIL_FADE_MS, so the trail is a short
+            // tapering wake behind the finger, not a drawn line.
+            val now = trailPts[trailPts.size - 1]
+            val wMax = dp(4).toFloat()
+            val wMin = dp(1).toFloat()
             var i = 3
             while (i + 2 < trailPts.size) {
-                trailPath.lineTo(trailPts[i], trailPts[i + 1]); i += 3
+                val f = 1f - (now - trailPts[i + 2]) / TRAIL_FADE_MS
+                if (f > 0f) {
+                    trailPaint.alpha = (TRAIL_ALPHA * f).toInt()
+                    trailPaint.strokeWidth = wMin + (wMax - wMin) * f
+                    canvas.drawLine(trailPts[i - 3], trailPts[i - 2], trailPts[i], trailPts[i + 1], trailPaint)
+                }
+                i += 3
             }
-            canvas.drawPath(trailPath, trailPaint)
         }
         previewText?.let { t ->
             val w = maxOf(previewKeyW * 1.3f, dp(46).toFloat())
@@ -792,6 +807,7 @@ class KeyboardView(
 
     private fun showKeyPreview(tv: TextView) {
         val row = tv.parent as? android.view.View ?: return
+        previewSeq++
         // Morse keys carry the letter over the code: the bubble shows the code.
         previewText = tv.text?.toString()?.substringAfter('\n')
         previewCx = row.left + tv.left + tv.width / 2f
@@ -799,6 +815,14 @@ class KeyboardView(
         previewKeyW = tv.width.toFloat()
         invalidate()
     }
+
+    /** Hide the bubble after [PREVIEW_LINGER_MS], unless a newer key took it. */
+    private fun hideKeyPreviewSoon() {
+        val mine = previewSeq
+        postDelayed({ if (previewSeq == mine) hideKeyPreview() }, PREVIEW_LINGER_MS)
+    }
+    private var previewSeq = 0
+    private val PREVIEW_LINGER_MS = 90L
 
     private fun hideKeyPreview() {
         if (previewText != null) { previewText = null; invalidate() }
@@ -1816,7 +1840,15 @@ class KeyboardView(
         // Whether this key has a letter of the keyboard's OWN on it (flick target).
         val hasAccent = Layout.longPress(ch, false, lang) != null
         val titlo = Titlo.offered(context)
-        val holds = Layout.variants(ch, false, lang, latin, titlo).isNotEmpty()
+        // Old Cyrillic letters (261201) after the key's own holds, in every
+        // language typed in Cyrillic (Proto-Slavic's one mode is Latin text).
+        val oldCyr = (Script.mode(context) == Script.Mode.CYRILLIC && lang != Lang.SLA) ||
+            (latin && Script.offered(lang).contains(Script.Mode.CYRILLIC) && Script.runes(context) == null &&
+                !Script.morse(context))
+        fun holdItems(up: Boolean): List<String> =
+            Layout.variants(ch, up, lang, latin, titlo, Script.runes(context)) +
+                (if (oldCyr) Layout.oldCyrillic(Script.out(context, ch.toString()), up) else emptyList())
+        val holds = holdItems(false).isNotEmpty()
         val flickThreshold = dp(22)
 
         var downX = 0f
@@ -1832,7 +1864,7 @@ class KeyboardView(
             holdPts.add((e.eventTime - holdT0).toFloat())
         }
         val longPress = Runnable {
-            val items = Layout.variants(ch, shift, lang, latin, titlo)
+            val items = holdItems(shift)
             if (items.isNotEmpty()) {
                 showPopup(tv, items, downX)
                 handled = true
@@ -1863,7 +1895,9 @@ class KeyboardView(
                 MotionEvent.ACTION_UP -> {
                     flickHandler.removeCallbacks(longPress)
                     tv.isPressed = false
-                    hideKeyPreview()
+                    // A plain tap keeps the bubble a moment after the lift
+                    // (261201): a quick tap otherwise showed it for one frame.
+                    if (popupItems == null && !handled) hideKeyPreviewSoon() else hideKeyPreview()
                     holdPoint(e)
                     val stripWasUp = popupItems != null
                     val chosen = closePopup()
@@ -2075,7 +2109,13 @@ class KeyboardView(
             tv.ellipsize = android.text.TextUtils.TruncateAt.END
         }
         tv.setTextColor(cText)
-        tv.setBackgroundColor(cKey)
+        // 261201 (owner): the pressed key itself changes colour, not only the
+        // bubble above it - a password shown as ••• gives no other sign that
+        // the key was hit. The key listeners already set isPressed.
+        tv.background = android.graphics.drawable.StateListDrawable().apply {
+            addState(intArrayOf(android.R.attr.state_pressed), android.graphics.drawable.ColorDrawable(cKeyPressed))
+            addState(intArrayOf(), android.graphics.drawable.ColorDrawable(cKey))
+        }
         val lp = LayoutParams(0, keyH, weight)
         lp.setMargins(dp(1), dp(1), dp(1), dp(1))   // bigger touch area, fewer dead gaps
         tv.layoutParams = lp

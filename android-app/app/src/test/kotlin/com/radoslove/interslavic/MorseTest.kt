@@ -21,6 +21,10 @@ class MorseTest {
         Lang.RU to listOf("шапка", "объект", "ёлка"),
         Lang.UK to listOf("їжак", "кит", "сім'я"),
         Lang.BG to listOf("ъгъл", "щастие"),
+        // 261201: the last three languages.
+        Lang.MK to listOf("ѓубре", "ќерка", "ѕвезда", "љубов", "џеб"),
+        Lang.BE to listOf("ўсё", "дзіця", "сям'я"),
+        Lang.SLA to listOf("xlěbъ", "dьnь", "rǫka"),
     )
 
     private fun firstScript(lang: String) = Script.offered(lang).first()
@@ -50,6 +54,9 @@ class MorseTest {
             Lang.RU to "абвгдежзийклмнопрстуфхцчшщыьэюя",
             Lang.UK to "абвгдеєжзиіїйклмнопрстуфхцчшщьюя",
             Lang.BG to "абвгдежзийклмнопрстуфхцчшщъьюя",
+            Lang.MK to "абвгдѓежзијклљмнњопрстќуфхцчџш",
+            Lang.BE to "абвгдежзійклмнопрстуфхцчшыьэюя",
+            Lang.SLA to "abcdefghijklmnopqrstuvwxyzъь",
         )
         for ((lang, s) in letters) for (c in s) {
             val code = Morse.code(c, lang)

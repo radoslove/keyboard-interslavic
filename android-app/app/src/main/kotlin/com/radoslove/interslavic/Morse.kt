@@ -106,6 +106,32 @@ object Morse {
         "ъ" to m("-..-"), "ь" to m("-.--"),
     ))
 
+    /** Belarusian (261201): no Belarusian table found (be.wikipedia, en.wikipedia
+     *  "Morse code for non-Latin alphabets" - none). Russian standard, as
+     *  Belarusian telegraphy used it; `і` takes `..` as in Ukrainian, `ў` goes
+     *  as its base `у` (NFD), the apostrophe is the ITU one. No и щ ъ. */
+    private val BELARUSIAN = (RUSSIAN - setOf("и", "щ") + mapOf("і" to m("..")))
+
+    /** Macedonian (261201): no Macedonian table found (mk.wikipedia has none).
+     *  The Yugoslav table above, which Macedonia used as part of Yugoslavia:
+     *  `ѓ` takes Serbian `ђ`'s code and `ќ` Serbian `ћ`'s (their counterparts,
+     *  derived, not sourced); `ѕ` (dz) has no code and is sent as `з`,
+     *  read back as `з` ([SEND_ONLY]). */
+    private val MACEDONIAN = (SERBIAN_CYRILLIC - setOf("ђ", "ћ") + mapOf(
+        "ѓ" to m("-..--"), "ќ" to m("-.-.."), "ѕ" to m("--.."),
+    ))
+
+    /** Proto-Slavic (261201, owner "jak wszystkie"): ITU Latin; `ě ę ǫ š č ž
+     *  ľ ť ň ř ď ś` go as their base letter like every other mark. The yers:
+     *  `ъ` the Russian hard sign's own older code `--.--` (ru.wikipedia
+     *  "Азбука Морзе", the Ñ row). `ь` CANNOT take the Russian `-..-`: in
+     *  Latin that is `x`, and Proto-Slavic writes `x` (xlěbъ). It takes `..--`
+     *  (German ü, Russian ю), free in this table - a choice, not a source. */
+    private val PROTO_SLAVIC_YERS = mapOf("ь" to m("..--"), "ъ" to m("--.--"))
+
+    /** Letters sent with another letter's code and read back as that letter. */
+    private val SEND_ONLY = setOf("ё", "ѕ")
+
     /** Read back only (see the class comment). */
     private val CH = mapOf("ch" to m("----"))
 
@@ -124,6 +150,9 @@ object Morse {
             Lang.RU to RUSSIAN + PUNCT + ITU.filterKeys { it[0].isDigit() },
             Lang.UK to UKRAINIAN + PUNCT + ITU.filterKeys { it[0].isDigit() },
             Lang.BG to BULGARIAN + PUNCT + ITU.filterKeys { it[0].isDigit() },
+            Lang.BE to BELARUSIAN + PUNCT + ITU.filterKeys { it[0].isDigit() },
+            Lang.MK to MACEDONIAN + PUNCT + ITU.filterKeys { it[0].isDigit() },
+            Lang.SLA to latin + PROTO_SLAVIC_YERS,
         )
         // A punctuation mark whose code is a letter of the language (Serbian
         // `č` = ITU `(`) would come back as that letter: it passes through as
@@ -138,7 +167,7 @@ object Morse {
      *  a national letter (Serbian `č` = ITU `(`) reads as the letter. */
     private val DECODE: Map<String, Map<String, String>> = TABLES.mapValues { (lang, t) ->
         val back = HashMap<String, String>()
-        for ((k, v) in t) if (k != "ё") back[v] = k
+        for ((k, v) in t) if (k !in SEND_ONLY) back[v] = k
         if (lang in setOf(Lang.CS, Lang.SK, Lang.PL, Lang.DE) && CH.getValue("ch") !in back)
             back[CH.getValue("ch")] = "ch"
         back
