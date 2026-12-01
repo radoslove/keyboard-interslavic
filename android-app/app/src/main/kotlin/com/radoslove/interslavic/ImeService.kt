@@ -18,6 +18,12 @@ class ImeService : InputMethodService() {
         /** The running keyboard, so the app's own screen can switch its
          *  language at once (same process); null while it is not running. */
         @Volatile var running: ImeService? = null
+        /** The keyboard's own panel is changing the languages: the app's
+         *  screen must not rebuild under it (that closed the keyboard and the
+         *  panel with it, 261201), it follows when the panel closes. */
+        @Volatile var panelChanging = false
+        /** Set by the app's screen while it is open: the panel was closed. */
+        @Volatile var panelClosed: (() -> Unit)? = null
     }
 
     override fun onDestroy() {
@@ -96,6 +102,11 @@ class ImeService : InputMethodService() {
     override fun onFinishInput() {
         Emails.flush(this)
         super.onFinishInput()
+    }
+
+    override fun onFinishInputView(finishingInput: Boolean) {
+        super.onFinishInputView(finishingInput)
+        panelClosed?.invoke()
     }
 
     /**

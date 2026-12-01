@@ -442,8 +442,17 @@ class SetupActivity : Activity() {
             return@OnSharedPreferenceChangeListener
         }
         if (key != "language" || trySwitching) return@OnSharedPreferenceChangeListener
+        // From the keyboard's own panel: follow once the panel is closed,
+        // rebuilding now would close the keyboard under the finger (261201).
+        if (ImeService.panelChanging) { followPending = true; return@OnSharedPreferenceChangeListener }
+        followKeyboard()
+    }
+
+    private var followPending = false
+
+    private fun followKeyboard() {
         val now = Lang.current(this)
-        if (tryBuiltSig?.substringAfter('|')?.substringBefore('|') == now) return@OnSharedPreferenceChangeListener
+        if (tryBuiltSig?.substringAfter('|')?.substringBefore('|') == now) return
         val f = tryFollow
         if (f != null) f(now) else { tryKeptText = tryText(); recreate() }
     }
@@ -477,11 +486,16 @@ class SetupActivity : Activity() {
     override fun onPause() {
         super.onPause()
         getSharedPreferences("isv_collector", MODE_PRIVATE).unregisterOnSharedPreferenceChangeListener(langListener)
+        ImeService.panelClosed = null
     }
 
     override fun onResume() {
         super.onResume()
         getSharedPreferences("isv_collector", MODE_PRIVATE).registerOnSharedPreferenceChangeListener(langListener)
+        ImeService.panelClosed = {
+            if (followPending) { followPending = false; runOnUiThread { followKeyboard() } }
+        }
+        if (followPending) { followPending = false; followKeyboard() }
         if (Ui.current(this) != ui) { recreate(); return }
         if (batchHandedOver) {
             batchHandedOver = false

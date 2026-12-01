@@ -1366,8 +1366,11 @@ class KeyboardView(
                     val next = on.toMutableList()
                     val adding = code !in next
                     if (adding) next.add(code) else if (next.size > 1) next.remove(code)
-                    Lang.setEnabled(context, next)
-                    if (adding) Lang.setCurrent(context, code)
+                    ImeService.panelChanging = true
+                    try {
+                        Lang.setEnabled(context, next)
+                        if (adding) Lang.setCurrent(context, code)
+                    } finally { ImeService.panelChanging = false }
                     Dictionary.use(context, Lang.current(context))
                     service.rebuildView(true)
                 })
@@ -1479,7 +1482,7 @@ class KeyboardView(
         val keepY = service.settingsScrollY
         scroll.post { scroll.scrollTo(0, keepY) }
         val b = makeRow()
-        b.addView(functionKey("ABC", 1.6f) { settingsOpen = false; render() })
+        b.addView(functionKey("ABC", 1.6f) { settingsOpen = false; render(); ImeService.panelClosed?.invoke() })
         b.addView(globeKey(1.2f))
         b.addView(spaceKey(4.2f))
         b.addView(backspaceKey())
@@ -1494,21 +1497,25 @@ class KeyboardView(
      */
     private fun renderEmoji() {
         letterKeyViews.clear()        // nothing here is a letter key: no glide can start
-        // Recycled ROWS (szlif poprawka 2, 261129): it used to be a ScrollView
-        // with one TextView per emoji, all 168 built on every opening. A
-        // ListView (framework, no new dependency - see the class comment) keeps
-        // only the rows on screen. Each row is built exactly as before
-        // (makeRow + EMOJI_PER_ROW weighted keys, blanks filling the last), so
-        // the panel is the same to the pixel: a GridView was tried first and
-        // its integer column width left the grid 6 px narrower (measured on the test phone).
-        val all = Emoji.panel(context)
-        val rowCount = (all.size + EMOJI_PER_ROW - 1) / EMOJI_PER_ROW
+        // Sections (owner 261201: "sensibly arranged and more"): used lately,
+        // then the categories of [Emoji.categories]; each section starts on a
+        // row of its own, and the category keys in the bottom row jump to it,
+        // the one in sight lit. Rows are recycled (ListView, szlif 261129).
+        val recent = Emoji.recent(context)
+        val sections = (if (recent.isEmpty()) emptyList() else listOf("🕘" to recent)) + Emoji.categories
+        val rows = ArrayList<List<String>>()
+        val startRow = IntArray(sections.size)
+        val sectionOfRow = ArrayList<Int>()
+        for ((si, sec) in sections.withIndex()) {
+            startRow[si] = rows.size
+            for (chunk in sec.second.chunked(EMOJI_PER_ROW)) { rows.add(chunk); sectionOfRow.add(si) }
+        }
         val scroll = android.widget.ListView(context)
         scroll.divider = null
         scroll.dividerHeight = 0
         scroll.selector = android.graphics.drawable.ColorDrawable(Color.TRANSPARENT)
         scroll.adapter = object : android.widget.BaseAdapter() {
-            override fun getCount() = rowCount
+            override fun getCount() = rows.size
             override fun getItem(position: Int) = position
             override fun getItemId(position: Int) = position.toLong()
             override fun getView(position: Int, convertView: android.view.View?,
@@ -1522,9 +1529,10 @@ class KeyboardView(
                 // Every key re-bound on EVERY use: a recycled row keeps the
                 // emoji of the row it was before, and the classic recycling bug
                 // is a tap that writes the old one.
+                val row = rows[position]
                 for (k in 0 until EMOJI_PER_ROW) {
                     val tv = rv.getChildAt(k) as TextView
-                    val e = all.getOrNull(position * EMOJI_PER_ROW + k)
+                    val e = row.getOrNull(k)
                     tv.text = e ?: ""
                     tv.setOnClickListener { if (e != null) tapEmoji(e) }
                 }
@@ -1536,10 +1544,23 @@ class KeyboardView(
         // in an input view that sizes itself to its content.
         addView(scroll, LayoutParams(LayoutParams.MATCH_PARENT, keyH * 3))
         val b = makeRow()
-        b.addView(functionKey("ABC", 1.6f) { emoji = false; render() })
-        b.addView(globeKey(1.2f))
-        b.addView(spaceKey(4.2f))
-        b.addView(backspaceKey())
+        b.addView(functionKey("ABC", 1.4f) { emoji = false; render() })
+        val catKeys = sections.mapIndexed { si, sec ->
+            functionKey(sec.first, 1f) { scroll.setSelection(startRow[si]) }.also {
+                it.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14f)
+                if (android.os.Build.VERSION.SDK_INT >= 26) it.setAutoSizeTextTypeWithDefaults(TextView.AUTO_SIZE_TEXT_TYPE_NONE)
+                b.addView(it)
+            }
+        }
+        fun light(si: Int) { for ((i, k) in catKeys.withIndex()) k.alpha = if (i == si) 1f else 0.45f }
+        light(0)
+        scroll.setOnScrollListener(object : android.widget.AbsListView.OnScrollListener {
+            override fun onScrollStateChanged(view: android.widget.AbsListView, state: Int) {}
+            override fun onScroll(view: android.widget.AbsListView, first: Int, visible: Int, total: Int) {
+                sectionOfRow.getOrNull(first)?.let { light(it) }
+            }
+        })
+        b.addView(backspaceKey(1.4f))
         addView(b)
     }
 

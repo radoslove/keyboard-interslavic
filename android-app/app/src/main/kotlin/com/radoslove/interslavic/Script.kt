@@ -74,19 +74,24 @@ object Script {
      */
     fun offered(lang: String): List<Mode> = when (lang) {
         Lang.ISV -> listOf(Mode.LATIN, Mode.CYRILLIC, Mode.GLAGOLITIC)
-        Lang.SR -> listOf(Mode.LATIN, Mode.CYRILLIC)
+        // Glagolitic for every Slavic language written in Cyrillic (owner
+        // 261201): an added alphabet, Cyrillic stays the default.
+        Lang.SR -> listOf(Mode.LATIN, Mode.CYRILLIC, Mode.GLAGOLITIC)
         // Polish in Glagolitic: an add-on alphabet, Latin stays the default
         // (iOS 0.6.12).
         Lang.PL -> listOf(Mode.LATIN, Mode.GLAGOLITIC)
+        // Czech in Glagolitic (owner 261201), built like Polish.
+        Lang.CS, Lang.SK, Lang.SL, Lang.HR, Lang.BS -> listOf(Mode.LATIN, Mode.GLAGOLITIC)
         // Cyrillic ONLY: there is no Latin Macedonian to offer, so the script
         // key does not appear and the keyboard opens in Cyrillic. The wordlist
         // is already in the internal Latin (tools/build_mk_wordlist.py); the
         // alphabet the user sees is this one.
-        Lang.MK -> listOf(Mode.CYRILLIC)
-        Lang.RU, Lang.UK, Lang.BG, Lang.BE -> listOf(Mode.CYRILLIC)
+        Lang.MK -> listOf(Mode.CYRILLIC, Mode.GLAGOLITIC)
+        Lang.RU, Lang.UK, Lang.BG, Lang.BE -> listOf(Mode.CYRILLIC, Mode.GLAGOLITIC)
         // Proto-Slavic is Latin, but `ъ` `ь` live on `q` `f` inside, so it goes
         // through the same one-mode table as Russian; no script key is shown.
-        Lang.SLA -> listOf(Mode.CYRILLIC)
+        // Glagolitic as an added alphabet (owner 261201).
+        Lang.SLA -> listOf(Mode.CYRILLIC, Mode.GLAGOLITIC)
         else -> listOf(Mode.LATIN)
     }
 
@@ -337,7 +342,164 @@ object Script {
         runeRow(m) != null -> Runes.encode(convert(latin, offered(lang).first(), lang), runeRow(m)!!)
         m == Mode.CYRILLIC -> cyrillic(latin, cyrTable(lang))
         lang == Lang.PL -> glagoliticPL(latin)
+        lang in GLAG_VIA_CYRILLIC -> cyrToGlag(cyrillic(latin, cyrTable(lang)), lang)
+        lang == Lang.SLA -> glagList(latin, GLAG_SLA_LIST)
+        lang in LATIN_GLAG -> glagList(latin, LATIN_GLAG.getValue(lang))
         else -> glagolitic(latin)
+    }
+
+    // ---- Glagolitic for the Cyrillic languages (owner 261201) -------------------
+    //
+    // Through the language's own Cyrillic, letter by letter, as the Latin
+    // transliteration would go through Interslavic and Polish Glagolitic
+    // (owner 261201: no signs of their own): и ⰻ, й ⰹ, м ⱞ, ф ⱚ, ы ⱏⰹ, я ⱑ,
+    // ю ⱓ, ё ⱖ, ъ ⱏ, ь ⱐ; љ ⰾⱐ, њ ⱀⱐ, џ ⰴⰶ; soft consonants with the soft
+    // yer as Polish ć ⱌⱐ, dź ⰷⱐ: ћ ⱌⱐ, ђ ⰷⱐ, ќ ⰽⱐ, ѓ ⰳⱐ; щ šč ⱎⱍ (Bulgarian
+    // št ⱎⱅ); Ukrainian и y ⱏⰹ, і i ⰻ, ї ji ⰹⰻ, є je ⰹⰵ; ў ŭ and э è with the
+    // Latin mark over the letter. Left for later: ґ the djerv ⰼ.
+    // A rare pair reads back as the letter (ш+ч as щ, д+ж as џ, й+е as є).
+
+    private val GLAG_VIA_CYRILLIC = setOf(Lang.RU, Lang.UK, Lang.BE, Lang.BG, Lang.MK, Lang.SR)
+
+    private val GLAG_CYR_COMMON = mapOf(
+        "а" to "ⰰ", "б" to "ⰱ", "в" to "ⰲ", "г" to "ⰳ", "д" to "ⰴ", "е" to "ⰵ",
+        "ж" to "ⰶ", "з" to "ⰸ", "и" to "ⰻ", "й" to "ⰹ", "к" to "ⰽ", "л" to "ⰾ",
+        "м" to "ⱞ", "н" to "ⱀ", "о" to "ⱁ", "п" to "ⱂ", "р" to "ⱃ", "с" to "ⱄ",
+        "т" to "ⱅ", "у" to "ⱆ", "ф" to "ⱚ", "х" to "ⱈ", "ц" to "ⱌ", "ч" to "ⱍ",
+        "ш" to "ⱎ", "щ" to "ⱎⱍ", "ъ" to "ⱏ", "ы" to "ⱏⰹ", "ь" to "ⱐ", "ю" to "ⱓ",
+        "я" to "ⱑ", "ё" to "ⱖ",
+    )
+
+    /** Serbian and Macedonian have no й щ ъ ы ь ю я ё: their ј љ њ must not
+     *  share a sign with one of them. */
+    private val GLAG_CYR_SOUTH = GLAG_CYR_COMMON - setOf("й", "щ", "ъ", "ы", "ь", "ю", "я", "ё")
+
+    private val GLAG_CYR: Map<String, Map<String, String>> = mapOf(
+        Lang.RU to GLAG_CYR_COMMON + mapOf("э" to "ⰵ̀"),
+        Lang.UK to GLAG_CYR_COMMON - setOf("ы", "ъ", "ё") +
+            mapOf("и" to "ⱏⰹ", "і" to "ⰻ", "ї" to "ⰹⰻ", "є" to "ⰹⰵ", "ґ" to "ⰼ"),
+        // Belarusian has і, not и: the ordinary ⰻ.
+        Lang.BE to GLAG_CYR_COMMON - setOf("и", "щ", "ъ") +
+            mapOf("і" to "ⰻ", "ў" to "ⱆ̆", "э" to "ⰵ̀"),
+        Lang.BG to GLAG_CYR_COMMON - setOf("ы", "ё") + mapOf("щ" to "ⱎⱅ", "ѝ" to "ⰻ̀"),
+        Lang.MK to GLAG_CYR_SOUTH + mapOf("ј" to "ⰹ", "ѓ" to "ⰳⱐ", "ќ" to "ⰽⱐ", "ѕ" to "ⰷ",
+            "љ" to "ⰾⱐ", "њ" to "ⱀⱐ", "џ" to "ⰴⰶ"),
+        Lang.SR to GLAG_CYR_SOUTH + mapOf("ј" to "ⰹ", "ђ" to "ⰷⱐ", "ћ" to "ⱌⱐ",
+            "љ" to "ⰾⱐ", "њ" to "ⱀⱐ", "џ" to "ⰴⰶ"),
+    )
+
+    /** Proto-Slavic (internal Latin: q = ъ, f = ь, x = ch) in Glagolitic,
+     *  letter by letter (owner 261201): the nasals take the old yuses (ę ⱔ,
+     *  ǫ ⱘ), ě the jat ⱑ, y = ⱏⰻ as in Old Church Slavonic (ⱏⰹ would read
+     *  as ъ + j, 1 273 forms of the list); the soft consonants keep
+     *  the Latin mark over the letter (ľ ⰾ̌, ś ⱄ́), because ⰾⱐ would read as
+     *  l + ь, which Proto-Slavic also writes. h (one word) shares ⱈ with x. */
+    private val GLAG_SLA = mapOf(
+        'a' to "ⰰ", 'b' to "ⰱ", 'c' to "ⱌ", 'č' to "ⱍ", 'd' to "ⰴ", 'ď' to "ⰴ\u030C",
+        'e' to "ⰵ", 'ę' to "ⱔ", 'ě' to "ⱑ", 'f' to "ⱐ", 'g' to "ⰳ", 'h' to "ⱈ",
+        'i' to "ⰻ", 'j' to "ⰹ", 'k' to "ⰽ", 'l' to "ⰾ", 'ľ' to "ⰾ\u030C", 'm' to "ⱞ",
+        'n' to "ⱀ", 'ň' to "ⱀ\u030C", 'o' to "ⱁ", 'p' to "ⱂ", 'q' to "ⱏ", 'r' to "ⱃ",
+        'ř' to "ⱃ\u030C", 's' to "ⱄ", 'ś' to "ⱄ\u0301", 'š' to "ⱎ", 't' to "ⱅ",
+        'ť' to "ⱅ\u030C", 'u' to "ⱆ", 'v' to "ⰲ", 'x' to "ⱈ", 'y' to "ⱏⰻ", 'z' to "ⰸ",
+        'ž' to "ⰶ", 'ǫ' to "ⱘ",
+    )
+    /** ja is Ⱑ as in Interslavic and Polish Glagolitic (owner 261201: the w
+     *  key, which Proto-Slavic does not use, writes it); Ⱑ is also ě, so
+     *  reading back decides by the letter before it ([jaFromJat]). */
+    private val GLAG_SLA_LIST: List<Pair<String, String>> =
+        listOf("ja" to "ⱑ") + GLAG_SLA.entries.map { it.key.toString() to it.value }
+    private val GLAG_SLA_BACK =
+        (listOf("ⱝ" to "ja") + GLAG_SLA.filterKeys { it != 'h' }.entries.map { it.value to it.key.toString() })
+            .sortedByDescending { it.first.length }
+
+    /** Czech in Glagolitic (owner 261201), the way Polish is: ch ⱈ, h ⱒ,
+     *  ja ⱑ, ju ⱓ, ě ⱑ (Ⱑ reads ja at the start and after a vowel, ě after a
+     *  consonant), ř ⱃⱐ like Polish rz, ď ť ň with the soft yer like Polish
+     *  ď ć ń, long vowels with the acute (á ⰰ́), ů with the ring (ⱆ̊), y ⱏⰹ.
+     *  w writes v's ⰲ, x ⰽⱄ, q ⰽ: foreign letters, they read back as v ks k. */
+    private val CZECH_GLAG: List<Pair<String, String>> = listOf(
+        "já" to "ⱑ\u0301", "ja" to "ⱑ", "ju" to "ⱓ", "ch" to "ⱈ", "dž" to "ⰴⰶ",
+        "ř" to "ⱃⱐ", "ď" to "ⰴⱐ", "ť" to "ⱅⱐ", "ň" to "ⱀⱐ", "ě" to "ⱑ",
+        "č" to "ⱍ", "š" to "ⱎ", "ž" to "ⰶ",
+        "á" to "ⰰ\u0301", "é" to "ⰵ\u0301", "í" to "ⰻ\u0301", "ó" to "ⱁ\u0301",
+        "ú" to "ⱆ\u0301", "ů" to "ⱆ\u030A", "ý" to "ⱏⰹ\u0301", "y" to "ⱏⰹ",
+        "h" to "ⱒ", "a" to "ⰰ", "b" to "ⰱ", "c" to "ⱌ", "d" to "ⰴ", "e" to "ⰵ",
+        "f" to "ⱚ", "g" to "ⰳ", "i" to "ⰻ", "j" to "ⰹ", "k" to "ⰽ", "l" to "ⰾ",
+        "m" to "ⱞ", "n" to "ⱀ", "o" to "ⱁ", "p" to "ⱂ", "r" to "ⱃ", "s" to "ⱄ",
+        "t" to "ⱅ", "u" to "ⱆ", "v" to "ⰲ", "z" to "ⰸ",
+        "w" to "ⰲ", "x" to "ⰽⱄ", "q" to "ⰽ",
+    )
+    private val LAT_BASE: List<Pair<String, String>> = listOf(
+        "a" to "ⰰ", "b" to "ⰱ", "c" to "ⱌ", "d" to "ⰴ", "e" to "ⰵ", "f" to "ⱚ",
+        "g" to "ⰳ", "i" to "ⰻ", "j" to "ⰹ", "k" to "ⰽ", "l" to "ⰾ", "m" to "ⱞ",
+        "n" to "ⱀ", "o" to "ⱁ", "p" to "ⱂ", "r" to "ⱃ", "s" to "ⱄ", "t" to "ⱅ",
+        "u" to "ⱆ", "v" to "ⰲ", "z" to "ⰸ", "y" to "ⱏⰹ",
+        "č" to "ⱍ", "š" to "ⱎ", "ž" to "ⰶ", "ja" to "ⱑ", "ju" to "ⱓ",
+        "w" to "ⰲ", "x" to "ⰽⱄ", "q" to "ⰽ",
+    )
+
+    /** Croatian, Bosnian and Slovenian in Glagolitic (owner 261201): as
+     *  Serbian through its Cyrillic - h ⱈ, lj ⰾⱐ, nj ⱀⱐ, dž ⰴⰶ, ć ⱌⱐ, đ ⰷⱐ.
+     *  Slovak as Czech, without ě: ľ ⰾⱐ, ĺ ⰾ́, ŕ ⱃ́, ä ⰰ̈, ô ⱁ̂, dz ⰷ. */
+    private val SOUTH_GLAG = LAT_BASE + listOf(
+        "h" to "ⱈ", "lj" to "ⰾⱐ", "nj" to "ⱀⱐ", "dž" to "ⰴⰶ", "ć" to "ⱌⱐ", "đ" to "ⰷⱐ")
+    private val SLOVAK_GLAG = LAT_BASE + listOf(
+        "ch" to "ⱈ", "h" to "ⱒ", "dž" to "ⰴⰶ", "dz" to "ⰷ",
+        "ľ" to "ⰾⱐ", "ĺ" to "ⰾ\u0301", "ŕ" to "ⱃ\u0301", "ď" to "ⰴⱐ", "ť" to "ⱅⱐ", "ň" to "ⱀⱐ",
+        "á" to "ⰰ\u0301", "ä" to "ⰰ\u0308", "é" to "ⰵ\u0301", "í" to "ⰻ\u0301",
+        "ó" to "ⱁ\u0301", "ô" to "ⱁ\u0302", "ú" to "ⱆ\u0301", "ý" to "ⱏⰹ\u0301")
+
+    private val LATIN_GLAG: Map<String, List<Pair<String, String>>> = mapOf(
+        Lang.CS to CZECH_GLAG, Lang.SK to SLOVAK_GLAG,
+        Lang.HR to SOUTH_GLAG, Lang.BS to SOUTH_GLAG, Lang.SL to SOUTH_GLAG,
+    )
+    /** Back to Latin: w x q are foreign and read back as v ks k; Ⱑ is ja
+     *  (in Czech also ě, by the letter before it - [jaFromJat]). */
+    private val LATIN_GLAG_BACK: Map<String, List<Pair<String, String>>> = LATIN_GLAG.mapValues { (lang, list) ->
+        val keep = list.filter { it.first !in setOf("w", "x", "q") &&
+            !(lang == Lang.CS && it.first in setOf("ja", "já")) }
+        ((if (lang == Lang.CS) listOf("ⱝ" to "ja", "ⱝ\u0301" to "já") else emptyList()) +
+            keep.map { it.second to it.first }).sortedByDescending { it.first.length }
+    }
+
+    private val CZECH_GLAG_BACK =
+        (listOf("ⱝ" to "ja", "ⱝ\u0301" to "já") +
+            CZECH_GLAG.filter { it.first !in setOf("w", "x", "q", "ja", "já") }.map { it.second to it.first })
+            .sortedByDescending { it.first.length }
+
+    /** [latin] through [list] (Latin -> Glagolitic, longest first), case kept. */
+    private fun glagList(latin: String, list: List<Pair<String, String>>): String {
+        val caps = allCaps(latin)
+        val low = latin.lowercase()
+        if (low.length != latin.length) return latin
+        val sorted = list.sortedByDescending { it.first.length }
+        val sb = StringBuilder()
+        var i = 0
+        outer@ while (i < low.length) {
+            for ((lat, gl) in sorted) {
+                if (low.startsWith(lat, i)) {
+                    sb.append(cased(gl, latin[i], caps))
+                    i += lat.length
+                    continue@outer
+                }
+            }
+            sb.append(latin[i]); i++
+        }
+        return sb.toString()
+    }
+
+    private val GLAG_CYR_BACK: Map<String, List<Pair<String, String>>> =
+        GLAG_CYR.mapValues { (_, m) -> reversed(m) }
+
+    private fun cyrToGlag(cyr: String, lang: String): String {
+        val table = GLAG_CYR.getValue(lang)
+        val caps = allCaps(cyr)
+        val sb = StringBuilder()
+        for (ch in cyr) {
+            val mapped = table[ch.lowercaseChar().toString()]
+            sb.append(if (mapped == null) ch.toString() else cased(mapped, ch, caps))
+        }
+        return sb.toString()
     }
 
     private fun cased(mapped: String, source: Char, allCaps: Boolean): String = when {
@@ -424,12 +586,15 @@ object Script {
      *  shared letter. Turned into ⱝ here, which the reverse table reads as ja. */
     private val GLAG_VOWELS = setOf('ⰰ', 'ⰵ', 'ⱑ', 'ⰻ', 'ⰹ', 'ⱁ', 'ⱆ', 'ⱝ', 'ⱓ', 'ⱖ')
 
-    fun jaFromJat(s: String): String {
+    /** Proto-Slavic: after a yer Ⱑ is ja (ь + ja, 800 forms), after j it is ě (jěxati). */
+    private val SLA_VOWELS = setOf('ⰰ', 'ⰵ', 'ⱑ', 'ⰻ', 'ⱁ', 'ⱆ', 'ⱔ', 'ⱘ', 'ⱏ', 'ⱐ', 'ⱝ')
+
+    fun jaFromJat(s: String, vowels: Set<Char> = GLAG_VOWELS): String {
         val out = StringBuilder(s.length)
         var prev: Char? = null
         for (ch in s) {
             if (ch.lowercaseChar() == 'ⱑ' &&
-                (prev == null || !prev.isLetter() || prev.lowercaseChar() in GLAG_VOWELS)) {
+                (prev == null || !prev.isLetter() || prev.lowercaseChar() in vowels)) {
                 out.append(if (ch.isUpperCase()) 'Ⱝ' else 'ⱝ')
             } else out.append(ch)
             // A mark over a letter (titlo, acute) does not count as the letter before.
@@ -447,6 +612,11 @@ object Script {
         if (m == Mode.MORSE) return back(Morse.decode(s, lang), offered(lang).first(), lang)
         runeRow(m)?.let { return back(Runes.decodeLossy(s, it), offered(lang).first(), lang) }
         if (m == Mode.GLAGOLITIC && lang == Lang.PL) return backPolish(s)
+        if (m == Mode.GLAGOLITIC && lang == Lang.SLA) return backWith(jaFromJat(s, SLA_VOWELS), GLAG_SLA_BACK)
+        if (m == Mode.GLAGOLITIC && lang == Lang.CS) return backWith(jaFromJat(s), CZECH_GLAG_BACK)
+        if (m == Mode.GLAGOLITIC && lang in LATIN_GLAG) return backWith(s, LATIN_GLAG_BACK.getValue(lang))
+        if (m == Mode.GLAGOLITIC && lang in GLAG_VIA_CYRILLIC)
+            return back(backWith(s, GLAG_CYR_BACK.getValue(lang)), Mode.CYRILLIC, lang)
         if (m == Mode.GLAGOLITIC) return backWith(jaFromJat(s), REVERSE.getValue(m))
         val rev = when {
             m == Mode.CYRILLIC && lang == Lang.SR -> REVERSE_SR

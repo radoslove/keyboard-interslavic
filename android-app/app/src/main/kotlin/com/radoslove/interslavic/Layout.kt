@@ -467,6 +467,9 @@ object Layout {
         // Glagolitic. ⚠ Only for the NON-Latin script - iOS 0.6.12 crashed at
         // start when this branch did not say so and called itself.
         lang == Lang.PL && script != Script.Mode.LATIN -> if (qwertz) qwertzRows else latinRows
+        // Czech in Glagolitic: its own Latin grid, the letters turn on the way out.
+        (lang == Lang.CS || lang == Lang.SK || lang == Lang.SL || lang == Lang.HR || lang == Lang.BS) &&
+            script != Script.Mode.LATIN -> if (qwertz) qwertzRows else latinRows
         // Interslavic Glagolitic, layout 261124 (owner, iOS 0593919): the Polish grid with x.
         lang == Lang.ISV && script == Script.Mode.GLAGOLITIC -> latinRows
         script != Script.Mode.LATIN -> nonLatinRows
@@ -485,8 +488,20 @@ object Layout {
         // Russian, phonetic: every key writes its own letter (я on q, ш on w);
         // the Interslavic `lj`/`nj` keys are not part of this layout.
         // Ukrainian, Bulgarian and Proto-Slavic likewise.
+        // Proto-Slavic in Glagolitic: the free w key writes ja Ⱑ (owner 261201).
+        lang == Lang.SLA && script == Script.Mode.GLAGOLITIC && ch == 'w' -> "ja"
+        // The other Latin Slavic languages in Glagolitic (owner 261201: no
+        // Latin w, ja at hand): q w x carry what has no key. Croatian and
+        // Bosnian as Serbian Cyrillic (lj nj dž), Czech and Slovak ja ju ch,
+        // Slovenian ja ju dž. Typed j + a also writes Ⱑ.
+        script == Script.Mode.GLAGOLITIC && ch in "qwx" &&
+            (lang == Lang.HR || lang == Lang.BS) -> when (ch) { 'q' -> "lj"; 'w' -> "nj"; else -> "dž" }
+        script == Script.Mode.GLAGOLITIC && ch in "qwx" &&
+            (lang == Lang.CS || lang == Lang.SK || lang == Lang.SL) ->
+            when (ch) { 'q' -> "ja"; 'w' -> "ju"; else -> if (lang == Lang.SL) "dž" else "ch" }
         lang == Lang.RU || lang == Lang.UK || lang == Lang.BG || lang == Lang.SLA ||
-            lang == Lang.BE -> ch.toString()
+            lang == Lang.BE || lang == Lang.CS || lang == Lang.SK || lang == Lang.SL ||
+            lang == Lang.HR || lang == Lang.BS -> ch.toString()
         // Polish Glagolitic, layout v04 (iOS 0.6.29): q = ja Ⱑ,
         // x = ch Ⱈ (as Keyman's Glagolitic (Phonetic)), v = the soft yer Ⱐ as the
         // Polish kreska (s + v = ś, z ź, c ć, n ń, dz dź, r rz, d ⰴⱐ; after any
