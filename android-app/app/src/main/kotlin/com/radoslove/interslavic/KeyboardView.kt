@@ -87,6 +87,8 @@ class KeyboardView(
     private var backToWord = false
     private val doubleTapMs = 300L
     private var symbols = false
+    /** The `123` page was opened by a number field, not by the key. */
+    private var symbolsByField = false
     /** The `#+=` page of the symbol layer (iOS 559a71f). */
     private var symbolsPage2 = false
     /** The emoji panel, in place of the letter rows (iOS 0.4.2). */
@@ -143,6 +145,8 @@ class KeyboardView(
     private val slotIsSave = BooleanArray(SLOTS)
     private val slotIsSwipeAlt = BooleanArray(SLOTS)
     private val slotIsUndo = BooleanArray(SLOTS)
+    /** The slot holds a remembered e-mail address ([Emails]). */
+    private val slotIsEmail = BooleanArray(SLOTS)
 
     // Swipe / glide decoding (M4). letterKeyViews lets us hit-test which key the
     // finger is over as it crosses the board.
@@ -834,7 +838,7 @@ class KeyboardView(
     /** Opt-in click sound + haptic (no permission needed — system feedback). */
     private fun feedback() {
         val on = context.getSharedPreferences("isv_collector", Context.MODE_PRIVATE)
-            .getBoolean("feedback", false)
+            .getBoolean("feedback", true)
         if (!on) return
         performHapticFeedback(
             HapticFeedbackConstants.KEYBOARD_TAP,
@@ -1382,7 +1386,7 @@ class KeyboardView(
 
         // Swearing (owner 261130): off by default for a 13+ rating; the
         // words stay in the dictionary and come back when this is on.
-        header("🤬")
+        header("🤬 (${pt("vulgar_head")})")
         val sw = Vulgar.on(context)
         choices(listOf(
             Triple("✕", !sw, { Vulgar.set(context, false); service.rebuildView(true) }),
@@ -2521,6 +2525,14 @@ class KeyboardView(
      */
     fun onInputStarted() {
         dropJournal()
+        // Numbers, phone, date: open on the `123` page; back to letters for
+        // the next ordinary field if it was this that opened it (Field).
+        if (Field.digits) {
+            if (!symbols || emoji) { symbols = true; symbolsPage2 = false; emoji = false; symbolsByField = true; render() }
+        } else if (symbolsByField) {
+            symbolsByField = false
+            if (symbols) { symbols = false; symbolsPage2 = false; render() }
+        }
         shiftByHand = false
         recased = null
         liftSample = null
@@ -2616,7 +2628,7 @@ class KeyboardView(
             (pendingSpace && lines.length == before.length)
         val afterStop = (lines.lastOrNull() in listOf('.', '!', '?')) && gap
         // Settings: the capital at the start of a sentence can be turned off.
-        val wanted = (atStart || afterStop) && prefOn("auto_cap")
+        val wanted = (atStart || afterStop) && prefOn("auto_cap") && !Field.noCaps
         // Only act on a real transition, or every keystroke rebuilds the view.
         if (wanted != shift) {
             shift = wanted
@@ -3008,6 +3020,24 @@ class KeyboardView(
      * Saving is a deliberate tap, never silent.
      */
     private fun refreshSuggestions() {
+        // A password or PIN: the bar stays empty, the word typed is the secret.
+        if (Field.secret) { currentWord = ""; clearSlots(); return }
+        // An e-mail field: the bar offers the addresses typed before, and
+        // what the field holds is kept when it is left (Emails).
+        if (Field.kind == Field.Kind.EMAIL) {
+            currentWord = ""
+            clearSlots()
+            val ic = conn
+            val before = ic?.getTextBeforeCursor(200, 0)?.toString().orEmpty()
+            val after = ic?.getTextAfterCursor(200, 0)?.toString().orEmpty()
+            Emails.draft = (before + after).trim()
+            val typed = before.takeLastWhile { !it.isWhitespace() && it != ',' && it != ';' }
+            Emails.matching(context, typed).take(suggestionViews.size).forEachIndexed { k, a ->
+                setSlot(k, a, a, save = false)
+                slotIsEmail[k] = true
+            }
+            return
+        }
         // Glagolitic only; also after a language or script switch (iOS 3c25a28).
         titloBtn?.visibility = if (Titlo.offered(context)) VISIBLE else GONE
         val before = conn
@@ -3152,6 +3182,7 @@ class KeyboardView(
         slotIsSave[i] = save
         slotIsSwipeAlt[i] = false
         slotIsUndo[i] = false
+        slotIsEmail[i] = false
         val tv = suggestionViews[i]
         tv.text = display
         tv.setTextColor(if (save) cSaveText else cText)
@@ -3164,6 +3195,7 @@ class KeyboardView(
             slotIsSave[i] = false
             slotIsSwipeAlt[i] = false
             slotIsUndo[i] = false
+            slotIsEmail[i] = false
             suggestionViews[i].text = ""
             suggestionViews[i].setBackgroundColor(Color.TRANSPARENT)
         }
@@ -3183,6 +3215,7 @@ class KeyboardView(
             learnLift()
         } else if (!slotIsSave[i]) liftSample = null
         when {
+            slotIsEmail[i] -> applyEmail(w)
             slotIsUndo[i] -> undoLastDelete()
             slotIsSave[i] -> {
                 Collector.record(context, w)       // before UserWords: it only queues a MISS
@@ -3193,6 +3226,20 @@ class KeyboardView(
             slotIsSwipeAlt[i] -> replaceLastSwipeWord(w)
             else -> applySuggestion(w)
         }
+    }
+
+    /** The address being typed (everything back to a space) becomes [address]. */
+    private fun applyEmail(address: String) {
+        val ic = conn ?: return
+        val before = ic.getTextBeforeCursor(200, 0)?.toString().orEmpty()
+        val typed = before.takeLastWhile { !it.isWhitespace() && it != ',' && it != ';' }
+        ic.beginBatchEdit()
+        if (typed.isNotEmpty()) { ic.deleteSurroundingText(typed.length, 0); afterSelfEdit(-typed.length) }
+        ic.commitText(address, 1)
+        afterSelfEdit(address.length)
+        ic.endBatchEdit()
+        Emails.draft = address
+        clearSlots()
     }
 
     /** Replace the word under the cursor with the tapped suggestion. */
@@ -3242,6 +3289,15 @@ class KeyboardView(
         // message. Either way the position it leaves is not ours to predict, so
         // let the next report resync rather than guess and be wrong.
         expectedCursors.clear()
+        // The field's own action (Search, Go, Next, Send, Done) when it asks
+        // for one, as every system keyboard does; a field with several lines
+        // says NO_ENTER_ACTION and gets its new line (standard, owner 261201).
+        val opts = service.currentInputEditorInfo?.imeOptions ?: 0
+        val action = opts and android.view.inputmethod.EditorInfo.IME_MASK_ACTION
+        val noAction = (opts and android.view.inputmethod.EditorInfo.IME_FLAG_NO_ENTER_ACTION) != 0
+        if (!noAction && action != android.view.inputmethod.EditorInfo.IME_ACTION_NONE &&
+            action != android.view.inputmethod.EditorInfo.IME_ACTION_UNSPECIFIED &&
+            ic.performEditorAction(action)) return
         ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_ENTER))
         ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_UP, KeyEvent.KEYCODE_ENTER))
     }
@@ -3331,6 +3387,8 @@ class KeyboardView(
     }
 
     override fun onInterceptTouchEvent(e: MotionEvent): Boolean {
+        // No glide in a password or PIN: it writes dictionary words (Field).
+        if (Field.secret) return false
         // No glide on a page without letters - and the emoji panel SCROLLS, so
         // the parent must keep its hands off the drag entirely.
         if (symbols || emoji) return false
@@ -4002,6 +4060,7 @@ class KeyboardView(
      * words of real typing move it to this phone and this thumb.
      */
     private fun learnLift() {
+        if (Field.private) return   // password / PIN / incognito field (Field)
         val s = liftSample ?: return
         liftSample = null
         val word = liftSampleWord

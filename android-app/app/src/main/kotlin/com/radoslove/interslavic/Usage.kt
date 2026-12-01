@@ -24,6 +24,7 @@ object Usage {
 
     @Synchronized
     fun record(context: Context, word: String) {
+        if (Field.private) return   // password / PIN / incognito field (Field)
         val w = word.lowercase()
         if (w.isEmpty()) return
         ensureLoaded(context)

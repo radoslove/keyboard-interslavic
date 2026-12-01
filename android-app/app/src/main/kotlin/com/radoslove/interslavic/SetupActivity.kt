@@ -299,7 +299,7 @@ class SetupActivity : Activity() {
         root.addView(Switch(this).apply {
             text = labelled("sound_sw")
             textSize = 17f
-            isChecked = prefs.getBoolean("feedback", false)
+            isChecked = prefs.getBoolean("feedback", true)
             setOnCheckedChangeListener { _, on ->
                 prefs.edit().putBoolean("feedback", on).apply()
             }

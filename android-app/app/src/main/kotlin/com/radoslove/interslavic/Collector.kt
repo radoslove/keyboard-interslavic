@@ -67,6 +67,7 @@ object Collector {
      */
     @Synchronized
     fun record(context: Context, rawWord: String) {
+        if (Field.private) return   // password / PIN / incognito field (Field)
         if (!isEnabled(context) || !Lang.isMain(context)) return   // the project language only
         if (!Dictionary.isReady()) return
         if (rawWord.length < MIN_LEN) return

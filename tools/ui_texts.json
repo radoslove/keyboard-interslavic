@@ -2653,6 +2653,33 @@
    "uk": "Вибери клавіатуру",
    "bg": "Избери клавиатура",
    "be": "Выберы клавіятуру"
+  },
+  "vulgar_head": {
+   "platforms": [
+    "android",
+    "panel"
+   ],
+   "isv": "vulgarizmy",
+   "en": "swear words",
+   "pl": "wulgaryzmy",
+   "nb": "banneord",
+   "cs": "vulgarismy",
+   "sk": "vulgarizmy",
+   "sl": "kletvice",
+   "hr": "psovke",
+   "sr": "psovke",
+   "bs": "psovke",
+   "mk": "пцовки",
+   "ru": "ругательства",
+   "uk": "лайливі слова",
+   "bg": "ругатни",
+   "be": "брыдкаслоўе",
+   "de": "Schimpfwörter",
+   "it": "parolacce",
+   "es": "palabrotas",
+   "fr": "gros mots",
+   "nl": "scheldwoorden",
+   "ro": "înjurături"
   }
  }
 }

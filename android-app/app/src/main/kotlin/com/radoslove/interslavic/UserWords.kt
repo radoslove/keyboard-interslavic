@@ -49,6 +49,7 @@ object UserWords {
     /** Save [word] (lowercased) once and make it known to [Dictionary] at once. */
     @Synchronized
     fun add(context: Context, word: String) {
+        if (Field.private) return   // password / PIN / incognito field (Field)
         val lang = Lang.current(context)
         // German writes every noun with a capital (`Madchen`, 2026-11-15), so a
         // German word keeps the capital it was typed with; elsewhere lowercase.

@@ -149,6 +149,7 @@ object GestureLog {
         lang: String = "",
         script: String = "",
     ) {
+        if (Field.private) return   // password / PIN / incognito field (Field)
         val toFile = appContext?.let { fileOn(it) } == true
         if (!enabled && !toFile) return
         flush("kept", null)
@@ -190,6 +191,7 @@ object GestureLog {
      * pending glide, so a gesture keeps its `kept`/`deleted` label.
      */
     fun event(kind: String, lang: String, script: String, word: String = "", strip: List<String>? = null) {
+        if (Field.private) return   // password / PIN / incognito field (Field)
         val ctx = appContext ?: return
         if (!fileOn(ctx)) return
         val t = System.currentTimeMillis() / 1000.0
@@ -200,6 +202,7 @@ object GestureLog {
 
     /** The user said what they actually wanted, or threw the guess away. */
     fun resolve(outcome: String, chosen: String?) {
+        if (Field.private) return   // password / PIN / incognito field (Field)
         flush(outcome, chosen)
     }
 

@@ -85,9 +85,17 @@ class ImeService : InputMethodService() {
             (Script.chosen(this) != builtScript || langs != builtLangs || Theme.choice(this) != builtTheme)) {
             setInputView(onCreateInputView())
         }
+        Emails.flush(this)
+        Field.read(info)
         super.onStartInputView(info, restarting)
         // Shift is decided by the text, every time the keyboard appears.
         view?.onInputStarted()
+    }
+
+    /** The field is left: an e-mail address typed into it is kept (Emails). */
+    override fun onFinishInput() {
+        Emails.flush(this)
+        super.onFinishInput()
     }
 
     /**

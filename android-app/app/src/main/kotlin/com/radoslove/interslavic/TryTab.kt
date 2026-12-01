@@ -370,13 +370,19 @@ internal fun SetupActivity.addLanguageRow(root: LinearLayout, box: android.widge
 internal fun SetupActivity.addScriptRow(root: LinearLayout, box: android.widget.EditText, at: Int) {
     val lang = Lang.current(this)
     val own = Script.choices(lang)
-    val modes = listOf(Script.Mode.LATIN, Script.Mode.CYRILLIC, Script.Mode.GLAGOLITIC,
+    val all = listOf(Script.Mode.LATIN, Script.Mode.CYRILLIC, Script.Mode.GLAGOLITIC,
         Script.Mode.RUNES_E, Script.Mode.RUNES_B, Script.Mode.RUNES_A, Script.Mode.RUNES_F, Script.Mode.MORSE)
+    // As on the website (owner 261201): the alphabets THIS language is written
+    // in first, at full strength; after a gap the rest, dimmed - they still
+    // work and open a language that has them. The count never changes.
+    val modes = all.filter { it in own } + all.filter { it !in own }
     val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
     val buttons = ArrayList<Button>()
-    // Every alphabet looks equally at hand (owner 261129: futhorc on Polish
-    // looked blocked); one the language lacks still switches the language.
-    fun shade(m: Script.Mode, on: Script.Mode) = if (m == on) 1f else 0.55f
+    // The one on: full and bold; the language's own: full; the others: 45 %,
+    // the website's dim (owner 261201, replacing 261129's equal shade).
+    fun shade(m: Script.Mode, on: Script.Mode) = if (m == on || m in own) 1f else 0.45f
+    fun weight(b: Button, m: Script.Mode, on: Script.Mode) =
+        b.setTypeface(android.graphics.Typeface.DEFAULT, if (m == on) android.graphics.Typeface.BOLD else android.graphics.Typeface.NORMAL)
     // The script the box is written in now; the text is rewritten from it.
     var shown = Script.chosen(this, lang)
     fun rewrite(to: Script.Mode) {
@@ -385,7 +391,7 @@ internal fun SetupActivity.addScriptRow(root: LinearLayout, box: android.widget.
         shown = to
         box.setText(Script.convert(latin, to, lang))
         box.setSelection(box.text?.length ?: 0)
-        for ((i, b) in buttons.withIndex()) b.alpha = shade(modes[i], to)
+        for ((i, b) in buttons.withIndex()) { b.alpha = shade(modes[i], to); weight(b, modes[i], to) }
     }
     tryScriptFollow = { rewrite(it) }
     for (m in modes) buttons.add(Button(this).apply {
@@ -394,6 +400,7 @@ internal fun SetupActivity.addScriptRow(root: LinearLayout, box: android.widget.
         textSize = 16f
         narrow(this)
         alpha = shade(m, Script.chosen(this@addScriptRow, lang))
+        weight(this, m, Script.chosen(this@addScriptRow, lang))
         setOnClickListener {
             if (m !in own) { otherScript(m, lang); return@setOnClickListener }
             val old = shown
@@ -405,6 +412,10 @@ internal fun SetupActivity.addScriptRow(root: LinearLayout, box: android.widget.
             Script.setMode(this@addScriptRow, to)
             ImeService.running?.rebuildView(false)
         }
+        // The gap between the two groups, before the first foreign alphabet.
+        if (m !in own && modes.indexOf(m) == own.size && own.isNotEmpty())
+            row.addView(android.view.View(this@addScriptRow),
+                LinearLayout.LayoutParams((12 * resources.displayMetrics.density).toInt(), 1))
         row.addView(this)
     })
     root.addView(android.widget.HorizontalScrollView(this).apply {
