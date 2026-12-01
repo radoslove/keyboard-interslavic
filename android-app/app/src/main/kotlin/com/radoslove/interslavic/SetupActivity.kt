@@ -266,7 +266,11 @@ class SetupActivity : Activity() {
                 setOnClickListener {
                     val on = Lang.enabled(this@SetupActivity).toMutableList()
                     if (isChecked) on.add(lang) else if (on.size > 1) on.remove(lang)
-                    Lang.setEnabled(this@SetupActivity, on)
+                    // Unticking the keyboard's current language moves the
+                    // keyboard to another one; that move must not rebuild this
+                    // screen (it closed the list under the finger, 261201).
+                    trySwitching = true
+                    try { Lang.setEnabled(this@SetupActivity, on) } finally { trySwitching = false }
                     refreshLangs()
                 }
             }

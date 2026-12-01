@@ -82,6 +82,9 @@ class KeyboardView(
     /** The caret was last moved by hand (not by our own typing): the word
      *  before it is finished, so shift re-cases it ([cycleCase]). */
     private var caretByHand = false
+    /** Backspace took the space or mark after a word and stopped at its last
+     *  letter: that word is finished, so shift re-cases it too (owner 261201). */
+    private var backToWord = false
     private val doubleTapMs = 300L
     private var symbols = false
     /** The `#+=` page of the symbol layer (iOS 559a71f). */
@@ -1015,7 +1018,7 @@ class KeyboardView(
             // selecting it: Haus -> HAUS -> haus -> Haus.
             // While a word is being typed letter by letter shift keeps its
             // usual job, the capital for the next letter.
-            selStart == selEnd && (pendingSpace || swipeJustCommitted || caretByHand) &&
+            selStart == selEnd && (pendingSpace || swipeJustCommitted || caretByHand || backToWord) &&
                 trailingWord(ic.getTextBeforeCursor(48, 0)?.toString().orEmpty()).let { w ->
                     w.isNotEmpty() && w.all { it.isLetter() } &&
                         ic.getTextAfterCursor(1, 0)?.toString().orEmpty().let { a -> a.isEmpty() || !a[0].isLetter() }
@@ -2185,6 +2188,7 @@ class KeyboardView(
             learnLift()
         }
         recased = null       // any other key ends a shift-key re-casing run
+        backToWord = false
         swipeJustCommitted = false
         clearUndo()          // one-shot: the undo chip dies on the next key
         feedback()
@@ -2708,6 +2712,7 @@ class KeyboardView(
 
     private fun backspace() {
         glagWord = null
+        backToWord = false
         feedback()
         val ic = conn ?: return
         // A selection means "delete THIS", and nothing else - not the word
@@ -2769,9 +2774,12 @@ class KeyboardView(
         // Feed the undo buffer without arming the chip: a single character is
         // not "I deleted too much", but it IS part of the run a held backspace
         // is about to finish eating.
-        pushUndo(ic.getTextBeforeCursor(1, 0)?.toString().orEmpty(), arm = false)
+        val gone = ic.getTextBeforeCursor(1, 0)?.toString().orEmpty()
+        pushUndo(gone, arm = false)
         ic.deleteSurroundingText(1, 0)
         afterSelfEdit(-1)
+        backToWord = gone.isNotEmpty() && !gone[0].isLetter() &&
+            ic.getTextBeforeCursor(1, 0)?.lastOrNull()?.isLetter() == true
         refreshSuggestions()
     }
 
