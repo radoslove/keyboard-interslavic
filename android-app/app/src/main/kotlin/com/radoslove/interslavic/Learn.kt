@@ -221,6 +221,15 @@ object Learn {
             .putLong(KNOWN_DAY, today()).putStringSet(KNOWN_IDS, HashSet(ids)).apply()
     }
 
+    /** Today's "known" set as it is now, for taking a grade back (iOS `takeBack`). */
+    fun knownSnapshot(context: Context): Set<String> = HashSet(knownIds(context))
+
+    /** Puts today's "known" set back to [ids] (the undo of [markKnown]). */
+    fun restoreKnown(context: Context, ids: Set<String>) {
+        context.getSharedPreferences("isv_collector", Context.MODE_PRIVATE).edit()
+            .putLong(KNOWN_DAY, today()).putStringSet(KNOWN_IDS, HashSet(ids)).apply()
+    }
+
     /** Whole days until [card] is due again; 0 when due now. */
     fun daysLeft(card: Card, now: Long = System.currentTimeMillis()): Int =
         if (card.due <= now) 0 else ((card.due - now + DAY - 1) / DAY).toInt()
