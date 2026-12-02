@@ -43,7 +43,7 @@ ROWS = ["elder", "young", "medieval", "futhorc"]
 # Rows the language TYPES in (Runes.rows); its canon file must list them.
 LANG_ROWS = {"nb": ["elder", "young", "medieval"], "en": ["elder", "futhorc"]}
 # Rows Android has and iOS does not yet: the iOS port is due.
-IOS_PENDING = {"futhorc"}
+IOS_PENDING = set()
 # Runes a row may give to more than one letter, and to exactly which letters.
 SHARED = {
     "elder": {"ᚲ": "ckq", "ᚢ": "uy", "ᚹ": "vw", "ᚨᛖ": "æä", "ᛟᛖ": "øö"},

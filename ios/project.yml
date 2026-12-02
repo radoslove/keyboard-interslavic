@@ -130,6 +130,11 @@ targets:
         # them all, 🌐 steps through the ticked ones.
         excludes: []
       - path: Shared
+      # The swearing lists behind the switch (off by default): the SAME files
+      # as Android - read from there, not copied. Small text, a few kB each.
+      - path: ../android-app/app/src/main/assets
+        includes: ["vulgar_*.txt"]
+        buildPhase: resources
     entitlements:
       path: Keyboard/Keyboard.entitlements
       properties:

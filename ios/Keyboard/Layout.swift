@@ -268,6 +268,18 @@ enum Layout {
         ".": periodAccents,
         "?": ["¿"],
         "!": ["¡"],
+        // `#+=` page, logic and sets (owner 261129): each symbol holds its
+        // stronger or bigger relative - the quantifier that generalises it,
+        // its set-theory twin, the double arrow (Android `numericHold`).
+        "¬": ["⊥", "⊤"],
+        "∧": ["∀", "∩"],
+        "∨": ["∃", "⊕", "∪"],
+        "→": ["⇒", "⊢", "⊨"],
+        "↔": ["⇔", "≡"],
+        "=": ["≠", "≈", "≡"],
+        "<": ["≤", "∈", "⊂", "⊆"],
+        ">": ["≥", "∋", "⊃", "⊇"],
+        "$": ["€", "¢"],
     ]
 
     /// Cyrillic and Glagolitic have no letter on `x`, so in those scripts that
@@ -282,6 +294,8 @@ enum Layout {
     static var latinLetterRows: [[Character]] { rows(latin: true) }
 
     static func rows(latin: Bool) -> [[Character]] {
+        // ЙЦУКЕН, in every script of the language (Android `letterRows`).
+        if jcuken { return jcukenRows }
         if language == "nb" {
             return [Array("qwertyuiopå"), Array("asdfghjkløæ"), Array("zxcvbnm")]  // Android `nbRows`
         }
@@ -314,6 +328,9 @@ enum Layout {
         // Polish in Glagolitic keeps the Polish Latin grid: every key writes its
         // own letter and the script turns whole words (cz, rz, sia) into Glagolitic.
         if language == "pl" && !latin { return rows(latin: true) }
+        // Czech, Slovak, Slovenian, Croatian, Bosnian in Glagolitic: their own
+        // Latin grid, the letters turn on the way out (Android 3.12.92).
+        if !latin && latinGlagLanguages.contains(language) { return rows(latin: true) }
         if !latin && (language == "sr" || language == "mk") {
             return [Array("qwertzuiop"), Array("asdfghjkl"), Array("xcvbnm")]
         }
@@ -332,6 +349,24 @@ enum Layout {
     /// wordlist, the glide, `Script.out`) keeps seeing the two letters.
     static func keyText(_ ch: Character, latin: Bool) -> String {
         guard !latin else { return String(ch) }
+        // Glagolitic for the other Slavic languages (owner 261201): the keys
+        // their Latin does not use carry what has no key. Proto-Slavic w = ja Ⱑ;
+        // Croatian and Bosnian q w x = lj nj dž, as Serbian Cyrillic; Czech and
+        // Slovak ja ju ch; Slovenian ja ju dž (Android `keyText`).
+        if Script.mode == .glagolitic {
+            let low = Character(ch.lowercased())
+            func cap(_ s: String) -> String { ch.isUppercase ? s.prefix(1).uppercased() + s.dropFirst() : s }
+            if language == "sla", low == "w" { return cap("ja") }
+            if "qwx".contains(low) {
+                if language == "hr" || language == "bs" {
+                    return cap(low == "q" ? "lj" : low == "w" ? "nj" : "dž")
+                }
+                if ["cs", "sk", "sl"].contains(language) {
+                    return cap(low == "q" ? "ja" : low == "w" ? "ju" : language == "sl" ? "dž" : "ch")
+                }
+            }
+        }
+        if latinGlagLanguages.contains(language) { return String(ch) }
         // Polish Glagolitic: the free keys write what Polish has no key for
         // (variant 1): q = ch (Ⱈ), x = dzelo (Ⰷ, marker ẑ).
         if language == "pl" {
@@ -397,6 +432,105 @@ enum Layout {
         }
     }
 
+    // MARK: ЙЦУКЕН (Android 3.12.80, owner 261201)
+
+    /// The national grid, a second layout next to the phonetic one for
+    /// Russian, Ukrainian and Belarusian. Rows from xkeyboard-config
+    /// `symbols/ru`, `ua`, `by` (basic blocks), 11 / 11 / 9: the 12th column
+    /// a phone has no room for goes under the hold of its analogous letter -
+    /// Russian ъ under ь, Ukrainian ї under і, Belarusian ' under ь; ё under
+    /// е and Ukrainian ґ under г as on every national keyboard. Written in
+    /// Cyrillic (Android `JCUKEN_CYR`, verbatim) and turned into the
+    /// keyboard's internal Latin through the language's own table, so the
+    /// wordlist and `keyText` see the same letters as in the phonetic grid -
+    /// only the key positions differ.
+    private static let jcukenCyr: [String: [String]] = [
+        "ru": ["йцукенгшщзх", "фывапролджэ", "ячсмитьбю"],
+        "uk": ["йцукенгшщзх", "фівапролджє", "ячсмитьбю"],
+        "be": ["йцукенгшўзх", "фывапролджэ", "ячсмітьбю"],
+    ]
+    /// Held letters of the national grid, in Cyrillic: key letter -> holds
+    /// (Android `JCUKEN_HOLDS_CYR`).
+    private static let jcukenHoldsCyr: [String: [(String, [String])]] = [
+        "ru": [("е", ["ё"]), ("ь", ["ъ"])],
+        "uk": [("і", ["ї"]), ("г", ["ґ"]), ("ь", ["'"])],
+        "be": [("е", ["ё"]), ("ь", ["'"])],
+    ]
+
+    static var jcukenOffered: Bool { jcukenCyr[language] != nil }
+    /// The national grid is the one in use.
+    static var jcuken: Bool { jcukenOffered && qwertz }
+
+    private struct Jcuken {
+        let rows: [[Character]]
+        let holds: [Character: [String]]
+        /// a-z, then the grid's other letters in row order - the key indices
+        /// of `<lang>_jcuken_swipe.bin` (`build_swipe_dictionary.py`).
+        let keys: [Character]
+        /// Every key, and each held letter folded onto the key it is held on.
+        let index: [Character: Int]
+    }
+    private static var jcukenCache: [String: Jcuken] = [:]
+
+    /// Built once per language. The table of the CURRENT language does the
+    /// transliteration, so this is only asked for the language in use.
+    private static var jcukenGrid: Jcuken? {
+        let lang = language
+        if let g = jcukenCache[lang] { return g }
+        guard let cyr = jcukenCyr[lang] else { return nil }
+        func inner(_ c: String) -> String { c == "'" ? c : Script.back(c, .cyrillic) }
+        let rows = cyr.map { row in row.map { Character(inner(String($0))) } }
+        var holds: [Character: [String]] = [:]
+        for (key, held) in jcukenHoldsCyr[lang] ?? [] { holds[Character(inner(key))] = held.map(inner) }
+        var keys = latinKeys
+        for ch in rows.joined() where !keys.contains(ch) { keys.append(ch) }
+        var index: [Character: Int] = [:]
+        for ch in rows.joined() { index[ch] = keys.firstIndex(of: ch) }
+        for (key, held) in holds {
+            for h in held where h.count == 1 && h != "'" { index[Character(h)] = index[key] }
+        }
+        let g = Jcuken(rows: rows, holds: holds, keys: keys, index: index)
+        jcukenCache[lang] = g
+        return g
+    }
+    static var jcukenRows: [[Character]] { jcukenGrid?.rows ?? [] }
+
+    /// The phonetic grid's name where the other choice is ЙЦУКЕН, after its
+    /// own first six keys: ЯШЕРТЫ (ru), ЯШЕРТИ (uk), ЯВЕРТЫ (be).
+    static var defaultName: String {
+        jcukenOffered ? Script.convert("qwerty", .cyrillic).uppercased() : "QWERTY"
+    }
+
+    /// The old Cyrillic letters (owner 261201): ѣ jat, ѫ big yus, ѳ fita,
+    /// ѵ izhitsa, under the hold of the ANALOGOUS letter, and of two when the
+    /// reading is ambiguous: ѣ read e or ja, ѫ u (Russian) or the nasal o,
+    /// ѳ f or th, ѵ i or v. Keyed by the key's CYRILLIC label, so it holds for
+    /// every Cyrillic language whatever Latin key the letter sits on; and by
+    /// the Latin letter for the languages that also write Cyrillic (isv, sr).
+    /// Typed only: no wordlist knows them, a glide never produces them
+    /// (Android `OLD_CYRILLIC`, verbatim).
+    private static let oldCyrillicLetters: [String: String] = [
+        "е": "ѣ", "я": "ѣ", "у": "ѫ", "о": "ѫ",
+        "ф": "ѳ", "т": "ѳ", "и": "ѵ", "і": "ѵ", "в": "ѵ",
+        "e": "ѣ", "u": "ѫ", "o": "ѫ", "f": "ѳ", "t": "ѳ", "i": "ѵ", "v": "ѵ",
+    ]
+
+    /// The old letter held on the key labelled `label`: in every language
+    /// typed in Cyrillic (Proto-Slavic's one mode is Latin text), and in the
+    /// Latin of a language that also writes Cyrillic - there not in Morse or
+    /// runes (Android `KeyboardView.oldCyr`).
+    static func oldCyrillic(_ label: String, uppercase: Bool) -> [String] {
+        let m = Script.mode
+        let on = (m == .cyrillic && language != "sla")
+            || (m == .latin && Script.offered(language).contains(.cyrillic)
+                && Script.runes == nil && !Script.morse)
+        guard on, let old = oldCyrillicLetters[label.lowercased()] else { return [] }
+        return [uppercase ? old.uppercased() : old]
+    }
+
+    /// Latin Slavic languages that also write Glagolitic on their own grid.
+    static let latinGlagLanguages: Set<String> = ["cs", "sk", "sl", "hr", "bs"]
+
     /// Interslavic in Glagolitic: layout 261124 (q ja, w v, v soft yer, x dzelo; lj nj under l n, ž under z).
     static var isvGlagShift: Bool { language == "isv" && Script.mode == .glagolitic }
 
@@ -428,10 +562,13 @@ enum Layout {
     static let qwertzByDefault: Set<String> = ["cs", "sk", "sl", "hr", "sr", "bs", "de", "fr"]
     /// The NATIONAL layout the switch turns on: QWERTZ, or AZERTY for French.
     /// The stored flag stays `qwertz_` - it means "national" (Android `KeyRows.nationalName`).
-    static var nationalName: String { language == "fr" ? "AZERTY" : "QWERTZ" }
+    static var nationalName: String {
+        language == "fr" ? "AZERTY" : jcukenOffered ? "ЙЦУКЕН" : "QWERTZ"
+    }
     /// Not for Norwegian (rows of 11) nor Macedonian, which is Cyrillic only
     /// and has its own grid (Android `KeyRows.offered`).
-    static var qwertzOffered: Bool { !["nb", "mk", "ru", "uk", "bg", "be", "sla", "es"].contains(language) }
+    /// Russian, Ukrainian and Belarusian have the choice again since ЙЦУКЕН.
+    static var qwertzOffered: Bool { !["nb", "mk", "bg", "sla", "es"].contains(language) }
 
     /// Languages whose keys each write ONE letter, so the Interslavic digraph
     /// routes (`lj` `nj` over `q` `w`) must stay off.
@@ -455,12 +592,13 @@ enum Layout {
 
     /// How many key widths a letter row spans. Fixed by the LATIN top row, so
     /// shift and backspace grow instead of the letters when a script drops keys.
-    static var rowUnits: Int { ["nb", "de"].contains(language) ? 11 : 10 }
+    static var rowUnits: Int { ["nb", "de"].contains(language) || jcuken ? 11 : 10 }
 
     /// The keys a swipe can cross, in the order of the wordlist's key indices:
     /// a-z, then the language's own letter keys (`build_swipe_dictionary.py`).
     static var swipeKeys: [Character] {
-        language == "nb" ? nbKeys : language == "de" ? deKeys : language == "es" ? esKeys : latinKeys
+        if jcuken, let g = jcukenGrid { return g.keys }
+        return language == "nb" ? nbKeys : language == "de" ? deKeys : language == "es" ? esKeys : latinKeys
     }
     private static let latinKeys = Array("abcdefghijklmnopqrstuvwxyz")
     private static let nbKeys = latinKeys + Array("åøæ")
@@ -471,7 +609,10 @@ enum Layout {
 
     /// Index of a key letter in `swipeKeys`, nil for anything else.
     static func swipeIndex(_ ch: Character) -> Int? {
-        (language == "nb" ? nbIndex : language == "de" ? deIndex : language == "es" ? esIndex : latinIndex)[ch]
+        // ЙЦУКЕН: only the grid's own letters are keys (Ukrainian ґ is held
+        // on г, so even a plain `g` folds), the rest falls through to nil.
+        if jcuken, let g = jcukenGrid { return g.index[ch] }
+        return (language == "nb" ? nbIndex : language == "de" ? deIndex : language == "es" ? esIndex : latinIndex)[ch]
     }
     private static let latinIndex: [Character: Int] =
         Dictionary(uniqueKeysWithValues: latinKeys.enumerated().map { ($1, $0) })
@@ -485,17 +626,26 @@ enum Layout {
     /// `123` - rows 1-2 as on the system keyboard. Row 3 sits between `#+=`
     /// and backspace and runs from the rarest mark to the most used, so `?`
     /// and `!` are right next to backspace, nearest the thumb (Android 3.5.16).
+    /// 261201 (Android 3.12.79, owner): a comma at BOTH ends of row 3 - the
+    /// right one over the space bar's right half where the thumb already is
+    /// after a held `.`, the left one where the hand still went. The `.` that
+    /// stood at the left end left the row: the bottom row's `.` is enough.
     static let numericRows: [[Character]] = [
         Array("1234567890"),
         Array("-/:;()€&@\""),
-        Array(".,'!?"),
+        Array(",'!?,"),
     ]
 
     /// Second symbol page, `#+=` on the numeric layer - as on iOS.
+    /// The third row used to repeat `. , ' ! ?` from the `123` page; since
+    /// 261129 (Android 3.12.51, owner: the most important logic symbols, for
+    /// the exam) it carries negation, and, or, implication and equivalence,
+    /// each holding its relatives (`numericAccents`). The second row's `€`
+    /// repeated the `123` page too, so it became `$`.
     static let symbolRows: [[Character]] = [
         Array("[]{}#%^*+="),
-        Array("_\\|~<>€£¥•"),
-        Array(".,'!?"),
+        Array("_\\|~<>$£¥•"),
+        Array("¬∧∨→↔"),
     ]
 
     /// Longpress variants for any key, or nil if the key has none. Own
@@ -505,8 +655,29 @@ enum Layout {
     static func variants(for key: Character, uppercase: Bool,
                          numericLayer: Bool = false, latin: Bool = true) -> [String]? {
         if numericLayer { return numericAccents[key] }
+        // Runes (Android 261201): the row's own held runes first, then the
+        // letters - but a letter that comes out as the key's own rune (é è ê
+        // on `e` are all ᛖ) or as a rune already offered is the same sign
+        // twice: dropped.
+        if let r = Script.runes, key.isLetter {
+            let low = Character(key.lowercased())
+            let base = letterVariants(for: key, uppercase: uppercase, latin: latin) ?? []
+            let keyRune = Runes.encode(String(low), r)
+            var seen = Set<String>()
+            let all = (Runes.holds(r, low) + base).filter { item in
+                let rune = Runes.encode(item.lowercased(), r)
+                return rune != keyRune && seen.insert(rune).inserted
+            }
+            return all.isEmpty ? nil : all
+        }
+        return letterVariants(for: key, uppercase: uppercase, latin: latin)
+    }
+
+    private static func letterVariants(for key: Character, uppercase: Bool, latin: Bool) -> [String]? {
         let lower = Character(key.lowercased())
-        let own = accents[lower] ?? []
+        // ЙЦУКЕН has its own holds: in the phonetic grid щ э ь sit under
+        // ш е б, here they are keys.
+        let own = (jcuken ? jcukenGrid?.holds[lower] : accents[lower]) ?? []
         var all = own
         // Polish Glagolitic, layout v02: every letter Polish writes with more than one key sits under the key
         // it starts with; the jotted family under q, j (ja…) and i (ia…).

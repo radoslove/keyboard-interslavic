@@ -69,6 +69,10 @@ final class KeyboardViewController: UIInputViewController {
     /// The caret was last moved by hand: the word before it is finished, so
     /// Shift re-cases it (Android `caretByHand`, 3.9.28).
     private var caretByHand = false
+    /// Backspace took the space or mark after a word and stopped at its last
+    /// letter: that word is finished, so Shift re-cases it too (Android
+    /// `backToWord`, owner 261201).
+    private var backToWord = false
     private var ownCaretMoveAt = Date.distantPast
     /// Our own last edit: a text change reported this soon after is ours.
     private var ownEditAt = Date.distantPast
@@ -134,6 +138,7 @@ final class KeyboardViewController: UIInputViewController {
         super.viewWillAppear(animated)
         applyTheme()
         followApp()
+        readField()
         // A tap on a language in the ✎ tab with the box empty changes no
         // text, so `textDidChange` never comes (owner 261121, test 1: CS
         // arrived only after a trip to the learning tab). Ask the store a
@@ -151,6 +156,36 @@ final class KeyboardViewController: UIInputViewController {
         super.viewWillDisappear(animated)
         appWatch?.invalidate()
         appWatch = nil
+        Emails.flush()
+    }
+
+    /// The `123` page is up because the field asked for digits, not the user.
+    private var numericByField = false
+
+    /// The field under the keyboard (Android `Field`, `onInputStarted`): a
+    /// field for numbers opens on `123`, and the next ordinary field gets the
+    /// letters back if it was the field that opened the digits. Leaving an
+    /// e-mail field keeps its address (`Emails`).
+    private func readField() {
+        guard Field.read(textDocumentProxy) else { return }
+        Emails.flush()
+        if Field.digits {
+            if !showingSettings, !showingNumeric || showingEmoji {
+                showingNumeric = true
+                showingSymbols = false
+                showingEmoji = false
+                numericByField = true
+                buildKeyboard()
+            }
+        } else if numericByField {
+            numericByField = false
+            if showingNumeric {
+                showingNumeric = false
+                showingSymbols = false
+                buildKeyboard()
+            }
+        }
+        if swipeInput != nil { refreshCompletions() }
     }
 
     private var appWatch: Timer?
@@ -195,6 +230,7 @@ final class KeyboardViewController: UIInputViewController {
         super.textDidChange(textInput)
         doc.fieldChanged()
         followApp()
+        readField()
         rearmShiftIfSentenceStart()
         caretMaybeMoved()
     }
@@ -326,9 +362,38 @@ final class KeyboardViewController: UIInputViewController {
             stack.topAnchor.constraint(equalTo: suggestionBar.bottomAnchor, constant: 4),
             stack.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor,
                                           constant: -4),
-            view.heightAnchor.constraint(
-                greaterThanOrEqualToConstant: 216 + Self.suggestionBarHeight),
         ])
+        applyHeight()
+    }
+
+    /// The keyboard's height (Android 3.12.58, ⚙ `↕`): max is the height it
+    /// always had; med and min make the key rows 90 % and 80 % of it. One
+    /// constraint for the floor and one that pins the smaller sizes, both
+    /// kept and updated - not added again on every rebuild.
+    static let sizes: [(pct: Int, name: String)] = [(100, "max"), (90, "med"), (80, "min")]
+    static var size: Int {
+        get {
+            let s = Shared.store.integer(forKey: "kb_size")
+            return sizes.contains { $0.pct == s } ? s : 100
+        }
+        set { Shared.store.set(newValue, forKey: "kb_size") }
+    }
+    private var floorHeight: NSLayoutConstraint?
+    private var fixedHeight: NSLayoutConstraint?
+
+    private func applyHeight() {
+        let pct = Self.size
+        let h = (216 * CGFloat(pct) / 100).rounded() + Self.suggestionBarHeight
+        if floorHeight == nil {
+            floorHeight = view.heightAnchor.constraint(greaterThanOrEqualToConstant: h)
+            floorHeight?.isActive = true
+            let fixed = view.heightAnchor.constraint(equalToConstant: h)
+            fixed.priority = UILayoutPriority(999)
+            fixedHeight = fixed
+        }
+        floorHeight?.constant = h
+        fixedHeight?.constant = h
+        fixedHeight?.isActive = pct < 100
     }
 
     private func characterRow(_ chars: [Character], row: Int) -> UIView {
@@ -419,6 +484,7 @@ final class KeyboardViewController: UIInputViewController {
     }
 
     private func bottomRow() -> UIView {
+        if showingEmoji { return emojiBottomRow() }
         let stack = UIStackView()
         stack.axis = .horizontal
         stack.distribution = .fill
@@ -632,8 +698,7 @@ final class KeyboardViewController: UIInputViewController {
         b.addTarget(self, action: #selector(keyDown(_:)), for: .touchDown)
         b.addTarget(self, action: #selector(keyUp(_:)),
                     for: [.touchUpInside, .touchUpOutside, .touchCancel])
-        if Layout.variants(for: ch, uppercase: false, numericLayer: showingNumeric,
-                           latin: Script.mode == .latin) != nil {
+        if holdItems(ch, uppercase: false) != nil {
             let hold = UILongPressGestureRecognizer(target: self,
                                                     action: #selector(holdKey(_:)))
             hold.minimumPressDuration = 0.3
@@ -827,17 +892,31 @@ final class KeyboardViewController: UIInputViewController {
         if shift == .on { shift = .off; refreshTitles() }
     }
 
+    /// Everything a key offers when held: the letters of `Layout.variants`,
+    /// then the old Cyrillic letter that belongs under it (ѣ ѫ ѳ ѵ; Android
+    /// `holdItems`). The old letters are written as they are - no table
+    /// knows them - so they come back separately, in `raw`.
+    private func holdItems(_ ch: Character, uppercase: Bool) -> (items: [String], raw: Set<String>)? {
+        let own = Layout.variants(for: ch, uppercase: uppercase, numericLayer: showingNumeric,
+                                  latin: Script.mode == .latin) ?? []
+        var old: [String] = []
+        if !showingNumeric, ch.isLetter {
+            old = Layout.oldCyrillic(Script.out(String(ch).lowercased()), uppercase: uppercase)
+        }
+        let all = own + old
+        return all.isEmpty ? nil : (all, Set(old))
+    }
+
     @objc private func holdKey(_ g: UILongPressGestureRecognizer) {
         guard let key = g.view as? UIButton,
               let id = key.accessibilityIdentifier, let ch = id.first,
-              let variants = Layout.variants(for: ch, uppercase: isUppercase,
-                                             numericLayer: showingNumeric,
-                                             latin: Script.mode == .latin)
+              let held = holdItems(ch, uppercase: isUppercase)
         else { return }
+        let variants = held.items
 
         switch g.state {
         case .began:
-            showPopup(over: key, variants: variants)
+            showPopup(over: key, variants: variants, rawItems: held.raw)
             selected = 0
             highlightSelection()
         case .changed:
@@ -849,8 +928,10 @@ final class KeyboardViewController: UIInputViewController {
             highlightSelection()
         case .ended:
             if variants.indices.contains(selected) {
-                if let t = Titlo.split(variants[selected]) { putTitlo(t.base, t.mark) }
-                else { insert(variants[selected]) }
+                let item = variants[selected]
+                if held.raw.contains(item) { insert(item, shown: item) }
+                else if let t = Titlo.split(item) { putTitlo(t.base, t.mark) }
+                else { insert(item) }
             }
             dismissPopup()
             if shift == .on { shift = .off; refreshTitles() }
@@ -920,6 +1001,7 @@ final class KeyboardViewController: UIInputViewController {
     /// character goes, as always.
     private func pressBackspace() {
         caretByHand = false
+        backToWord = false
         ownEditAt = Date()
         let before = lastSwipedWord
         let wiped = tapBackspace()
@@ -1047,6 +1129,10 @@ final class KeyboardViewController: UIInputViewController {
         swipeSuffix = ""
         pendingSpace = false
         tappedWord = tappedWord.map { String($0.dropLast()) }
+        // Read before the delete: some apps report the text late after it.
+        let before = contextBefore ?? ""
+        backToWord = before.last.map { !$0.isLetter } == true
+            && before.dropLast().last?.isLetter == true
         doc.deleteBackward()
         refreshCompletions()
         return false
@@ -1301,11 +1387,30 @@ final class KeyboardViewController: UIInputViewController {
             })
         }))
 
+        // Swear words on the bar and from a glide: off by default.
+        column.addArrangedSubview(header("🙊 (" + Self.pt("vulgar_head") + ")"))
+        column.addArrangedSubview(choiceRow([false, true].map { on in
+            (on ? "✓" : "✕", Vulgar.on == on, { [weak self] in
+                Vulgar.on = on
+                self?.buildKeyboard()
+            })
+        }))
+
+        column.addArrangedSubview(header("↕"))
+        column.addArrangedSubview(choiceRow(Self.sizes.map { s in
+            (s.name, Self.size == s.pct, { [weak self] in
+                Self.size = s.pct
+                self?.buildKeyboard()
+            })
+        }))
+
         if Layout.qwertzOffered {
             column.addArrangedSubview(header(Self.pt("layout_head")))
             column.addArrangedSubview(choiceRow([false, true].map { z in
-                (z ? Layout.nationalName : "QWERTY", Layout.qwertz == z, { [weak self] in
+                (z ? Layout.nationalName : Layout.defaultName, Layout.qwertz == z, { [weak self] in
                     Layout.qwertz = z
+                    // ЙЦУКЕН reads another wordlist file (other keys).
+                    if Layout.jcukenOffered { self?.swipeInput.languageChanged() }
                     self?.buildKeyboard()
                 })
             }))
@@ -1372,46 +1477,69 @@ final class KeyboardViewController: UIInputViewController {
         return scroll
     }
 
-    /// The panel: lately used first, then the common set, in rows of eight.
+    /// The emoji panel and the category keys under it (Android 3.12.92).
+    private weak var emojiPanelView: EmojiPanel?
+    private var emojiCategoryKeys: [UIButton] = []
+
+    /// The panel: used lately first, then the sections, in rows of eight.
     private func emojiPanel() -> UIView {
-        let scroll = UIScrollView()
-        scroll.showsVerticalScrollIndicator = true
-        let column = UIStackView()
-        column.axis = .vertical
-        column.spacing = 2
-        column.translatesAutoresizingMaskIntoConstraints = false
-        scroll.addSubview(column)
-        NSLayoutConstraint.activate([
-            column.topAnchor.constraint(equalTo: scroll.contentLayoutGuide.topAnchor),
-            column.bottomAnchor.constraint(equalTo: scroll.contentLayoutGuide.bottomAnchor),
-            column.leadingAnchor.constraint(equalTo: scroll.contentLayoutGuide.leadingAnchor),
-            column.trailingAnchor.constraint(equalTo: scroll.contentLayoutGuide.trailingAnchor),
-            column.widthAnchor.constraint(equalTo: scroll.frameLayoutGuide.widthAnchor),
-        ])
-        let recent = Emoji.recent
-        let all = recent + Emoji.common.filter { !recent.contains($0) }
-        let perRow = 8
-        for start in stride(from: 0, to: all.count, by: perRow) {
-            let row = UIStackView()
-            row.axis = .horizontal
-            row.distribution = .fillEqually
-            for i in start..<start + perRow {
-                let b = UIButton(type: .system)
-                if i < all.count {
-                    b.setTitle(all[i], for: .normal)
-                    b.titleLabel?.font = .systemFont(ofSize: 28)
-                    b.addTarget(self, action: #selector(tapEmoji(_:)), for: .touchUpInside)
-                }
-                row.addArrangedSubview(b)
-            }
-            row.heightAnchor.constraint(equalToConstant: 42).isActive = true
-            column.addArrangedSubview(row)
-        }
-        return scroll
+        let panel = EmojiPanel(sections: Emoji.sections)
+        panel.onPick = { [weak self] e in self?.pickEmoji(e) }
+        panel.onSection = { [weak self] s in self?.lightCategory(s) }
+        emojiPanelView = panel
+        return panel
     }
 
-    @objc private func tapEmoji(_ sender: UIButton) {
-        guard let e = sender.title(for: .normal) else { return }
+    /// The key of the section in sight is lit, the others dimmed.
+    private func lightCategory(_ section: Int) {
+        for (i, k) in emojiCategoryKeys.enumerated() { k.alpha = i == section ? 1 : 0.45 }
+    }
+
+    /// Under the emoji panel: ABC to come back, one key per section that
+    /// jumps to it, and a backspace - the letter row that carries one is not
+    /// on screen (Android `renderEmoji`).
+    private func emojiBottomRow() -> UIView {
+        let stack = UIStackView()
+        stack.axis = .horizontal
+        stack.distribution = .fill
+        stack.spacing = 3
+        let abc = functionKey("ABC", action: #selector(tapEmojiKey))
+        abc.titleLabel?.font = .systemFont(ofSize: 16)
+        stack.addArrangedSubview(abc)
+        emojiCategoryKeys = (emojiPanelView?.sections ?? []).enumerated().map { i, sec in
+            let b = styledKey(sec.icon)
+            b.backgroundColor = .tertiarySystemFill
+            b.titleLabel?.font = .systemFont(ofSize: 17)
+            b.accessibilityLabel = "Emoji " + sec.icon
+            b.addAction(UIAction { [weak self] _ in
+                self?.emojiPanelView?.jump(to: i)
+                self?.lightCategory(i)
+            }, for: .touchUpInside)
+            stack.addArrangedSubview(b)
+            return b
+        }
+        let back = styledKey("⌫")
+        back.backgroundColor = .tertiarySystemFill
+        back.addTarget(self, action: #selector(backspaceDown), for: .touchDown)
+        back.addTarget(self, action: #selector(backspaceUp),
+                       for: [.touchUpInside, .touchUpOutside, .touchCancel])
+        stack.addArrangedSubview(back)
+        if let first = emojiCategoryKeys.first {
+            for k in emojiCategoryKeys.dropFirst() {
+                k.widthAnchor.constraint(equalTo: first.widthAnchor).isActive = true
+            }
+            abc.widthAnchor.constraint(equalTo: first.widthAnchor, multiplier: 1.4).isActive = true
+            back.widthAnchor.constraint(equalTo: first.widthAnchor, multiplier: 1.4).isActive = true
+        } else {
+            back.widthAnchor.constraint(equalTo: abc.widthAnchor).isActive = true
+        }
+        lightCategory(0)
+        bottomRowView = stack
+        return stack
+    }
+
+    private func pickEmoji(_ e: String) {
+        UIImpactFeedbackGenerator(style: .light).impactOccurred()
         // After a swipe the owed space comes first: `pisem 😀`, not `pisem😀`.
         if pendingSpace { insert(" ") }
         insert(e)
@@ -1441,6 +1569,7 @@ final class KeyboardViewController: UIInputViewController {
         guard let ch = latin.first else { return }
         recased = nil
         caretByHand = false
+        backToWord = false
         ownEditAt = Date()
         if decoding > 0 { queuedKeys.append { [weak self] in self?.insert(latin, shown: shown) }; return }
         // A letter right after a glide EXTENDS the glided word only if the two
@@ -1607,7 +1736,7 @@ final class KeyboardViewController: UIInputViewController {
             for _ in 0..<last.count { proxy.deleteBackward() }
             text = last
         } else if proxy.selectedText?.isEmpty ?? true,
-                  pendingSpace || lastSwipedWord != nil || caretByHand,
+                  pendingSpace || lastSwipedWord != nil || caretByHand || backToWord,
                   let word = Optional(trailingWord(contextBefore ?? "")),
                   !word.isEmpty, word.allSatisfy(\.isLetter),
                   (contextAfter?.first.map { !$0.isLetter } ?? true) {
@@ -1646,6 +1775,7 @@ final class KeyboardViewController: UIInputViewController {
     /// the user CONFIRMED it. Counts for the popularity ranking (opt-in,
     /// Interslavic only) and labels the gesture in the log with what was kept.
     private func wordKept(_ latin: String) {
+        if Field.isPrivate { return }   // password, e-mail, address (Field)
         let w = latin.lowercased()
         Shared.appendGesture(["kind": "kept", "word": w, "lang": Layout.language,
                               "t": Date().timeIntervalSince1970])
@@ -1659,7 +1789,7 @@ final class KeyboardViewController: UIInputViewController {
     /// only; Android `Collector.record`): 3+ letters, lowercase start - a
     /// capital is usually a name - letters only.
     private func wordTyped(_ latin: String) {
-        guard Layout.language == "isv", Shared.collectNewOn, latin.count >= 3,
+        guard !Field.isPrivate, Layout.language == "isv", Shared.collectNewOn, latin.count >= 3,
               let first = latin.first, first.isLowercase,
               latin.allSatisfy(\.isLetter), !swipeInput.isKnown(latin) else { return }
         Shared.bump(Shared.newWordsKey, latin.lowercased())
@@ -1681,6 +1811,24 @@ final class KeyboardViewController: UIInputViewController {
     ///
     /// The text is read in the chosen script and looked up in Latin.
     private func refreshCompletions() {
+        // A password: the bar stays empty, the word typed is the secret.
+        if Field.secret {
+            completingPrefix = nil
+            barToken += 1
+            showSuggestions([])
+            return
+        }
+        // An e-mail field: the bar offers the addresses typed before, and
+        // what the field holds is kept when it is left (`Emails`).
+        if Field.kind == .email {
+            completingPrefix = nil
+            barToken += 1
+            let before = contextBefore ?? ""
+            Emails.draft = (before + (contextAfter ?? "")).trimmingCharacters(in: .whitespacesAndNewlines)
+            showSuggestions(Array(Emails.matching(Emails.typed(in: before)).prefix(3)),
+                            current: nil, emails: true)
+            return
+        }
         titloButton?.isHidden = !Titlo.offered
         let before = contextBefore ?? ""
         let typedShown = trailingWord(before)
@@ -1722,6 +1870,8 @@ final class KeyboardViewController: UIInputViewController {
     /// What each bar slot holds, in Latin (`＋ ` marks a save chip); the
     /// buttons show it in the chosen script.
     fileprivate var slotWords: [String?] = [nil, nil, nil]
+    /// The bar holds e-mail addresses, not words: shown and written as they are.
+    fileprivate var barShowsEmails = false
     fileprivate static let savePrefix = "＋ "
 
     /// What `＋` would save for `word`, or nil. Lowercase-initial words as
@@ -1729,7 +1879,8 @@ final class KeyboardViewController: UIInputViewController {
     /// sentence (`Neznaneslovo` got no chip) - and then
     /// saved in lowercase; a capital mid-sentence is a name and stays out.
     private static func saveForm(_ word: String, after before: String) -> String? {
-        guard word.count >= 3, SwipeDictionary.keys(of: word.lowercased()) != nil,
+        // Nothing is learned in a password, e-mail or address field.
+        guard !Field.isPrivate, word.count >= 3, SwipeDictionary.keys(of: word.lowercased()) != nil,
               let first = word.first else { return nil }
         // German: a capital marks a noun, not a name - kept as typed
         // (Android 3.9.29, `Madchen` mid-line got no chip).
@@ -1779,7 +1930,7 @@ final class KeyboardViewController: UIInputViewController {
         let gap = (before.last.map { $0 == " " || $0.isNewline } ?? false)
             || (stopAfterGlide && before.last.map { ".!?".contains($0) } == true)
         // Settings: the capital at the start of a sentence can be turned off.
-        let wanted: ShiftState = (atStart || (afterStop && gap)) && Shared.flag("auto_cap") ? .on : .off
+        let wanted: ShiftState = (atStart || (afterStop && gap)) && Shared.flag("auto_cap") && !Field.noCaps ? .on : .off
         if wanted != shift {
             #if DEBUG
             // Why shift switched: the tail the proxy reported at that moment.
@@ -1815,7 +1966,8 @@ final class KeyboardViewController: UIInputViewController {
         t.userInterfaceStyle == .dark ? UIColor(white: 0.30, alpha: 1) : .white
     }
 
-    private func showPopup(over key: UIButton, variants: [String], raw: Bool = false) {
+    private func showPopup(over key: UIButton, variants: [String], raw: Bool = false,
+                           rawItems: Set<String> = []) {
         dismissPopup()
 
         // One label per variant so a finger slide can pick between them.
@@ -1842,14 +1994,20 @@ final class KeyboardViewController: UIInputViewController {
         // strip shows them mirrored.
         let opensLeft = key.convert(key.bounds, to: view).midX > view.bounds.midX
         // A cell is wide enough for its longest variant (one letter: 40 pt).
-        let longest = variants.map { (raw ? $0 : Script.out($0)).count }.max() ?? 1
+        // In runes the strip shows runes, as the keys do.
+        func shown(_ item: String) -> String {
+            if raw || rawItems.contains(item) { return item }
+            if let r = Script.runes { return Runes.encode(Script.out(item), r) }
+            return Script.out(item)
+        }
+        let longest = variants.map { shown($0).count }.max() ?? 1
         let cellWidth: CGFloat = longest > 1 ? CGFloat(14 + 18 * longest) : 40
         popupOpensLeft = opensLeft
         variantLabels = variants.map { item in
             let l = UILabel()
             // Every surface the user sees goes through the script - the
             // Android popup once skipped it and Cyrillic `з` held showed `з`.
-            l.text = raw ? item : Script.out(item)
+            l.text = shown(item)
             l.adjustsFontSizeToFitWidth = true
             l.minimumScaleFactor = 0.4
             l.font = raw ? .systemFont(ofSize: 24) : Self.glagFont(24)
@@ -2140,7 +2298,8 @@ extension KeyboardViewController: SwipeHost {
 
     /// `current` is the index of the word now in the text, marked bold; nil
     /// after a rejected swipe, when none of them is.
-    fileprivate func showSuggestions(_ words: [String], current: Int? = 0) {
+    fileprivate func showSuggestions(_ words: [String], current: Int? = 0, emails: Bool = false) {
+        barShowsEmails = emails
         titloButton?.isHidden = !Titlo.offered      // also after a language or script switch
         swipeLog.notice("isv-bar: show \(words.joined(separator: "|"), privacy: .public)")
         slotWords = suggestionButtons.indices.map { i in
@@ -2148,7 +2307,8 @@ extension KeyboardViewController: SwipeHost {
         }
         for (i, b) in suggestionButtons.enumerated() {
             let word = slotWords[i].map { w in
-                w.hasPrefix(Self.savePrefix)
+                emails ? w
+                    : w.hasPrefix(Self.savePrefix)
                     ? Self.savePrefix + Script.out(String(w.dropFirst(Self.savePrefix.count)))
                     : Script.out(w)
             }
@@ -2167,7 +2327,8 @@ extension KeyboardViewController: SwipeHost {
     // never in a password field: there the word being typed IS the secret.
 
     private func logEvent(_ kind: String, _ word: String = "", strip: [String]? = nil) {
-        guard Shared.gestureLogOn, textDocumentProxy.isSecureTextEntry != true else { return }
+        guard Shared.gestureLogOn, !Field.isPrivate,
+              textDocumentProxy.isSecureTextEntry != true else { return }
         var row: [String: Any] = [
             "kind": kind, "t": Date().timeIntervalSince1970,
             "lang": Layout.language, "script": Script.choice, "word": word,
@@ -2193,6 +2354,18 @@ extension KeyboardViewController: SwipeHost {
         ownEditAt = Date()
         guard let i = suggestionButtons.firstIndex(of: sender),
               let word = slotWords[i], !word.isEmpty else { return }
+        if barShowsEmails {
+            // The address being typed (everything back to a space) becomes
+            // the tapped one (Android `applyEmail`).
+            for _ in Emails.typed(in: contextBefore ?? "") { doc.deleteBackward() }
+            doc.insertText(word)
+            Emails.draft = word
+            tappedWord = nil
+            lastSwipedWord = nil
+            pendingSpace = false
+            showSuggestions([])
+            return
+        }
         logEvent("slot", word)
         if word.hasPrefix(Self.savePrefix) {
             // Saves; the text stays exactly as typed.
@@ -2244,6 +2417,7 @@ extension KeyboardViewController: SwipeHost {
     fileprivate func commitSwipe(_ word: String) {
         glagWord = nil
         caretByHand = false
+        backToWord = false
         ownEditAt = Date()
         tappedWord = nil
         let cased = isUppercase ? word.prefix(1).uppercased() + word.dropFirst() : word
@@ -2360,7 +2534,8 @@ extension KeyboardViewController: SwipeHost {
     var swipeCanBegin: Bool {
         // No letters to cross on the numeric layer, and the longpress popup
         // owns the finger while it is up.
-        !showingNumeric && !showingEmoji && !showingSettings && popup == nil
+        // Nor in a password: a glide writes dictionary words (Field).
+        !showingNumeric && !showingEmoji && !showingSettings && popup == nil && !Field.secret
     }
 
     var swipeKeyCentres: ([CGPoint], CGFloat) {

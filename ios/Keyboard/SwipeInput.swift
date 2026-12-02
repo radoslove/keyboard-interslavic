@@ -164,12 +164,52 @@ final class TouchWatcher: UIGestureRecognizer, UIGestureRecognizerDelegate {
                            shouldRecognizeSimultaneouslyWith other: UIGestureRecognizer) -> Bool { true }
 }
 
+/// The glide's trail (Android 261201, owner: "delikatniejsza smuga, a nie
+/// niebieska kreska"): the theme's text colour, thin, and fading out behind
+/// the finger - the newest segments thickest and most opaque, the oldest
+/// gone after `fadeMs` - a short tapering wake, not a drawn line.
+final class TrailLayer: CALayer {
+    var points: [CGPoint] = []
+    /// When each point was sampled, in milliseconds.
+    var times: [Double] = []
+    var ink: CGColor = UIColor.label.cgColor
+
+    private static let fadeMs = 450.0
+    private static let alpha = CGFloat(0x70) / 255
+    private static let widest: CGFloat = 4, thinnest: CGFloat = 1
+
+    override init() {
+        super.init()
+        isOpaque = false
+        contentsScale = UIScreen.main.scale
+    }
+    override init(layer: Any) { super.init(layer: layer) }
+    required init?(coder: NSCoder) { fatalError("init(coder:) is not used") }
+
+    /// No implicit animation: the trail follows the finger at once.
+    override func action(forKey event: String) -> CAAction? { event == "opacity" ? super.action(forKey: event) : NSNull() }
+
+    override func draw(in ctx: CGContext) {
+        guard points.count > 1, points.count == times.count, let now = times.last else { return }
+        ctx.setLineCap(.round)
+        for i in 1..<points.count {
+            let f = CGFloat(1 - (now - times[i]) / Self.fadeMs)
+            guard f > 0, let colour = ink.copy(alpha: Self.alpha * f) else { continue }
+            ctx.setStrokeColor(colour)
+            ctx.setLineWidth(Self.thinnest + (Self.widest - Self.thinnest) * f)
+            ctx.move(to: points[i - 1])
+            ctx.addLine(to: points[i])
+            ctx.strokePath()
+        }
+    }
+}
+
 /// Owns the gesture, the trail and the decoding.
 final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
 
     private weak var host: SwipeHost?
     private let recognizer = SwipeGestureRecognizer()
-    private let trail = CAShapeLayer()
+    private let trail = TrailLayer()
     private(set) var dictionary: SwipeDictionary?
 
     /// Where this user's touches sit above the key they mean, in key widths.
@@ -198,7 +238,7 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
     /// it completes and can be swiped. Never leaves the phone.
     func addUserWord(_ word: String) {
         let w = word.lowercased()
-        guard SwipeDictionary.keys(of: w) != nil, !userWords.contains(w) else { return }
+        guard !Field.isPrivate, SwipeDictionary.keys(of: w) != nil, !userWords.contains(w) else { return }
         userWords.append(w)
         Shared.setUserWords(userWords, Layout.language)
     }
@@ -227,11 +267,6 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
         self.host = host
         super.init()
 
-        trail.fillColor = nil
-        trail.strokeColor = UIColor.systemBlue.withAlphaComponent(0.55).cgColor
-        trail.lineWidth = 6
-        trail.lineCap = .round
-        trail.lineJoin = .round
 
         recognizer.addTarget(self, action: #selector(handle(_:)))
         recognizer.delegate = self
@@ -257,7 +292,8 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
         // happens while the user is looking at the keyboard. Each language's
         // file is mapped once and kept: switching back costs nothing, and a
         // mapped file costs only the pages a glide has touched.
-        let lang = Layout.language
+        // ЙЦУКЕН has a file of its own: other keys, other key indices.
+        let lang = Self.dictionaryName
         if let kept = loaded[lang] { dictionary = kept; return }
         queue.async { [weak self] in
             guard let url = Bundle.main.url(forResource: lang + "_swipe",
@@ -271,11 +307,15 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
                 guard let self else { return }
                 if let dict { self.loaded[lang] = dict }
                 // A switch made while this one loaded wins.
-                if Layout.language == lang { self.dictionary = dict }
+                if Self.dictionaryName == lang { self.dictionary = dict }
             }
         }
     }
     private var loaded: [String: SwipeDictionary] = [:]
+    /// The wordlist file of the language and grid in use, without `_swipe.bin`.
+    private static var dictionaryName: String {
+        Layout.language + (Layout.jcuken ? "_jcuken" : "")
+    }
 
     // MARK: - Gesture
 
@@ -288,7 +328,7 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
     /// A gesture that ended without a decode, in the gesture log with no words
     /// and its exit, like Android's `GestureLog.resolve(exit)`.
     private func logDrop(_ exit: String, _ path: [CGPoint], _ times: [Double]) {
-        guard Shared.gestureLogOn, let host else { return }
+        guard Shared.gestureLogOn, !Field.isPrivate, let host else { return }
         let (centres, keyWidth) = host.swipeKeyCentres
         Shared.appendGesture([
             "t": Date().timeIntervalSince1970,
@@ -328,9 +368,11 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
             // trail is re-raised at the start of every gesture rather than
             // once at setup.
             host.swipeSurface.layer.addSublayer(trail)
-            draw(g.points)
+            trail.frame = host.swipeSurface.bounds
+            trail.ink = UIColor.label.resolvedColor(with: host.swipeSurface.traitCollection).cgColor
+            draw(g.points, g.times)
         case .changed:
-            draw(g.points)
+            draw(g.points, g.times)
         case .ended:
             let path = g.points
             let times = g.times
@@ -365,6 +407,7 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
         let dzh = digraph && Layout.language == "sr"
         let lang = Layout.language, script = Script.choice
         let polishGlag = Script.rewritesWord
+        let hidden = Vulgar.filter(mine: userWords)
         queue.async { [weak self] in
             var decoder = SwipeDecoder(dictionary: dictionary,
                                        keyCentres: centres,
@@ -383,7 +426,7 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
             let started = CFAbsoluteTimeGetCurrent()
             let found = decoder.decode(path: path, times: times)
             let decodeMs = (CFAbsoluteTimeGetCurrent() - started) * 1000
-            let words = Self.strip(found, dictionary)
+            let words = Self.strip(found, dictionary, hidden: hidden)
             swipeLog.notice("isv-swipe: \(path.count, privacy: .public) points -> \(words.joined(separator: " "), privacy: .public)")
             let row: [String: Any] = [
                 "t": Date().timeIntervalSince1970,
@@ -396,10 +439,13 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
                 "lift": lift,
                 "decode_ms": (decodeMs * 10).rounded() / 10,
             ]
-            Shared.appendGesture(row)
-            #if DEBUG
-            GestureFile.write(row)
-            #endif
+            // Nothing is logged in a password, e-mail or address field (Field).
+            if !Field.isPrivate {
+                Shared.appendGesture(row)
+                #if DEBUG
+                GestureFile.write(row)
+                #endif
+            }
             DispatchQueue.main.async {
                 self?.sample = (path.first!, path.last!, centres, keyWidth)
                 self?.host?.swipeDidFinish(candidates: words)
@@ -415,6 +461,7 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
     func learn(from word: String) {
         guard let s = sample else { return }
         sample = nil
+        if Field.isPrivate { return }   // password, e-mail, address (Field)
         guard var keys = SwipeDictionary.keys(of: word), keys.count >= 2 else { return }
         // In Cyrillic and Glagolitic a word with `lj`/`nj` may have been drawn
         // over the digraph key: measure against the route whose ends lie nearer
@@ -464,15 +511,18 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
     /// What the strip shows after a glide: the winner, close alternatives, then
     /// longer forms of the winner, most frequent first (`ide` -> `idemo`,
     /// `idete`), then far alternatives only if common.
-    static func strip(_ found: [SwipeDecoder.Candidate], _ dictionary: SwipeDictionary,
-                      size: Int = 4) -> [String] {
+    static func strip(_ all: [SwipeDecoder.Candidate], _ dictionary: SwipeDictionary,
+                      size: Int = 4, hidden: (String) -> Bool = { _ in false }) -> [String] {
+        // Swear words are not guessed from a glide while the switch is off.
+        let found = all.filter { !hidden($0.word) }
         guard let best = found.first else { return [] }
         var out = [best.word]
         // German writes `essen` and `Essen` as two words with one glide, so a
         // case-only twin is not a duplicate there (Android 3.9.25).
         let german = Layout.language == "de"
         func add(_ w: String) {
-            if out.count < size, !out.contains(where: { german ? $0 == w : $0.lowercased() == w.lowercased() }) {
+            if out.count < size, !hidden(w),
+               !out.contains(where: { german ? $0 == w : $0.lowercased() == w.lowercased() }) {
                 out.append(w)
             }
         }
@@ -556,6 +606,7 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
         guard let keys = SwipeDictionary.keys(of: lower) else { done([], true, false); return }
         let exact = lower != folded
         let mine = userWords
+        let hidden = Vulgar.filter(mine: mine)
         queue.async {
             var out: [String] = []
             // `rare`: in the list but ranked below the user's own words
@@ -584,7 +635,7 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
             for hit in hits {
                 let w = hit.word
                 if exact && !w.lowercased().hasPrefix(lower) { continue }
-                if w.lowercased() == lower || out.contains(w) { continue }
+                if w.lowercased() == lower || out.contains(w) || hidden(w) { continue }
                 out.append(w)
                 if out.count == limit { break }
             }
@@ -594,13 +645,12 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
 
     // MARK: - Trail
 
-    private func draw(_ points: [CGPoint]) {
+    private func draw(_ points: [CGPoint], _ times: [Double]) {
         guard points.count > 1 else { return }
-        let path = UIBezierPath()
-        path.move(to: points[0])
-        for p in points.dropFirst() { path.addLine(to: p) }
-        trail.path = path.cgPath
+        trail.points = points
+        trail.times = times
         trail.opacity = 1
+        trail.setNeedsDisplay()
     }
 
     private func clearTrail() {
@@ -614,7 +664,10 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
         trail.opacity = 0
         trail.add(fade, forKey: "fade")
         DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { [weak self] in
-            if self?.trail.opacity == 0 { self?.trail.path = nil }
+            guard let trail = self?.trail, trail.opacity == 0 else { return }
+            trail.points = []
+            trail.times = []
+            trail.setNeedsDisplay()
         }
     }
 }

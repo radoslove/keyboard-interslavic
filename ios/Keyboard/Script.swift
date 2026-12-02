@@ -33,10 +33,14 @@ enum Script {
         case "isv": return [.latin, .cyrillic, .glagolitic]
         // Polish in Glagolitic: an add-on alphabet, Latin stays the default.
         case "pl": return [.latin, .glagolitic]
-        case "sr": return [.latin, .cyrillic]
+        // Glagolitic for every Slavic language (Android 3.12.92, owner
+        // 261201): an added alphabet, never the default.
+        case "sr": return [.latin, .cyrillic, .glagolitic]
+        // Czech, Slovak, Slovenian, Croatian, Bosnian: built like Polish.
+        case "cs", "sk", "sl", "hr", "bs": return [.latin, .glagolitic]
         // Proto-Slavic is Latin, but `ъ` `ь` live on `q` `f` inside, so it goes
-        // through the same one-mode table as Russian; no script key is shown.
-        case "mk", "ru", "uk", "bg", "be", "sla": return [.cyrillic]
+        // through the same table as Russian (its first mode is "Cyrillic").
+        case "mk", "ru", "uk", "bg", "be", "sla": return [.cyrillic, .glagolitic]
         default: return [.latin]
         }
     }
@@ -54,8 +58,10 @@ enum Script {
     static var mode: Mode {
         let can = modes
         if can.count < 2 { return can[0] }      // Macedonian: Cyrillic, not Latin
+        // Nothing chosen yet, or Morse / runes: the language's first script,
+        // which for Macedonian or Russian is Cyrillic, not Latin.
         let m = Mode(rawValue: Shared.store.string(forKey: key) ?? "") ?? .latin
-        return can.contains(m) ? m : .latin
+        return can.contains(m) ? m : can[0]
     }
 
     static func set(_ m: Mode) { Shared.store.set(m.rawValue, forKey: key) }
@@ -68,17 +74,19 @@ enum Script {
     }
     static func setMorse() { Shared.store.set("morse", forKey: key) }
 
-    /// Runes (Norwegian only, 261118), chosen like Morse: three rows, oldest first.
+    /// Runes (Norwegian 261118, English 261129), chosen like Morse: the
+    /// language's own rows, oldest first.
     static var runes: Runes.Row? {
-        guard Runes.has(Layout.language) else { return nil }
-        return Runes.Row(rawValue: Shared.store.string(forKey: key) ?? "")
+        guard let r = Runes.Row(rawValue: Shared.store.string(forKey: key) ?? ""),
+              Runes.rows(Layout.language).contains(r) else { return nil }
+        return r
     }
 
     /// What the script key and the ⚙ panel offer, in order: the alphabets,
     /// the rune rows, Morse - as the stored values.
     static var choices: [String] {
         modes.map(\.rawValue)
-            + (Runes.has(Layout.language) ? Runes.Row.allCases.map(\.rawValue) : [])
+            + Runes.rows(Layout.language).map(\.rawValue)
             + (Morse.has(Layout.language) ? ["morse"] : [])
     }
     static var choiceCount: Int { choices.count }
@@ -254,8 +262,12 @@ enum Script {
 
     static func convert(_ latin: String, _ m: Mode) -> String {
         if latin.isEmpty || m == .latin { return latin }
-        if m == .glagolitic && Layout.language == "pl" { return toGlagoliticPL(latin) }
-        return m == .cyrillic ? toCyrillic(latin) : toGlagolitic(latin)
+        if m == .cyrillic { return toCyrillic(latin) }
+        let lang = Layout.language
+        if lang == "pl" { return toGlagoliticPL(latin) }
+        if glagViaCyrillic.contains(lang) { return cyrToGlag(toCyrillic(latin), lang) }
+        if let table = glagForward[lang] { return glagList(latin, table) }
+        return toGlagolitic(latin)
     }
 
     /// Polish written in Glagolitic: several Latin letters can become one
@@ -487,6 +499,255 @@ enum Script {
         return out
     }
 
+    // MARK: Glagolitic for every Slavic language (Android 3.12.92, owner 261201)
+    //
+    // The Cyrillic languages go through their own Cyrillic, letter by letter,
+    // as the Latin transliteration would go through Interslavic and Polish
+    // Glagolitic (no signs of their own): и ⰻ, й ⰹ, м ⱞ, ф ⱚ, ы ⱏⰹ, я ⱑ, ю ⱓ,
+    // ё ⱖ, ъ ⱏ, ь ⱐ; љ ⰾⱐ, њ ⱀⱐ, џ ⰴⰶ; soft consonants with the soft yer as
+    // Polish ć ⱌⱐ, dź ⰷⱐ: ћ ⱌⱐ, ђ ⰷⱐ, ќ ⰽⱐ, ѓ ⰳⱐ; щ šč ⱎⱍ (Bulgarian št ⱎⱅ);
+    // Ukrainian и y ⱏⰹ, і i ⰻ, ї ji ⰹⰻ, є je ⰹⰵ; ў ŭ and э è with the Latin
+    // mark over the letter. A rare pair reads back as the letter (ш+ч as щ,
+    // д+ж as џ, й+е as є).
+    //
+    // Proto-Slavic (internal Latin: q = ъ, f = ь, x = ch): the nasals take
+    // the old yuses (ę ⱔ, ǫ ⱘ), ě the jat ⱑ, y = ⱏⰻ as in Old Church
+    // Slavonic; the soft consonants keep the Latin mark over the letter
+    // (ľ ⰾ̌, ś ⱄ́), because ⰾⱐ would read as l + ь. h shares ⱈ with x. ja is
+    // Ⱑ (the w key writes it); Ⱑ is also ě, told apart by the letter before.
+    //
+    // Czech like Polish: ch ⱈ, h ⱒ, ja ⱑ, ju ⱓ, ě ⱑ, ř ⱃⱐ, ď ť ň with the
+    // soft yer, long vowels with the acute, ů with the ring, y ⱏⰹ; w x q are
+    // foreign and read back as v ks k. Croatian, Bosnian and Slovenian as
+    // Serbian through its Cyrillic (h ⱈ, lj ⰾⱐ, nj ⱀⱐ, dž ⰴⰶ, ć ⱌⱐ, đ ⰷⱐ);
+    // Slovak as Czech without ě (ľ ⰾⱐ, ĺ ⰾ́, ŕ ⱃ́, ä ⰰ̈, ô ⱁ̂, dz ⰷ).
+    //
+    // The tables below are GENERATED from `Script.kt` (GLAG_CYR, GLAG_SLA,
+    // CZECH_GLAG, SOUTH_GLAG, SLOVAK_GLAG), never retyped. A letter with a
+    // mark is two code points and one Swift Character, so everything here
+    // works on Unicode scalars, as Kotlin works on its chars.
+
+    private static let glagViaCyrillic: Set<String> = ["ru", "uk", "be", "bg", "mk", "sr"]
+
+    private static let glagCyr: [String: [(String, String)]] = [
+        "ru": [
+            ("а", "ⰰ"), ("б", "ⰱ"), ("в", "ⰲ"), ("г", "ⰳ"), ("д", "ⰴ"), ("е", "ⰵ"), ("ж", "ⰶ"),
+            ("з", "ⰸ"), ("и", "ⰻ"), ("й", "ⰹ"), ("к", "ⰽ"), ("л", "ⰾ"), ("м", "ⱞ"), ("н", "ⱀ"),
+            ("о", "ⱁ"), ("п", "ⱂ"), ("р", "ⱃ"), ("с", "ⱄ"), ("т", "ⱅ"), ("у", "ⱆ"), ("ф", "ⱚ"),
+            ("х", "ⱈ"), ("ц", "ⱌ"), ("ч", "ⱍ"), ("ш", "ⱎ"), ("щ", "ⱎⱍ"), ("ъ", "ⱏ"),
+            ("ы", "ⱏⰹ"), ("ь", "ⱐ"), ("ю", "ⱓ"), ("я", "ⱑ"), ("ё", "ⱖ"), ("э", "ⰵ\u{0300}"),
+        ],
+        "uk": [
+            ("а", "ⰰ"), ("б", "ⰱ"), ("в", "ⰲ"), ("г", "ⰳ"), ("д", "ⰴ"), ("е", "ⰵ"), ("ж", "ⰶ"),
+            ("з", "ⰸ"), ("и", "ⱏⰹ"), ("й", "ⰹ"), ("к", "ⰽ"), ("л", "ⰾ"), ("м", "ⱞ"),
+            ("н", "ⱀ"), ("о", "ⱁ"), ("п", "ⱂ"), ("р", "ⱃ"), ("с", "ⱄ"), ("т", "ⱅ"), ("у", "ⱆ"),
+            ("ф", "ⱚ"), ("х", "ⱈ"), ("ц", "ⱌ"), ("ч", "ⱍ"), ("ш", "ⱎ"), ("щ", "ⱎⱍ"),
+            ("ь", "ⱐ"), ("ю", "ⱓ"), ("я", "ⱑ"), ("і", "ⰻ"), ("ї", "ⰹⰻ"), ("є", "ⰹⰵ"),
+            ("ґ", "ⰼ"),
+        ],
+        "be": [
+            ("а", "ⰰ"), ("б", "ⰱ"), ("в", "ⰲ"), ("г", "ⰳ"), ("д", "ⰴ"), ("е", "ⰵ"), ("ж", "ⰶ"),
+            ("з", "ⰸ"), ("й", "ⰹ"), ("к", "ⰽ"), ("л", "ⰾ"), ("м", "ⱞ"), ("н", "ⱀ"), ("о", "ⱁ"),
+            ("п", "ⱂ"), ("р", "ⱃ"), ("с", "ⱄ"), ("т", "ⱅ"), ("у", "ⱆ"), ("ф", "ⱚ"), ("х", "ⱈ"),
+            ("ц", "ⱌ"), ("ч", "ⱍ"), ("ш", "ⱎ"), ("ы", "ⱏⰹ"), ("ь", "ⱐ"), ("ю", "ⱓ"),
+            ("я", "ⱑ"), ("ё", "ⱖ"), ("і", "ⰻ"), ("ў", "ⱆ\u{0306}"), ("э", "ⰵ\u{0300}"),
+        ],
+        "bg": [
+            ("а", "ⰰ"), ("б", "ⰱ"), ("в", "ⰲ"), ("г", "ⰳ"), ("д", "ⰴ"), ("е", "ⰵ"), ("ж", "ⰶ"),
+            ("з", "ⰸ"), ("и", "ⰻ"), ("й", "ⰹ"), ("к", "ⰽ"), ("л", "ⰾ"), ("м", "ⱞ"), ("н", "ⱀ"),
+            ("о", "ⱁ"), ("п", "ⱂ"), ("р", "ⱃ"), ("с", "ⱄ"), ("т", "ⱅ"), ("у", "ⱆ"), ("ф", "ⱚ"),
+            ("х", "ⱈ"), ("ц", "ⱌ"), ("ч", "ⱍ"), ("ш", "ⱎ"), ("щ", "ⱎⱅ"), ("ъ", "ⱏ"),
+            ("ь", "ⱐ"), ("ю", "ⱓ"), ("я", "ⱑ"), ("ѝ", "ⰻ\u{0300}"),
+        ],
+        "mk": [
+            ("а", "ⰰ"), ("б", "ⰱ"), ("в", "ⰲ"), ("г", "ⰳ"), ("д", "ⰴ"), ("е", "ⰵ"), ("ж", "ⰶ"),
+            ("з", "ⰸ"), ("и", "ⰻ"), ("к", "ⰽ"), ("л", "ⰾ"), ("м", "ⱞ"), ("н", "ⱀ"), ("о", "ⱁ"),
+            ("п", "ⱂ"), ("р", "ⱃ"), ("с", "ⱄ"), ("т", "ⱅ"), ("у", "ⱆ"), ("ф", "ⱚ"), ("х", "ⱈ"),
+            ("ц", "ⱌ"), ("ч", "ⱍ"), ("ш", "ⱎ"), ("ј", "ⰹ"), ("ѓ", "ⰳⱐ"), ("ќ", "ⰽⱐ"),
+            ("ѕ", "ⰷ"), ("љ", "ⰾⱐ"), ("њ", "ⱀⱐ"), ("џ", "ⰴⰶ"),
+        ],
+        "sr": [
+            ("а", "ⰰ"), ("б", "ⰱ"), ("в", "ⰲ"), ("г", "ⰳ"), ("д", "ⰴ"), ("е", "ⰵ"), ("ж", "ⰶ"),
+            ("з", "ⰸ"), ("и", "ⰻ"), ("к", "ⰽ"), ("л", "ⰾ"), ("м", "ⱞ"), ("н", "ⱀ"), ("о", "ⱁ"),
+            ("п", "ⱂ"), ("р", "ⱃ"), ("с", "ⱄ"), ("т", "ⱅ"), ("у", "ⱆ"), ("ф", "ⱚ"), ("х", "ⱈ"),
+            ("ц", "ⱌ"), ("ч", "ⱍ"), ("ш", "ⱎ"), ("ј", "ⰹ"), ("ђ", "ⰷⱐ"), ("ћ", "ⱌⱐ"),
+            ("љ", "ⰾⱐ"), ("њ", "ⱀⱐ"), ("џ", "ⰴⰶ"),
+        ],
+    ]
+    private static let glagSla: [(String, String)] = [
+        ("a", "ⰰ"), ("b", "ⰱ"), ("c", "ⱌ"), ("č", "ⱍ"), ("d", "ⰴ"), ("ď", "ⰴ\u{030C}"),
+        ("e", "ⰵ"), ("ę", "ⱔ"), ("ě", "ⱑ"), ("f", "ⱐ"), ("g", "ⰳ"), ("h", "ⱈ"), ("i", "ⰻ"),
+        ("j", "ⰹ"), ("k", "ⰽ"), ("l", "ⰾ"), ("ľ", "ⰾ\u{030C}"), ("m", "ⱞ"), ("n", "ⱀ"),
+        ("ň", "ⱀ\u{030C}"), ("o", "ⱁ"), ("p", "ⱂ"), ("q", "ⱏ"), ("r", "ⱃ"), ("ř", "ⱃ\u{030C}"),
+        ("s", "ⱄ"), ("ś", "ⱄ\u{0301}"), ("š", "ⱎ"), ("t", "ⱅ"), ("ť", "ⱅ\u{030C}"), ("u", "ⱆ"),
+        ("v", "ⰲ"), ("x", "ⱈ"), ("y", "ⱏⰻ"), ("z", "ⰸ"), ("ž", "ⰶ"), ("ǫ", "ⱘ"),
+    ]
+    private static let czechGlag: [(String, String)] = [
+        ("já", "ⱑ\u{0301}"), ("ja", "ⱑ"), ("ju", "ⱓ"), ("ch", "ⱈ"), ("dž", "ⰴⰶ"), ("ř", "ⱃⱐ"),
+        ("ď", "ⰴⱐ"), ("ť", "ⱅⱐ"), ("ň", "ⱀⱐ"), ("ě", "ⱑ"), ("č", "ⱍ"), ("š", "ⱎ"), ("ž", "ⰶ"),
+        ("á", "ⰰ\u{0301}"), ("é", "ⰵ\u{0301}"), ("í", "ⰻ\u{0301}"), ("ó", "ⱁ\u{0301}"),
+        ("ú", "ⱆ\u{0301}"), ("ů", "ⱆ\u{030A}"), ("ý", "ⱏⰹ\u{0301}"), ("y", "ⱏⰹ"), ("h", "ⱒ"),
+        ("a", "ⰰ"), ("b", "ⰱ"), ("c", "ⱌ"), ("d", "ⰴ"), ("e", "ⰵ"), ("f", "ⱚ"), ("g", "ⰳ"),
+        ("i", "ⰻ"), ("j", "ⰹ"), ("k", "ⰽ"), ("l", "ⰾ"), ("m", "ⱞ"), ("n", "ⱀ"), ("o", "ⱁ"),
+        ("p", "ⱂ"), ("r", "ⱃ"), ("s", "ⱄ"), ("t", "ⱅ"), ("u", "ⱆ"), ("v", "ⰲ"), ("z", "ⰸ"),
+        ("w", "ⰲ"), ("x", "ⰽⱄ"), ("q", "ⰽ"),
+    ]
+    private static let southGlag: [(String, String)] = [
+        ("a", "ⰰ"), ("b", "ⰱ"), ("c", "ⱌ"), ("d", "ⰴ"), ("e", "ⰵ"), ("f", "ⱚ"), ("g", "ⰳ"),
+        ("i", "ⰻ"), ("j", "ⰹ"), ("k", "ⰽ"), ("l", "ⰾ"), ("m", "ⱞ"), ("n", "ⱀ"), ("o", "ⱁ"),
+        ("p", "ⱂ"), ("r", "ⱃ"), ("s", "ⱄ"), ("t", "ⱅ"), ("u", "ⱆ"), ("v", "ⰲ"), ("z", "ⰸ"),
+        ("y", "ⱏⰹ"), ("č", "ⱍ"), ("š", "ⱎ"), ("ž", "ⰶ"), ("ja", "ⱑ"), ("ju", "ⱓ"), ("w", "ⰲ"),
+        ("x", "ⰽⱄ"), ("q", "ⰽ"), ("h", "ⱈ"), ("lj", "ⰾⱐ"), ("nj", "ⱀⱐ"), ("dž", "ⰴⰶ"),
+        ("ć", "ⱌⱐ"), ("đ", "ⰷⱐ"),
+    ]
+    private static let slovakGlag: [(String, String)] = [
+        ("a", "ⰰ"), ("b", "ⰱ"), ("c", "ⱌ"), ("d", "ⰴ"), ("e", "ⰵ"), ("f", "ⱚ"), ("g", "ⰳ"),
+        ("i", "ⰻ"), ("j", "ⰹ"), ("k", "ⰽ"), ("l", "ⰾ"), ("m", "ⱞ"), ("n", "ⱀ"), ("o", "ⱁ"),
+        ("p", "ⱂ"), ("r", "ⱃ"), ("s", "ⱄ"), ("t", "ⱅ"), ("u", "ⱆ"), ("v", "ⰲ"), ("z", "ⰸ"),
+        ("y", "ⱏⰹ"), ("č", "ⱍ"), ("š", "ⱎ"), ("ž", "ⰶ"), ("ja", "ⱑ"), ("ju", "ⱓ"), ("w", "ⰲ"),
+        ("x", "ⰽⱄ"), ("q", "ⰽ"), ("ch", "ⱈ"), ("h", "ⱒ"), ("dž", "ⰴⰶ"), ("dz", "ⰷ"),
+        ("ľ", "ⰾⱐ"), ("ĺ", "ⰾ\u{0301}"), ("ŕ", "ⱃ\u{0301}"), ("ď", "ⰴⱐ"), ("ť", "ⱅⱐ"),
+        ("ň", "ⱀⱐ"), ("á", "ⰰ\u{0301}"), ("ä", "ⰰ\u{0308}"), ("é", "ⰵ\u{0301}"),
+        ("í", "ⰻ\u{0301}"), ("ó", "ⱁ\u{0301}"), ("ô", "ⱁ\u{0302}"), ("ú", "ⱆ\u{0301}"),
+        ("ý", "ⱏⰹ\u{0301}"),
+    ]
+
+    private typealias Scalars = [Unicode.Scalar]
+    private typealias GlagTable = [(from: Scalars, to: String)]
+
+    /// Longest first; pairs of one length keep the order they were given in.
+    private static func prepared(_ pairs: [(String, String)]) -> GlagTable {
+        pairs.enumerated()
+            .map { (at: $0.offset, from: Array($0.element.0.unicodeScalars), to: $0.element.1) }
+            .sorted { $0.from.count != $1.from.count ? $0.from.count > $1.from.count : $0.at < $1.at }
+            .map { (from: $0.from, to: $0.to) }
+    }
+
+    private static let latinGlag: [String: [(String, String)]] = [
+        "cs": czechGlag, "sk": slovakGlag, "hr": southGlag, "bs": southGlag, "sl": southGlag,
+    ]
+
+    /// Internal Latin -> Glagolitic, for the languages that have a list.
+    private static let glagForward: [String: GlagTable] = {
+        var t = latinGlag.mapValues(prepared)
+        t["sla"] = prepared([("ja", "ⱑ")] + glagSla)
+        return t
+    }()
+
+    private static let glagCyrMaps: [String: [Unicode.Scalar: String]] = glagCyr.mapValues { pairs in
+        Dictionary(uniqueKeysWithValues: pairs.map { ($0.0.unicodeScalars.first!, $0.1) })
+    }
+
+    /// Glagolitic -> internal Latin (or, for the Cyrillic languages, back to
+    /// their Cyrillic). w x q are foreign and read back as v ks k; Ⱑ is ja,
+    /// in Czech and Proto-Slavic also ě, by the letter before it (`jaFromJat`).
+    private static let glagBack: [String: GlagTable] = {
+        func flip(_ pairs: [(String, String)], without: Set<String>) -> [(String, String)] {
+            pairs.filter { !without.contains($0.0) }.map { ($0.1, $0.0) }
+        }
+        var t: [String: GlagTable] = [:]
+        t["sla"] = prepared([("ⱝ", "ja")] + flip(glagSla, without: ["h"]))
+        t["cs"] = prepared([("ⱝ", "ja"), ("ⱝ\u{0301}", "já")]
+                           + flip(czechGlag, without: ["w", "x", "q", "ja", "já"]))
+        for lang in ["sk", "hr", "bs", "sl"] {
+            t[lang] = prepared(flip(latinGlag[lang]!, without: ["w", "x", "q"]))
+        }
+        for (lang, pairs) in glagCyr { t[lang] = prepared(flip(pairs, without: [])) }
+        return t
+    }()
+
+    private static func lower(_ u: Unicode.Scalar) -> Unicode.Scalar {
+        let l = u.properties.lowercaseMapping.unicodeScalars
+        return l.count == 1 ? l.first! : u
+    }
+
+    private static func isLetter(_ u: Unicode.Scalar) -> Bool {
+        switch u.properties.generalCategory {
+        case .uppercaseLetter, .lowercaseLetter, .titlecaseLetter, .modifierLetter, .otherLetter: return true
+        default: return false
+        }
+    }
+
+    private static func capFirst(_ s: String) -> String {
+        let u = s.unicodeScalars
+        guard let first = u.first else { return s }
+        return first.properties.uppercaseMapping + String(String.UnicodeScalarView(u.dropFirst()))
+    }
+
+    private static func cased(_ mapped: String, _ source: Unicode.Scalar, _ allCaps: Bool) -> String {
+        guard source.properties.isUppercase else { return mapped }
+        return allCaps ? mapped.uppercased() : capFirst(mapped)
+    }
+
+    /// `latin` through `table` (Latin -> Glagolitic, longest first), case kept.
+    private static func glagList(_ latin: String, _ table: GlagTable) -> String {
+        let caps = isAllCaps(latin)
+        let src = Array(latin.unicodeScalars)
+        let low = Array(latin.lowercased().unicodeScalars)
+        guard src.count == low.count else { return latin }
+        var out = ""
+        var i = 0
+        outer: while i < low.count {
+            for (from, to) in table where i + from.count <= low.count {
+                if low[i..<i + from.count].elementsEqual(from) {
+                    out += cased(to, src[i], caps)
+                    i += from.count
+                    continue outer
+                }
+            }
+            out.unicodeScalars.append(src[i]); i += 1
+        }
+        return out
+    }
+
+    private static func cyrToGlag(_ cyr: String, _ lang: String) -> String {
+        guard let table = glagCyrMaps[lang] else { return cyr }
+        let caps = isAllCaps(cyr)
+        var out = ""
+        for ch in cyr.unicodeScalars {
+            if let mapped = table[lower(ch)] { out += cased(mapped, ch, caps) }
+            else { out.unicodeScalars.append(ch) }
+        }
+        return out
+    }
+
+    private static func backWith(_ s: String, _ rev: GlagTable) -> String {
+        let chars = Array(s.unicodeScalars)
+        var out = ""
+        var i = 0
+        outer: while i < chars.count {
+            for (scr, lat) in rev where i + scr.count <= chars.count {
+                if (0..<scr.count).allSatisfy({ lower(chars[i + $0]) == lower(scr[$0]) }) {
+                    out += chars[i].properties.isUppercase ? capFirst(lat) : lat
+                    i += scr.count
+                    continue outer
+                }
+            }
+            out.unicodeScalars.append(chars[i]); i += 1
+        }
+        return out
+    }
+
+    private static let glagVowelScalars: Set<Unicode.Scalar> = ["ⰰ", "ⰵ", "ⱑ", "ⰻ", "ⰹ", "ⱁ", "ⱆ", "ⱝ", "ⱓ", "ⱖ"]
+    /// Proto-Slavic: after a yer Ⱑ is ja (ь + ja, 800 forms), after j it is ě (jěxati).
+    private static let slaVowels: Set<Unicode.Scalar> = ["ⰰ", "ⰵ", "ⱑ", "ⰻ", "ⱁ", "ⱆ", "ⱔ", "ⱘ", "ⱏ", "ⱐ", "ⱝ"]
+
+    /// `jaFromJat` on scalars, with the vowels of the language: a mark over
+    /// a letter (titlo, acute) does not count as the letter before.
+    private static func jaFromJat(_ s: String, vowels: Set<Unicode.Scalar>) -> String {
+        var out = String.UnicodeScalarView()
+        var prev: Unicode.Scalar?
+        for ch in s.unicodeScalars {
+            if lower(ch) == "ⱑ", prev.map({ !isLetter($0) || vowels.contains(lower($0)) }) ?? true {
+                out.append(ch.properties.isUppercase ? "Ⱝ" : "ⱝ")
+            } else {
+                out.append(ch)
+            }
+            if ch.properties.generalCategory != .nonspacingMark { prev = ch }
+        }
+        return String(out)
+    }
+
     // MARK: Back to Latin (for wordlist lookups)
 
     /// Ⱑ reads as ja at the start of a word or after a vowel (moja, jablo),
@@ -528,6 +789,13 @@ enum Script {
     static func back(_ s: String, _ m: Mode) -> String {
         if m == .latin || s.isEmpty { return s }
         if m == .glagolitic && Layout.language == "pl" { return backPolish(s) }
+        if m == .glagolitic, let rev = glagBack[Layout.language] {
+            let lang = Layout.language
+            if glagViaCyrillic.contains(lang) { return back(backWith(s, rev), .cyrillic) }
+            if lang == "sla" { return backWith(jaFromJat(s, vowels: slaVowels), rev) }
+            if lang == "cs" { return backWith(jaFromJat(s, vowels: glagVowelScalars), rev) }
+            return backWith(s, rev)
+        }
         let table = m == .cyrillic ? reverseCyrillic : reverseGlagolitic
         let chars = Array(m == .glagolitic ? jaFromJat(s) : s)
         var out = ""

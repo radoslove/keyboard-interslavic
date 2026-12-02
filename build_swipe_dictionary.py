@@ -5,6 +5,7 @@
     python3 build_swipe_dictionary.py pl       # the Polish keyboard
     python3 build_swipe_dictionary.py en       # the English keyboard
     python3 build_swipe_dictionary.py nb       # Norwegian: 29 keys, format version 2
+    python3 build_swipe_dictionary.py ru jcuken  # the national grid: ru uk be
 
 Source is `dictionary/main_isv.combined` - the same 248 840 forms shipped to
 Android. Nothing is pruned. The 5.2 MB cut we made for Keyman in August was
@@ -159,6 +160,31 @@ if LANG == "de":
 ALPHA = "abcdefghijklmnopqrstuvwxyz" + (
     "åøæ" if LANG in ("nb", "isc") else "üöä" if LANG == "de"
     else "ñ" if LANG == "es" else "")
+
+# ЙЦУКЕН (261201, Android 3.12.80), the national grid of ru uk be next to the
+# phonetic one: a second file, `<lang>_jcuken_swipe.bin`. Every letter of the
+# grid is a key of its own - the letters outside a-z get the indices after 25,
+# in the order of the rows (iOS `Layout.jcukenKeys` must list them the same
+# way) - and a held letter folds onto the key it is held on (ё on е, ъ on ь,
+# ї on і, ґ on г). Rows and holds mirror `Layout.JCUKEN_CYR` / `JCUKEN_HOLDS_CYR`
+# and `tools/swipe_eval.py`.
+JCUKEN = len(sys.argv) > 2 and sys.argv[2] == "jcuken"
+JCUKEN_CYR = {
+    "ru": ["йцукенгшщзх", "фывапролджэ", "ячсмитьбю"],
+    "uk": ["йцукенгшщзх", "фівапролджє", "ячсмитьбю"],
+    "be": ["йцукенгшўзх", "фывапролджэ", "ячсмітьбю"],
+}
+JCUKEN_HELD = {"ru": {"ё": "е", "ъ": "ь"}, "uk": {"ї": "і", "ґ": "г"}, "be": {"ё": "е"}}
+if JCUKEN:
+    sys.path.insert(0, str(Path(__file__).resolve().parent / "tools"))
+    import build_cyrillic_wordlist as _bcw
+    _T = _bcw.TABLES[LANG]
+    _grid = "".join(_T[c] for row in JCUKEN_CYR[LANG] for c in row)
+    ALPHA += "".join(c for c in _grid if c not in ALPHA)
+    # Only the held letters fold: the phonetic grid's folds (щ onto ш) do
+    # not hold here, where those letters are keys.
+    FOLD = {_T[held]: _T[on] for held, on in JCUKEN_HELD[LANG].items()}
+    OUT = Path(f"ios/Keyboard/Resources/{LANG}_jcuken_swipe.bin")
 KEYS = len(ALPHA)
 INDEX = {c: i for i, c in enumerate(ALPHA)}
 
@@ -174,8 +200,8 @@ def fold(word):
         ch = FOLD.get(ch, ch)
         if ch not in INDEX and LANG == "de":
             ch = unicodedata.normalize("NFD", ch)[0]
-        if ch not in INDEX:
-            return None
+        if ch not in INDEX or (JCUKEN and ch not in _grid):
+            return None            # not a key of this grid
         out.append(INDEX[ch])
     return out
 

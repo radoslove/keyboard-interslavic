@@ -74,6 +74,43 @@ enum Morse {
     private static let bulgarian = russian.filter { !["ё", "ы", "э"].contains($0.key) }
         .merging(m(["ъ": "-..-", "ь": "-.--"])) { $1 }
 
+    /// The Yugoslav table in Cyrillic (Android `SERBIAN_CYRILLIC`), the base of
+    /// the Macedonian one.
+    private static let serbianCyrillic = m([
+        "а": ".-", "б": "-...", "в": ".--", "г": "--.", "д": "-..", "ђ": "-..--",
+        "е": ".", "ж": "--..-", "з": "--..", "и": "..", "ј": ".---", "к": "-.-",
+        "л": ".-..", "љ": ".---.", "м": "--", "н": "-.", "њ": "--.--", "о": "---",
+        "п": ".--.", "р": ".-.", "с": "...", "т": "-", "ћ": "-.-..", "у": "..-",
+        "ф": "..-.", "х": "....", "ц": "-.-.", "ч": "-.--.", "џ": "--.-.", "ш": "---.-",
+    ])
+
+    /// Belarusian (Android 261201): no Belarusian table found (be.wikipedia,
+    /// en.wikipedia "Morse code for non-Latin alphabets" - none). Russian
+    /// standard, as Belarusian telegraphy used it; `і` takes `..` as in
+    /// Ukrainian, `ў` goes as its base `у` (NFD), the apostrophe is the ITU
+    /// one. No и щ ъ.
+    private static let belarusian = russian.filter { !["и", "щ"].contains($0.key) }
+        .merging(m(["і": ".."])) { $1 }
+
+    /// Macedonian (Android 261201): no Macedonian table found (mk.wikipedia
+    /// has none). The Yugoslav table above, which Macedonia used as part of
+    /// Yugoslavia: `ѓ` takes Serbian `ђ`'s code and `ќ` Serbian `ћ`'s (their
+    /// counterparts, derived, not sourced); `ѕ` (dz) has no code and is sent
+    /// as `з`, read back as `з` (`sendOnly`).
+    private static let macedonian = serbianCyrillic.filter { !["ђ", "ћ"].contains($0.key) }
+        .merging(m(["ѓ": "-..--", "ќ": "-.-..", "ѕ": "--.."])) { $1 }
+
+    /// Proto-Slavic (Android 261201, owner "jak wszystkie"): ITU Latin; `ě ę ǫ
+    /// š č ž ľ ť ň ř ď ś` go as their base letter like every other mark. The
+    /// yers: `ъ` the Russian hard sign's own older code `--.--` (ru.wikipedia
+    /// "Азбука Морзе", the Ñ row). `ь` CANNOT take the Russian `-..-`: in
+    /// Latin that is `x`, and Proto-Slavic writes `x` (xlěbъ). It takes `..--`
+    /// (German ü, Russian ю), free in this table - a choice, not a source.
+    private static let protoSlavicYers = m(["ь": "..--", "ъ": "--.--"])
+
+    /// Letters sent with another letter's code and read back as that letter.
+    private static let sendOnly: Set<String> = ["ё", "ѕ"]
+
     /// `ch` = `−−−−` (cs, pl, de) is read back, never written.
     private static let ch = m(["ch": "----"])
 
@@ -97,6 +134,9 @@ enum Morse {
             "ru": plus(plus(russian, punct), digits),
             "uk": plus(plus(ukrainian, punct), digits),
             "bg": plus(plus(bulgarian, punct), digits),
+            "be": plus(plus(belarusian, punct), digits),
+            "mk": plus(plus(macedonian, punct), digits),
+            "sla": plus(latin, protoSlavicYers),
         ]
         // A punctuation mark whose code is a letter of the language (Serbian
         // `č` = ITU `(`) would come back as that letter: it passes through as
@@ -112,7 +152,7 @@ enum Morse {
         var out: [String: [String: String]] = [:]
         for (lang, t) in tables {
             var back: [String: String] = [:]
-            for (k, v) in t where k != "ё" { back[v] = k }
+            for (k, v) in t where !sendOnly.contains(k) { back[v] = k }
             if ["cs", "sk", "pl", "de"].contains(lang), back[ch["ch"]!] == nil { back[ch["ch"]!] = "ch" }
             out[lang] = back
         }

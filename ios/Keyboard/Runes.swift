@@ -1,12 +1,13 @@
 import Foundation
 
-/// Runes as a script of the keyboard, Norwegian only (owner 261118: "na razie
-/// w samym norweskim"; other languages only if asked). Like Morse, everything
+/// Runes as a script of the keyboard: Norwegian (owner 261118) and English
+/// (owner 261129); other languages only if asked. Like Morse, everything
 /// inside stays in letters and `Doc` turns the text into runes at the field.
 ///
-/// Three rows, oldest first (owner 261127), each a transliteration of modern
-/// Norwegian, not a historical spelling (tables shared 1:1 with Android
-/// `Runes.kt`):
+/// Four rows, oldest first, each a transliteration of the modern language,
+/// not a historical spelling (tables shared 1:1 with Android `Runes.kt`;
+/// canon `docs/runic-table-nb.md`, `docs/runic-table-en.md`, gate
+/// `tools/test_runes.py`):
 ///  - `elder` (ᚨᛒᚲ): the elder futhark, c. 150-800, 24 runes. Letters it
 ///    lacks: v = w (ᚹ), y = u (ᚢ), q and c = k (ᚲ, the Old English rune
 ///    *cen* is c), and four letters as TWO runes: x ᚲᛊ, æ ᚨᛖ, ø ᛟᛖ, å ᚨᚨ.
@@ -16,6 +17,7 @@ import Foundation
 ///  - `medieval` (ᛆᛒᛍ): the Norwegian medieval runes, c. 1100-1500, the
 ///    younger futhark with the dotted runes; nearly one rune per letter,
 ///    `j` shares ᛁ with `i`, `å` takes ᚬ.
+///  - `futhorc` (ᚣᛠᛡ): the Anglo-Saxon futhorc, c. 400-1100, for English.
 /// ⚠ Working tables (261118, elder 261127), not checked against a source table yet.
 ///
 /// One letter may be two runes (elder row): the field counts runes, the
@@ -25,17 +27,33 @@ import Foundation
 /// `oe` and `ae` are ordinary Norwegian (noe, poet, Israel).
 enum Runes {
 
-    enum Row: String, CaseIterable { case elder = "runes_e", young = "runes_b", medieval = "runes_a" }
+    enum Row: String, CaseIterable {
+        case elder = "runes_e", young = "runes_b", medieval = "runes_a", futhorc = "runes_f"
+    }
 
     static func label(_ r: Row) -> String {
         switch r {
         case .elder: return "ᚨᛒᚲ"
         case .young: return "ᚠᚢᚦ"
         case .medieval: return "ᛆᛒᛍ"
+        // `yr` `ear` `ior`, three runes only English had; "the first three
+        // runes of the row" would give ᚠᚢᚦ, the younger futhark's label.
+        case .futhorc: return "ᚣᛠᛡ"
         }
     }
 
-    static func has(_ lang: String) -> Bool { lang == "nb" }
+    /// The rune rows a language writes on the keyboard, oldest first (owner
+    /// 261129): Norwegian the three Scandinavian rows, English the elder
+    /// futhark (the root both branches grew from) and the Anglo-Saxon futhorc.
+    static func rows(_ lang: String) -> [Row] {
+        switch lang {
+        case "nb": return [.elder, .young, .medieval]
+        case "en": return [.elder, .futhorc]
+        default: return []
+        }
+    }
+
+    static func has(_ lang: String) -> Bool { !rows(lang).isEmpty }
 
     private static let elder: [Character: String] = [
         "a": "ᚨ", "b": "ᛒ", "c": "ᚲ", "d": "ᛞ", "e": "ᛖ", "f": "ᚠ", "g": "ᚷ", "h": "ᚺ",
@@ -58,11 +76,41 @@ enum Runes {
         "y": "ᚢ", "z": "ᛋ", "æ": "ᛅ", "ø": "ᚢ", "å": "ᚬ", "ä": "ᛅ", "ö": "ᚢ",
     ]
 
+    /// The Anglo-Saxon futhorc, c. 400-1100, for English (owner 261129): a
+    /// transliteration of modern English, not Old English spelling. One rune
+    /// per letter, 29 runes, no letter shares one (only ä = æ, ö = ø); `å` is
+    /// two. Six letters stand on runes from outside the futhorc so that no rune
+    /// means something here that it does not mean in the other three rows:
+    /// s ᛊ (elder), v ᚹ and w ᚥ, x ᛪ, z ᛎ, ø ᚯ (medieval). j = ᛃ jeran, as in
+    /// the elder row.
+    private static let futhorc: [Character: String] = [
+        "a": "ᚪ", "b": "ᛒ", "c": "ᚳ", "d": "ᛞ", "e": "ᛖ", "f": "ᚠ", "g": "ᚷ", "h": "ᚻ",
+        "i": "ᛁ", "j": "ᛃ", "k": "ᛣ", "l": "ᛚ", "m": "ᛗ", "n": "ᚾ", "o": "ᚩ", "p": "ᛈ",
+        "q": "ᛢ", "r": "ᚱ", "s": "ᛊ", "t": "ᛏ", "u": "ᚢ", "v": "ᚹ", "w": "ᚥ", "x": "ᛪ",
+        "y": "ᚣ", "z": "ᛎ", "æ": "ᚫ", "ø": "ᚯ", "å": "ᚪᚪ", "ä": "ᚫ", "ö": "ᚯ",
+    ]
+
+    /// Futhorc runes for no single modern letter, under the hold of the key of
+    /// their main letter (owner 261201; canon docs/runic-table-en.md "Holds").
+    /// Typed as themselves: no table maps them, so `rune` passes them through,
+    /// they read back as themselves and never reach a glide. ⚠ ᛟ and ᛉ are
+    /// `o` and `z` in the elder row; here they are ethel and eolhx.
+    private static let futhorcHolds: [Character: [String]] = [
+        "t": ["ᚦ"], "n": ["ᛝ"], "e": ["ᛠ", "ᛇ"], "i": ["ᛡ"],
+        "o": ["ᛟ"], "s": ["ᛥ", "ᛋ"], "g": ["ᚸ"], "x": ["ᛉ"],
+    ]
+
+    /// The runes the hold of `key` offers before its letters in row `r`.
+    static func holds(_ r: Row, _ key: Character) -> [String] {
+        r == .futhorc ? futhorcHolds[key] ?? [] : []
+    }
+
     private static func table(_ r: Row) -> [Character: String] {
         switch r {
         case .elder: return elder
         case .young: return young
         case .medieval: return medieval
+        case .futhorc: return futhorc
         }
     }
 
@@ -75,6 +123,7 @@ enum Runes {
         .elder: "abdefghiklmnoprstuvzcjqwy",
         .young: "aiukbtsofhlmnræøåcdegjpqvwxyz",
         .medieval: "abcdefghiklmnopqrstuvwxyzæøåj",
+        .futhorc: "abcdefghijklmnopqrstuvwxyzæø",
     ]
     private static let back: [Row: [Character: Character]] = {
         var out: [Row: [Character: Character]] = [:]
