@@ -424,7 +424,7 @@ struct LearnView: View {
                 followWheels()
             }
             Text("→").foregroundStyle(.secondary)
-            wheel(w.to, w.all, { t in t.name + (taken(Alphabets.title(w.from, t)) > 0 ? "  ✓" : "") }) { t in
+            wheel(w.to, w.all, { t in t.name }) { t in
                 alphaFrom = w.from.name; alphaTo = t.name
                 followWheels()
             }

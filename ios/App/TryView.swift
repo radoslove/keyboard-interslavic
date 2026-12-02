@@ -112,7 +112,7 @@ struct TryView: View {
         }
         if sc.contains(where: { (0x16A0...0x16FF).contains($0.value) }) {
             if case .runes(let r) = chosen(l) { return .runes(r) }
-            return .runes(.medieval)
+            return .runes(Runes.rows(l).last ?? .medieval)
         }
         if sc.contains(where: { (0x2C00...0x2C5F).contains($0.value) }) { return .script(.glagolitic) }
         if sc.contains(where: { (0x0400...0x04FF).contains($0.value) }) { return .script(.cyrillic) }
@@ -431,12 +431,13 @@ struct TryView: View {
     }
 
     private var scriptRow: some View {
-        let own = Scripts.choices(lang)
+        // Every chip looks equally within reach, also a script the language
+        // is not written in (owner 261129: futhorc beside Polish looked locked).
         let on = Self.chosen(lang)
         return ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 6) {
                 ForEach(Self.six, id: \.self) { c in
-                    chip(c.name, id: Self.testId(c), on: c == on, shade: c == on ? 1 : own.contains(c) ? 0.75 : 0.45) { tapScript(c) }
+                    chip(c.name, id: Self.testId(c), on: c == on, shade: c == on ? 1 : 0.55) { tapScript(c) }
                 }
             }
         }

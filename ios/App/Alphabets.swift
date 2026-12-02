@@ -23,7 +23,7 @@ enum Scripts {
 
     static func choices(_ lang: String) -> [Choice] {
         Script.offered(lang).map { .script($0) }
-            + (Runes.has(lang) ? Runes.Row.allCases.map { .runes($0) } : [])
+            + Runes.rows(lang).map { .runes($0) }
             + (Morse.has(lang) ? [.morse] : [])
     }
 
@@ -75,7 +75,10 @@ enum Alphabets {
         guard let ls = letters[lang] else { return [] }
         var out = Scripts.choices(lang)
         let latin = ls.unicodeScalars.contains { (97...122).contains($0.value) }
-        if latin, !out.contains(where: { if case .runes = $0 { return true }; return false }) {
+        // All four rune rows, oldest first, before Morse - also for English
+        // and Norwegian, which type in only some of them (Android 3.12.94).
+        if latin {
+            out.removeAll { if case .runes = $0 { return true }; return false }
             let at = out.firstIndex(of: .morse) ?? out.count
             out.insert(contentsOf: Runes.Row.allCases.map { .runes($0) }, at: at)
         }
@@ -98,11 +101,15 @@ enum Alphabets {
     static func title(_ from: Scripts.Choice, _ to: Scripts.Choice) -> String { from.name + " → " + to.name }
 
     /// Cards from script [from] to [to]: the letter in [to] on the front, in
-    /// [from] as the answer. Letters sharing one sign (runic ᛁ = e i j, Morse
-    /// c = č) make one card with every letter in the answer.
+    /// [from] as the answer. One answer per sign, never "o / å" (owner
+    /// 261129): a rune shared by several letters answers with the letter the
+    /// keyboard reads it back as (young ᚬ = o, ᛁ = i), any other shared sign
+    /// with its first letter. Android `Sets.pair`.
     static func pair(_ lang: String, _ from: Scripts.Choice, _ to: Scripts.Choice) -> [(String, String)] {
         guard from != to, let ls = letters[lang]?.split(separator: " ").map(String.init) else { return [] }
-        var order: [String] = [], by: [String: [String]] = [:]
+        var order: [String] = [], by: [String: String] = [:]
+        var row: Runes.Row?
+        if case .runes(let r) = to { row = r }
         // A letter with an accent that only borrows its base letter's sign
         // (runes: ą = ᛆ as a) is left out: "ᛆ a", not "ᛆ a / ą". One with a
         // sign of its own (Morse ą, the Glagolitic ć) stays. Android 3.11.33.
@@ -116,10 +123,11 @@ enum Alphabets {
             let bl = base(l)
             if bl != l, ls.contains(bl), render(bl, to, lang) == f { continue }
             guard let b = render(l, from, lang), f != b else { continue }
-            if by[f] == nil { order.append(f) }
-            if !(by[f]?.contains(b) ?? false) { by[f, default: []].append(b) }
+            let back = row.map { Runes.decodeLossy(f, $0) }
+            if by[f] == nil { order.append(f); by[f] = b }
+            else if let back, back != f, back == l { by[f] = b }
         }
-        return order.map { ($0, by[$0]!.joined(separator: " / ")) }
+        return order.map { ($0, by[$0]!) }
     }
 
     /// For [lang]: (title, [(letter in the other script, letter)]) per script.
