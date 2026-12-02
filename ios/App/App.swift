@@ -8,7 +8,7 @@ import SafariServices
 @main
 struct InterslavicKeyboardApp: App {
     var body: some Scene {
-        WindowGroup { RootView() }
+        WindowGroup { RootView().onAppear { Diag.start() } }
     }
 }
 
@@ -66,6 +66,7 @@ struct RootView: View {
         .preferredColorScheme((AppTheme(rawValue: appTheme) ?? .auto).scheme)
         .onChange(of: tab) {
             UserDefaults.standard.set($0, forKey: "app_tab")
+            Diag.log("tab", ["tab": $0])
             // The keyboard must not stay up over another tab, typing into a
             // field that is no longer shown (tester review 261118).
             UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
@@ -85,8 +86,12 @@ struct SetupView: View {
     @State private var usageCount = 0
     @State private var logOn = Shared.gestureLogOn
     @State private var showLog = false
+    /// The language being typed (the keyboard's and ✎'s), for the held letters shown.
+    @State private var typing = Shared.store.string(forKey: "language") ?? "isv"
     @State private var versionTaps = 0
     @State private var logCount = 0
+    @State private var diagOn = Diag.on
+    @State private var diagCount = 0
     /// The file being sent. A sheet bound to an ITEM opens only once the file
     /// exists; `isPresented` + a separate optional opened before the optional
     /// reached the sheet and showed an empty page (iPhone 13, 2026-11-13).
@@ -100,6 +105,10 @@ struct SetupView: View {
     // `AppLangs`), as on Android 3.9.44.
 
     private func reload() {
+        let now = Shared.store.string(forKey: "language") ?? "isv"
+        if now != typing { Diag.log("typing_language", ["typing": now]) }
+        typing = now
+        diagCount = Diag.lines().count
         logCount = Shared.gestureLines().count
         newCount = Shared.counts(Shared.newWordsKey).count
         usageCount = Shared.counts(Shared.usageKey).count
@@ -143,6 +152,17 @@ struct SetupView: View {
         send(file, subject: "Interslove iOS · \(Ui.t("log_subject")) · \(Self.stamp())")
     }
 
+    /// The diagnostic log as one JSON file, `interslove-diag_<RRMMDD_HHMM>.json`
+    /// (the hyphen keeps it away from the word-batch reader, as the gesture log).
+    private func sendDiag() {
+        var head = Diag.header
+        head["kind"] = "diagnostics"; head["platform"] = "ios"
+        head["rows"] = Diag.lines()
+        guard let data = try? JSONSerialization.data(withJSONObject: head, options: [.sortedKeys]),
+              let file = write(data, "interslove-diag_\(Self.stamp()).json") else { return }
+        send(file, subject: "Interslove iOS · \(Ui.t("diag_head")) · \(Self.stamp())")
+    }
+
     private func send(_ file: URL, subject: String) {
         let out = Outgoing(url: file, subject: subject)
         if MFMailComposeViewController.canSendMail() { mailFile = out } else { shareFile = out }
@@ -152,18 +172,65 @@ struct SetupView: View {
         Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "?"
     }
 
+    /// Version with the build number, "1.0 (5)": what the foot of the settings
+    /// shows, so a tester can say which TestFlight build is on the device.
+    private var appVersionBuild: String {
+        let build = Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String
+        return build.map { "\(appVersion) (\($0))" } ?? appVersion
+    }
+
     private static func stamp() -> String {
         let f = DateFormatter(); f.locale = Locale(identifier: "en_US_POSIX"); f.dateFormat = "yyMMdd_HHmm"
         return f.string(from: Date())
     }
 
     /// A footnote paragraph (with its English gloss in Interslavic mode).
+    /// A few held letters of the language being TYPED, as the keyboard shows
+    /// them (`Layout.accents(for:)`; for Russian, Ukrainian and Belarusian only
+    /// the hold both grids share). The sentence above them stays in the app's
+    /// language (owner 261202). Interslavic keeps its whole list - the
+    /// digraphs are not guessable. English has no letters of its own to hold.
+    private static let holdExamples: [String: [(String, String)]] = [
+        "isv": [("c", "č"), ("s", "š"), ("z", "ž"), ("e", "ě"),
+                ("d", "dž"), ("l", "lj"), ("n", "nj")],
+        "pl": [("a", "ą"), ("e", "ę"), ("l", "ł"), ("z", "ż ź")],
+        "cs": [("c", "č"), ("e", "ě é"), ("r", "ř"), ("u", "ů ú")],
+        "sk": [("a", "á ä"), ("c", "č"), ("l", "ľ ĺ"), ("o", "ô ó")],
+        "sl": [("c", "č"), ("s", "š"), ("z", "ž")],
+        "hr": [("c", "č ć"), ("d", "đ"), ("s", "š"), ("z", "ž")],
+        "sr": [("c", "č ć"), ("d", "đ"), ("s", "š"), ("z", "ž")],
+        "bs": [("c", "č ć"), ("d", "đ"), ("s", "š"), ("z", "ž")],
+        "sr-Cyrl": [("ц", "ч ћ"), ("д", "ђ"), ("с", "ш"), ("з", "ж")],
+        "mk": [("г", "ѓ"), ("к", "ќ"), ("з", "ж ѕ"), ("с", "ш")],
+        "ru": [("е", "ё")],
+        "uk": [("і", "ї")],
+        "be": [("е", "ё")],
+        "bg": [("с", "ш щ"), ("ц", "ч"), ("у", "ю"), ("и", "ѝ")],
+        "nb": [("e", "é è ê"), ("o", "ó ò ô"), ("a", "à")],
+        "de": [("s", "ß")],
+        "it": [("a", "à"), ("e", "è é"), ("i", "ì"), ("o", "ò")],
+        "es": [("a", "á"), ("e", "é"), ("i", "í"), ("u", "ú ü")],
+        "fr": [("e", "é è ê ë"), ("a", "à â æ"), ("c", "ç"), ("u", "ù û ü")],
+        "nl": [("e", "ë é è ê"), ("i", "ï í î"), ("o", "ö ó ô"), ("u", "ü ú û")],
+        "ro": [("a", "ă â"), ("i", "î"), ("s", "ș"), ("t", "ț")],
+        "sla": [("e", "ě ę"), ("o", "ǫ"), ("c", "č"), ("s", "š ś")],
+    ]
+
+    /// Serbian typed in Cyrillic shows the Cyrillic keys.
+    private var holdRows: [(String, String)] {
+        if typing == "sr", (Shared.store.string(forKey: "script_sr") ?? "") == "cyrillic" {
+            return Self.holdExamples["sr-Cyrl"] ?? []
+        }
+        return Self.holdExamples[typing] ?? []
+    }
+
     private func note(_ key: String) -> some View {
         Text(Ui.body(key)).font(.footnote).foregroundStyle(.secondary)
     }
 
     var body: some View {
         NavigationStack {
+            ScrollViewReader { proxy in
             List {
                 // The test box moved to ✎ (`TryView`).
                 // The tab's name is the big title (`brandTitle`); sections keep their own heads.
@@ -178,8 +245,8 @@ struct SetupView: View {
                     }
                 }
                 Section(Ui.head("letters_head")) {
-                    ForEach([("c", "č"), ("s", "š"), ("z", "ž"), ("e", "ě"),
-                             ("d", "dž"), ("l", "lj"), ("n", "nj")], id: \.0) {
+                    note("letters_hint")
+                    ForEach(holdRows, id: \.0) {
                         base, accent in
                         HStack {
                             Text("\(Ui.t("hold")) \(base)").monospaced()
@@ -200,7 +267,7 @@ struct SetupView: View {
                         Text(Ui.t("theme_auto")).tag("")
                         ForEach(Ui.names, id: \.0) { Text($0.1).tag($0.0) }
                     }
-                    .onChange(of: uiLang) { Ui.choose($0) }
+                    .onChange(of: uiLang) { Ui.choose($0); Diag.log("ui_language", ["ui": Ui.current]) }
                     Picker(Ui.t("script_pick"), selection: $script) {
                         Text(Ui.t("script_latin")).tag("latin")
                         Text(Ui.t("script_cyrillic")).tag("cyrillic")
@@ -234,26 +301,6 @@ struct SetupView: View {
                 } header: {
                     Text(Ui.head("collect_head"))
                 }
-                // "My words" moved to 🎓 (`LearnView`), as on Android 3.9.44.
-                // The gesture log is for error reports, not for everyday use:
-                // hidden until the version line is tapped five times, and
-                // shown for good once recording is on.
-                if showLog || logOn {
-                    Section {
-                        Toggle(Ui.t("log_toggle"), isOn: $logOn)
-                            .onChange(of: logOn) { Shared.gestureLogOn = $0 }
-                        Text(logCount == 0 ? Ui.t("log_empty") : "\(Ui.t("log_count")) \(logCount)")
-                            .foregroundStyle(.secondary)
-                        Button(Ui.t("log_send"), action: sendLog).disabled(logCount == 0)
-                        Button(Ui.t("log_clear"), role: .destructive) {
-                            Shared.clearGestures(); reload()
-                        }.disabled(logCount == 0)
-                    } header: {
-                        Text(Ui.head("log_head"))
-                    } footer: {
-                        Text(Ui.body("log_body") + "\n\n" + Ui.body("log_privacy"))
-                    }
-                }
                 // Privacy LAST, right above the version line, where one looks for
                 // it (owner 261118: between the sections it could not be found).
                 Section(Ui.head("privacy_head")) {
@@ -265,15 +312,66 @@ struct SetupView: View {
                     }
                 }
                 Section {
-                    Text("Interslove \(appVersion)")
-                        .font(.footnote).foregroundStyle(.secondary)
-                        .frame(maxWidth: .infinity)
-                        .contentShape(Rectangle())
-                        .onTapGesture {
-                            versionTaps += 1
-                            if versionTaps >= 5 { showLog = true }
-                        }
+                    // A button, not a tap gesture: in the list row the gesture
+                    // never fired (iPhone and simulator, 261202), so five taps
+                    // opened nothing.
+                    Button {
+                        versionTaps += 1
+                        if versionTaps >= 5 { showLog = true }
+                    } label: {
+                        Text("Interslove \(appVersionBuild)")
+                            .font(.footnote).foregroundStyle(.secondary)
+                            .frame(maxWidth: .infinity)
+                            .contentShape(Rectangle())
+                    }
+                    .buttonStyle(.plain)
+                    .accessibilityIdentifier("version_line")
                 }
+                // "My words" moved to 🎓 (`LearnView`), as on Android 3.9.44.
+                // The gesture log is for error reports, not for everyday use:
+                // hidden until the version line is tapped five times, and
+                // shown for good once recording is on.
+                // BELOW the version line (owner 261202): above it they opened out of
+                // sight and five taps seemed to do nothing; here they unfold under
+                // the finger and the list scrolls to them.
+                if showLog || logOn || diagOn {
+                    Section {
+                        Toggle(Ui.t("log_toggle"), isOn: $logOn)
+                            .onChange(of: logOn) { Shared.gestureLogOn = $0 }
+                        Text(logCount == 0 ? Ui.t("log_empty") : "\(Ui.t("log_count")) \(logCount)")
+                            .foregroundStyle(.secondary)
+                        Button(Ui.t("log_send"), action: sendLog).disabled(logCount == 0)
+                        Button(Ui.t("log_clear"), role: .destructive) {
+                            Shared.clearGestures(); reload()
+                        }.disabled(logCount == 0)
+                    } header: {
+                        Text(Ui.head("log_head")).id("log_sections")
+                    } footer: {
+                        Text(Ui.body("log_body") + "\n\n" + Ui.body("log_privacy"))
+                    }
+                    // The diagnostic log, on the same terms as the gesture log.
+                    Section {
+                        Toggle(Ui.t("diag_toggle"), isOn: $diagOn)
+                            .onChange(of: diagOn) { Diag.on = $0; reload() }
+                        Text(diagCount == 0 ? Ui.t("log_empty") : "\(Ui.t("diag_count")) \(diagCount)")
+                            .foregroundStyle(.secondary)
+                        Button(Ui.t("log_send"), action: sendDiag).disabled(diagCount == 0)
+                        Button(Ui.t("log_clear"), role: .destructive) {
+                            Diag.clear(); reload()
+                        }.disabled(diagCount == 0)
+                    } header: {
+                        Text(Ui.head("diag_head"))
+                    } footer: {
+                        Text(Ui.body("diag_body"))
+                    }
+                }
+            }
+            .onChange(of: showLog) { on in
+                guard on else { return }
+                DispatchQueue.main.asyncAfter(deadline: .now() + 0.25) {
+                    withAnimation { proxy.scrollTo("log_sections", anchor: .top) }
+                }
+            }
             }
             .brandTitle(Ui.t("settings_head"))
             .onAppear(perform: reload)

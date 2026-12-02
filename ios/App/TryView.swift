@@ -22,6 +22,9 @@ struct TryView: View {
     @State private var known: Set<String> = []
     @State private var toast: String?
     @State private var busy = false
+    /// A language of the box only (Thai), and the keyboard's language when it was chosen.
+    @State private var appOnly: String?
+    @State private var seenKeyboard = AppLangs.current
     /// Bumped when the keyboard's languages change here, so the row redraws
     /// (they live in the App Group, which SwiftUI does not watch).
     @State private var tick = 0
@@ -52,6 +55,7 @@ struct TryView: View {
         case .script(let m): return m.rawValue
         case .runes(let r): return r.rawValue
         case .morse: return "morse"
+        case .thai: return "thai"  // learning only, never offered in ✎
         }
     }
 
@@ -79,6 +83,7 @@ struct TryView: View {
         // with the text kept leaves Latin in the box of a Morse or rune
         // language ("jak sie pisze" decoded as Morse came out as one word).
         case .morse: return s.contains(where: \.isLetter) ? s : Morse.decode(s, l)
+        case .thai: return s
         case .runes(let r):
             return s.unicodeScalars.contains { (0x16A0...0x16FF).contains($0.value) } ? Runes.decodeLossy(s, r) : s
         case .script(let m):
@@ -95,6 +100,7 @@ struct TryView: View {
         Layout.language = l
         switch c {
         case .morse: return Morse.encode(s, l)
+        case .thai: return s
         case .runes(let r): return Runes.encode(s, r)
         case .script(let m):
             if m == native(l) { return s }
@@ -119,7 +125,24 @@ struct TryView: View {
         return .script(.latin)
     }
 
-    private func tapScript(_ c: Scripts.Choice) {
+    /// Proto-Slavic is written in Latin, but its first mode is the keyboard's
+    /// "Cyrillic" table (`Script.offered`): the row shows it as ABC, so АБВ is
+    /// not lit over Latin text (owner 261202).
+    private static func face(_ c: Scripts.Choice, _ l: String) -> Scripts.Choice {
+        if l == thai { return .thai }
+        return l == "sla" && c == .script(.cyrillic) ? .script(.latin) : c
+    }
+
+    private func tapScript(_ tapped: Scripts.Choice) {
+        var c = tapped
+        // Thai is one script of one language: its chip goes to Thai, any other
+        // chip leaves Thai for a language written in it.
+        if c == .thai { if lang != Self.thai { go(Self.thai) }; return }
+        if lang == Self.thai { otherScript(c); return }
+        if lang == "sla" {
+            if c == .script(.cyrillic) { otherScript(c); return }
+            if c == .script(.latin) { c = .script(.cyrillic) }
+        }
         let own = Scripts.choices(lang)
         guard own.contains(c) else { otherScript(c); return }
         let ns = text as NSString
@@ -205,7 +228,12 @@ struct TryView: View {
     /// (no gloss) that left the keyboard's two, and the others came into
     /// sight only after the space bar switched to a language with a gloss
     /// (owner 261122). A language with no way there keeps the text as it is.
-    private var languages: [String] { AppLangs.codes.sorted() }
+    private var languages: [String] { (AppLangs.codes + [Self.thai]).sorted() }
+
+    /// Thai: translated and learned in the app, not a language of the keyboard
+    /// (it is typed with the system's Thai keyboard). Never written to the
+    /// keyboard's languages.
+    private static let thai = "th"
 
     /// Long press: off the keyboard (owner 261122: "dodawać inne albo
     /// usuwać"). Not the language being written in, not the last one.
@@ -235,11 +263,16 @@ struct TryView: View {
         let from = lang
         guard l != from, !busy else { return }
         let typed = text
-        if !Gloss.enabled.contains(l) {
-            Shared.store.set(Gloss.enabled + [l], forKey: "languages")
-            show("⌨ ＋ \(l.uppercased())")
+        appOnly = l == Self.thai ? l : nil
+        seenKeyboard = AppLangs.current
+        if l != Self.thai {
+            if !Gloss.enabled.contains(l) {
+                Shared.store.set(Gloss.enabled + [l], forKey: "languages")
+                show("⌨ ＋ \(l.uppercased())")
+            }
+            Shared.store.set(l, forKey: "language")
+            seenKeyboard = l
         }
-        Shared.store.set(l, forKey: "language")
         let fromScript = Self.raw(Self.chosen(from))
         func done(_ out: String) {
             turn = typed.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ? nil
@@ -341,8 +374,15 @@ struct TryView: View {
     }
 
     /// The keyboard may have switched language while the app was away.
+    /// The language the box should be in: the keyboard's, or Thai chosen here,
+    /// which stays until the keyboard itself changes language.
+    private func boxLang() -> String {
+        if AppLangs.current != seenKeyboard { appOnly = nil; seenKeyboard = AppLangs.current }
+        return appOnly ?? AppLangs.current
+    }
+
     private func follow() {
-        let now = AppLangs.current
+        let now = boxLang()
         if now != lang { lang = now; turn = nil; shown = Self.raw(Self.chosen(now)) }
         if shown.isEmpty { shown = Self.raw(Self.chosen(lang)) }
         followScript()
@@ -361,6 +401,7 @@ struct TryView: View {
         case .script(let m): return "script_\(m)"
         case .runes(let r): return "runes_\(r)"
         case .morse: return "morse"
+        case .thai: return "thai"
         }
     }
 
@@ -433,10 +474,10 @@ struct TryView: View {
     private var scriptRow: some View {
         // Every chip looks equally within reach, also a script the language
         // is not written in (owner 261129: futhorc beside Polish looked locked).
-        let on = Self.chosen(lang)
+        let on = Self.face(Self.chosen(lang), lang)
         return ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 6) {
-                ForEach(Self.six, id: \.self) { c in
+                ForEach(Self.six + [.thai], id: \.self) { c in
                     chip(c.name, id: Self.testId(c), on: c == on, shade: c == on ? 1 : 0.55) { tapScript(c) }
                 }
             }
@@ -501,15 +542,16 @@ struct TryView: View {
             // a moment, not only after the next letter (owner 261121).
             .onReceive(Timer.publish(every: 0.4, on: .main, in: .common).autoconnect()) { _ in
                 guard active, !busy else { return }
-                let now = AppLangs.current
+                let now = boxLang()
                 if now != lang { lang = now; turn = nil; shown = Self.raw(Self.chosen(now)) }
                 else { followScript() }
             }
             .onChange(of: text) { _ in
                 // A language switched on the keyboard while typing here: the
                 // rows follow (the text is not translated behind the user's back).
-                if AppLangs.current != lang, !busy {
-                    lang = AppLangs.current; turn = nil; shown = Self.raw(Self.chosen(lang))
+                let now = boxLang()
+                if now != lang, !busy {
+                    lang = now; turn = nil; shown = Self.raw(Self.chosen(lang))
                 }
             }
         }

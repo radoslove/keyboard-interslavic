@@ -23,7 +23,11 @@ enum Gloss {
         lock.lock(); defer { lock.unlock() }
         if let t = tables[lang] { return t }
         var m: [String: String] = [:], folded: [String: String] = [:]
-        if let u = url(lang), let text = try? String(contentsOf: u, encoding: .utf8) {
+        // Thai is a language to learn, not a keyboard one: its Polish -> Thai
+        // rows are a file of their own (`tools/build_gloss_th.py`), read into
+        // the Polish table, where every language meets.
+        for u in [url(lang), lang == "pl" ? url("pl_th") : nil].compactMap({ $0 }) {
+            guard let text = try? String(contentsOf: u, encoding: .utf8) else { continue }
             text.enumerateLines { line, _ in
                 guard let tab = line.firstIndex(of: "\t"), tab != line.startIndex else { return }
                 let v = String(line[line.index(after: tab)...])
@@ -67,7 +71,7 @@ enum Gloss {
         guard has(from) else { return [] }
         guard from == "pl" else { return ["pl"] }
         return ["be", "bg", "bs", "cs", "de", "en", "es", "fr", "hr", "it", "mk", "nb", "nl", "ro",
-                "ru", "sk", "sl", "sr", "uk"].filter(has)
+                "ru", "sk", "sl", "sr", "th", "uk"].filter(has)
     }
 
     /// The keyboard's ticked languages (the keyboard writes them to the group).
@@ -86,6 +90,20 @@ enum Gloss {
     static func lookup(_ lang: String, _ w: String) -> String? {
         guard let to = target(lang), has(lang) else { return nil }
         return word(table(lang), w, from: lang, to: to)
+    }
+
+    /// One word of [lang] into [to], whatever the pair: the Polish entry is the
+    /// key every language meets at (`Haus` -> `dom` -> `дім`), as in ✎
+    /// (owner 261202: the learning cards went into Polish only).
+    static func lookup(_ lang: String, _ w: String, to: String) -> String? {
+        guard to != lang, has("pl") else { return nil }
+        if lang == "pl" { return word(table("pl"), w, from: "pl", to: to) }
+        guard has(lang), let pl = word(table(lang), w, from: lang, to: "pl") else { return nil }
+        if to == "pl" { return pl }
+        if let g = word(table("pl"), pl, from: "pl", to: to) { return g }
+        // `dom, budynek`: the first word of the Polish gloss.
+        let first = pl.components(separatedBy: CharacterSet.letters.inverted).first { !$0.isEmpty } ?? ""
+        return first.isEmpty || first == pl ? nil : word(table("pl"), first, from: "pl", to: to)
     }
 
     /// German has no inflection tables in this source: a few endings are cut.

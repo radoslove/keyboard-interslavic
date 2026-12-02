@@ -11,12 +11,13 @@ enum Layout {
 /// The scripts a language offers, Morse last - Android `Script.choices`.
 enum Scripts {
     enum Choice: Hashable {
-        case script(Script.Mode), runes(Runes.Row), morse
+        case script(Script.Mode), runes(Runes.Row), morse, thai
         var name: String {
             switch self {
             case .script(let m): return Script.label(m)
             case .runes(let r): return Runes.label(r)
             case .morse: return Script.morseLabel
+            case .thai: return Thai.label
             }
         }
     }
@@ -82,6 +83,9 @@ enum Alphabets {
             let at = out.firstIndex(of: .morse) ?? out.count
             out.insert(contentsOf: Runes.Row.allCases.map { .runes($0) }, at: at)
         }
+        // Thai: an alphabet to learn only, no keyboard yet, so last, after
+        // Morse, whatever the language (owner 261202).
+        out.append(.thai)
         return out
     }
 
@@ -92,6 +96,7 @@ enum Alphabets {
         case .script(let m): f = m == Script.offered(lang)[0] ? l : Scripts.convert(l, m, lang)
         case .runes(let r): f = l.count == 1 ? String(Runes.rune(l.first!, r)) : nil
         case .morse: f = l.count == 1 ? Morse.code(l.first!, lang) : nil
+        case .thai: f = nil
         }
         guard let s = f, !s.trimmingCharacters(in: .whitespaces).isEmpty else { return nil }
         return s
@@ -106,6 +111,9 @@ enum Alphabets {
     /// keyboard reads it back as (young ᚬ = o, ᛁ = i), any other shared sign
     /// with its first letter. Android `Sets.pair`.
     static func pair(_ lang: String, _ from: Scripts.Choice, _ to: Scripts.Choice) -> [(String, String)] {
+        // Thai is no transliteration of the language's letters: its own table,
+        // read one way only (five consonants sound `kh`), so from Latin alone.
+        if to == .thai { return from == .script(.latin) ? Thai.cards : [] }
         guard from != to, let ls = letters[lang]?.split(separator: " ").map(String.init) else { return [] }
         var order: [String] = [], by: [String: String] = [:]
         var row: Runes.Row?
@@ -154,7 +162,7 @@ enum Alphabets {
                 switch c {
                 case .morse: front = l.count == 1 ? Morse.code(l.first!, lang) : nil
                 case .script(let m): front = Scripts.convert(l, m, lang)
-                case .runes: front = nil
+                case .runes, .thai: front = nil
                 }
                 // A letter whose code is its base letter's (Morse č = c) would
                 // make the same card twice: the first one keeps it.
@@ -164,5 +172,56 @@ enum Alphabets {
             }
             return cards.isEmpty ? nil : (title(lang, c), cards)
         }
+    }
+}
+
+/// The Thai alphabet as cards to learn: sign -> sound and name. Not a script
+/// of any keyboard language, so it has a table of its own instead of a
+/// conversion. Names are the Unicode character names (block Thai), the sound
+/// of a consonant is the start of its name, i.e. its value at the start of a
+/// syllable. Generated from the Unicode database, not typed by hand; not yet
+/// checked against a second source or by a reader of Thai.
+enum Thai {
+    static let label = "กขค"
+
+    /// The 44 consonants, in alphabet order (two of them, ฃ ฅ, are out of use).
+    static let consonants: [(String, String, String)] = [
+        ("ก", "k", "ko kai"), ("ข", "kh", "kho khai"), ("ฃ", "kh", "kho khuat"),
+        ("ค", "kh", "kho khwai"), ("ฅ", "kh", "kho khon"), ("ฆ", "kh", "kho rakhang"),
+        ("ง", "ng", "ngo ngu"), ("จ", "ch", "cho chan"), ("ฉ", "ch", "cho ching"),
+        ("ช", "ch", "cho chang"), ("ซ", "s", "so so"), ("ฌ", "ch", "cho choe"),
+        ("ญ", "y", "yo ying"), ("ฎ", "d", "do chada"), ("ฏ", "t", "to patak"),
+        ("ฐ", "th", "tho than"), ("ฑ", "th", "tho nangmontho"), ("ฒ", "th", "tho phuthao"),
+        ("ณ", "n", "no nen"), ("ด", "d", "do dek"), ("ต", "t", "to tao"),
+        ("ถ", "th", "tho thung"), ("ท", "th", "tho thahan"), ("ธ", "th", "tho thong"),
+        ("น", "n", "no nu"), ("บ", "b", "bo baimai"), ("ป", "p", "po pla"),
+        ("ผ", "ph", "pho phung"), ("ฝ", "f", "fo fa"), ("พ", "ph", "pho phan"),
+        ("ฟ", "f", "fo fan"), ("ภ", "ph", "pho samphao"), ("ม", "m", "mo ma"),
+        ("ย", "y", "yo yak"), ("ร", "r", "ro rua"), ("ล", "l", "lo ling"),
+        ("ว", "w", "wo waen"), ("ศ", "s", "so sala"), ("ษ", "s", "so rusi"),
+        ("ส", "s", "so sua"), ("ห", "h", "ho hip"), ("ฬ", "l", "lo chula"),
+        ("อ", "", "o ang"), ("ฮ", "h", "ho nokhuk"),
+    ]
+
+    /// The vowel signs, each written with อ as its consonant, the way Thai
+    /// primers show them: on the dotted circle ◌ the system font drew a second
+    /// circle of its own under every sign above or below (simulator, 261202).
+    static let vowels: [(String, String, String)] = [
+        ("อะ", "a", "sara a"), ("อั", "a", "mai han-akat"), ("อา", "aa", "sara aa"),
+        ("อำ", "am", "sara am"), ("อิ", "i", "sara i"), ("อี", "ii", "sara ii"),
+        ("อึ", "ue", "sara ue"), ("อื", "uee", "sara uee"), ("อุ", "u", "sara u"),
+        ("อู", "uu", "sara uu"), ("เอ", "e", "sara e"), ("แอ", "ae", "sara ae"),
+        ("โอ", "o", "sara o"), ("ใอ", "ai", "sara ai maimuan"), ("ไอ", "ai", "sara ai maimalai"),
+    ]
+
+    /// The four tone marks, on อ too: a name only, the tone depends on the consonant.
+    static let tones: [(String, String, String)] = [
+        ("อ่", "", "mai ek"), ("อ้", "", "mai tho"), ("อ๊", "", "mai tri"),
+        ("อ๋", "", "mai chattawa"),
+    ]
+
+    /// (sign, "kh · kho khai"); a sign with no sound of its own answers with its name.
+    static var cards: [(String, String)] {
+        (consonants + vowels + tones).map { ($0.0, $0.1.isEmpty ? $0.2 : "\($0.1) · \($0.2)") }
     }
 }

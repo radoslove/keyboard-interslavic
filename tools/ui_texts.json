@@ -388,6 +388,26 @@
    "bg": "Буквите",
    "be": "Літары"
   },
+  "letters_hint": {
+   "platforms": [
+    "ios"
+   ],
+   "isv": "Litery, ktoryh nema na klaviaturě, pišeš držanjem podobnoj litery.",
+   "en": "Letters without a key of their own: hold a similar letter.",
+   "pl": "Litery, których nie ma na klawiszach, są pod przytrzymaniem podobnej litery.",
+   "nb": "Bokstaver som ikke har egen tast, får du ved å holde inne en lignende bokstav.",
+   "cs": "Písmena, která nemají vlastní klávesu, napíšeš podržením podobného písmena.",
+   "sk": "Písmená, ktoré nemajú vlastný kláves, napíšeš podržaním podobného písmena.",
+   "sl": "Črke, ki nimajo svoje tipke, napišeš tako, da pridržiš podobno črko.",
+   "hr": "Slova koja nemaju svoju tipku pišeš tako da zadržiš slično slovo.",
+   "sr": "Slova koja nemaju svoj taster pišeš tako što zadržiš slično slovo.",
+   "bs": "Slova koja nemaju svoju tipku pišeš tako što zadržiš slično slovo.",
+   "mk": "Буквите што немаат свое копче ги пишуваш со задржување на слична буква.",
+   "ru": "Буквы, у которых нет своей клавиши, набираются удержанием похожей буквы.",
+   "uk": "Літери, які не мають своєї клавіші, набираються утриманням схожої літери.",
+   "bg": "Буквите, които нямат собствен клавиш, се пишат със задържане на подобна буква.",
+   "be": "Літары, якія не маюць сваёй клавішы, набіраюцца ўтрыманнем падобнай літары."
+  },
   "log_body": {
    "platforms": [
     "ios"
@@ -616,6 +636,86 @@
    "uk": "Записувати жести",
    "bg": "Записвай жестовете",
    "be": "Запісваць жэсты"
+  },
+  "diag_head": {
+   "platforms": [
+    "ios"
+   ],
+   "isv": "Diagnostičny zapis",
+   "en": "Diagnostic log",
+   "pl": "Zapis diagnostyczny",
+   "nb": "Diagnoselogg",
+   "cs": "Diagnostický záznam",
+   "sk": "Diagnostický záznam",
+   "sl": "Diagnostični dnevnik",
+   "hr": "Dijagnostički zapis",
+   "sr": "Dijagnostički zapis",
+   "bs": "Dijagnostički zapis",
+   "mk": "Дијагностички запис",
+   "ru": "Диагностический журнал",
+   "uk": "Діагностичний журнал",
+   "bg": "Диагностичен дневник",
+   "be": "Дыягнастычны журнал"
+  },
+  "diag_toggle": {
+   "platforms": [
+    "ios"
+   ],
+   "isv": "Zapisyvaj diagnostiku",
+   "en": "Record diagnostics",
+   "pl": "Zapisuj diagnostykę",
+   "nb": "Lagre diagnostikk",
+   "cs": "Zaznamenávat diagnostiku",
+   "sk": "Zaznamenávať diagnostiku",
+   "sl": "Beleži diagnostiko",
+   "hr": "Bilježi dijagnostiku",
+   "sr": "Beleži dijagnostiku",
+   "bs": "Bilježi dijagnostiku",
+   "mk": "Запишувај дијагностика",
+   "ru": "Записывать диагностику",
+   "uk": "Записувати діагностику",
+   "bg": "Записвай диагностика",
+   "be": "Запісваць дыягностыку"
+  },
+  "diag_count": {
+   "platforms": [
+    "ios"
+   ],
+   "isv": "Zapisane sobytija:",
+   "en": "Events recorded:",
+   "pl": "Zapisane zdarzenia:",
+   "nb": "Lagrede hendelser:",
+   "cs": "Zaznamenané události:",
+   "sk": "Zaznamenané udalosti:",
+   "sl": "Zabeleženi dogodki:",
+   "hr": "Zabilježeni događaji:",
+   "sr": "Zabeleženi događaji:",
+   "bs": "Zabilježeni događaji:",
+   "mk": "Запишани настани:",
+   "ru": "Записано событий:",
+   "uk": "Записано подій:",
+   "bg": "Записани събития:",
+   "be": "Запісана падзей:"
+  },
+  "diag_body": {
+   "platforms": [
+    "ios"
+   ],
+   "isv": "Kogdy je vključeno, aplikacija zapisyvaje na tom telefonu, čto se v njej děje: otvorjenja aplikacije, otvorjene karty, změny jezyka, grěšky i sistemne izvěsti o padenjah aplikacije. Ne zapisyvaje togo, čto pišeš. Telefon ničego ne posylaje sam: zapis se posylaje jedino tvojeju poštoju, kogdy pritiskneš «Pošli». Služi jedino za popravjenje grěšek aplikacije.",
+   "en": "When on, the app keeps on this phone a record of what happens in it: launches, the tabs opened, language changes, errors and the system's reports about crashes. It does not record what is typed. Nothing leaves the phone by itself: the log is sent only by your own mail, when you tap Send. It is used only to fix errors of the app.",
+   "pl": "Gdy włączone, aplikacja zapisuje na tym telefonie, co się w niej dzieje: uruchomienia, otwierane zakładki, zmiany języka, błędy i raporty systemu o awariach. Nie zapisuje tego, co piszesz. Nic nie wychodzi z telefonu samo: zapis wysyłasz tylko swoją pocztą, gdy stukniesz „Wyślij”. Służy wyłącznie do poprawiania błędów aplikacji.",
+   "nb": "Når dette er på, lagrer appen på denne telefonen hva som skjer i den: oppstarter, hvilke faner som åpnes, språkbytter, feil og systemets rapporter om krasj. Den lagrer ikke det du skriver. Ingenting forlater telefonen av seg selv: loggen sendes bare med din egen e-post, når du trykker Send. Den brukes bare til å rette feil i appen.",
+   "cs": "Když je zapnuto, aplikace si na tomto telefonu zaznamenává, co se v ní děje: spuštění, otevírané části aplikace, změny jazyka, chyby a systémová hlášení o pádech. Nezaznamenává, co píšeš. Nic neodchází z telefonu samo: záznam odešleš jen svou poštou, když klepneš na „Odeslat“. Slouží výhradně k opravě chyb aplikace.",
+   "sk": "Keď je zapnuté, aplikácia si na tomto telefóne zaznamenáva, čo sa v nej deje: spustenia, otvárané časti aplikácie, zmeny jazyka, chyby a systémové hlásenia o pádoch. Nezaznamenáva, čo píšeš. Nič neodchádza z telefónu samo: záznam odošleš len svojou poštou, keď ťukneš na „Odoslať“. Slúži výlučne na opravu chýb aplikácie.",
+   "sl": "Ko je vklopljeno, aplikacija na tem telefonu beleži, kaj se v njej dogaja: zagone, odprte zavihke, spremembe jezika, napake in sistemska poročila o sesutjih. Ne beleži tega, kar pišeš. Nič ne zapusti telefona samo od sebe: dnevnik pošlješ le s svojo e-pošto, ko tapneš »Pošlji«. Uporablja se izključno za odpravljanje napak aplikacije.",
+   "hr": "Kad je uključeno, aplikacija na ovom telefonu bilježi što se u njoj događa: pokretanja, otvorene dijelove aplikacije, promjene jezika, pogreške i izvješća sustava o rušenjima. Ne bilježi ono što pišeš. Ništa ne odlazi s telefona samo od sebe: zapis šalješ samo svojom e-poštom, kad dodirneš „Pošalji“. Služi isključivo za ispravljanje pogrešaka aplikacije.",
+   "sr": "Kad je uključeno, aplikacija na ovom telefonu beleži šta se u njoj dešava: pokretanja, otvorene delove aplikacije, promene jezika, greške i izveštaje sistema o padovima. Ne beleži ono što pišeš. Ništa ne odlazi sa telefona samo od sebe: zapis šalješ samo svojom poštom, kad dodirneš „Pošalji“. Služi isključivo za ispravljanje grešaka aplikacije.",
+   "bs": "Kad je uključeno, aplikacija na ovom telefonu bilježi šta se u njoj dešava: pokretanja, otvorene dijelove aplikacije, promjene jezika, greške i izvještaje sistema o rušenjima. Ne bilježi ono što pišeš. Ništa ne odlazi s telefona samo od sebe: zapis šalješ samo svojom poštom, kad dodirneš „Pošalji“. Služi isključivo za ispravljanje grešaka aplikacije.",
+   "mk": "Кога е вклучено, апликацијата на овој телефон запишува што се случува во неа: стартувања, отворени делови на апликацијата, промени на јазикот, грешки и системски извештаи за паѓања. Не запишува што пишуваш. Ништо не заминува од телефонот само од себе: записот го испраќаш само со својата пошта, кога ќе допреш „Испрати“. Служи исклучиво за поправање грешки на апликацијата.",
+   "ru": "Если включено, приложение записывает на этом телефоне, что в нём происходит: запуски, открытые вкладки, смену языка, ошибки и системные отчёты о сбоях. Оно не записывает то, что ты пишешь. Ничто не уходит с телефона само: журнал отправляется только твоей почтой, когда ты нажимаешь «Отправить». Используется исключительно для исправления ошибок приложения.",
+   "uk": "Якщо ввімкнено, застосунок записує на цьому телефоні, що в ньому відбувається: запуски, відкриті вкладки, зміни мови, помилки та системні звіти про збої. Він не записує того, що ти пишеш. Ніщо не залишає телефон саме собою: журнал надсилається лише твоєю поштою, коли ти торкаєшся «Надіслати». Використовується виключно для виправлення помилок застосунку.",
+   "bg": "Когато е включено, приложението записва на този телефон какво се случва в него: стартирания, отворени раздели, смени на езика, грешки и системни отчети за сривове. Не записва това, което пишеш. Нищо не напуска телефона от само себе си: дневникът се изпраща само през собствената ти поща, когато докоснеш „Изпрати“. Служи единствено за поправяне на грешки в приложението.",
+   "be": "Калі ўключана, праграма запісвае на гэтым тэлефоне, што ў ёй адбываецца: запускі, адкрытыя ўкладкі, змены мовы, памылкі і сістэмныя справаздачы пра збоі. Яна не запісвае таго, што ты пішаш. Нішто не пакідае тэлефон само па сабе: журнал адпраўляецца толькі тваёй поштай, калі ты націскаеш «Адправіць». Выкарыстоўваецца выключна для выпраўлення памылак праграмы."
   },
   "on_head": {
    "platforms": [

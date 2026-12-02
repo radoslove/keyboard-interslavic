@@ -1,15 +1,15 @@
-set	id	isv	en	pl	nb	cs	sk	sl	hr	sr	bs	mk	ru	uk	bg	be
+set	id	isv	en	pl	nb	cs	sk	sl	hr	sr	bs	mk	ru	uk	bg	be	th	th_rtgs
 greet	#	Pozdravy	Greetings	Powitania	Hilsener	Pozdravy	Pozdravy	Pozdravi	Pozdravi	Pozdravi	Pozdravi	Поздрави	Приветствия	Привітання	Поздрави	Прывітанні
-greet	hello	Pozdrav!	hello	cześć	hei	ahoj	ahoj	živjo	bok	zdravo	zdravo	здраво	привет	привіт	здравей	прывітанне
+greet	hello	Pozdrav!	hello	cześć	hei	ahoj	ahoj	živjo	bok	zdravo	zdravo	здраво	привет	привіт	здравей	прывітанне	สวัสดี	sawatdi
 greet	good_morning	Dobro jutro!	good morning	dzień dobry	god morgen	dobré ráno	dobré ráno	dobro jutro	dobro jutro	dobro jutro	dobro jutro	добро утро	доброе утро	доброго ранку	добро утро	добрай раніцы
 greet	good_evening	Dobry večer!	good evening	dobry wieczór	god kveld	dobrý večer	dobrý večer	dober večer	dobra večer	dobro veče	dobra večer	добра вечер	добрый вечер	добрий вечір	добър вечер	добры вечар
-greet	good_night	Dobru noč!	good night	dobranoc	god natt	dobrou noc	dobrú noc	lahko noč	laku noć	laku noć	laku noć	добра ноќ	спокойной ночи	на добраніч	лека нощ	дабранач
-greet	goodbye	Do viděnja!	goodbye	do widzenia	ha det	na shledanou	dovidenia	nasvidenje	doviđenja	doviđenja	doviđenja	довидување	до свидания	до побачення	довиждане	да пабачэння
+greet	good_night	Dobru noč!	good night	dobranoc	god natt	dobrou noc	dobrú noc	lahko noč	laku noć	laku noć	laku noć	добра ноќ	спокойной ночи	на добраніч	лека нощ	дабранач	ราตรีสวัสดิ์	ratri sawat
+greet	goodbye	Do viděnja!	goodbye	do widzenia	ha det	na shledanou	dovidenia	nasvidenje	doviđenja	doviđenja	doviđenja	довидување	до свидания	до побачення	довиждане	да пабачэння	ลาก่อน	la kon
 greet	please	prosim	please	proszę	vær så snill	prosím	prosím	prosim	molim	molim	molim	ве молам	пожалуйста	будь ласка	моля	калі ласка
-greet	thank_you	Dekujem	thank you	dziękuję	takk	děkuji	ďakujem	hvala	hvala	hvala	hvala	благодарам	спасибо	дякую	благодаря	дзякуй
-greet	sorry	Izvinite	sorry	przepraszam	unnskyld	promiňte	prepáčte	oprostite	oprostite	izvinite	izvinite	извинете	извините	вибачте	извинете	прабачце
-greet	yes	tak	yes	tak	ja	ano	áno	ja	da	da	da	да	да	так	да	так
-greet	no	ne	no	nie	nei	ne	nie	ne	ne	ne	ne	не	нет	ні	не	не
+greet	thank_you	Dekujem	thank you	dziękuję	takk	děkuji	ďakujem	hvala	hvala	hvala	hvala	благодарам	спасибо	дякую	благодаря	дзякуй	ขอบคุณ	khop khun
+greet	sorry	Izvinite	sorry	przepraszam	unnskyld	promiňte	prepáčte	oprostite	oprostite	izvinite	izvinite	извинете	извините	вибачте	извинете	прабачце	ขอโทษ	kho thot
+greet	yes	tak	yes	tak	ja	ano	áno	ja	da	da	da	да	да	так	да	так	ใช่	chai
+greet	no	ne	no	nie	nei	ne	nie	ne	ne	ne	ne	не	нет	ні	не	не	ไม่	mai
 greet	how_are_you	Kako se imaš?	how are you?	jak się masz?	hvordan har du det?	jak se máš?	ako sa máš?	kako si?	kako si?	kako si?	kako si?	како си?	как дела?	як справи?	как си?	як справы?
 num	#	Čisla	Numbers	Liczby	Tall	Čísla	Čísla	Števila	Brojevi	Brojevi	Brojevi	Броеви	Числа	Числа	Числа	Лікі
 num	one	jedin	one	jeden	en	jeden	jeden	ena	jedan	jedan	jedan	еден	один	один	един	адзін

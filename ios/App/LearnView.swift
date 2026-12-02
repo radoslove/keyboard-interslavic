@@ -33,6 +33,8 @@ struct LearnView: View {
     /// The running pass: cards not shown yet (nil = no pass running).
     @State private var queue: [Learn.Card]?
     @State private var revealed = false
+    /// The card whose hint is open (by id: the next card starts closed by itself).
+    @State private var hintFor: String?
     @State private var justDone = false
     /*
      * Pacing inside one pass - Android `LearnTab.kt` (3.10.38). The cards not
@@ -93,6 +95,7 @@ struct LearnView: View {
 
     /// The card's own translation, else the gloss looked up, else nil.
     private func trOf(_ lang: String, _ word: String, own: String = "") -> String? {
+        if let t = Sets.live(lang, word, own: own, to: Sets.target(lang)) { return t }
         if !own.isEmpty { return own }
         let g = glosses[Learn.key(lang, word)] ?? ""
         return g.isEmpty ? nil : g
@@ -102,10 +105,11 @@ struct LearnView: View {
     private func lookUp() {
         let want = cards.filter { $0.tr.isEmpty }.map { ($0.lang, $0.word) } + mine.map { (lang, $0) }
         let missing = want.filter { glosses[Learn.key($0.0, $0.1)] == nil }
+            .map { ($0.0, $0.1, Sets.target($0.0)) }
         guard !missing.isEmpty, !looking else { return }
         looking = true
         DispatchQueue.global(qos: .userInitiated).async {
-            let found = missing.map { (Learn.key($0.0, $0.1), Gloss.lookup($0.0, $0.1) ?? "") }
+            let found = missing.map { (Learn.key($0.0, $0.1), Gloss.lookup($0.0, $0.1, to: $0.2) ?? "") }
             DispatchQueue.main.async {
                 for (k, v) in found { glosses[k] = v }
                 looking = false
@@ -308,22 +312,49 @@ struct LearnView: View {
     /// said which language the translations came in). The keyboard's
     /// languages, Interslavic first; only Polish has more than one language to
     /// translate into, and the choice is the writing box's one.
+    private static let thai = "th"
+
+    /// The language learned through becomes the one learned, and back.
+    private func swapSides(_ other: String) {
+        let was = lang
+        guard other != was else { return }
+        UserDefaults.standard.set(was, forKey: "learn_target_" + other)
+        glosses = glosses.filter { !$0.key.hasPrefix(other + "\t") }
+        switchTo(other)
+    }
+
     @ViewBuilder private var wordWheels: some View {
-        let on = langs.sorted { ($0 != "isv" ? 1 : 0, $0) < ($1 != "isv" ? 1 : 0, $1) }
-        let ls = on.contains(lang) ? on : on + [lang]
-        let ts = lang == "pl" ? Gloss.targets("pl", enabled: langs) : ["pl"]
-        let trs = ts.isEmpty ? [Sets.target(lang)] : ts
-        let trNow = trs.first { $0 == Gloss.target(lang) } ?? trs[0]
+        // By the NAME the wheel shows, not by the code: `be bg bs cs de en` read
+        // as Białoruski, Bułgarski, Bośniacki, Czeski, Niemiecki, Angielski (owner 261202).
+        let byName: (String, String) -> Bool = { short($0).localizedCompare(short($1)) == .orderedAscending }
+        // Thai is always there, as its alphabet is on the other wheels: a
+        // language to learn that the keyboard does not write (owner 261202).
+        let rest = Array(Set(langs + [lang, Self.thai])).filter { $0 != "isv" }.sorted(by: byName)
+        let ls = (langs.contains("isv") || lang == "isv" ? ["isv"] : []) + rest
+        // The right wheel: the same languages as the left one, for every
+        // language (owner 261202: "jak wszystkie po obu stronach"), Polish
+        // always among them, and for Polish also every language of its gloss.
+        // The language learned stays on the right wheel too (owner 261202:
+        // "po obu stronach"): chosen there, the two sides change places.
+        let all = Set(ls + ["pl"] + (lang == "pl" ? Gloss.targets("pl", enabled: langs) : []))
+        let trs = (all.contains("isv") ? ["isv"] : []) + all.filter { $0 != "isv" }.sorted(by: byName)
+        let trNow = trs.first { $0 == Sets.target(lang) } ?? trs.first { $0 == "pl" && $0 != lang } ?? trs.first { $0 != lang } ?? trs[0]
         HStack(spacing: 0) {
             wheel(lang, ls, { l in
                 let n = allCards.filter { $0.lang == l && !Self.isAlphabet($0) }.count
                 return short(l) + (n > 0 ? " (\(n))" : "")
-            }) { switchTo($0) }
-            Text("→").foregroundStyle(.secondary)
+            }) { $0 == trNow ? swapSides(trNow) : switchTo($0) }
+            // The two sides change places: the language learned through becomes
+            // the one learned (owner 261202).
+            Button("⇄") { swapSides(trNow) }
+            .buttonStyle(.borderless).accessibilityIdentifier("learn_swap")
             wheel(trNow, trs, short) { to in
-                guard lang == "pl", to != trNow else { return }
-                UserDefaults.standard.set(to, forKey: "gloss_target_pl")
-                glosses = glosses.filter { !$0.key.hasPrefix("pl\t") }
+                guard to != trNow else { return }
+                if to == lang { swapSides(trNow); return }
+                UserDefaults.standard.set(to, forKey: "learn_target_" + lang)
+                if lang == "pl" { UserDefaults.standard.set(to, forKey: "gloss_target_pl") }
+                // Looked-up translations were into the old language.
+                glosses = glosses.filter { !$0.key.hasPrefix(lang + "\t") }
                 reload()
             }
         }
@@ -341,12 +372,14 @@ struct LearnView: View {
 
     /// A ready set or an alphabet into the cards, under [from]'s language
     /// (an alphabet of another language stays that language's).
-    private func take(_ name: String, _ pairs: [(String, String)], from: String? = nil) {
+    private func take(_ name: String, _ pairs: [(String, String)], from: String? = nil,
+                      hints: [String: String] = [:]) {
         let l = from ?? lang
         for (w, tr) in pairs {
             var c = Learn.card(l, w)
             c.deck = true
             if c.tr.isEmpty { c.tr = tr }
+            if c.ex.isEmpty, let h = hints[w] { c.ex = h }
             if c.cat.isEmpty { c.cat = name }
             Learn.update(c)
         }
@@ -375,8 +408,10 @@ struct LearnView: View {
         for set in Sets.names(l) {
             let name = Sets.title(set)
             if cats.contains(name) { continue }
+            let pairs = Sets.words(set, l, target)
+            if pairs.isEmpty { continue }
             out.append(Tile(id: "\u{1}set " + set, name: "＋ \(name)", cards: nil, on: false) {
-                take(name, Sets.words(set, l, target))
+                take(name, pairs, hints: Sets.readings(set, l, target))
             })
         }
         return out
@@ -434,15 +469,13 @@ struct LearnView: View {
             if w.from == w.to {
                 small("\(w.from.name) = \(w.to.name)").frame(maxWidth: .infinity, alignment: .leading)
             } else if taken(name) == 0, !pairs.isEmpty {
-                Button("＋ \(name) (\(pairs.count))") { take(name, pairs, from: Self.alphaSrc) }
+                // The sign of the right wheel alone: the left one's name is on the
+                // wheel already, and the count was noise (owner 261202).
+                Button("＋ \(w.to.name)") { take(name, pairs, from: Self.alphaSrc) }
                     .buttonStyle(LookStyle(kind: .accent))
             }
-            if !alpha.isEmpty {
-                Button { pick(everyOn ? name : Self.allAlpha) } label: {
-                    Text(Ui.t("learn_all") + " ") + counts(alpha)
-                }
-                .buttonStyle(LookStyle(kind: everyOn ? .chosen : .plain))
-            }
+            // No "all alphabets" button (owner 261202): what is studied is what
+            // the wheels show, nothing else.
         }
         sheet(w.from, w.to)
     }
@@ -479,7 +512,9 @@ struct LearnView: View {
                         Text(p.0).font(.system(size: morse ? 20 : runes ? 36 : 30, weight: morse ? .bold : .regular,
                                                design: morse ? .monospaced : .default))
                             .lineLimit(1).minimumScaleFactor(0.6)
-                        Text(p.1).font(.system(size: 15)).foregroundStyle(Look.muted)
+                        // Thai answers are "kh · kho khai": the sheet keeps the first part.
+                        Text(p.1.components(separatedBy: " · ")[0]).font(.system(size: 15)).foregroundStyle(Look.muted)
+                            .lineLimit(1).minimumScaleFactor(0.6)
                     }
                     .frame(maxWidth: .infinity)
                 }
@@ -514,15 +549,15 @@ struct LearnView: View {
         }
     }
 
-    /// What to learn: words of a language, or alphabets. First on the screen:
-    /// it says what the count under it is about.
+    /// What to learn: words of a language, or alphabets. Right above the wheels
+    /// it switches; review and study stand over it (owner 261202).
     private var modeRow: some View {
         // One under the other when the two do not fit side by side (the
         // alphabets' button was cut to "ABC  А..." at the largest text size).
         FitRow {
             ForEach([false, true], id: \.self) { on in
                 Button { if alphaMode != on { setMode(on) } } label: {
-                    Text(on ? "ABC  А  Ⰰ  ᚠ  ·−" : Ui.t("learn_words")).lineLimit(1)
+                    Text(on ? "ABC А Ⰰ ᚠ ·− ก" : Ui.t("learn_words")).lineLimit(1).minimumScaleFactor(0.7)
                 }
                 .buttonStyle(LookStyle(kind: alphaMode == on ? .chosen : .plain))
                 .accessibilityIdentifier(on ? "learn_mode_alpha" : "learn_mode_words")
@@ -542,7 +577,6 @@ struct LearnView: View {
                     Section { cardBox }
                 } else {
                 Section {
-                    modeRow
                     dueLine
                     cardBox
                 }
@@ -554,6 +588,7 @@ struct LearnView: View {
                         // Only while 🎓 is shown: a wheel is a UIKit view that keeps
                         // taking touches under `opacity(0)` / `allowsHitTesting(false)`,
                         // so from the hidden tab it swallowed every tap in ✎ (owner 261118).
+                        modeRow
                         if active { alphabetWheels } else { Color.clear.frame(height: 180) }
                     }
                     .listRowSeparator(.hidden)
@@ -573,6 +608,7 @@ struct LearnView: View {
                 Section {
                     // The how-to only while there is nothing yet.
                     if words.isEmpty { small(Ui.body("learn_body")) }
+                    modeRow
                     if active { wordWheels } else { Color.clear.frame(height: 180) }
                 }
                 .listRowSeparator(.hidden)
@@ -703,6 +739,7 @@ struct LearnView: View {
     @ViewBuilder private var cardBox: some View {
         if queue != nil, let card = current {
             let alphabet = card.cat.contains(" → ")
+            let ex = Sets.liveHint(card.lang, card.word, ex: card.ex, to: Sets.target(card.lang))
             let scripts = alphabet ? [] : Script.offered(card.lang)
             let mode = readIn.flatMap { scripts.contains($0) && $0 != scripts.first ? $0 : nil }
             let morse = card.cat.hasSuffix(Script.morseLabel)
@@ -745,6 +782,16 @@ struct LearnView: View {
                     .multilineTextAlignment(.center).minimumScaleFactor(0.5)
                     .padding(.vertical, alphabet ? 12 : 0)
                 if !revealed {
+                    // A hint before the answer, as in Anki (owner 261202): the
+                    // card's example, only on a card that has one.
+                    if !ex.isEmpty {
+                        if hintFor == card.id {
+                            Text(ex).italic().multilineTextAlignment(.center).foregroundStyle(.secondary)
+                        } else {
+                            Button("💡") { hintFor = card.id }.buttonStyle(.bordered)
+                                .accessibilityIdentifier("learn_hint")
+                        }
+                    }
                     Button(Ui.t("learn_show")) { revealed = true }.buttonStyle(LookStyle(kind: .accent))
                 } else {
                     // The back: the translation first (what is checked), the word
@@ -759,7 +806,7 @@ struct LearnView: View {
                     }
                     if mode != nil { Text(card.word).font(.title3).foregroundStyle(.secondary) }
                     if !card.note.isEmpty { Text(card.note).frame(maxWidth: .infinity, alignment: .leading) }
-                    if !card.ex.isEmpty { Text(card.ex).italic().frame(maxWidth: .infinity, alignment: .leading) }
+                    if !ex.isEmpty { Text(ex).italic().frame(maxWidth: .infinity, alignment: .leading) }
                     // Side by side: don't know, so-so, know (as Android). One under
                     // the other, when the labels do not fit at a large text size:
                     // know first (owner 261127).
@@ -812,6 +859,16 @@ struct LearnView: View {
             if !pairs.isEmpty {
                 take(name, pairs, from: Self.alphaSrc)
                 pool = Learn.cards(order: AppLangs.codes).filter { $0.cat == name }
+            }
+        }
+        // The same for words: a language with no card yet takes its first
+        // ready set, instead of "nothing to learn" over a ＋ tile (owner 261202).
+        if pool.isEmpty, !alphaMode, !cards.contains(where: { !Self.isAlphabet($0) }) {
+            let l = lang, target = Sets.target(l)
+            if let set = Sets.names(l).first(where: { !Sets.words($0, l, target).isEmpty }) {
+                let name = Sets.title(set)
+                take(name, Sets.words(set, l, target), hints: Sets.readings(set, l, target))
+                pool = Learn.cards(order: AppLangs.codes).filter { $0.lang == l && $0.cat == name }
             }
         }
         if study {

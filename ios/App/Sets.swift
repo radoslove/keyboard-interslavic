@@ -46,13 +46,58 @@ enum Sets {
     static func words(_ set: String, _ lang: String, _ target: String) -> [(String, String)] {
         rows.filter { $0.set == set && !$0.id.hasPrefix("#") }.compactMap { r in
             guard let w = r.cells[lang] else { return nil }
+            // Thai has a few words only: no English standing in for it.
+            if target == "th" { return r.cells[target].map { (w, $0) } }
             return (w, r.cells[target] ?? r.cells["en"] ?? "")
         }
+    }
+
+    // MARK: one key for every language (owner 261202)
+    //
+    // A row's id (`hello`) is the key: a card taken from a set is that row
+    // seen from one language, so its translation and its hint follow the
+    // language chosen on the right wheel NOW, not the one it was taken with.
+
+    private static func row(_ lang: String, _ word: String) -> Row? {
+        rows.first { !$0.id.hasPrefix("#") && $0.cells[lang] == word }
+    }
+
+    /// The translation of a set's word into [target], or nil when the card is
+    /// not a set's word, has the learner's own translation, or the row has no
+    /// word in [target].
+    static func live(_ lang: String, _ word: String, own: String, to target: String) -> String? {
+        guard let r = row(lang, word), own.isEmpty || r.cells.values.contains(own) else { return nil }
+        return r.cells[target]
+    }
+
+    /// The hint of a card: a set's word keeps the reading of whichever side has
+    /// one (Thai), the learner's own example stays as written.
+    static func liveHint(_ lang: String, _ word: String, ex: String, to target: String) -> String {
+        guard let r = row(lang, word) else { return ex }
+        let readings = r.cells.filter { $0.key.hasSuffix("_rtgs") }
+        guard ex.isEmpty || readings.values.contains(ex) else { return ex }
+        return r.cells[lang + "_rtgs"] ?? r.cells[target + "_rtgs"] ?? ""
+    }
+
+    /// A word's reading in Latin letters, where the set has one (Thai: the
+    /// `th_rtgs` column): the card's hint, shown before the answer.
+    static func readings(_ set: String, _ lang: String, _ target: String) -> [String: String] {
+        var out: [String: String] = [:]
+        for r in rows where r.set == set && !r.id.hasPrefix("#") {
+            guard let w = r.cells[lang] else { continue }
+            if let h = r.cells[lang + "_rtgs"] ?? r.cells[target + "_rtgs"] { out[w] = h }
+        }
+        return out
     }
 
     /// The language a set's words are translated into - Android `Learn.target`:
     /// Polish for every other language, for Polish the target chosen in ✎.
     static func target(_ lang: String) -> String {
+        // Thai is a language of the sets only (no gloss table): chosen on the
+        // learning wheel, it is kept under the same key as the other targets.
+        // The right learning wheel holds every language for every language
+        // (owner 261202): the one chosen there wins.
+        if let c = UserDefaults.standard.string(forKey: "learn_target_" + lang), c != lang, !c.isEmpty { return c }
         let t = lang == "pl" ? (Gloss.target("pl") ?? "en") : "pl"
         return t != lang ? t : (lang == "en" ? "pl" : "en")
     }
