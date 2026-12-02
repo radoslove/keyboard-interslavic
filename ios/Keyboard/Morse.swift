@@ -387,6 +387,15 @@ struct Doc {
         record(.move(n)); proxy.adjustTextPosition(byCharacterOffset: n); noteTail()
     }
 
+    /// Written as it is, also in runes (the Latin letter of a rune key's hold).
+    func insertLiteral(_ s: String) {
+        if runes != nil {
+            Runes.wroteLiteral()
+            Runes.willEdit(proxy.documentContextBeforeInput ?? "")
+        }
+        rawInsert(s)
+    }
+
     func insertText(_ s: String) {
         if let r = runes {
             let raw = proxy.documentContextBeforeInput ?? ""

@@ -2680,6 +2680,33 @@
    "fr": "gros mots",
    "nl": "scheldwoorden",
    "ro": "înjurături"
+  },
+  "emails_head": {
+   "platforms": [
+    "android",
+    "panel"
+   ],
+   "isv": "adresy e-mail",
+   "en": "e-mail addresses",
+   "pl": "adresy e-mail",
+   "nb": "e-postadresser",
+   "cs": "e-mailové adresy",
+   "sk": "e-mailové adresy",
+   "sl": "e-poštni naslovi",
+   "hr": "adrese e-pošte",
+   "sr": "imejl adrese",
+   "bs": "adrese e-pošte",
+   "mk": "адреси за е-пошта",
+   "ru": "адреса электронной почты",
+   "uk": "адреси електронної пошти",
+   "bg": "имейл адреси",
+   "be": "адрасы электроннай пошты",
+   "de": "E-Mail-Adressen",
+   "it": "indirizzi e-mail",
+   "es": "direcciones de correo",
+   "fr": "adresses e-mail",
+   "nl": "e-mailadressen",
+   "ro": "adrese de e-mail"
   }
  }
 }

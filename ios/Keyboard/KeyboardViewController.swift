@@ -412,6 +412,7 @@ final class KeyboardViewController: UIInputViewController {
         // period moved to the bottom row - next to backspace it stole presses.
         var first: UIButton?
         var wide: [UIButton] = []
+        var comma: UIButton?
         if isLastLetterRow {
             stack.distribution = .fill
             let shiftKey = functionKey(shiftTitle, action: #selector(tapShift))
@@ -424,6 +425,16 @@ final class KeyboardViewController: UIInputViewController {
             stack.addArrangedSubview(shiftKey)
             wide.append(shiftKey)
             noGlideKeys.append(shiftKey)
+            // The comma has a key of its own again, between shift and the
+            // first letter (owner 261202). A row with no room beside its letters (ЙЦУКЕН: one key
+            // each side) keeps the comma held on `.` only.
+            if CGFloat(Layout.rowUnits - chars.count) / 2 >= 1.5 {
+                let c = characterKey(",")
+                c.tag = row
+                stack.addArrangedSubview(c)
+                noGlideKeys.append(c)
+                comma = c
+            }
         }
         // A script with fewer letters keeps the LATIN key width: Cyrillic and
         // Glagolitic have no `x` (`q` `w` are `lj` `nj` there), and instead of
@@ -474,10 +485,22 @@ final class KeyboardViewController: UIInputViewController {
                 // Norwegian 11.
                 let side = showingNumeric ? 1.5
                     : CGFloat(Layout.rowUnits - chars.count) / 2
+                // With the comma beside it shift is one key wide, the comma
+                // 0.8 and backspace 1.2 (owner 261202: shift was too narrow,
+                // take it from backspace), so the letters stand 0.3 of a key
+                // to the right. Where the sides are two keys wide, shift and
+                // the comma are one each and the letters do not move.
                 for w in wide {
-                    w.widthAnchor.constraint(equalTo: f.widthAnchor, multiplier: side,
-                                             constant: 2.5).isActive = true
+                    var share = side, gap: CGFloat = 2.5
+                    if comma != nil {
+                        if w === wide.first { share = 1; gap = side >= 2 ? -1.25 : 0 }
+                        else if side < 2 { share = 1.2; gap = 0 }
+                    }
+                    w.widthAnchor.constraint(equalTo: f.widthAnchor, multiplier: share,
+                                             constant: gap).isActive = true
                 }
+                comma?.widthAnchor.constraint(equalTo: f.widthAnchor, multiplier: side >= 2 ? 1 : 0.8,
+                                              constant: side >= 2 ? -1.25 : 0).isActive = true
             }
         }
         return stack
@@ -903,8 +926,15 @@ final class KeyboardViewController: UIInputViewController {
         if !showingNumeric, ch.isLetter {
             old = Layout.oldCyrillic(Script.out(String(ch).lowercased()), uppercase: uppercase)
         }
-        let all = own + old
-        return all.isEmpty ? nil : (all, Set(old))
+        // Runes: the key's own Latin letter closes every hold, after the
+        // runes, written as it is - most rune keys hold nothing else.
+        var plain: [String] = []
+        if !showingNumeric, ch.isLetter, Script.runes != nil {
+            let l = uppercase ? String(ch).uppercased() : String(ch).lowercased()
+            if !own.contains(l) { plain = [l] }
+        }
+        let all = own + old + plain
+        return all.isEmpty ? nil : (all, Set(old + plain))
     }
 
     @objc private func holdKey(_ g: UILongPressGestureRecognizer) {
@@ -929,7 +959,7 @@ final class KeyboardViewController: UIInputViewController {
         case .ended:
             if variants.indices.contains(selected) {
                 let item = variants[selected]
-                if held.raw.contains(item) { insert(item, shown: item) }
+                if held.raw.contains(item) { insert(item, shown: item, literal: Script.runes != nil) }
                 else if let t = Titlo.split(item) { putTitlo(t.base, t.mark) }
                 else { insert(item) }
             }
@@ -1474,6 +1504,37 @@ final class KeyboardViewController: UIInputViewController {
             row.heightAnchor.constraint(equalToConstant: 36).isActive = true
             column.addArrangedSubview(row)
         }
+
+        // E-mail addresses typed into e-mail fields: remembered only when
+        // switched on here, listed below, each removable.
+        column.addArrangedSubview(header("@ (" + Self.pt("emails_head") + ")"))
+        column.addArrangedSubview(choiceRow([false, true].map { on in
+            (on ? "✓" : "✕", Emails.on == on, { [weak self] in
+                Emails.on = on
+                self?.buildKeyboard()
+            })
+        }))
+        for a in Emails.list {
+            let row = UIStackView()
+            row.axis = .horizontal
+            row.spacing = 8
+            let l = UILabel()
+            l.text = a
+            l.font = .systemFont(ofSize: 16)
+            l.textColor = .label
+            l.lineBreakMode = .byTruncatingMiddle
+            let x = styledKey("✕")
+            x.titleLabel?.font = .systemFont(ofSize: 16)
+            x.widthAnchor.constraint(equalToConstant: 44).isActive = true
+            x.addAction(UIAction { [weak self] _ in
+                Emails.forget(a)
+                self?.buildKeyboard()
+            }, for: .touchUpInside)
+            row.addArrangedSubview(l)
+            row.addArrangedSubview(x)
+            row.heightAnchor.constraint(equalToConstant: 36).isActive = true
+            column.addArrangedSubview(row)
+        }
         return scroll
     }
 
@@ -1557,7 +1618,7 @@ final class KeyboardViewController: UIInputViewController {
     /// Puts LATIN text in, written in the chosen script. One key's worth: a
     /// letter, a held letter or digraph (`dž`), a mark, space or return.
     /// `shown`: what goes into the field when it is not `Script.out(latin)`.
-    private func insert(_ latin: String, shown: String? = nil) {
+    private func insert(_ latin: String, shown: String? = nil, literal: Bool = false) {
         // Interslavic Glagolitic: the soft yer after l or n is the j of lj/nj,
         // so the wordlist and the glide see plain Interslavic - but the field
         // keeps ⱐ (konj = ⰽⱁⱀⱐ): a lone j would be written ⰹ. ⱐ reads back
@@ -1571,7 +1632,7 @@ final class KeyboardViewController: UIInputViewController {
         caretByHand = false
         backToWord = false
         ownEditAt = Date()
-        if decoding > 0 { queuedKeys.append { [weak self] in self?.insert(latin, shown: shown) }; return }
+        if decoding > 0 { queuedKeys.append { [weak self] in self?.insert(latin, shown: shown, literal: literal) }; return }
         // A letter right after a glide EXTENDS the glided word only if the two
         // together can still grow into a word. The window is now just a
         // ceiling: time alone glued the start of the next word onto the last
@@ -1661,6 +1722,9 @@ final class KeyboardViewController: UIInputViewController {
                let d = before.last, d == "ⰴ" || d == "Ⰴ" {
                 doc.deleteBackward()
                 put(d == "Ⰴ" ? "Ⰷ" : "ⰷ")
+            } else if literal, let shown {
+                // A Latin letter picked from a rune key's hold stays Latin.
+                doc.insertLiteral(shown)
             } else {
                 put(shown ?? Script.out(latin))
             }

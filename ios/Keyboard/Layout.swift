@@ -630,10 +630,12 @@ enum Layout {
     /// right one over the space bar's right half where the thumb already is
     /// after a held `.`, the left one where the hand still went. The `.` that
     /// stood at the left end left the row: the bottom row's `.` is enough.
+    /// Owner 261202: the period on the left and the comma on the right, the
+    /// other way round than on the letters (this page's bottom row has no period).
     static let numericRows: [[Character]] = [
         Array("1234567890"),
         Array("-/:;()€&@\""),
-        Array(",'!?,"),
+        Array(".'!?,"),
     ]
 
     /// Second symbol page, `#+=` on the numeric layer - as on iOS.

@@ -58,6 +58,10 @@ enum Field {
 /// E-mail addresses typed into e-mail fields, offered on the bar the next
 /// time (Android `Emails`, owner 261201).
 ///
+/// Off until the user switches it on in the keyboard's ⚙ panel (`@`), where
+/// the kept addresses are listed and can be removed one by one; switching it
+/// off forgets them all.
+///
 /// Kept on the phone only, in a store of their own inside the extension:
 /// never in the wordlist, the collector, the gesture log or an export, and
 /// not in the group the app reads. Newest first, at most `max`.
@@ -66,10 +70,25 @@ enum Emails {
     private static let key = "list"
     private static let max = 30
 
+    /// The switch: nothing is remembered or offered while it is off (the
+    /// default). Switching it off forgets every address.
+    static var on: Bool {
+        get { store.bool(forKey: "on") }
+        set {
+            store.set(newValue, forKey: "on")
+            if !newValue { store.removeObject(forKey: key); draft = "" }
+        }
+    }
+
+    /// One address is taken off the list.
+    static func forget(_ address: String) {
+        store.set(list.filter { $0 != address }, forKey: key)
+    }
+
     /// What the current e-mail field holds, saved when the field is left.
     static var draft = ""
 
-    static var list: [String] { store.stringArray(forKey: key) ?? [] }
+    static var list: [String] { on ? store.stringArray(forKey: key) ?? [] : [] }
 
     /// `name@host.tld`, nothing else: no spaces, one `@`, a dot after it.
     static func isAddress(_ s: String) -> Bool {
@@ -81,7 +100,7 @@ enum Emails {
 
     static func remember(_ address: String) {
         let a = address.trimmingCharacters(in: .whitespacesAndNewlines)
-        guard isAddress(a) else { return }
+        guard on, isAddress(a) else { return }
         let rest = list.filter { $0.caseInsensitiveCompare(a) != .orderedSame }
         store.set(Array(([a] + rest).prefix(max)), forKey: key)
     }

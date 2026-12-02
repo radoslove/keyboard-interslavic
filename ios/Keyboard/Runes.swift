@@ -212,6 +212,9 @@ enum Runes {
 
     /// Before writing `s` after `raw`: keep the record only while it still
     /// lines up with the field.
+    /// Something that is no rune went in: the record of letters ends here.
+    static func wroteLiteral() { tail = "" }
+
     static func wrote(_ s: String, after raw: String, _ r: Row) {
         if !aligned(raw, r) { tail = "" }
         tailRow = r
