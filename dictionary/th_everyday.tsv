@@ -1,0 +1,333 @@
+# Thai words of everyday talk, raised by hand in main_th.combined
+# (tools/build_th_wordlist.py). word, group (1 = the core of talk), RTGS.
+# Chosen by a language model, not yet read by a Thai reader.
+สวัสดี	1	sawatdi
+ขอบคุณ	1	khop khun
+ขอโทษ	1	kho thot
+ครับ	1	khrap
+ค่ะ	1	kha
+คะ	1	kha
+นะ	1	na
+ไม่	1	mai
+ใช่	1	chai
+ไม่ใช่	1	mai chai
+ได้	1	dai
+ไม่เป็นไร	1	mai pen rai
+โอเค	1	o khe
+ผม	1	phom
+ฉัน	1	chan
+เรา	1	rao
+คุณ	1	khun
+เขา	1	khao
+อะไร	1	arai
+ที่ไหน	1	thi nai
+ไหน	1	nai
+เมื่อไหร่	1	muea rai
+ทำไม	1	tham mai
+ยังไง	1	yang ngai
+เท่าไหร่	1	thao rai
+ใคร	1	khrai
+ไหม	1	mai
+มั้ย	1	mai
+หรือ	1	rue
+จะ	1	cha
+แล้ว	1	laeo
+มี	1	mi
+เป็น	1	pen
+อยู่	1	yu
+ไป	1	pai
+มา	1	ma
+กิน	1	kin
+ทำ	1	tham
+ชอบ	1	chop
+อยาก	1	yak
+รู้	1	ru
+เข้าใจ	1	khao chai
+ดี	1	di
+มาก	1	mak
+นี้	1	ni
+นั้น	1	nan
+นี่	1	ni
+วันนี้	1	wan ni
+พรุ่งนี้	1	phrung ni
+ตอนนี้	1	ton ni
+เลย	1	loei
+ด้วย	1	duai
+สิ	1	si
+จ้ะ	1	cha
+จ้า	1	cha
+กัน	1	kan
+ก็	1	ko
+ที่	1	thi
+บ้าน	1	ban
+เดี๋ยว	1	diao
+ขอ	2	kho
+ช่วย	2	chuai
+รัก	2	rak
+คิดถึง	2	khit thueng
+คิด	2	khit
+พูด	2	phut
+บอก	2	bok
+ถาม	2	tham
+ตอบ	2	top
+ดู	2	du
+เห็น	2	hen
+ฟัง	2	fang
+ได้ยิน	2	dai yin
+นอน	2	non
+ตื่น	2	tuen
+ทำงาน	2	tham ngan
+เรียน	2	rian
+กลับ	2	klap
+ถึง	2	thueng
+รอ	2	ro
+ซื้อ	2	sue
+ขาย	2	khai
+จ่าย	2	chai
+ให้	2	hai
+เอา	2	ao
+ใช้	2	chai
+เล่น	2	len
+อ่าน	2	an
+เขียน	2	khian
+โทร	2	tho
+ส่ง	2	song
+เจอ	2	choe
+ออก	2	ok
+เข้า	2	khao
+นั่ง	2	nang
+เดิน	2	doen
+ดื่ม	2	duem
+หิว	2	hio
+อิ่ม	2	im
+เหนื่อย	2	nueai
+ง่วง	2	nguang
+สบาย	2	sabai
+สบายดี	2	sabai di
+สนุก	2	sanuk
+สวย	2	suai
+อร่อย	2	aroi
+ร้อน	2	ron
+หนาว	2	nao
+เย็น	2	yen
+ใหญ่	2	yai
+เล็ก	2	lek
+ใหม่	2	mai
+เก่า	2	kao
+ยาก	2	yak
+ง่าย	2	ngai
+ถูก	2	thuk
+แพง	2	phaeng
+เร็ว	2	reo
+ช้า	2	cha
+ไกล	2	klai
+ใกล้	2	klai
+จริง	2	ching
+เก่ง	2	keng
+น่ารัก	2	na rak
+พอ	2	pho
+อีก	2	ik
+ยัง	2	yang
+เคย	2	khoei
+กำลัง	2	kamlang
+ต้อง	2	tong
+ควร	2	khuan
+อาจ	2	at
+คง	2	khong
+เพราะ	2	phro
+ถ้า	2	tha
+แต่	2	tae
+ว่า	2	wa
+เมื่อวาน	2	muea wan
+เช้า	2	chao
+บ่าย	2	bai
+คืน	2	khuen
+อาทิตย์	2	athit
+วัน	2	wan
+ทีหลัง	2	thi lang
+เสร็จ	2	set
+เมื่อกี้	2	muea ki
+เมื่อคืน	2	muea khuen
+แค่	2	khae
+พ่อ	2	pho
+แม่	2	mae
+พี่	2	phi
+น้อง	2	nong
+ลูก	2	luk
+แฟน	2	faen
+เพื่อน	2	phuean
+เด็ก	2	dek
+คน	2	khon
+ข้าว	2	khao
+น้ำ	2	nam
+กาแฟ	2	kafae
+ชา	2	cha
+อาหาร	2	ahan
+เผ็ด	2	phet
+ร้าน	2	ran
+ห้องน้ำ	2	hong nam
+เงิน	2	ngoen
+บาท	2	bat
+รถ	2	rot
+งาน	2	ngan
+มือถือ	2	mue thue
+รูป	2	rup
+ไลน์	2	lai
+ดีใจ	2	di chai
+เสียใจ	2	sia chai
+กลัว	2	klua
+ไม่สบาย	2	mai sabai
+หนึ่ง	2	nueng
+สอง	2	song
+สาม	2	sam
+สี่	2	si
+ห้า	2	ha
+หก	2	hok
+เจ็ด	2	chet
+แปด	2	paet
+เก้า	2	kao
+สิบ	2	sip
+ยี่สิบ	2	yi sip
+ร้อย	2	roi
+พัน	2	phan
+ครั้ง	2	khrang
+ล่ะ	2	la
+หรอ	2	ro
+เหรอ	2	roe
+หน่อย	2	noi
+เอง	2	eng
+ไง	2	ngai
+งั้น	2	ngan
+ขอบใจ	2	khop chai
+ยินดี	2	yindi
+ฝันดี	2	fan di
+โชคดี	2	chok di
+หนู	2	nu
+เธอ	2	thoe
+พวกเรา	2	phuak rao
+พวกเขา	2	phuak khao
+ตัวเอง	2	tua eng
+ตรงนี้	2	trong ni
+ที่นี่	2	thi ni
+แบบนี้	2	baep ni
+แบบ	2	baep
+อย่าง	2	yang
+นั่น	2	nan
+กี่	2	ki
+อย่า	2	ya
+เปล่า	2	plao
+เปิด	2	poet
+ปิด	2	pit
+หา	2	ha
+ลืม	2	luem
+จำ	2	cham
+เริ่ม	2	roem
+หยุด	2	yut
+เที่ยว	2	thiao
+รู้จัก	2	ru chak
+เยอะ	2	yoe
+น้อย	2	noi
+หลาย	2	lai
+เหมือน	2	muean
+ว่าง	2	wang
+ยุ่ง	2	yung
+หล่อ	2	lo
+แย่	2	yae
+ห้อง	2	hong
+ชื่อ	2	chue
+เรื่อง	2	rueang
+แก่	3	kae
+ปี	3	pi
+เดือน	3	duean
+ชั่วโมง	3	chuamong
+นาที	3	nathi
+ก่อน	3	kon
+หลัง	3	lang
+ทุกวัน	3	thuk wan
+บ่อย	3	boi
+นาน	3	nan
+สาย	3	sai
+ดึก	3	duek
+เดี๋ยวนี้	3	diao ni
+ตอนเช้า	3	ton chao
+ตอนเย็น	3	ton yen
+ค่อย	3	khoi
+สามี	3	sami
+ภรรยา	3	phanraya
+เมีย	3	mia
+ผัว	3	phua
+ยาย	3	yai
+ตา	3	ta
+ปู่	3	pu
+ย่า	3	ya
+ลุง	3	lung
+ป้า	3	pa
+น้า	3	na
+นม	3	nom
+ไก่	3	kai
+หมู	3	mu
+เนื้อ	3	nuea
+ปลา	3	pla
+กุ้ง	3	kung
+ไข่	3	khai
+ผัก	3	phak
+ผลไม้	3	phonlamai
+ก๋วยเตี๋ยว	3	kuai tiao
+ส้มตำ	3	som tam
+ข้าวผัด	3	khao phat
+เบียร์	3	bia
+หวาน	3	wan
+เค็ม	3	khem
+เปรี้ยว	3	priao
+ข้อความ	3	kho khwam
+เน็ต	3	net
+แชท	3	chaet
+สบายใจ	3	sabai chai
+เหงา	3	ngao
+โกรธ	3	krot
+เศร้า	3	sao
+ห่วง	3	huang
+เจ็บ	3	chep
+ปวด	3	puat
+ป่วย	3	puai
+หมอ	3	mo
+ยา	3	ya
+ล้าน	3	lan
+จ๊ะ	3	cha
+เถอะ	3	thoe
+ซิ	3	si
+น่ะ	3	na
+ฮะ	3	ha
+คับ	3	khap
+คร้าบ	3	khrap
+ค่า	3	kha
+ป่ะ	3	pa
+ปะ	3	pa
+เนอะ	3	noe
+แหละ	3	lae
+มั้ง	3	mang
+อ่ะ	3	a
+อะ	3	a
+เออ	3	oe
+อือ	3	ue
+บาย	3	bai
+ลาก่อน	3	la kon
+แก	3	kae
+เค้า	3	khao
+ดิฉัน	3	dichan
+โน่น	3	non
+ที่นั่น	3	thi nan
+เจ๋ง	3	cheng
+ตลก	3	talok
+นัด	3	nat
+ชวน	3	chuan
+พัก	3	phak
+อาบน้ำ	3	ap nam
+ขับ	3	khap
+เล่า	3	lao
+แมว	3	maeo
+หมา	3	ma
+ตลาด	3	talat
+ห้าง	3	hang
+อัน	3	an
+ตัว	3	tua
