@@ -78,7 +78,23 @@ struct SetupView: View {
     var active = true
     @State private var theme = Shared.theme
     @State private var uiLang = Ui.chosen
-    @State private var script = Shared.store.string(forKey: "script") ?? "latin"
+    /// Bumped when the script is chosen here: the store is not watched.
+    @State private var scriptTick = 0
+
+    private var typingScripts: [Script.Mode] { Script.offered(typing) }
+
+    /// The keyboard's script of the language typed now (its own store key).
+    private var typingScript: Binding<String> {
+        let key = typing == "isv" ? "script" : "script_" + typing
+        let all = typingScripts
+        return Binding(
+            get: {
+                _ = scriptTick
+                let r = Shared.store.string(forKey: key) ?? ""
+                return all.contains { $0.rawValue == r } ? r : (all.first?.rawValue ?? "latin")
+            },
+            set: { Shared.store.set($0, forKey: key); scriptTick += 1 })
+    }
     @Environment(\.scenePhase) private var phase
     @State private var collectNew = Shared.collectNewOn
     @State private var collectUsage = Shared.collectUsageOn
@@ -268,12 +284,19 @@ struct SetupView: View {
                         ForEach(Ui.names, id: \.0) { Text($0.1).tag($0.0) }
                     }
                     .onChange(of: uiLang) { Ui.choose($0); Diag.log("ui_language", ["ui": Ui.current]) }
-                    Picker(Ui.t("script_pick"), selection: $script) {
-                        Text(Ui.t("script_latin")).tag("latin")
-                        Text(Ui.t("script_cyrillic")).tag("cyrillic")
-                        Text(Ui.t("script_glagolitic")).tag("glagolitic")
+                    // The alphabets of the language typed NOW, not always
+                    // Interslavic's three: beside English the row offered
+                    // Cyrillic and Glagolitic (owner 261203). A language with
+                    // one alphabet has no row.
+                    if typingScripts.count > 1 {
+                        Picker(Ui.t("script_pick"), selection: typingScript) {
+                            ForEach(typingScripts, id: \.self) { m in
+                                // Proto-Slavic's first mode is Latin on the keys (`Script.offered`).
+                                Text(Ui.t("script_" + (typing == "sla" && m == .cyrillic ? "latin" : m.rawValue)))
+                                    .tag(m.rawValue)
+                            }
+                        }
                     }
-                    .onChange(of: script) { Shared.store.set($0, forKey: "script") }
                     Picker(Ui.t("theme_pick"), selection: $theme) {
                         Text(Ui.t("theme_auto")).tag(Shared.Theme.auto)
                         Text(Ui.t("theme_light")).tag(Shared.Theme.light)
@@ -281,7 +304,9 @@ struct SetupView: View {
                     }
                     .onChange(of: theme) { Shared.theme = $0 }
                 } footer: {
-                    if let a = Ui.gloss("script_pick"), let b = Ui.gloss("theme_pick") { Text("\(a) · \(b)") }
+                    if typingScripts.count > 1, let a = Ui.gloss("script_pick"), let b = Ui.gloss("theme_pick") {
+                        Text("\(a) · \(b)")
+                    } else if let b = Ui.gloss("theme_pick") { Text(b) }
                 }
                 // Collecting words: the same two opt-in signals, texts and batch
                 // as Android (`Collector`, `Popularity`, "Send to the database").

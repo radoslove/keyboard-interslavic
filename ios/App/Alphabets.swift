@@ -11,13 +11,15 @@ enum Layout {
 /// The scripts a language offers, Morse last - Android `Script.choices`.
 enum Scripts {
     enum Choice: Hashable {
-        case script(Script.Mode), runes(Runes.Row), morse, thai
+        case script(Script.Mode), runes(Runes.Row), morse, thai, ipa, tones
         var name: String {
             switch self {
             case .script(let m): return Script.label(m)
             case .runes(let r): return Runes.label(r)
             case .morse: return Script.morseLabel
             case .thai: return Thai.label
+            case .ipa: return Ipa.label
+            case .tones: return ThaiRoman.label
             }
         }
     }
@@ -86,6 +88,8 @@ enum Alphabets {
         // Thai: an alphabet to learn only, no keyboard yet, so last, after
         // Morse, whatever the language (owner 261202).
         out.append(.thai)
+        // IPA: the pronunciation alphabet, learned once for every language.
+        out.append(.ipa)
         return out
     }
 
@@ -96,7 +100,7 @@ enum Alphabets {
         case .script(let m): f = m == Script.offered(lang)[0] ? l : Scripts.convert(l, m, lang)
         case .runes(let r): f = l.count == 1 ? String(Runes.rune(l.first!, r)) : nil
         case .morse: f = l.count == 1 ? Morse.code(l.first!, lang) : nil
-        case .thai: f = nil
+        case .thai, .ipa, .tones: f = nil
         }
         guard let s = f, !s.trimmingCharacters(in: .whitespaces).isEmpty else { return nil }
         return s
@@ -114,6 +118,8 @@ enum Alphabets {
         // Thai is no transliteration of the language's letters: its own table,
         // read one way only (five consonants sound `kh`), so from Latin alone.
         if to == .thai { return from == .script(.latin) ? Thai.cards : [] }
+        // IPA too: signs with words they sound in, not letters of [lang].
+        if to == .ipa { return from == .script(.latin) ? Ipa.cards : [] }
         guard from != to, let ls = letters[lang]?.split(separator: " ").map(String.init) else { return [] }
         var order: [String] = [], by: [String: String] = [:]
         var row: Runes.Row?
@@ -162,7 +168,7 @@ enum Alphabets {
                 switch c {
                 case .morse: front = l.count == 1 ? Morse.code(l.first!, lang) : nil
                 case .script(let m): front = Scripts.convert(l, m, lang)
-                case .runes, .thai: front = nil
+                case .runes, .thai, .ipa, .tones: front = nil
                 }
                 // A letter whose code is its base letter's (Morse č = c) would
                 // make the same card twice: the first one keeps it.
@@ -220,8 +226,46 @@ enum Thai {
         ("อ๋", "", "mai chattawa"),
     ]
 
-    /// (sign, "kh · kho khai"); a sign with no sound of its own answers with its name.
+    /// An everyday word for each sign, with its translations
+    /// (`tools/build_th_signs.py`): sign -> (word, [lang: translation]).
+    private static let examples: [Character: (String, [String: String])] = {
+        guard let u = Bundle.main.url(forResource: "roman_th_signs", withExtension: "tsv"),
+              let text = try? String(contentsOf: u, encoding: .utf8) else { return [:] }
+        var m: [Character: (String, [String: String])] = [:]
+        text.enumerateLines { line, _ in
+            let f = line.components(separatedBy: "\t")
+            guard f.count == 3, let sign = f[0].first else { return }
+            var tr: [String: String] = [:]
+            for p in f[2].components(separatedBy: "|") {
+                if let eq = p.firstIndex(of: "=") { tr[String(p[..<eq])] = String(p[p.index(after: eq)...]) }
+            }
+            m[sign] = (f[1], tr)
+        }
+        return m
+    }()
+
+    /// "ไม่ mâi - nie" for the sign of a card (vowels and tones are written on อ).
+    private static func example(_ shown: String) -> String? {
+        let sign = shown.count > 1 ? shown.first { $0 != "อ" } : shown.first
+        guard let sign, let (word, tr) = examples[sign] else { return nil }
+        let ui = Ui.current == "sr-Cyrl" ? "sr" : Ui.current
+        guard let meaning = tr[ui] ?? tr["en"] ?? tr["pl"] else { return nil }
+        return [word, ThaiRoman.of(word), "– " + meaning].compactMap { $0 }.joined(separator: " ")
+    }
+
+    /// (sign, "kh · ไข่ kài – egg · kho khai"): the sound, a word the sign is
+    /// in with what it means (owner 261203: not the name alone), then the
+    /// sign's name. A sign with no sound of its own starts with the word.
     static var cards: [(String, String)] {
-        (consonants + vowels + tones).map { ($0.0, $0.1.isEmpty ? $0.2 : "\($0.1) · \($0.2)") }
+        (consonants + vowels + tones).map { s in
+            (s.0, [s.1, example(s.0) ?? "", s.2].filter { !$0.isEmpty }.joined(separator: " · "))
+        }
+    }
+
+    /// The answer of today for a Thai card taken earlier: its stored answer
+    /// ends with the sign's name, whatever stood before it then.
+    static func answer(_ sign: String, stored: String) -> String? {
+        guard let s = (consonants + vowels + tones).first(where: { $0.0 == sign }), stored.hasSuffix(s.2) else { return nil }
+        return [s.1, example(s.0) ?? "", s.2].filter { !$0.isEmpty }.joined(separator: " · ")
     }
 }

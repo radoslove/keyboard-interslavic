@@ -79,6 +79,12 @@ enum Sets {
         return r.cells[lang + "_rtgs"] ?? r.cells[target + "_rtgs"] ?? ""
     }
 
+    /// Whether [text] is the reading a set gave the card, not the learner's own example.
+    static func isReading(_ lang: String, _ word: String, _ text: String) -> Bool {
+        guard let r = row(lang, word) else { return false }
+        return r.cells.contains { $0.key.hasSuffix("_rtgs") && $0.value == text }
+    }
+
     /// A word's reading in Latin letters, where the set has one (Thai: the
     /// `th_rtgs` column): the card's hint, shown before the answer.
     static func readings(_ set: String, _ lang: String, _ target: String) -> [String: String] {

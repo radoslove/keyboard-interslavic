@@ -22,6 +22,10 @@ struct TryView: View {
     @State private var known: Set<String> = []
     @State private var toast: String?
     @State private var busy = false
+    /// The text as written, while the box shows its pronunciation (IPA chip).
+    @State private var ipaBefore: String?
+    /// Which pronunciation the box shows: `.ipa` or `.tones`.
+    @State private var pron: Scripts.Choice?
     /// A language of the box only (Thai), and the keyboard's language when it was chosen.
     @State private var appOnly: String?
     @State private var seenKeyboard = AppLangs.current
@@ -55,7 +59,9 @@ struct TryView: View {
         case .script(let m): return m.rawValue
         case .runes(let r): return r.rawValue
         case .morse: return "morse"
-        case .thai: return "thai"  // learning only, never offered in ✎
+        case .thai: return "thai"
+        case .ipa: return "ipa"
+        case .tones: return "tones"
         }
     }
 
@@ -83,7 +89,7 @@ struct TryView: View {
         // with the text kept leaves Latin in the box of a Morse or rune
         // language ("jak sie pisze" decoded as Morse came out as one word).
         case .morse: return s.contains(where: \.isLetter) ? s : Morse.decode(s, l)
-        case .thai: return s
+        case .thai, .ipa, .tones: return s
         case .runes(let r):
             return s.unicodeScalars.contains { (0x16A0...0x16FF).contains($0.value) } ? Runes.decodeLossy(s, r) : s
         case .script(let m):
@@ -100,7 +106,7 @@ struct TryView: View {
         Layout.language = l
         switch c {
         case .morse: return Morse.encode(s, l)
-        case .thai: return s
+        case .thai, .ipa, .tones: return s
         case .runes(let r): return Runes.encode(s, r)
         case .script(let m):
             if m == native(l) { return s }
@@ -133,8 +139,35 @@ struct TryView: View {
         return l == "sla" && c == .script(.cyrillic) ? .script(.latin) : c
     }
 
+    /// Back from the pronunciation to the text as written.
+    private func leaveIpa() {
+        if let b = ipaBefore { text = b; ipaBefore = nil }
+        pron = nil
+    }
+
     private func tapScript(_ tapped: Scripts.Choice) {
+        Diag.log("try_script", ["language": lang, "tapped": Self.raw(tapped), "was": Self.raw(Self.chosen(lang)),
+                                "letters": text.filter(\.isLetter).count, "spaces": text.filter { $0 == " " }.count,
+                                "keyboard": AppLangs.current])
         var c = tapped
+        // IPA is no script of the keyboard: the chip shows how the text in the
+        // box is pronounced, and tapped again (or any other chip) brings the
+        // text back as it was written.
+        // The same for Thai in Latin letters with tones (its own chip, beside
+        // Thai only).
+        if c == .ipa || c == .tones {
+            let same = pron == c
+            leaveIpa()
+            if !same, !text.isEmpty {
+                ipaBefore = text
+                pron = c
+                let plain = Self.toNative(text, Self.chosen(lang), lang)
+                text = c == .ipa ? Ipa.convert(plain, lang) : ThaiRoman.convert(plain)
+            }
+            selection = NSRange(location: (text as NSString).length, length: 0)
+            return
+        }
+        leaveIpa()
         // Thai is one script of one language: its chip goes to Thai, any other
         // chip leaves Thai for a language written in it.
         if c == .thai { if lang != Self.thai { go(Self.thai) }; return }
@@ -262,7 +295,13 @@ struct TryView: View {
     private func go(_ l: String) {
         let from = lang
         guard l != from, !busy else { return }
+        leaveIpa()
         let typed = text
+        // What was tapped, never what was typed: enough to follow a report of
+        // "it got garbled" (owner 261203: the log had launches and tabs only).
+        Diag.log("try_language", ["from": from, "to": l, "from_script": Self.raw(Self.chosen(from)),
+                                  "letters": typed.filter(\.isLetter).count, "spaces": typed.filter { $0 == " " }.count,
+                                  "keyboard": AppLangs.current])
         appOnly = l == Self.thai ? l : nil
         seenKeyboard = AppLangs.current
         if l != Self.thai {
@@ -317,8 +356,29 @@ struct TryView: View {
                 busy = false
                 pairs = found; pairsLang = l
                 done(Self.fromGloss(joined, l))
+                // Not one word found: say so, instead of a tap that seems to
+                // do nothing (owner 261203: Polish `jakoś` into Thai).
+                if found.isEmpty { show("∅ \(l.uppercased())") }
+                Diag.log("try_result", ["to": l, "words_found": found.count])
             }
         }
+    }
+
+    /// [text] cut into words and what stands between them: (piece, is a word).
+    private static func words(_ text: String) -> [(String, Bool)] {
+        var out: [(String, Bool)] = [], word = "", gap = ""
+        for ch in text {
+            if ch.isLetter {
+                if !gap.isEmpty { out.append((gap, false)); gap = "" }
+                word.append(ch)
+            } else {
+                if !word.isEmpty { out.append((word, true)); word = "" }
+                gap.append(ch)
+            }
+        }
+        if !word.isEmpty { out.append((word, true)) }
+        if !gap.isEmpty { out.append((gap, false)) }
+        return out
     }
 
     /// [src] (gloss form of [from]) word by word into [to]; words with no
@@ -329,11 +389,15 @@ struct TryView: View {
         let tPl = direct ? tFrom : Gloss.table("pl")
         func hasLetter(_ s: String) -> Bool { s.contains { $0.isLetter } }
         let pieces: [(String, Bool)] = direct ? Gloss.pieces(tFrom, src, from: from, to: to)
-            : Gloss.pieces(tFrom, src, from: from, to: "pl").flatMap { p, ok -> [(String, Bool)] in
-                guard ok, hasLetter(p) else { return [(p, ok)] }
-                let ps = Gloss.pieces(tPl, p, from: "pl", to: to)
-                // A Polish word with no gloss in [to] would stay Polish: the typed word is honester.
-                return ps.contains { !$0.1 && hasLetter($0.0) } ? [(p, false)] : ps
+            : Self.words(src).flatMap { w, isWord -> [(String, Bool)] in
+                // Word by word, so the TYPED word is at hand: when the Polish
+                // entry has no word in [to], the typed word stays - before, the
+                // Polish gloss stayed in its place (`a` typed in English came
+                // out as "pierwsza litera angielskiego alfabetu", owner 261203).
+                // A single letter is not a word to translate.
+                guard isWord, w.count > 1, let pl = Gloss.word(tFrom, w, from: from, to: "pl") else { return [(w, false)] }
+                let ps = Gloss.pieces(tPl, pl, from: "pl", to: to)
+                return ps.contains { !$0.1 && hasLetter($0.0) } ? [(w, false)] : ps
             }
         var found: [String: String] = [:]
         for w in src.components(separatedBy: CharacterSet.letters.inverted) where !w.isEmpty {
@@ -355,7 +419,15 @@ struct TryView: View {
     /// The last 12 distinct words of the box, longer than one letter, in the
     /// language's own alphabet.
     private var words: [String] {
-        let plain = Self.toNative(text, Self.chosen(lang), lang)
+        var plain = Self.toNative(text, Self.chosen(lang), lang)
+        // Text left in the box from another language's alphabet (the keyboard
+        // switched language, the text stayed) must not become a card of THIS
+        // language in that alphabet: an English card came out in Glagolitic
+        // (owner 261203). A Latin language reads it back into Latin.
+        if Self.native(lang) == .latin {
+            Layout.language = lang
+            plain = Script.back(Script.back(plain, .glagolitic), .cyrillic)
+        }
         var seen = Set<String>(), out: [String] = []
         for w in plain.components(separatedBy: CharacterSet.letters.inverted)
         where w.count > 1 && seen.insert(w.lowercased()).inserted { out.append(w) }
@@ -402,6 +474,8 @@ struct TryView: View {
         case .runes(let r): return "runes_\(r)"
         case .morse: return "morse"
         case .thai: return "thai"
+        case .ipa: return "ipa"
+        case .tones: return "tones"
         }
     }
 
@@ -474,10 +548,10 @@ struct TryView: View {
     private var scriptRow: some View {
         // Every chip looks equally within reach, also a script the language
         // is not written in (owner 261129: futhorc beside Polish looked locked).
-        let on = Self.face(Self.chosen(lang), lang)
+        let on = pron ?? Self.face(Self.chosen(lang), lang)
         return ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 6) {
-                ForEach(Self.six + [.thai], id: \.self) { c in
+                ForEach(Self.six + [.thai] + (lang == Self.thai ? [.tones] : []) + [.ipa], id: \.self) { c in
                     chip(c.name, id: Self.testId(c), on: c == on, shade: c == on ? 1 : 0.55) { tapScript(c) }
                 }
             }

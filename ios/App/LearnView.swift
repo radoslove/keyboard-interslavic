@@ -96,6 +96,7 @@ struct LearnView: View {
     /// The card's own translation, else the gloss looked up, else nil.
     private func trOf(_ lang: String, _ word: String, own: String = "") -> String? {
         if let t = Sets.live(lang, word, own: own, to: Sets.target(lang)) { return t }
+        if let t = Thai.answer(word, stored: own) { return t }
         if !own.isEmpty { return own }
         let g = glosses[Learn.key(lang, word)] ?? ""
         return g.isEmpty ? nil : g
@@ -499,6 +500,13 @@ struct LearnView: View {
         return (target, pairs)
     }
 
+    /// "pl: już [juʃ] · en: she [ʃɪ]" -> "już".
+    private static func ipaWord(_ answer: String) -> String {
+        let first = answer.components(separatedBy: " · ")[0]
+        let afterLang = first.components(separatedBy: ": ").dropFirst().joined(separator: ": ")
+        return afterLang.components(separatedBy: " [")[0]
+    }
+
     /// Five columns for every script but Morse, so the sheets look alike;
     /// Morse codes are wider, four fit. Runes big: two of them can differ
     /// only by the slant of one twig (ᛅ a / ᚾ n).
@@ -506,17 +514,33 @@ struct LearnView: View {
         if let (target, pairs) = sheetPairs(from, to) {
             let morse = target == .morse
             let runes: Bool = { if case .runes = target { return true }; return false }()
-            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 0), count: morse ? 4 : 5), spacing: 8) {
-                ForEach(Array(pairs.enumerated()), id: \.offset) { _, p in
-                    VStack(spacing: 2) {
-                        Text(p.0).font(.system(size: morse ? 20 : runes ? 36 : 30, weight: morse ? .bold : .regular,
-                                               design: morse ? .monospaced : .default))
-                            .lineLimit(1).minimumScaleFactor(0.6)
-                        // Thai answers are "kh · kho khai": the sheet keeps the first part.
-                        Text(p.1.components(separatedBy: " · ")[0]).font(.system(size: 15)).foregroundStyle(Look.muted)
-                            .lineLimit(1).minimumScaleFactor(0.6)
+            // Plain rows, not a lazy grid: inside a list row a lazy grid learns
+            // its height while it is scrolled, and the long Thai sheet (63
+            // signs) shook instead of going down (owner 261203).
+            let n = morse ? 4 : 5
+            let rows = stride(from: 0, to: pairs.count, by: n).map { Array(pairs[$0..<min($0 + n, pairs.count)]) }
+            VStack(spacing: 8) {
+                ForEach(Array(rows.enumerated()), id: \.offset) { _, row in
+                    HStack(alignment: .top, spacing: 0) {
+                        ForEach(0..<n, id: \.self) { i in
+                            if i < row.count {
+                                let p = row[i]
+                                VStack(spacing: 2) {
+                                    Text(p.0).font(.system(size: morse ? 20 : runes ? 36 : 30, weight: morse ? .bold : .regular,
+                                                           design: morse ? .monospaced : .default))
+                                        .lineLimit(1).minimumScaleFactor(0.6)
+                                    // Thai answers are "kh · kho khai": the sheet keeps the first part.
+                                    // IPA answers are "pl: już [juʃ] · en: ...": the word alone.
+                                    Text(target == .ipa ? Self.ipaWord(p.1) : p.1.components(separatedBy: " · ")[0])
+                                        .font(.system(size: 15)).foregroundStyle(Look.muted)
+                                        .lineLimit(1).minimumScaleFactor(0.6)
+                                }
+                                .frame(maxWidth: .infinity)
+                            } else {
+                                Color.clear.frame(maxWidth: .infinity).frame(height: 1)
+                            }
+                        }
                     }
-                    .frame(maxWidth: .infinity)
                 }
             }
             .accessibilityIdentifier("learn_sheet")
@@ -739,7 +763,16 @@ struct LearnView: View {
     @ViewBuilder private var cardBox: some View {
         if queue != nil, let card = current {
             let alphabet = card.cat.contains(" → ")
-            let ex = Sets.liveHint(card.lang, card.word, ex: card.ex, to: Sets.target(card.lang))
+            // The hint: the card's example or reading, and how the word is
+            // pronounced where the dictionary has it (IPA, owner 261203).
+            // A Thai word: Latin letters with tones first, in place of the plain reading.
+            let own = Sets.liveHint(card.lang, card.word, ex: card.ex, to: Sets.target(card.lang))
+            let thaiWord = card.lang == "th" ? card.word : (trOf(card.lang, card.word, own: card.tr) ?? "")
+            let toned = alphabet ? nil : ThaiRoman.of(thaiWord)
+            let reading = toned != nil && (own.isEmpty || own != card.ex || Sets.isReading(card.lang, card.word, own)) ? toned! : own
+            let ex = [reading,
+                      alphabet ? "" : (Ipa.of(card.lang, card.word).map { "[\($0)]" } ?? "")]
+                .filter { !$0.isEmpty }.joined(separator: "\n")
             let scripts = alphabet ? [] : Script.offered(card.lang)
             let mode = readIn.flatMap { scripts.contains($0) && $0 != scripts.first ? $0 : nil }
             let morse = card.cat.hasSuffix(Script.morseLabel)
@@ -863,7 +896,21 @@ struct LearnView: View {
         }
         // The same for words: a language with no card yet takes its first
         // ready set, instead of "nothing to learn" over a ＋ tile (owner 261202).
-        if pool.isEmpty, !alphaMode, !cards.contains(where: { !Self.isAlphabet($0) }) {
+        // Not only with no card at all: a stray old card of the language (one
+        // word taken from ✎ long ago) must not be the whole pass in place of
+        // the ready set (owner 261203: "niech się nie włącza tak, że coś
+        // starego zalega, tylko od nowa"). While the language has no card of
+        // any ready set and "all" is chosen, study starts the first set.
+        if study, !alphaMode, filter == nil {
+            let l = lang, target = Sets.target(l)
+            let ready = Sets.names(l).filter { !Sets.words($0, l, target).isEmpty }
+            let titles = Set(ready.map(Sets.title))
+            if let set = ready.first, !cards.contains(where: { $0.lang == l && titles.contains($0.cat) }) {
+                let name = Sets.title(set)
+                take(name, Sets.words(set, l, target), hints: Sets.readings(set, l, target))
+                pool = Learn.cards(order: AppLangs.codes).filter { $0.lang == l && $0.cat == name }
+            }
+        } else if pool.isEmpty, !alphaMode, !cards.contains(where: { !Self.isAlphabet($0) }) {
             let l = lang, target = Sets.target(l)
             if let set = Sets.names(l).first(where: { !Sets.words($0, l, target).isEmpty }) {
                 let name = Sets.title(set)
