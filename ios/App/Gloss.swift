@@ -26,7 +26,12 @@ enum Gloss {
         // Thai is a language to learn, not a keyboard one: its Polish -> Thai
         // rows are a file of their own (`tools/build_gloss_th.py`), read into
         // the Polish table, where every language meets.
-        for u in [url(lang), lang == "pl" ? url("pl_th") : nil].compactMap({ $0 }) {
+        // `pl_th_en`: more Thai through the English Wiktionary's translation
+        // tables (`tools/build_gloss_th_en.py`), after the Polish Wiktionary's own.
+        // `pl_th_checked`: the commonest words no dictionary has Thai for,
+        // proposed by a model and kept only where the Thai word's own entry
+        // confirms the meaning (`tools/build_gloss_th_checked.py`).
+        for u in ([url(lang)] + (lang == "pl" ? [url("pl_th"), url("pl_th_checked"), url("pl_th_en")] : [])).compactMap({ $0 }) {
             guard let text = try? String(contentsOf: u, encoding: .utf8) else { continue }
             text.enumerateLines { line, _ in
                 guard let tab = line.firstIndex(of: "\t"), tab != line.startIndex else { return }

@@ -31,9 +31,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "..", "android-app", "app", "src", "main", "assets")
 GREEK_OK = set("βθχ")
 KNOWN = {("pl", "czytać"): "ˈt͡ʃɨtat͡ɕ", ("pl", "woda"): "ˈvɔda", ("de", "Haus"): "haʊ̯s",
-         ("en", "water"): "ˈwɔːtə", ("th", "ขอบคุณ"): "kʰɔ̀ːp.kʰun", ("fr", "tu"): "ty"}
+         ("en", "water"): "ˈwɔːtə", ("th", "ขอบคุณ"): "kʰɔ̀ːp.kʰun", ("th", "หนังสือ"): "nǎŋ.sɯ̌ː", ("fr", "tu"): "ty"}
 FLOOR = {"de": 28756, "fr": 18240, "it": 17324, "es": 15267, "pl": 12024, "en": 10245,
-         "ru": 2735, "hr": 2280, "nl": 1909, "th": 1641, "ro": 1221, "cs": 840}
+         "ru": 2735, "hr": 2280, "nl": 1909, "th": 17000, "ro": 1221, "cs": 840}
 
 
 def bad_char(ch):

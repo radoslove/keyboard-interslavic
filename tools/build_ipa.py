@@ -103,6 +103,49 @@ def rank(lang):
     return out
 
 
+# Thai: the English Wiktionary's entries (en-thai.jsonl), not the Polish one's.
+# It has a pronunciation for ten times as many words and every syllable has
+# its tone, where the Polish Wiktionary left some out (`nǎŋ.sɯː` for
+# หนังสือ, the second rising tone missing - owner 261203). It writes the tone
+# as tone letters after the syllable; they are rewritten here, one for one,
+# into the marks the Polish Wiktionary uses, so Thai reads like the rest:
+# mid - no mark, low à, falling â, high á, rising ǎ.
+THAI_TONES = {"˧": "", "˨˩": "\u0300", "˥˩": "\u0302", "˦˥": "\u0301", "˩˩˦": "\u030C"}
+THAI_VOWELS = set("aeiouɯɤɔɛæ")
+
+
+def thai_ipa():
+    path = os.path.join(bg.ROOT, "dictionary", "sources_wikt", "en-thai.jsonl")
+    out = {}
+    if not os.path.exists(path):
+        return out
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            d = json.loads(line)
+            word = d.get("word") or ""
+            if not word or " " in word or word in out or not all("\u0e00" <= c <= "\u0e7f" for c in word):
+                continue
+            raw = next((x["ipa"] for x in d.get("sounds", []) if x.get("ipa")), "")
+            syllables = []
+            for syl in raw.strip("/[]").strip(".").split("."):
+                m = re.match(r"^([^˥˦˧˨˩]+)([˥˦˧˨˩]+)$", syl)
+                if not m or m.group(2) not in THAI_TONES:
+                    syllables = []
+                    break
+                body = m.group(1).replace("\u031A", "")       # the unreleased mark: left out
+                at = next((i for i, ch in enumerate(body) if ch in THAI_VOWELS), None)
+                if at is None:
+                    syllables = []
+                    break
+                syllables.append(body[:at + 1] + THAI_TONES[m.group(2)] + body[at + 1:])
+            if not syllables:
+                continue
+            clean, _ = sieve(".".join(syllables))
+            if clean:
+                out[word] = clean
+    return out
+
+
 def signs_of(ipa):
     """Split into signs: a tie bar joins two letters, a mark stays on its letter."""
     out = []
@@ -138,6 +181,10 @@ def main():
                     ipa[lc][key] = clean
                     break
                 dropped[(lc, why)] += 1
+    thai = thai_ipa()
+    if thai:
+        ipa["th"] = thai
+        want["th"] = set(thai)
     total = 0
     for l in LANGS:
         if not ipa[l]:

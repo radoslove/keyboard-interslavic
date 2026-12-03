@@ -596,6 +596,12 @@ struct TryView: View {
                         }
                     // Attribution the licence asks for, under the box the translation lands in.
                     if !Self.reach(lang).isEmpty {
+                        // Thai in Latin letters or IPA: what the five tone marks mean, without
+                        // words (mid, low, falling, high, rising) - they read like pinyin otherwise.
+                        if lang == Self.thai, pron != nil {
+                            Text("a –   à ↓   â ↘   á ↑   ǎ ↗").font(.footnote).foregroundStyle(.secondary)
+                                .accessibilityIdentifier("tone_legend")
+                        }
                         Text("Wiktionary · CC BY-SA 4.0").font(.caption2).foregroundStyle(.secondary)
                     }
                 } header: {
