@@ -185,6 +185,15 @@ if JCUKEN:
     # not hold here, where those letters are keys.
     FOLD = {_T[held]: _T[on] for held, on in JCUKEN_HELD[LANG].items()}
     OUT = Path(f"ios/Keyboard/Resources/{LANG}_jcuken_swipe.bin")
+# Thai (261202): the 45 keys of the Kedmanee base layer are the key indices,
+# in the order of the rows (iOS `Layout.thaiBase` must list them the same
+# way); a sign of the shift layer folds onto the key it sits on, as a held
+# letter does elsewhere. No a-z at all.
+TH_BASE = "ๅ/-ภถุึคตจขช" "ๆไำพะัีรนยบล" "ฟหกดเ้่าสวง" "ผปแอิืทมใฝ"
+TH_UPPER = "+๑๒๓๔ู฿๕๖๗๘๙" "๐\"ฎฑธํ๊ณฯญฐ," "ฤฆฏโฌ็๋ษศซ." "()ฉฮฺ์?ฒฬฦ"
+if LANG == "th":
+    ALPHA = TH_BASE
+    FOLD = dict(zip(TH_UPPER, TH_BASE))
 KEYS = len(ALPHA)
 INDEX = {c: i for i, c in enumerate(ALPHA)}
 

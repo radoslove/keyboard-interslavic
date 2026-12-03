@@ -154,6 +154,15 @@ final class SwipeDictionary {
     /// Folded key indices of a word, or nil if it has a letter no key types.
     static func keys(of word: String) -> [Int]? {
         var keys: [Int] = []
+        // Thai: by code point - a vowel or tone sign is a key of its own, and
+        // as a character it is fused with the consonant under it.
+        if Layout.language == "th" {
+            for u in word.unicodeScalars {
+                guard let k = Layout.swipeIndex(Character(u)) else { return nil }
+                keys.append(k)
+            }
+            return keys.isEmpty ? nil : keys
+        }
         for ch in word.lowercased() {
             // The Ukrainian apostrophe (`п'ять`) is written, never drawn.
             if ch == "'" { continue }

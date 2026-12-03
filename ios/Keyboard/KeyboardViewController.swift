@@ -383,7 +383,10 @@ final class KeyboardViewController: UIInputViewController {
 
     private func applyHeight() {
         let pct = Self.size
-        let h = (216 * CGFloat(pct) / 100).rounded() + Self.suggestionBarHeight
+        // Four key rows are 216 pt; a language with four letter rows (Thai)
+        // gets a fifth row of the same height instead of squeezed keys.
+        let rows = CGFloat(Layout.latinLetterRows.count + 1)
+        let h = (216 * CGFloat(pct) / 100 * rows / 4).rounded() + Self.suggestionBarHeight
         if floorHeight == nil {
             floorHeight = view.heightAnchor.constraint(greaterThanOrEqualToConstant: h)
             floorHeight?.isActive = true
@@ -403,9 +406,9 @@ final class KeyboardViewController: UIInputViewController {
         stack.spacing = 5
 
         // The third letter row carries shift and backspace on either side.
-        let isLastLetterRow = !showingNumeric && chars == Layout.letterRows[2]
+        let isLastLetterRow = !showingNumeric && chars == Layout.letterRows.last
         // The numeric layer had no backspace at all; its last row gets one too.
-        let isLastRow = row == 2
+        let isLastRow = showingNumeric ? row == 2 : isLastLetterRow
         // Shift and backspace are 1.5 keys wide here, as on the system
         // keyboard: 7 letters + 2 x 1.5 = the 10 keys of the top row, so the
         // letters keep the same width (swipe geometry depends on it). The
@@ -765,6 +768,12 @@ final class KeyboardViewController: UIInputViewController {
 
     /// The label in the chosen script; the key itself stays the Latin letter.
     private func title(for ch: Character) -> String {
+        // A Thai vowel or tone sign alone has nothing to sit on: the label
+        // gives it a no-break space as its carrier.
+        let ch = showingNumeric ? ch : Layout.thaiKey(ch, shifted: shift != .off)
+        if ch.unicodeScalars.first?.properties.generalCategory == .nonspacingMark {
+            return "\u{00A0}" + String(ch)
+        }
         guard !showingNumeric, ch.isLetter else { return String(ch) }
         let latin = Layout.keyText(shift == .off ? ch : Character(ch.uppercased()),
                                    latin: Script.mode == .latin)
@@ -909,7 +918,8 @@ final class KeyboardViewController: UIInputViewController {
 
     @objc private func tapCharacter(_ sender: UIButton) {
         guard let id = sender.accessibilityIdentifier, let ch = id.first else { return }
-        let typed: Character = isUppercase && ch.isLetter ? Character(ch.uppercased()) : ch
+        let key = showingNumeric ? ch : Layout.thaiKey(ch, shifted: isUppercase)
+        let typed: Character = isUppercase && key.isLetter ? Character(key.uppercased()) : key
         insert(showingNumeric ? String(typed) : Layout.keyText(typed, latin: Script.mode == .latin))
         if ch.isLetter { lastLetterTapAt = Date() }
         if shift == .on { shift = .off; refreshTitles() }
@@ -1053,7 +1063,7 @@ final class KeyboardViewController: UIInputViewController {
         let stem = hold.stem
         if !stem.isEmpty, (contextBefore ?? "").hasSuffix(stem) {
             glagWord = nil
-            for _ in 0..<stem.count { doc.deleteBackward() }
+            for _ in 0..<Layout.strokes(stem) { doc.deleteBackward() }
         }
         tappedWord = nil
         completingPrefix = nil
@@ -1081,7 +1091,7 @@ final class KeyboardViewController: UIInputViewController {
             while i > floor, !before[i - 1].isWhitespace,
                   (wordChar(before[i - 1]) || before[i - 1].isNumber) == lettersFirst { i -= 1 }
         }
-        let count = before.count - i
+        let count = Layout.strokes(String(before[i...]))
         lastSwipedWord = nil
         swipeSuffix = ""
         pendingSpace = false
@@ -1140,7 +1150,7 @@ final class KeyboardViewController: UIInputViewController {
         // eat whatever sits at the new spot.
         if let word = lastSwipedWord,
            (contextBefore ?? "").hasSuffix(word + swipeSuffix) {
-            for _ in 0..<(word.count + swipeSuffix.count) { doc.deleteBackward() }
+            for _ in 0..<(Layout.strokes(word) + swipeSuffix.count) { doc.deleteBackward() }
             wipedSuffix = swipeSuffix
             swipeSuffix = ""
             lastSwipedWord = nil
@@ -1253,7 +1263,12 @@ final class KeyboardViewController: UIInputViewController {
             selected = all.firstIndex(of: Script.choice) ?? 0
             highlightSelection()
         case .changed:
-            selected = languageIndex(at: g.location(in: view))
+            // Still on the key itself: nothing is chosen, a lift keeps the
+            // script. Only a slide onto the list picks.
+            let at = g.location(in: view)
+            selected = key.convert(key.bounds, to: view).contains(at)
+                ? (all.firstIndex(of: Script.choice) ?? 0)
+                : languageIndex(at: at)
             highlightSelection()
         case .ended:
             let pick = all.indices.contains(selected) ? all[selected] : Script.choice
@@ -1384,10 +1399,9 @@ final class KeyboardViewController: UIInputViewController {
         // the languages ticked here, 🌐 steps through them. At least one stays.
         column.addArrangedSubview(header(Self.pt("langs_head")))
         let on = Layout.enabled
-        // Interslavic first, the rest alphabetically by the code shown, so a
-        // language is easy to find.
-        let codes = Layout.all.map(\.code)
-        let langs = codes.filter { $0 == "isv" } + codes.filter { $0 != "isv" }.sorted()
+        // Alphabetically by the code shown, Interslavic among the rest
+        // (owner 261202), so a language is easy to find.
+        let langs = Layout.all.map(\.code).sorted()
         for start in stride(from: 0, to: langs.count, by: 4) {
             let chunk = langs[start..<min(start + 4, langs.count)]
             column.addArrangedSubview(choiceRow(chunk.map { code in
@@ -1994,7 +2008,8 @@ final class KeyboardViewController: UIInputViewController {
         let gap = (before.last.map { $0 == " " || $0.isNewline } ?? false)
             || (stopAfterGlide && before.last.map { ".!?".contains($0) } == true)
         // Settings: the capital at the start of a sentence can be turned off.
-        let wanted: ShiftState = (atStart || (afterStop && gap)) && Shared.flag("auto_cap") && !Field.noCaps ? .on : .off
+        let wanted: ShiftState = (atStart || (afterStop && gap)) && Shared.flag("auto_cap") && !Field.noCaps
+            && Layout.hasCase ? .on : .off
         if wanted != shift {
             #if DEBUG
             // Why shift switched: the tail the proxy reported at that moment.
@@ -2450,7 +2465,7 @@ extension KeyboardViewController: SwipeHost {
             // belong to the word being replaced (Android 3.9.31, `essenssen`).
             let tail = (contextAfter ?? "").prefix { $0.isLetter }.count
             if tail > 0 { ownCaretMoveAt = Date(); doc.adjustTextPosition(byCharacterOffset: tail) }
-            for _ in 0..<(typed.count + tail) { doc.deleteBackward() }
+            for _ in 0..<(Layout.strokes(typed) + tail) { doc.deleteBackward() }
             let shown = outWord(word)
             put(shown)
             lastSwipedWord = shown
@@ -2487,17 +2502,19 @@ extension KeyboardViewController: SwipeHost {
         let cased = isUppercase ? word.prefix(1).uppercased() + word.dropFirst() : word
         let before = contextBefore ?? ""
         let after = contextAfter ?? ""
-        let lead = !elidedBefore && (pendingSpace
+        // Thai writes its words without a space between them.
+        let spaced = Layout.spacedWords
+        let lead = spaced && !elidedBefore && (pendingSpace
             || (before.last.map { !$0.isWhitespace && !Self.openers.contains($0) } ?? false))
         // Swiped into the middle of text, right before a word: bring the space
         // after it too, or it glues on (`Dobramožlivost`).
-        let trail = after.first.map { $0.isLetter || $0.isNumber } ?? false
+        let trail = spaced && (after.first.map { $0.isLetter || $0.isNumber } ?? false)
         swipeSuffix = trail ? " " : ""
         let shown = outWord(cased)
         put((lead ? " " : "") + shown + swipeSuffix)
         lastSwipedWord = shown
         swipeCommittedAt = Date()
-        pendingSpace = !trail
+        pendingSpace = spaced && !trail
         if shift == .on { shift = .off; refreshTitles() }
     }
 
@@ -2513,14 +2530,14 @@ extension KeyboardViewController: SwipeHost {
             commitSwipe(word)
             return
         }
-        for _ in 0..<(previous.count + swipeSuffix.count) { doc.deleteBackward() }
+        for _ in 0..<(Layout.strokes(previous) + swipeSuffix.count) { doc.deleteBackward() }
         // Exactly as tapped. Copying the old word's capital here is why
         // tapping `dobra` under a wrongly capitalised `Dobra` changed nothing;
         // the bar already shows the candidates in the case they went in.
         let shown = outWord(word)
         put(shown + swipeSuffix)
         lastSwipedWord = shown
-        pendingSpace = swipeSuffix.isEmpty
+        pendingSpace = Layout.spacedWords && swipeSuffix.isEmpty
     }
 
     /// German: `wir leben` but `das Leben` - one glide, two words. The word

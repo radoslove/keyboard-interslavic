@@ -65,6 +65,8 @@ keystore.properties
 !/dictionary/sources_bg/README.md
 /dictionary/sources_be/*
 !/dictionary/sources_be/README.md
+/dictionary/sources_th/*
+!/dictionary/sources_th/README.md
 
 # Odlozone wersje plikow (zasada: nic sie nie kasuje, tylko wersjonuje).
 trash/

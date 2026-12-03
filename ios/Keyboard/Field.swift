@@ -50,7 +50,9 @@ enum Field {
         default:
             kind = secret ? .password : .text
         }
-        document = proxy.documentIdentifier
+        // Read through key-value coding: some hosts hand back no identifier,
+        // and the non-optional Swift property traps on that nil.
+        document = (proxy as? NSObject)?.value(forKey: "documentIdentifier") as? UUID
         return was.0 != kind || was.1 != secret || was.2 != document
     }
 }

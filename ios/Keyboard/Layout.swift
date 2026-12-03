@@ -23,6 +23,8 @@ enum Layout {
         // Android `Ui.kt` names (owner 261118: holandsky; rumunjsky = the
         // canon's `rumuńsky` in standard spelling).
         ("es", "španjsky"), ("fr", "francuzsky"), ("nl", "holandsky"), ("ro", "rumunjsky"),
+        // Thai, a trial (owner 261202): the Kedmanee base layer, tapping only.
+        ("th", "thaj"),
     ]
 
     static func name(_ code: String) -> String { all.first { $0.code == code }?.name ?? code }
@@ -53,6 +55,7 @@ enum Layout {
         case "bg": return "Български"
         case "be": return "Беларуская"
         case "sla": return "Praslovjansky"
+        case "th": return "ไทย"
         default: return "Medžuslovjansky"
         }
     }
@@ -293,9 +296,45 @@ enum Layout {
     /// reference the shorter scripts are padded out to.
     static var latinLetterRows: [[Character]] { rows(latin: true) }
 
+    /// Thai Kedmanee (TIS 820-2538) as in the CLDR table of the Windows
+    /// layout: four rows, and a second layer under shift - Thai has no
+    /// capitals. By code point, not by character: a vowel sign after a
+    /// consonant would fuse with it. The obsolete ฃ ฅ have no key yet.
+    private static let thaiBase = ["ๅ/-ภถุึคตจขช", "ๆไำพะัีรนยบล", "ฟหกดเ้่าสวง", "ผปแอิืทมใฝ"]
+    private static let thaiUpper = ["+๑๒๓๔ู฿๕๖๗๘๙", "๐\"ฎฑธํ๊ณฯญฐ,", "ฤฆฏโฌ็๋ษศซ.", "()ฉฮฺ์?ฒฬฦ"]
+    static let thaiRows: [[Character]] = thaiBase.map { $0.unicodeScalars.map { Character($0) } }
+    private static let thaiShift: [Character: Character] = Dictionary(uniqueKeysWithValues:
+        zip(thaiBase.joined().unicodeScalars, thaiUpper.joined().unicodeScalars)
+            .map { (Character($0), Character($1)) })
+    /// The glide's keys: the 45 of the base layer in row order
+    /// (`build_swipe_dictionary.py th`); a sign of the shift layer is drawn
+    /// across the key it sits on.
+    private static let thaiKeys: [Character] = thaiRows.flatMap { $0 }
+    private static let thaiIndex: [Character: Int] = {
+        var index = Dictionary(uniqueKeysWithValues: thaiKeys.enumerated().map { ($1, $0) })
+        for (base, upper) in thaiShift { index[upper] = index[base] }
+        return index
+    }()
+    /// What a key carries: under shift a Thai key gives its second sign.
+    static func thaiKey(_ ch: Character, shifted: Bool) -> Character {
+        shifted && language == "th" ? thaiShift[ch] ?? ch : ch
+    }
+    /// Capitals, and with them the capital at the start of a sentence.
+    static var hasCase: Bool { language != "th" }
+    /// A space between words; Thai has none.
+    static var spacedWords: Bool { language != "th" }
+    /// How many backspaces take `s` away again. One backspace takes one
+    /// whole letter, except in Thai, where it takes one sign: a vowel or
+    /// tone mark over a consonant goes first (measured on UITextView).
+    static func strokes(_ s: String) -> Int {
+        language == "th" ? s.unicodeScalars.count : s.count
+    }
+    static func strokes(_ s: Substring) -> Int { strokes(String(s)) }
+
     static func rows(latin: Bool) -> [[Character]] {
         // ЙЦУКЕН, in every script of the language (Android `letterRows`).
         if jcuken { return jcukenRows }
+        if language == "th" { return thaiRows }
         if language == "nb" {
             return [Array("qwertyuiopå"), Array("asdfghjkløæ"), Array("zxcvbnm")]  // Android `nbRows`
         }
@@ -592,12 +631,15 @@ enum Layout {
 
     /// How many key widths a letter row spans. Fixed by the LATIN top row, so
     /// shift and backspace grow instead of the letters when a script drops keys.
-    static var rowUnits: Int { ["nb", "de"].contains(language) || jcuken ? 11 : 10 }
+    static var rowUnits: Int {
+        language == "th" ? 12 : ["nb", "de"].contains(language) || jcuken ? 11 : 10
+    }
 
     /// The keys a swipe can cross, in the order of the wordlist's key indices:
     /// a-z, then the language's own letter keys (`build_swipe_dictionary.py`).
     static var swipeKeys: [Character] {
         if jcuken, let g = jcukenGrid { return g.keys }
+        if language == "th" { return thaiKeys }
         return language == "nb" ? nbKeys : language == "de" ? deKeys : language == "es" ? esKeys : latinKeys
     }
     private static let latinKeys = Array("abcdefghijklmnopqrstuvwxyz")
@@ -612,6 +654,7 @@ enum Layout {
         // ЙЦУКЕН: only the grid's own letters are keys (Ukrainian ґ is held
         // on г, so even a plain `g` folds), the rest falls through to nil.
         if jcuken, let g = jcukenGrid { return g.index[ch] }
+        if language == "th" { return thaiIndex[ch] }
         return (language == "nb" ? nbIndex : language == "de" ? deIndex : language == "es" ? esIndex : latinIndex)[ch]
     }
     private static let latinIndex: [Character: Int] =
