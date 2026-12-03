@@ -1,0 +1,21 @@
+appId: com.radoslove.interslavic
+---
+- launchApp:
+    stopApp: true
+    arguments:
+      app_tab: "learn"
+      learn_alpha_mode: "YES"
+      uitest_alpha_from: "ABC"
+      uitest_alpha_to: "IPA"
+      ui_lang: "en"
+- waitForAnimationToEnd
+- takeScreenshot: v1
+- swipe:
+    start: 50%, 80%
+    end: 50%, 35%
+- waitForAnimationToEnd
+- takeScreenshot: v2
+- tapOn: "Study"
+- waitForAnimationToEnd
+- tapOn: "Show answer"
+- takeScreenshot: v3

@@ -22,6 +22,9 @@ struct TryView: View {
     @State private var known: Set<String> = []
     @State private var toast: String?
     @State private var busy = false
+    /// The box's text in its language's own alphabet, and what the box showed
+    /// after the last change of alphabet (see `rewrite`).
+    @State private var written: (lang: String, native: String, shown: String)?
     /// The text as written, while the box shows its pronunciation (IPA chip).
     @State private var ipaBefore: String?
     /// Which pronunciation the box shows: `.ipa` or `.tones`.
@@ -139,6 +142,35 @@ struct TryView: View {
         return l == "sla" && c == .script(.cyrillic) ? .script(.latin) : c
     }
 
+    #if DEBUG
+    /// Test hook, debug builds only: the launch argument `-uitest_chain
+    /// "pl,text=komputer,th,es,cs,script=ipa"` plays those steps, so a UI test
+    /// needs no chip that is scrolled out of sight (a test could not reach the
+    /// language chips: a horizontal row shows a few of twenty-four). A step is
+    /// a language code, `text=...` or `script=<chip id>`.
+    @State private var uiTestDone = false
+    private func runUiTest() {
+        guard !uiTestDone, let chain = UserDefaults.standard.string(forKey: "uitest_chain") else { return }
+        uiTestDone = true
+        var steps = chain.split(separator: ",").map(String.init)
+        func next() {
+            guard !steps.isEmpty else { return }
+            if busy { DispatchQueue.main.asyncAfter(deadline: .now() + 0.2) { next() }; return }
+            let s = steps.removeFirst()
+            if s.hasPrefix("text=") {
+                text = String(s.dropFirst(5))
+            } else if s.hasPrefix("script=") {
+                let id = String(s.dropFirst(7))
+                if let c = (Self.six + [.thai, .tones, .ipa]).first(where: { Self.testId($0) == id }) { tapScript(c) }
+            } else {
+                go(s)
+            }
+            DispatchQueue.main.asyncAfter(deadline: .now() + 0.7) { next() }
+        }
+        DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) { next() }
+    }
+    #endif
+
     /// Back from the pronunciation to the text as written.
     private func leaveIpa() {
         if let b = ipaBefore { text = b; ipaBefore = nil }
@@ -194,11 +226,30 @@ struct TryView: View {
         // The alphabet already on, tapped again: back to the language's own.
         let to = c == old ? own[0] : c
         guard to != old else { return }
-        text = Self.fromNative(Self.toNative(text, old, lang), to, lang)
-        selection = NSRange(location: (text as NSString).length, length: 0)
+        rewrite(from: old, to: to)
         Self.setChosen(lang, to)
         shown = Self.raw(to)
-        turn = nil
+    }
+
+    /// The whole box from alphabet [old] into [to]. Runes and Morse do not
+    /// read back exactly (one rune writes `u` and `v`: Norwegian `hav` came
+    /// back from the runes as `hau`, owner 261203), so the text as it stood in
+    /// the language's own alphabet is kept while the box is untouched, and
+    /// every next alphabet is written from IT, not from the last one shown.
+    private func rewrite(from old: Scripts.Choice, to: Scripts.Choice) {
+        let before = text
+        let native = written.flatMap { $0.lang == lang && $0.shown == before ? $0.native : nil }
+            ?? Self.toNative(before, old, lang)
+        let out = Self.fromNative(native, to, lang)
+        text = out
+        written = (lang, native, out)
+        selection = NSRange(location: (out as NSString).length, length: 0)
+        // A chain of languages goes on after a change of alphabet.
+        if let t = turn, t.to == lang, t.after == before {
+            turn = Turn(from: t.from, before: t.before, to: t.to, after: out, script: t.script)
+        } else {
+            turn = nil
+        }
     }
 
     /// The keyboard's script key (next to 🌐) changed the script: the text in
@@ -209,9 +260,7 @@ struct TryView: View {
         let old = Scripts.choices(lang).first { Self.raw($0) == shown }
         shown = Self.raw(now)
         guard let old, !text.isEmpty else { return }
-        text = Self.fromNative(Self.toNative(text, old, lang), now, lang)
-        selection = NSRange(location: (text as NSString).length, length: 0)
-        turn = nil
+        rewrite(from: old, to: now)
     }
 
     /// Alphabet [m], which the language is not written in: to a language that
@@ -313,9 +362,23 @@ struct TryView: View {
             seenKeyboard = l
         }
         let fromScript = Self.raw(Self.chosen(from))
-        func done(_ out: String) {
+        // A chain of languages is translated from where it STARTED, while the
+        // text is still the last translation untouched: Polish -> Thai ->
+        // Spanish -> Czech is Polish -> Czech, not a translation of a
+        // translation of a translation, which lost the word at the first
+        // language whose table did not know it going back (owner 261203:
+        // `komputer` stopped at Spanish -> Czech; the same way `jakoś` fell
+        // apart through Bulgarian and English).
+        let chain = turn.flatMap { $0.to == from && $0.after == typed ? $0 : nil }
+        let srcLang = chain?.from ?? from
+        let srcText = chain?.before ?? typed
+        let srcScript = chain?.script ?? fromScript
+        // [native]: the same text in [l]'s own alphabet, kept so that a
+        // language arriving in runes or Morse still reads back exactly.
+        func done(_ out: String, native: String? = nil) {
+            written = native.map { (l, $0, out) }
             turn = typed.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ? nil
-                : Turn(from: from, before: typed, to: l, after: out, script: fromScript)
+                : Turn(from: srcLang, before: srcText, to: l, after: out, script: srcScript)
             lang = l
             shown = Self.raw(Self.chosen(l))
             text = out
@@ -326,11 +389,12 @@ struct TryView: View {
         // the original comes back, in the alphabet chosen for it now.
         if let t = turn, t.to == from, t.from == l, t.after == typed {
             let then = Scripts.choices(l).first { Self.raw($0) == t.script } ?? Self.chosen(l)
-            done(Self.fromNative(Self.toNative(t.before, then, l), Self.chosen(l), l))
+            let native = Self.toNative(t.before, then, l)
+            done(Self.fromNative(native, Self.chosen(l), l), native: native)
             return
         }
         if typed.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty { done(""); return }
-        guard Self.reach(from).contains(l) else {
+        guard Self.reach(srcLang).contains(l) else {
             // No gloss (Interslavic, until its dictionary's licence is
             // settled): the words stay as typed. Only a code of letters (Latin,
             // Morse, runes) follows the new language; Cyrillic or Glagolitic
@@ -342,24 +406,34 @@ struct TryView: View {
             let latin = Self.native(from) == .latin ? n : Script.back(n, Self.native(from))
             Layout.language = l
             switch Self.chosen(l) {
-            case .morse: done(Morse.encode(latin, l))
-            case .runes(let r): done(Runes.encode(latin, r))
+            case .morse: done(Morse.encode(latin, l), native: latin)
+            case .runes(let r): done(Runes.encode(latin, r), native: latin)
             default: done(latin)
             }
             return
         }
-        let src = Self.toGloss(typed, from)
+        // The start of the chain in the alphabet it was written in then.
+        let src: String
+        if let c = chain {
+            let then = Scripts.choices(c.from).first { Self.raw($0) == c.script } ?? Self.chosen(c.from)
+            let n = Self.toNative(c.before, then, c.from)
+            src = c.from == "sr" ? Scripts.convert(n, .cyrillic, "sr") : n
+        } else {
+            src = Self.toGloss(typed, from)
+        }
         busy = true
         DispatchQueue.global(qos: .userInitiated).async {
-            let (joined, found) = Self.translate(src, from: from, to: l)
+            let (joined, found) = Self.translate(src, from: srcLang, to: l)
             DispatchQueue.main.async {
                 busy = false
                 pairs = found; pairsLang = l
-                done(Self.fromGloss(joined, l))
+                Layout.language = l
+                let native = l == "sr" ? Script.back(joined, .cyrillic) : joined
+                done(Self.fromNative(native, Self.chosen(l), l), native: native)
                 // Not one word found: say so, instead of a tap that seems to
                 // do nothing (owner 261203: Polish `jakoś` into Thai).
                 if found.isEmpty { show("∅ \(l.uppercased())") }
-                Diag.log("try_result", ["to": l, "words_found": found.count])
+                Diag.log("try_result", ["to": l, "from": srcLang, "words_found": found.count])
             }
         }
     }
@@ -583,6 +657,15 @@ struct TryView: View {
                             if busy { ProgressView() }
                             else if !text.isEmpty {
                                 // Clear the box in one tap (owner 261121).
+                                if Speak.can(lang), !text.isEmpty {
+                                    Button {
+                                        leaveIpa()
+                                        Speak.say(Self.toNative(text, Self.chosen(lang), lang), lang)
+                                    } label: {
+                                        Image(systemName: "speaker.wave.2.fill").font(.title3).foregroundStyle(.secondary)
+                                    }
+                                    .buttonStyle(.plain).accessibilityIdentifier("try_speak")
+                                }
                                 Button {
                                     text = ""; turn = nil; pairs = [:]; pairsLang = nil
                                     selection = NSRange(location: 0, length: 0)
@@ -615,7 +698,12 @@ struct TryView: View {
                         .background(.thinMaterial, in: Capsule()).padding(.bottom, 12)
                 }
             }
-            .onAppear { follow() }
+            .onAppear {
+                follow()
+                #if DEBUG
+                runUiTest()
+                #endif
+            }
             .onChange(of: active) { if $0 { follow() } }
             .onChange(of: phase) { if $0 == .active { follow() } }
             // The language switched with the space bar: the row follows within

@@ -42,6 +42,12 @@ enum Sets {
         return r.cells[Ui.current] ?? r.cells["en"] ?? set
     }
 
+    /// [name] in the screen's language, when it is a set's name in any language.
+    static func titleNow(_ name: String) -> String {
+        guard !name.isEmpty, let r = rows.first(where: { $0.id.hasPrefix("#") && $0.cells.values.contains(name) }) else { return name }
+        return title(r.set)
+    }
+
     /// The set's words in [lang], each with its translation in [target].
     static func words(_ set: String, _ lang: String, _ target: String) -> [(String, String)] {
         rows.filter { $0.set == set && !$0.id.hasPrefix("#") }.compactMap { r in

@@ -71,18 +71,63 @@ enum Ipa {
         return out
     }()
 
-    /// Cards: the sign on the front, on the back up to three words it sounds
-    /// in - the screen's language first, then the one typed, then the big
-    /// ones (`ʃ` -> "pl: już [juʃ] · en: she [ʃɪ] · de: ...").
-    static var cards: [(String, String)] {
+    /// How a sign sounds, written in ordinary letters - the way pinyin stands
+    /// under a Chinese character (owner 261203: example words under the signs
+    /// read as random words). Approximate on purpose: (Polish spelling,
+    /// English spelling). The exact sound is the one heard on a tap.
+    private static let plain: [String: (String, String)] = [
+        // No words under a sign (owner 261203): the stress marks and the length
+        // mark are shown on a vowel instead - stressed, half-stressed, long.
+        "ˈ": ("á", "á"), "ˌ": ("à", "à"), "ː": ("aa", "aa"),
+        "ɛ": ("e", "e"), "ə": ("e/y", "uh"), "ɔ": ("o", "aw"), "ɪ": ("y", "i"), "ʊ": ("u", "u"),
+        "ɨ": ("y", "ih"), "y": ("ü", "ü"), "ɐ": ("a", "a"), "æ": ("a/e", "a"), "ʌ": ("a", "u"),
+        "ɑ": ("a", "ah"), "ɒ": ("o", "o"), "ø": ("ö", "ö"), "œ": ("ö", "ö"), "ʏ": ("ü", "ü"),
+        "ɔ̃": ("ą", "on"), "ɛ̃": ("ę", "en"), "ɑ̃": ("an", "an"), "ã": ("an", "an"), "ĩ": ("in", "in"),
+        "ɪ̯": ("j", "y"), "i̯": ("j", "y"), "ʊ̯": ("ł", "w"), "ɐ̯": ("a", "a"),
+        "j": ("j", "y"), "ʲ": ("-i-", "-y-"), "ɡ": ("g", "g"), "ŋ": ("ng", "ng"), "ɲ": ("ń", "ny"),
+        "n̩": ("n", "n"), "l̩": ("l", "l"), "ʔ": ("’", "’"),
+        "ʃ": ("sz", "sh"), "ʒ": ("ż", "zh"), "ɕ": ("ś", "sh’"), "ç": ("ch’", "hy"), "x": ("ch", "kh"),
+        "ɣ": ("gh", "gh"), "θ": ("th", "th"), "ð": ("dh", "dh"), "β": ("b/w", "b/v"), "ʋ": ("w", "v/w"),
+        "t͡s": ("c", "ts"), "t͡ʃ": ("cz", "ch"), "t͡ɕ": ("ć", "ch’"), "d͡ʒ": ("dż", "j"), "c": ("ki", "ky"),
+        "ʁ": ("r", "r"), "ʀ": ("r", "r"), "ɾ": ("r", "r"), "ɹ": ("r", "r"),
+    ]
+
+    /// Polish spelling for a Polish screen or a Polish phone, English otherwise.
+    static func plain(_ sign: String) -> String? {
+        guard let p = plain[sign] else { return nil }
+        let polish = Ui.current == "pl" || Locale.preferredLanguages.contains { $0.hasPrefix("pl") }
+        return polish ? p.0 : p.1
+    }
+
+    private static func answer(_ sign: String, _ ex: [(String, String, String)]) -> String {
         var prefer: [String] = []
         for l in [Ui.current, AppLangs.current, "pl", "en", "de", "fr", "es", "it"] where !prefer.contains(l) {
             prefer.append(l)
         }
-        return signs.map { sign, ex in
-            let sorted = ex.sorted { (prefer.firstIndex(of: $0.0) ?? 99) < (prefer.firstIndex(of: $1.0) ?? 99) }
-            return (sign, sorted.prefix(3).map { "\($0.0): \($0.1) [\($0.2)]" }.joined(separator: " · "))
-        }
+        let sorted = ex.sorted { (prefer.firstIndex(of: $0.0) ?? 99) < (prefer.firstIndex(of: $1.0) ?? 99) }
+        let words = sorted.prefix(3).map { "\($0.0): \($0.1) [\($0.2)]" }.joined(separator: " · ")
+        return [plain(sign) ?? "", words].filter { !$0.isEmpty }.joined(separator: " · ")
+    }
+
+    /// Cards: the sign on the front; on the back how it sounds in ordinary
+    /// letters, then up to three words it sounds in - the screen's language
+    /// first (`ʃ` -> "sz · pl: już [juʃ] · en: she [ʃɪ] · de: ...").
+    static var cards: [(String, String)] { signs.map { ($0.0, answer($0.0, $0.1)) } }
+
+    /// The answer of today for an IPA card taken earlier (its stored answer
+    /// holds the bracketed word of an example).
+    static func answer(_ sign: String, stored: String) -> String? {
+        guard stored.contains("["), let s = signs.first(where: { $0.0 == sign }) else { return nil }
+        return answer(s.0, s.1)
+    }
+
+    /// The first example of a sign, to be heard: (language, word).
+    static func example(_ sign: String) -> (String, String)? {
+        guard let s = signs.first(where: { $0.0 == sign }) else { return nil }
+        var prefer: [String] = []
+        for l in [Ui.current, AppLangs.current, "pl", "en", "de", "fr", "es", "it"] where !prefer.contains(l) { prefer.append(l) }
+        let e = s.1.min { (prefer.firstIndex(of: $0.0) ?? 99) < (prefer.firstIndex(of: $1.0) ?? 99) }
+        return e.map { ($0.0, $0.1) }
     }
 }
 

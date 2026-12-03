@@ -1,0 +1,24 @@
+appId: com.radoslove.interslavic
+---
+- launchApp:
+    stopApp: true
+    arguments:
+      app_tab: "learn"
+      learn_alpha_mode: "NO"
+      learn_lang: "th"
+      learn_target_th: "pl"
+      ui_lang: "en"
+- extendedWaitUntil:
+    visible: "Study"
+    timeout: 10000
+- tapOn:
+    text: "Study"
+    retryTapIfNoChange: true
+- extendedWaitUntil:
+    visible:
+      id: "learn_stop"
+    timeout: 8000
+- takeScreenshot: y1
+- tapOn: "Show answer"
+- waitForAnimationToEnd
+- takeScreenshot: y2

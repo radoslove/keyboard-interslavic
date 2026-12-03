@@ -73,11 +73,13 @@ struct LearnView: View {
     @State private var showWords = false
     @State private var showMine = false
     /// The two alphabet wheels: whose letters (a language) and in which script.
-    @State private var alphaFrom: String?
+    /// The launch arguments `-uitest_alpha_from ABC -uitest_alpha_to กขค` set the
+    /// wheels for a UI test (a wheel cannot be turned to a name from outside).
+    @State private var alphaFrom: String? = UserDefaults.standard.string(forKey: "uitest_alpha_from")
     @State private var showLetters = false
     /// The tab shows words (false) or alphabets (true); kept between launches.
     @State private var alphaMode = UserDefaults.standard.bool(forKey: "learn_alpha_mode")
-    @State private var alphaTo: String?
+    @State private var alphaTo: String? = UserDefaults.standard.string(forKey: "uitest_alpha_to")
     @State private var newWord = ""
     @State private var editing: Learn.Card?
     @State private var toast: String?
@@ -97,6 +99,7 @@ struct LearnView: View {
     private func trOf(_ lang: String, _ word: String, own: String = "") -> String? {
         if let t = Sets.live(lang, word, own: own, to: Sets.target(lang)) { return t }
         if let t = Thai.answer(word, stored: own) { return t }
+        if lang == Self.alphaSrc, let t = Ipa.answer(word, stored: own) { return t }
         if !own.isEmpty { return own }
         let g = glosses[Learn.key(lang, word)] ?? ""
         return g.isEmpty ? nil : g
@@ -206,7 +209,11 @@ struct LearnView: View {
     /// The topic a card is shown under: its category. Alphabets do not belong
     /// to a language (owner 261127, Android 3.11.33): one deck per pair of
     /// scripts, whatever language a card was once taken under.
-    private func topic(_ c: Learn.Card) -> String { c.cat }
+    /// A card's topic. A ready set's name is stored as it read when the set
+    /// was taken; it is shown in the screen's language of NOW, so a set taken
+    /// under a Czech screen is the same topic under an English one (it stood
+    /// twice: `Pozdravy` with its cards and `＋ Greetings` beside it).
+    private func topic(_ c: Learn.Card) -> String { Sets.titleNow(c.cat) }
 
     /// The letters of the alphabets come from Interslavic, the one language
     /// written in Latin, Cyrillic and Glagolitic alike.
@@ -500,11 +507,24 @@ struct LearnView: View {
         return (target, pairs)
     }
 
-    /// "pl: już [juʃ] · en: she [ʃɪ]" -> "już".
-    private static func ipaWord(_ answer: String) -> String {
-        let first = answer.components(separatedBy: " · ")[0]
-        let afterLang = first.components(separatedBy: ": ").dropFirst().joined(separator: ": ")
-        return afterLang.components(separatedBy: " [")[0]
+    private func speaker(_ text: String, _ lang: String) -> some View {
+        Button { Speak.say(text, lang) } label: { Image(systemName: "speaker.wave.2.fill") }
+            .buttonStyle(.bordered).accessibilityIdentifier("learn_speak")
+    }
+
+    /// How [word] of [lang] is read: Thai in Latin letters with tones, IPA in
+    /// brackets where the dictionary has it, and the voice of the language.
+    @ViewBuilder private func pronLine(_ word: String, _ lang: String) -> some View {
+        let roman = lang == "th" ? ThaiRoman.of(word) : nil
+        let ipa = Ipa.of(lang, word)
+        if roman != nil || ipa != nil || Speak.can(lang) {
+            HStack(spacing: 10) {
+                if let roman { Text(roman) }
+                if let ipa { Text("[\(ipa)]").foregroundStyle(Look.muted) }
+                if Speak.can(lang) { speaker(word, lang) }
+            }
+            .font(.title3)
+        }
     }
 
     /// Five columns for every script but Morse, so the sheets look alike;
@@ -525,17 +545,26 @@ struct LearnView: View {
                         ForEach(0..<n, id: \.self) { i in
                             if i < row.count {
                                 let p = row[i]
+                                Button {
+                                    // A sign of the Thai or IPA sheet is heard on a tap.
+                                    if target == .thai { Speak.say(p.0, "th") }
+                                    else if target == .ipa, let (l, w) = Ipa.example(p.0) { Speak.say(w, l) }
+                                } label: {
                                 VStack(spacing: 2) {
                                     Text(p.0).font(.system(size: morse ? 20 : runes ? 36 : 30, weight: morse ? .bold : .regular,
                                                            design: morse ? .monospaced : .default))
                                         .lineLimit(1).minimumScaleFactor(0.6)
                                     // Thai answers are "kh · kho khai": the sheet keeps the first part.
                                     // IPA answers are "pl: już [juʃ] · en: ...": the word alone.
-                                    Text(target == .ipa ? Self.ipaWord(p.1) : p.1.components(separatedBy: " · ")[0])
+                                    // IPA: how the sign sounds in ordinary letters; the word it is
+                                    // heard in plays on the tap, it is not printed here.
+                                    Text(target == .ipa ? (Ipa.plain(p.0) ?? "") : p.1.components(separatedBy: " · ")[0])
                                         .font(.system(size: 15)).foregroundStyle(Look.muted)
                                         .lineLimit(1).minimumScaleFactor(0.6)
                                 }
                                 .frame(maxWidth: .infinity)
+                                }
+                                .buttonStyle(.plain)
                             } else {
                                 Color.clear.frame(maxWidth: .infinity).frame(height: 1)
                             }
@@ -767,12 +796,9 @@ struct LearnView: View {
             // pronounced where the dictionary has it (IPA, owner 261203).
             // A Thai word: Latin letters with tones first, in place of the plain reading.
             let own = Sets.liveHint(card.lang, card.word, ex: card.ex, to: Sets.target(card.lang))
-            let thaiWord = card.lang == "th" ? card.word : (trOf(card.lang, card.word, own: card.tr) ?? "")
-            let toned = alphabet ? nil : ThaiRoman.of(thaiWord)
-            let reading = toned != nil && (own.isEmpty || own != card.ex || Sets.isReading(card.lang, card.word, own)) ? toned! : own
-            let ex = [reading,
-                      alphabet ? "" : (Ipa.of(card.lang, card.word).map { "[\($0)]" } ?? "")]
-                .filter { !$0.isEmpty }.joined(separator: "\n")
+            // The hint is the learner's own example; how a word is read and
+            // sounds stands under the word itself (`pronLine`).
+            let ex = Sets.isReading(card.lang, card.word, own) ? "" : own
             let scripts = alphabet ? [] : Script.offered(card.lang)
             let mode = readIn.flatMap { scripts.contains($0) && $0 != scripts.first ? $0 : nil }
             let morse = card.cat.hasSuffix(Script.morseLabel)
@@ -791,7 +817,7 @@ struct LearnView: View {
                 // An alphabet has no language; its pair is named once (the line
                 // above says it already, unless every alphabet is studied).
                 if !alphabet {
-                    small(AppLangs.name(card.lang) + (card.cat.isEmpty ? "" : " · \(card.cat)"))
+                    small(short(card.lang) + (card.cat.isEmpty ? "" : " · \(topic(card))"))
                 } else if card.cat != deckName {
                     small(card.cat)
                 }
@@ -814,6 +840,15 @@ struct LearnView: View {
                     .tracking(alphabet && morse ? 8 : 0)
                     .multilineTextAlignment(.center).minimumScaleFactor(0.5)
                     .padding(.vertical, alphabet ? 12 : 0)
+                // Under the word, as on the website: Latin letters, IPA, a
+                // button to hear it (owner 261203).
+                if !alphabet {
+                    pronLine(card.word, card.lang)
+                } else if card.cat.hasSuffix(Thai.label), Speak.can("th") {
+                    speaker(card.word, "th")
+                } else if card.cat.hasSuffix(Ipa.label), let (l, w) = Ipa.example(card.word), Speak.can(l) {
+                    speaker(w, l)
+                }
                 if !revealed {
                     // A hint before the answer, as in Anki (owner 261202): the
                     // card's example, only on a card that has one.
@@ -831,6 +866,7 @@ struct LearnView: View {
                     // as normally written under it when it was read in another script.
                     if let tr = trOf(card.lang, card.word, own: card.tr) {
                         Text(tr).font(.title2).multilineTextAlignment(.center)
+                        if !alphabet { pronLine(tr, Sets.target(card.lang)) }
                         if card.tr.isEmpty {
                             Text("Wiktionary · CC BY-SA 4.0").font(.caption2).foregroundStyle(.secondary)
                         }
@@ -905,17 +941,17 @@ struct LearnView: View {
             let l = lang, target = Sets.target(l)
             let ready = Sets.names(l).filter { !Sets.words($0, l, target).isEmpty }
             let titles = Set(ready.map(Sets.title))
-            if let set = ready.first, !cards.contains(where: { $0.lang == l && titles.contains($0.cat) }) {
+            if let set = ready.first, !cards.contains(where: { $0.lang == l && titles.contains(Sets.titleNow($0.cat)) }) {
                 let name = Sets.title(set)
                 take(name, Sets.words(set, l, target), hints: Sets.readings(set, l, target))
-                pool = Learn.cards(order: AppLangs.codes).filter { $0.lang == l && $0.cat == name }
+                pool = Learn.cards(order: AppLangs.codes).filter { $0.lang == l && Sets.titleNow($0.cat) == name }
             }
         } else if pool.isEmpty, !alphaMode, !cards.contains(where: { !Self.isAlphabet($0) }) {
             let l = lang, target = Sets.target(l)
             if let set = Sets.names(l).first(where: { !Sets.words($0, l, target).isEmpty }) {
                 let name = Sets.title(set)
                 take(name, Sets.words(set, l, target), hints: Sets.readings(set, l, target))
-                pool = Learn.cards(order: AppLangs.codes).filter { $0.lang == l && $0.cat == name }
+                pool = Learn.cards(order: AppLangs.codes).filter { $0.lang == l && Sets.titleNow($0.cat) == name }
             }
         }
         if study {
