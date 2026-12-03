@@ -1,0 +1,104 @@
+# Meanings for the words of the Thai writing course (the site's kurs_th.json):
+# Thai word, English, Polish. One short meaning a card can ask for, chosen
+# from the first senses of the English Wiktionary entry (CC BY-SA 4.0) by a
+# language model, not yet read by a Thai reader. A course word without a row
+# here (particles, rare words) gets no card. tools/build_th_course_sets.py.
+ขอ	to ask for	prosić
+ระบบ	system	system
+รอ	to wait	czekać
+รบ	to fight	walczyć
+อบ	to bake	piec
+รอบ	round	runda
+อะไร	what	co
+รับ	to receive	przyjąć
+ระดับ	level	poziom
+ครอบครัว	family	rodzina
+วัด	temple	świątynia
+ไอ	to cough	kaszleć
+ไม่	no	nie
+สวัสดี	hello	cześć
+มี	to have	mieć
+ดี	good	dobry
+สี	colour	kolor
+ร่วม	to take part	uczestniczyć
+สี่	four	cztery
+ใช่	yes	tak
+ขอบคุณ	thank you	dziękuję
+ใคร	who	kto
+ชอบ	to like	lubić
+ใส่	to put on	zakładać
+ใบ	leaf (classifier: flat things)	liść (klasyfikator płaskich rzeczy)
+สุข	happiness	szczęście
+โรค	disease	choroba
+ขอโทษ	sorry	przepraszam
+การ	work, affair (noun prefix)	sprawa (przedrostek rzeczownika)
+ใน	in	w
+ของ	thing	rzecz
+มา	to come	przyjść
+คน	person	człowiek
+กับ	with	z
+กัน	each other	nawzajem
+จะ	will (future)	będzie (przyszłość)
+ให้	to give	dawać
+เขา	he, she	on, ona
+ใช้	to use	używać
+เรา	we	my
+เข้า	to enter	wejść
+ไทย	Thai	tajski
+ครั้ง	occasion	raz
+และ	and	i
+หรือ	or	lub
+แต่	but	ale
+เมื่อ	when (conjunction)	gdy
+เกิด	to be born	urodzić się
+คือ	that is	czyli
+ตัว	body (classifier: animals)	ciało (klasyfikator zwierząt)
+เวลา	time	czas
+เป็น	to be	być
+ไป	to go	iść
+อยู่	to be at	być (gdzieś)
+ทำ	to do	robić
+เพราะ	because	ponieważ
+เห็น	to see	widzieć
+ปี	year	rok
+ดู	to look	patrzeć
+ผู้	one who (prefix: person)	ten, kto (przedrostek osoby)
+ผม	I (man speaking)	ja (mówi mężczyzna)
+หนึ่ง	one	jeden
+ถ้า	if	jeśli
+ประเทศ	country	kraj
+ถูก	cheap	tani
+สามารถ	to be able	móc
+ผล	result	wynik
+ฉัน	I (informal)	ja (nieformalnie)
+เธอ	you (informal)	ty
+ปัญหา	problem	problem
+ใหญ่	big	duży
+สำคัญ	important	ważny
+ภาษา	language	język
+หญิง	woman	kobieta
+ซื้อ	to buy	kupować
+เศรษฐกิจ	economy	gospodarka
+รัฐ	state (polity)	państwo (władza)
+รัฐบาล	government	rząd
+ฟัง	to listen	słuchać
+ปฏิบัติ	to carry out	wykonywać
+วัฒนธรรม	culture	kultura
+ไฟ	fire, light	ogień, światło
+ฟ้า	sky	niebo
+กฎหมาย	law	prawo
+อังกฤษ	English	angielski
+พฤติกรรม	behaviour	zachowanie
+ทฤษฎี	theory	teoria
+โต๊ะ	table	stół
+กระเป๋า	bag	torba
+กฎ	rule	reguła
+ก๊าซ	gas	gaz
+ฆ่า	to kill	zabić
+ผลิตภัณฑ์	product	produkt
+กีฬา	sport	sport
+โฆษณา	advertisement	reklama
+นาฬิกา	clock	zegar
+กฎเกณฑ์	rules, norms	zasady, normy
+พิพิธภัณฑ์	museum	muzeum
+นักกีฬา	athlete	sportowiec

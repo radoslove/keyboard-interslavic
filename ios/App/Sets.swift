@@ -8,8 +8,13 @@ import Foundation
 enum Sets {
     struct Row { let set: String, id: String, cells: [String: String] }
 
-    private static let rows: [Row] = {
-        guard let u = Bundle.main.url(forResource: "learn_sets", withExtension: "tsv"),
+    /// `learn_sets.tsv`, then `learn_sets_th.tsv`: the Thai writing course,
+    /// a set per stage (tools/build_th_course_sets.py), each table with its
+    /// own header row.
+    private static let rows: [Row] = table("learn_sets") + table("learn_sets_th")
+
+    private static func table(_ name: String) -> [Row] {
+        guard let u = Bundle.main.url(forResource: name, withExtension: "tsv"),
               let text = try? String(contentsOf: u, encoding: .utf8) else { return [] }
         var lines = text.components(separatedBy: "\n")
         guard !lines.isEmpty else { return [] }
@@ -24,7 +29,7 @@ enum Sets {
             }
             return Row(set: f[0], id: f[1], cells: cells)
         }
-    }()
+    }
 
     /// The sets that have words in [lang], in file order.
     static func names(_ lang: String) -> [String] {
@@ -50,7 +55,10 @@ enum Sets {
 
     /// The set's words in [lang], each with its translation in [target].
     static func words(_ set: String, _ lang: String, _ target: String) -> [(String, String)] {
-        rows.filter { $0.set == set && !$0.id.hasPrefix("#") }.compactMap { r in
+        // The stages of the Thai course are sets for learning Thai only: with
+        // another pair they would be Polish words with English answers.
+        if set.hasPrefix("thk"), target != "th", lang != "th" { return [] }
+        return rows.filter { $0.set == set && !$0.id.hasPrefix("#") }.compactMap { r in
             guard let w = r.cells[lang] else { return nil }
             // Thai has a few words only: no English standing in for it.
             if target == "th" { return r.cells[target].map { (w, $0) } }
@@ -64,22 +72,25 @@ enum Sets {
     // seen from one language, so its translation and its hint follow the
     // language chosen on the right wheel NOW, not the one it was taken with.
 
-    private static func row(_ lang: String, _ word: String) -> Row? {
-        rows.first { !$0.id.hasPrefix("#") && $0.cells[lang] == word }
+    /// A word can stand in two sets ("four" in Numbers and in a Thai stage):
+    /// the row that has a word in [target] goes first.
+    private static func row(_ lang: String, _ word: String, _ target: String? = nil) -> Row? {
+        let all = rows.filter { !$0.id.hasPrefix("#") && $0.cells[lang] == word }
+        return all.first { target.map($0.cells.keys.contains) ?? true } ?? all.first
     }
 
     /// The translation of a set's word into [target], or nil when the card is
     /// not a set's word, has the learner's own translation, or the row has no
     /// word in [target].
     static func live(_ lang: String, _ word: String, own: String, to target: String) -> String? {
-        guard let r = row(lang, word), own.isEmpty || r.cells.values.contains(own) else { return nil }
+        guard let r = row(lang, word, target), own.isEmpty || r.cells.values.contains(own) else { return nil }
         return r.cells[target]
     }
 
     /// The hint of a card: a set's word keeps the reading of whichever side has
     /// one (Thai), the learner's own example stays as written.
     static func liveHint(_ lang: String, _ word: String, ex: String, to target: String) -> String {
-        guard let r = row(lang, word) else { return ex }
+        guard let r = row(lang, word, target) else { return ex }
         let readings = r.cells.filter { $0.key.hasSuffix("_rtgs") }
         guard ex.isEmpty || readings.values.contains(ex) else { return ex }
         return r.cells[lang + "_rtgs"] ?? r.cells[target + "_rtgs"] ?? ""
@@ -87,8 +98,10 @@ enum Sets {
 
     /// Whether [text] is the reading a set gave the card, not the learner's own example.
     static func isReading(_ lang: String, _ word: String, _ text: String) -> Bool {
-        guard let r = row(lang, word) else { return false }
-        return r.cells.contains { $0.key.hasSuffix("_rtgs") && $0.value == text }
+        rows.contains { r in
+            !r.id.hasPrefix("#") && r.cells[lang] == word
+                && r.cells.contains { $0.key.hasSuffix("_rtgs") && $0.value == text }
+        }
     }
 
     /// A word's reading in Latin letters, where the set has one (Thai: the

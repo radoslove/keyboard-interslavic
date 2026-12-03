@@ -451,12 +451,9 @@ struct LearnView: View {
     }
 
     /// The wheels stay on the screen; the pair on them is the pair studied.
-    /// Under them ＋ for a pair not taken yet and "all" for every alphabet
-    /// (no tiles, owner 261127), then the cheat sheet.
+    /// Under them the cheat sheet, nothing else (no tiles, owner 261127).
     @ViewBuilder private var alphabetWheels: some View {
         let w = wheelPair
-        let name = Alphabets.title(w.from, w.to)
-        let pairs = Alphabets.pair(Self.alphaSrc, w.from, w.to)
         let alpha = cards.filter(Self.isAlphabet)
         // With every alphabet chosen, the wheels are not what is studied.
         let everyOn = filter == Self.allAlpha && !alpha.isEmpty
@@ -473,17 +470,10 @@ struct LearnView: View {
             }
         }
         .opacity(everyOn ? 0.45 : 1)
-        HStack {
-            if w.from == w.to {
-                small("\(w.from.name) = \(w.to.name)").frame(maxWidth: .infinity, alignment: .leading)
-            } else if taken(name) == 0, !pairs.isEmpty {
-                // The sign of the right wheel alone: the left one's name is on the
-                // wheel already, and the count was noise (owner 261202).
-                Button("＋ \(w.to.name)") { take(name, pairs, from: Self.alphaSrc) }
-                    .buttonStyle(LookStyle(kind: .accent))
-            }
-            // No "all alphabets" button (owner 261202): what is studied is what
-            // the wheels show, nothing else.
+        // No ＋ button (owner 261203): the pair is named in the header above,
+        // and Review or Study takes a pair not taken yet.
+        if w.from == w.to {
+            small("\(w.from.name) = \(w.to.name)").frame(maxWidth: .infinity, alignment: .leading)
         }
         sheet(w.from, w.to)
     }
@@ -497,10 +487,16 @@ struct LearnView: View {
         let latin = Scripts.Choice.script(.latin)
         let target = to == latin ? from : to
         guard target != latin else { return nil }
-        var pairs = Alphabets.pair(Self.alphaSrc, latin, target)
+        // Under each sign the letter of the LEFT wheel's script, so the sheet
+        // says what the wheels say: Glagolitic -> runes shows the Glagolitic
+        // letter under the rune (owner 261203). Latin where the pair has no
+        // table of its own (Thai and IPA are read from Latin alone).
+        var under = to == latin ? latin : from
+        if under != latin, Alphabets.pair(Self.alphaSrc, under, target).isEmpty { under = latin }
+        var pairs = Alphabets.pair(Self.alphaSrc, under, target)
         if target == .script(.glagolitic) {
             let known = Set(pairs.flatMap { $0.1.components(separatedBy: " / ") })
-            pairs += Alphabets.pair("pl", latin, target).filter { p in
+            pairs += Alphabets.pair("pl", under, target).filter { p in
                 !p.1.components(separatedBy: " / ").contains(where: known.contains)
             }
         }
@@ -538,6 +534,9 @@ struct LearnView: View {
             // its height while it is scrolled, and the long Thai sheet (63
             // signs) shook instead of going down (owner 261203).
             let n = morse ? 4 : 5
+            // Latin letters under the signs are small; another script there
+            // (Glagolitic, runes) needs more to be told apart.
+            let small = from == .script(.latin) || to == .script(.latin) || target == .thai || target == .ipa
             let rows = stride(from: 0, to: pairs.count, by: n).map { Array(pairs[$0..<min($0 + n, pairs.count)]) }
             VStack(spacing: 8) {
                 ForEach(Array(rows.enumerated()), id: \.offset) { _, row in
@@ -559,7 +558,7 @@ struct LearnView: View {
                                     // IPA: how the sign sounds in ordinary letters; the word it is
                                     // heard in plays on the tap, it is not printed here.
                                     Text(target == .ipa ? (Ipa.plain(p.0) ?? "") : p.1.components(separatedBy: " · ")[0])
-                                        .font(.system(size: 15)).foregroundStyle(Look.muted)
+                                        .font(.system(size: small ? 15 : 20)).foregroundStyle(Look.muted)
                                         .lineLimit(1).minimumScaleFactor(0.6)
                                 }
                                 .frame(maxWidth: .infinity)
@@ -817,7 +816,9 @@ struct LearnView: View {
                 // An alphabet has no language; its pair is named once (the line
                 // above says it already, unless every alphabet is studied).
                 if !alphabet {
-                    small(short(card.lang) + (card.cat.isEmpty ? "" : " · \(topic(card))"))
+                    // The topic is not said twice: the line above names it when
+                    // one topic is studied (owner 261203, no redundancy).
+                    small(short(card.lang) + (card.cat.isEmpty || topic(card) == deckName ? "" : " · \(topic(card))"))
                 } else if card.cat != deckName {
                     small(card.cat)
                 }

@@ -49,6 +49,10 @@ struct TryView: View {
     /// rewritten from it when the keyboard's script key changes the script
     /// (owner 261127, Android `tryScriptFollow`).
     @State private var shown = ""
+    @State private var undoStack: [Snap] = []
+    @State private var redoStack: [Snap] = []
+    @State private var prevSnap: Snap?
+    @State private var restoring = false
 
     // MARK: alphabets
 
@@ -159,6 +163,11 @@ struct TryView: View {
             let s = steps.removeFirst()
             if s.hasPrefix("text=") {
                 text = String(s.dropFirst(5))
+            } else if s.hasPrefix("kbd=") {
+                // The keyboard switching language by itself (space bar).
+                Shared.store.set(String(s.dropFirst(4)), forKey: "language")
+            } else if s == "undo" {
+                undo()
             } else if s.hasPrefix("script=") {
                 let id = String(s.dropFirst(7))
                 if let c = (Self.six + [.thai, .tones, .ipa]).first(where: { Self.testId($0) == id }) { tapScript(c) }
@@ -527,9 +536,75 @@ struct TryView: View {
         return appOnly ?? AppLangs.current
     }
 
+    /// The keyboard switched to [now] by itself (space bar, 🌐): the words are
+    /// not translated behind the user's back, but Glagolitic or Cyrillic left
+    /// in the box of a language written in Latin letters is read back into
+    /// them (owner 261203: `telefon` stood in Glagolitic under Norwegian).
+    private func adopt(_ now: String) {
+        let old = lang
+        let before = snap()
+        defer { if text != before.text { undoStack.append(before); redoStack = [] } }
+        if !text.isEmpty, Self.native(now) == .latin, !Scripts.choices(now).contains(Self.detect(text, old)),
+           case .script(let m) = Self.detect(text, old), m != .latin {
+            Layout.language = old
+            let latin = Script.back(Script.back(text, .glagolitic), .cyrillic)
+            text = Self.fromNative(latin, Self.chosen(now), now)
+            selection = NSRange(location: (text as NSString).length, length: 0)
+        }
+        lang = now; turn = nil; written = nil; shown = Self.raw(Self.chosen(now))
+        prevSnap = Snap(text: text, lang: now, script: shown)
+    }
+
+    // MARK: back and forward
+
+    private struct Snap: Equatable { var text: String, lang: String, script: String }
+
+    private func snap() -> Snap { Snap(text: text, lang: lang, script: Self.raw(Self.chosen(lang))) }
+
+    /// Called on every change of the text: a change larger than one letter
+    /// (a chip, ✕, a translation) puts the state before it on the stack.
+    private func track() {
+        let now = snap()
+        defer { prevSnap = now }
+        guard let p = prevSnap, p != now else { return }
+        if restoring { restoring = false; return }
+        if p.text.isEmpty { return }
+        if p.lang != now.lang || p.script != now.script || abs(now.text.count - p.text.count) > 1 {
+            undoStack.append(p); redoStack = []
+            if undoStack.count > 50 { undoStack.removeFirst() }
+        }
+    }
+
+    private func restore(_ s: Snap) {
+        ipaBefore = nil; pron = nil
+        if s.lang != lang {
+            if s.lang == Self.thai { appOnly = s.lang }
+            else { appOnly = nil; Shared.store.set(s.lang, forKey: "language"); seenKeyboard = s.lang }
+            lang = s.lang
+        }
+        if let c = Scripts.choices(s.lang).first(where: { Self.raw($0) == s.script }) { Self.setChosen(s.lang, c) }
+        shown = s.script
+        restoring = s.text != text
+        text = s.text
+        prevSnap = s
+        turn = nil; written = nil; pairs = [:]; pairsLang = nil
+        selection = NSRange(location: (s.text as NSString).length, length: 0)
+        reloadKnown()
+    }
+
+    private func undo() {
+        guard let s = undoStack.popLast() else { return }
+        redoStack.append(snap()); restore(s)
+    }
+
+    private func redo() {
+        guard let s = redoStack.popLast() else { return }
+        undoStack.append(snap()); restore(s)
+    }
+
     private func follow() {
         let now = boxLang()
-        if now != lang { lang = now; turn = nil; shown = Self.raw(Self.chosen(now)) }
+        if now != lang { adopt(now) }
         if shown.isEmpty { shown = Self.raw(Self.chosen(lang)) }
         followScript()
         reloadKnown()
@@ -656,16 +731,11 @@ struct TryView: View {
                         .overlay(alignment: .topTrailing) {
                             if busy { ProgressView() }
                             else if !text.isEmpty {
+                                // One under the other: side by side in an overlay they lay
+                                // on top of each other, and a tap on the speaker cleared
+                                // the box (owner 261203).
+                                VStack(spacing: 14) {
                                 // Clear the box in one tap (owner 261121).
-                                if Speak.can(lang), !text.isEmpty {
-                                    Button {
-                                        leaveIpa()
-                                        Speak.say(Self.toNative(text, Self.chosen(lang), lang), lang)
-                                    } label: {
-                                        Image(systemName: "speaker.wave.2.fill").font(.title3).foregroundStyle(.secondary)
-                                    }
-                                    .buttonStyle(.plain).accessibilityIdentifier("try_speak")
-                                }
                                 Button {
                                     text = ""; turn = nil; pairs = [:]; pairsLang = nil
                                     selection = NSRange(location: 0, length: 0)
@@ -675,8 +745,29 @@ struct TryView: View {
                                 }
                                 .buttonStyle(.plain)
                                 .accessibilityLabel("✕")
+                                if Speak.can(lang) {
+                                    Button {
+                                        leaveIpa()
+                                        Speak.say(Self.toNative(text, Self.chosen(lang), lang), lang)
+                                    } label: {
+                                        Image(systemName: "speaker.wave.2.fill").font(.title3).foregroundStyle(.secondary)
+                                    }
+                                    .buttonStyle(.plain).accessibilityIdentifier("try_speak")
+                                }
+                                }
                             }
                         }
+                    // Back and forward over what the chips and ✕ did to the box (owner
+                    // 261203); letter by letter is the keyboard's own ↶.
+                    if !undoStack.isEmpty || !redoStack.isEmpty {
+                        HStack(spacing: 22) {
+                            Button { undo() } label: { Image(systemName: "arrow.uturn.backward") }
+                                .disabled(undoStack.isEmpty).accessibilityIdentifier("try_undo")
+                            Button { redo() } label: { Image(systemName: "arrow.uturn.forward") }
+                                .disabled(redoStack.isEmpty).accessibilityIdentifier("try_redo")
+                        }
+                        .buttonStyle(.plain).font(.title3).foregroundStyle(.secondary)
+                    }
                     // Attribution the licence asks for, under the box the translation lands in.
                     if !Self.reach(lang).isEmpty {
                         // Thai in Latin letters or IPA: what the five tone marks mean, without
@@ -711,16 +802,15 @@ struct TryView: View {
             .onReceive(Timer.publish(every: 0.4, on: .main, in: .common).autoconnect()) { _ in
                 guard active, !busy else { return }
                 let now = boxLang()
-                if now != lang { lang = now; turn = nil; shown = Self.raw(Self.chosen(now)) }
+                if now != lang { adopt(now) }
                 else { followScript() }
             }
             .onChange(of: text) { _ in
                 // A language switched on the keyboard while typing here: the
                 // rows follow (the text is not translated behind the user's back).
+                track()
                 let now = boxLang()
-                if now != lang, !busy {
-                    lang = now; turn = nil; shown = Self.raw(Self.chosen(lang))
-                }
+                if now != lang, !busy { adopt(now) }
             }
         }
     }

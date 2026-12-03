@@ -68,6 +68,38 @@ enum Learn {
             c.due = (o["due"] as? NSNumber)?.int64Value ?? 0
             out[k] = c
         }
+        return repaired(out)
+    }
+
+    /// A card of a Latin-written language kept in Glagolitic or Cyrillic (the
+    /// text box once held another language's alphabet when the word was
+    /// added: an English card came out in Glagolitic, owner 261203) is read
+    /// back into Latin, history kept. A card already there in Latin wins.
+    private static func repaired(_ cards: [String: Card]) -> [String: Card] {
+        func foreign(_ w: String) -> Bool {
+            w.unicodeScalars.contains { (0x2C00...0x2C5F).contains($0.value) || (0x0400...0x04FF).contains($0.value) }
+        }
+        let bad = cards.filter { Script.offered($0.value.lang)[0] == .latin && foreign($0.value.word) }
+        guard !bad.isEmpty else { return cards }
+        var out = cards
+        let was = Layout.language
+        for (k, c) in bad {
+            Layout.language = c.lang
+            let w = Script.back(Script.back(c.word, .glagolitic), .cyrillic)
+            guard !foreign(w), !w.isEmpty else { continue }
+            out[k] = nil
+            let nk = key(c.lang, w)
+            if out[nk] == nil {
+                var n = Card(lang: c.lang, word: w)
+                n.tr = c.tr; n.deck = c.deck; n.cat = c.cat; n.note = c.note; n.ex = c.ex
+                n.reps = c.reps; n.ivl = c.ivl; n.ease = c.ease; n.due = c.due
+                out[nk] = n
+            } else if c.deck {
+                out[nk]?.deck = true
+            }
+        }
+        Layout.language = was
+        save(out)
         return out
     }
 

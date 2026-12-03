@@ -1,0 +1,113 @@
+set	id	en	pl	th	th_rtgs
+thk01	#	Thai 1: อ ข ร บ ะ	Tajski 1: อ ข ร บ ะ
+thk01	k01_1	to ask for	prosić	ขอ	kho
+thk01	k01_2	system	system	ระบบ	ra-bop
+thk01	k01_3	to wait	czekać	รอ	ro
+thk01	k01_4	to fight	walczyć	รบ	rop
+thk01	k01_5	to bake	piec	อบ	op
+thk01	k01_6	round	runda	รอบ	rop
+thk02	#	Thai 2: ไ อั ค ว ด	Tajski 2: ไ อั ค ว ด
+thk02	k02_1	what	co	อะไร	a-rai
+thk02	k02_2	to receive	przyjąć	รับ	rap
+thk02	k02_3	level	poziom	ระดับ	ra-dap
+thk02	k02_4	family	rodzina	ครอบครัว	khrop-khrua
+thk02	k02_5	temple	świątynia	วัด	wat
+thk02	k02_6	to cough	kaszleć	ไอ	ai
+thk03	#	Thai 3: อี ม อ่ ท ส	Tajski 3: อี ม อ่ ท ส
+thk03	k03_1	no	nie	ไม่	mai
+thk03	k03_2	hello	cześć	สวัสดี	sawatdi
+thk03	k03_3	to have	mieć	มี	mi
+thk03	k03_4	good	dobry	ดี	di
+thk03	k03_5	colour	kolor	สี	si
+thk03	k03_6	to take part	uczestniczyć	ร่วม	ruam
+thk03	k03_7	four	cztery	สี่	si
+thk04	#	Thai 4: อุ ใ ณ ช โ	Tajski 4: อุ ใ ณ ช โ
+thk04	k04_1	yes	tak	ใช่	chai
+thk04	k04_2	thank you	dziękuję	ขอบคุณ	khop khun
+thk04	k04_3	who	kto	ใคร	khrai
+thk04	k04_4	to like	lubić	ชอบ	chop
+thk04	k04_5	to put on	zakładać	ใส่	sai
+thk04	k04_6	leaf (classifier: flat things)	liść (klasyfikator płaskich rzeczy)	ใบ	bai
+thk04	k04_7	happiness	szczęście	สุข	suk
+thk04	k04_8	disease	choroba	โรค	rok
+thk05	#	Thai 5: ษ น า ก ง	Tajski 5: ษ น า ก ง
+thk05	k05_1	sorry	przepraszam	ขอโทษ	kho thot
+thk05	k05_2	work, affair (noun prefix)	sprawa (przedrostek rzeczownika)	การ	kan
+thk05	k05_3	in	w	ใน	nai
+thk05	k05_4	thing	rzecz	ของ	khong
+thk05	k05_5	to come	przyjść	มา	ma
+thk05	k05_6	person	człowiek	คน	khon
+thk05	k05_7	with	z	กับ	kap
+thk05	k05_8	each other	nawzajem	กัน	kan
+thk06	#	Thai 6: อ้ ย เ จ ห	Tajski 6: อ้ ย เ จ ห
+thk06	k06_1	will (future)	będzie (przyszłość)	จะ	cha
+thk06	k06_2	to give	dawać	ให้	hai
+thk06	k06_3	he, she	on, ona	เขา	khao
+thk06	k06_4	to use	używać	ใช้	chai
+thk06	k06_5	we	my	เรา	rao
+thk06	k06_6	to enter	wejść	เข้า	khao
+thk06	k06_7	Thai	tajski	ไทย	thai
+thk06	k06_8	occasion	raz	ครั้ง	khrang
+thk07	#	Thai 7: ต ล แ อิ อื	Tajski 7: ต ล แ อิ อื
+thk07	k07_1	and	i	และ	lae
+thk07	k07_2	or	lub	หรือ	rue
+thk07	k07_3	but	ale	แต่	tae
+thk07	k07_4	when (conjunction)	gdy	เมื่อ	muea
+thk07	k07_5	to be born	urodzić się	เกิด	koet
+thk07	k07_6	that is	czyli	คือ	khue
+thk07	k07_7	body (classifier: animals)	ciało (klasyfikator zwierząt)	ตัว	tua
+thk07	k07_8	time	czas	เวลา	we-la
+thk08	#	Thai 8: ป อ็ พ ำ อู	Tajski 8: ป อ็ พ ำ อู
+thk08	k08_1	to be	być	เป็น	pen
+thk08	k08_2	to go	iść	ไป	pai
+thk08	k08_3	to be at	być (gdzieś)	อยู่	yu
+thk08	k08_4	to do	robić	ทำ	tham
+thk08	k08_5	because	ponieważ	เพราะ	phro
+thk08	k08_6	to see	widzieć	เห็น	hen
+thk08	k08_7	year	rok	ปี	pi
+thk08	k08_8	to look	patrzeć	ดู	du
+thk09	#	Thai 9: ผ อึ ถ อ์ ศ	Tajski 9: ผ อึ ถ อ์ ศ
+thk09	k09_1	one who (prefix: person)	ten, kto (przedrostek osoby)	ผู้	phu
+thk09	k09_2	I (man speaking)	ja (mówi mężczyzna)	ผม	phom
+thk09	k09_3	one	jeden	หนึ่ง	nueng
+thk09	k09_4	if	jeśli	ถ้า	tha
+thk09	k09_5	country	kraj	ประเทศ	pra-thet
+thk09	k09_6	cheap	tani	ถูก	thuk
+thk09	k09_7	to be able	móc	สามารถ	sa-mat
+thk09	k09_8	result	wynik	ผล	phon
+thk10	#	Thai 10: ธ ญ ภ ซ ฉ	Tajski 10: ธ ญ ภ ซ ฉ
+thk10	k10_1	I (informal)	ja (nieformalnie)	ฉัน	chan
+thk10	k10_2	you (informal)	ty	เธอ	thoe
+thk10	k10_3	problem	problem	ปัญหา	pan-ha
+thk10	k10_4	big	duży	ใหญ่	yai
+thk10	k10_5	important	ważny	สำคัญ	sam-khan
+thk10	k10_6	language	język	ภาษา	pha-sa
+thk10	k10_7	woman	kobieta	หญิง	ying
+thk10	k10_8	to buy	kupować	ซื้อ	sue
+thk11	#	Thai 11: ฐ ฟ ฝ ฏ ฒ	Tajski 11: ฐ ฟ ฝ ฏ ฒ
+thk11	k11_1	economy	gospodarka	เศรษฐกิจ	set-tha-kit
+thk11	k11_2	state (polity)	państwo (władza)	รัฐ	rat
+thk11	k11_3	government	rząd	รัฐบาล	rat-tha-ban
+thk11	k11_4	to listen	słuchać	ฟัง	fang
+thk11	k11_5	to carry out	wykonywać	ปฏิบัติ	pa-ti-bat
+thk11	k11_6	culture	kultura	วัฒนธรรม	wat-tha-na-tham
+thk11	k11_7	fire, light	ogień, światło	ไฟ	fai
+thk11	k11_8	sky	niebo	ฟ้า	fa
+thk12	#	Thai 12: ฎ ฤ อ๊ ฮ อ๋	Tajski 12: ฎ ฤ อ๊ ฮ อ๋
+thk12	k12_1	law	prawo	กฎหมาย	kot-mai
+thk12	k12_2	English	angielski	อังกฤษ	ang-krit
+thk12	k12_3	behaviour	zachowanie	พฤติกรรม	phruet-ti-kam
+thk12	k12_4	theory	teoria	ทฤษฎี	thrit-sa-di
+thk12	k12_5	table	stół	โต๊ะ	to
+thk12	k12_6	bag	torba	กระเป๋า	kra-pao
+thk12	k12_7	rule	reguła	กฎ	kot
+thk12	k12_8	gas	gaz	ก๊าซ	kat
+thk13	#	Thai 13: ฑ ฆ ฬ ฌ	Tajski 13: ฑ ฆ ฬ ฌ
+thk13	k13_1	to kill	zabić	ฆ่า	kha
+thk13	k13_2	product	produkt	ผลิตภัณฑ์	pha-lit-ta-phan
+thk13	k13_3	sport	sport	กีฬา	ki-la
+thk13	k13_4	advertisement	reklama	โฆษณา	khot-sa-na
+thk13	k13_5	clock	zegar	นาฬิกา	na-li-ka
+thk13	k13_6	rules, norms	zasady, normy	กฎเกณฑ์	kot-ken
+thk13	k13_7	museum	muzeum	พิพิธภัณฑ์	phi-phit-tha-phan
+thk13	k13_8	athlete	sportowiec	นักกีฬา	nak-ki-la
