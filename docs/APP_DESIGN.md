@@ -12,7 +12,8 @@ only one does yet, `PLATFORM_PARITY.md` says so. Newest first.
   expects them to turn, so the sleep was taken off again the same day.
 - **Translations follow the screen's language** until the right wheel is
   turned: an English screen translates into English, not into Polish.
-- **The alphabet wheels start on ABC → IPA.**
+- **The alphabet wheels start on ABC → IPA**; ⇄ between them changes their
+  places, as between the language wheels.
 - **The right wheel is one choice for every language learned.** Turning the
   left wheel never moves it, and the language learned cannot be chosen on it
   (passing over it there used to swap the sides). Only the left wheel swaps:
@@ -54,8 +55,8 @@ only one does yet, `PLATFORM_PARITY.md` says so. Newest first.
 - **Yellow is "press this"**: the next key on the picture of the keyboard
   (⌫ after a wrong sign), as on the course's web page.
 - **A wrong sign has a yellow frame, a finished word a green one with a tick.**
-- **A finished word stays** until → or Return; a drill of single signs goes on
-  by itself.
+- **Whatever was typed right stays** until → or Return, a word and a drill
+  of signs alike.
 - **The reading chips are `àâá` and `IPA`**, the same names as in the writing tab.
 
 ## Writing tab
@@ -70,7 +71,7 @@ only one does yet, `PLATFORM_PARITY.md` says so. Newest first.
   languages whose tables hold dictionary forms only.
 - **The script row holds only the scripts the language is written in**, and
   IPA (before: every script, so that none looked locked).
-- **With Thai in the box the script row is short**: Thai, its two readings,
-  Latin and Morse - no Cyrillic, Glagolitic or runes to scroll past.
+- **With Thai in the box the script row is short**: Thai and its two
+  readings. No other script writes Thai.
 - **Thai text is cut into dictionary words** before it is translated: Thai is
   written without spaces.

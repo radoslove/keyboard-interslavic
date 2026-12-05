@@ -735,10 +735,11 @@ struct TryView: View {
         let on = pron ?? Self.face(Self.chosen(lang), lang)
         return ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 6) {
-                // Thai: its own script and its two readings first in sight, without
-                // Cyrillic, Glagolitic and runes to scroll past (owner 261205).
+                // Thai: its own script and its two readings, nothing else - Latin
+                // and Morse write no Thai, their chips only left for another
+                // language (owner 261205).
                 let row: [Scripts.Choice] = lang == Self.thai
-                    ? [.thai, .tones, .ipa, .script(.latin), .morse]
+                    ? [.thai, .tones, .ipa]
                     // Any other language: the scripts it is written in, and IPA -
                     // none it cannot be written in (owner 261205, in place of
                     // "every chip within reach" of 261129).

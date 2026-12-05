@@ -550,7 +550,12 @@ struct LearnView: View {
                 followWheels(); wake()
             }
             .allowsHitTesting(wheelsAwake)
-            Text("→").foregroundStyle(.secondary)
+            // The two sides change places, as on the word wheels (owner 261205).
+            Button("⇄") {
+                alphaFrom = w.to.name; alphaTo = w.from.name
+                followWheels()
+            }
+            .buttonStyle(.borderless).accessibilityIdentifier("learn_alpha_swap")
             wheel(w.to, w.all, { t in t.name }) { t in
                 alphaFrom = w.from.name; alphaTo = t.name
                 followWheels(); wake()
@@ -1023,6 +1028,9 @@ struct LearnView: View {
                         else if card.cat.hasSuffix(Thai.label) { Speak.say(card.word, "th") }
                         else if !alphabet, let tr = trOf(card.lang, card.word, own: card.tr) {
                             Speak.say(tr, Sets.target(card.lang))
+                        } else if let ipa = Alphabets.letterSound(trOf(card.lang, card.word, own: card.tr) ?? "")
+                                    ?? Alphabets.letterSound(card.word) {
+                            Speak.sound(ipa)
                         }
                     }.buttonStyle(LookStyle(kind: .accent))
                 } else {

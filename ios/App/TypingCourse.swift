@@ -284,12 +284,8 @@ struct TypingCourseView: View {
             if stageDone(state.etap) { Course.takeSet(state.etap) }
         }
         UINotificationFeedbackGenerator().notificationOccurred(.success)
-        // A drill of signs goes on by itself; a word waits for →.
-        if t.word { return }
-        DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
-            guard target == t else { return }
-            advance()
-        }
+        // Nothing goes on by itself: a drill waits for → as a word does
+        // (owner 261205, the same everywhere).
     }
 
     // MARK: the sounds
@@ -490,7 +486,7 @@ struct TypingCourseView: View {
                             }
                             .accessibilityIdentifier("typing_box")
                         // The word typed stays in the box: → takes the next one.
-                        if target.word, done(target), Course.clean(text).count == target.text.unicodeScalars.count,
+                        if done(target), Course.clean(text).count == target.text.unicodeScalars.count,
                            review || !all || targets.contains(where: { !done($0) }) {
                             Button { advance() } label: { Image(systemName: "arrow.right") }
                                 .buttonStyle(LookStyle(kind: .accent, wide: false)).accessibilityIdentifier("typing_go")
