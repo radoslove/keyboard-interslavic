@@ -397,6 +397,9 @@ Kod i vlastne razklady klaviatury pod **MIT.** *Code and original layouts under 
   *Cyrillic and Glagolitic: transliteration rules from
   [medzuslovjansky/js-utils](https://github.com/medzuslovjansky/js-utils) (MIT); see
   [`docs/script-tables.md`](docs/script-tables.md).*
+- *Recordings of IPA sounds (`dictionary/ipa_sounds/`, `ipa_sound_*.m4a` in the app's
+  assets): Wikimedia Commons, CC BY-SA 3.0 / 4.0, changed (cut, re-encoded) and offered
+  under the same licences - not MIT. Authors: `dictionary/ipa_sounds_credits.tsv`.*
 - Ostatok — android razklady, `docs/` — vlastno, MIT.
   *The rest — Android layouts, `docs/` — original, MIT.*
 - Slovnik: [`android-app/DICTIONARY_DATA.md`](android-app/DICTIONARY_DATA.md).

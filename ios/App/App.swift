@@ -81,6 +81,25 @@ struct SetupView: View {
     /// Bumped when the script is chosen here: the store is not watched.
     @State private var scriptTick = 0
 
+    @State private var showSources = false
+
+    /// (sign, Commons file, licence, author, page) of every recording in the
+    /// app, from `sounds_ipa_credits.tsv` beside the recordings (a copy of
+    /// `dictionary/ipa_sounds_credits.tsv`; not `ipa_*.tsv`, which are word tables).
+    private static let soundCredits: [(String, String, String, String, String)] = {
+        guard let u = Bundle.main.url(forResource: "sounds_ipa_credits", withExtension: "tsv"),
+              let text = try? String(contentsOf: u, encoding: .utf8) else { return [] }
+        var out: [(String, String, String, String, String)] = []
+        text.enumerateLines { line, _ in
+            let f = line.components(separatedBy: "\t")
+            guard !line.hasPrefix("#"), f.count >= 6 else { return }
+            let code = f[0].unicodeScalars.map { String(format: "%04x", $0.value) }.joined(separator: "-")
+            guard Bundle.main.url(forResource: "ipa_sound_" + code, withExtension: "m4a") != nil else { return }
+            out.append((f[0], f[2], f[3], f[4], f[5]))
+        }
+        return out
+    }()
+
     private var typingScripts: [Script.Mode] { Script.offered(typing) }
     private var typingChoices: [Scripts.Choice] { Scripts.choices(typing) }
 
@@ -357,6 +376,32 @@ struct SetupView: View {
                 }
                 // Privacy LAST, right above the version line, where one looks for
                 // it (owner 261118: between the sections it could not be found).
+                // Sources and licences: what the licences of the recordings and of
+                // the dictionary data ask to be shown in the app itself - authors,
+                // licence, the page of the original, and that the files were changed.
+                // Proper names and a legal note, the same in every screen language.
+                Section {
+                    DisclosureGroup("© Wikimedia Commons · Wiktionary · CC BY-SA", isExpanded: $showSources) {
+                        Text("Sounds of single IPA signs: recordings from Wikimedia Commons by the authors listed below. Every file was changed: cut to the first saying of the sound, faded out, re-encoded to mono AAC. The changed files are offered under the licence of their originals (CC BY-SA 3.0 or 4.0; one is in the public domain) and are not covered by the licence of the app's code.")
+                            .font(.footnote).foregroundStyle(.secondary)
+                        Text("Word meanings, pronunciations (IPA) and Thai readings: Wiktionary (Polish and English editions), CC BY-SA 4.0, selected and rearranged for this app.")
+                            .font(.footnote).foregroundStyle(.secondary)
+                        ForEach(Self.soundCredits, id: \.0) { c in
+                            Button {
+                                if let u = URL(string: c.4) { webPage = Outgoing(url: u) }
+                            } label: {
+                                HStack(alignment: .firstTextBaseline) {
+                                    Text(c.0).font(.system(.body, design: .serif)).frame(width: 34, alignment: .leading)
+                                    VStack(alignment: .leading, spacing: 1) {
+                                        Text(c.3).font(.footnote)
+                                        Text(c.1 + " · " + c.2).font(.caption2).foregroundStyle(.secondary)
+                                    }
+                                }
+                            }
+                            .buttonStyle(.plain)
+                        }
+                    }
+                }
                 Section(Ui.head("privacy_head")) {
                     note("privacy_body")
                     // The full policy, linked from inside the app as the stores

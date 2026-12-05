@@ -1,0 +1,68 @@
+# Recordings of single IPA sounds from Wikimedia Commons, shipped as ipa_sound_<code points>.m4a.
+# Changes made to every file: re-encoded to mono AAC, and cut to the first saying of the sound with a short fade-out
+# (tools/build_ipa_sounds.py). The changed files stay under the licence of their originals. These files are NOT under
+# the repository's MIT licence. Authors read from each file's Commons page and upload history, 261205.
+# sign	code points	Commons file	licence	author	URL
+ɛ	025b	Open-mid front unrounded vowel.ogg	CC BY-SA 3.0	Terfili	https://commons.wikimedia.org/wiki/File:Open-mid_front_unrounded_vowel.ogg
+ə	0259	Mid-central vowel.ogg	CC BY-SA 3.0	Denelson83 (file later edited by Trlkly)	https://commons.wikimedia.org/wiki/File:Mid-central_vowel.ogg
+ɔ	0254	Open-mid back rounded vowel.ogg	CC BY-SA 3.0	Denelson83 (file later trimmed by Marlin Setia1)	https://commons.wikimedia.org/wiki/File:Open-mid_back_rounded_vowel.ogg
+ɪ	026a	Near-close near-front unrounded vowel.ogg	CC BY-SA 3.0	Denelson83	https://commons.wikimedia.org/wiki/File:Near-close_near-front_unrounded_vowel.ogg
+ʊ	028a	Near-close near-back rounded vowel.ogg	CC BY-SA 3.0	Denelson83	https://commons.wikimedia.org/wiki/File:Near-close_near-back_rounded_vowel.ogg
+ɨ	0268	Close central unrounded vowel.ogg	CC BY-SA 3.0	Denelson83	https://commons.wikimedia.org/wiki/File:Close_central_unrounded_vowel.ogg
+y	0079	Close front rounded vowel.ogg	CC BY-SA 3.0	Denelson83	https://commons.wikimedia.org/wiki/File:Close_front_rounded_vowel.ogg
+ɐ	0250	Near-open central unrounded vowel.ogg	CC BY-SA 3.0	Denelson83	https://commons.wikimedia.org/wiki/File:Near-open_central_unrounded_vowel.ogg
+æ	00e6	Near-open front unrounded vowel.ogg	CC BY-SA 3.0	Denelson83	https://commons.wikimedia.org/wiki/File:Near-open_front_unrounded_vowel.ogg
+ʌ	028c	PR-open-mid back unrounded vowel2.ogg	CC BY-SA 4.0	RoachPeter	https://commons.wikimedia.org/wiki/File:PR-open-mid_back_unrounded_vowel2.ogg
+ɑ	0251	Open back unrounded vowel.ogg	CC BY-SA 3.0	Denelson83	https://commons.wikimedia.org/wiki/File:Open_back_unrounded_vowel.ogg
+ɒ	0252	PR-open back rounded vowel.ogg	CC BY-SA 4.0	RoachPeter	https://commons.wikimedia.org/wiki/File:PR-open_back_rounded_vowel.ogg
+ø	00f8	Close-mid front rounded vowel.ogg	CC BY-SA 3.0	Denelson83	https://commons.wikimedia.org/wiki/File:Close-mid_front_rounded_vowel.ogg
+œ	0153	Open-mid front rounded vowel.ogg	CC BY-SA 3.0	JøMa	https://commons.wikimedia.org/wiki/File:Open-mid_front_rounded_vowel.ogg
+ʏ	028f	Near-close near-front rounded vowel.ogg	CC BY-SA 3.0	Denelson83	https://commons.wikimedia.org/wiki/File:Near-close_near-front_rounded_vowel.ogg
+j	006a	Palatal approximant.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Palatal_approximant.ogg
+ɡ	0261	Voiced velar plosive 02.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiced_velar_plosive_02.ogg
+ŋ	014b	Velar nasal.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Velar_nasal.ogg
+ɲ	0272	Palatal nasal.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Palatal_nasal.ogg
+ʔ	0294	Glottal stop.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Glottal_stop.ogg
+ʃ	0283	Voiceless palato-alveolar sibilant.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiceless_palato-alveolar_sibilant.ogg
+ʒ	0292	Voiced palato-alveolar sibilant.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiced_palato-alveolar_sibilant.ogg
+ɕ	0255	Voiceless alveolo-palatal sibilant.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiceless_alveolo-palatal_sibilant.ogg
+ç	00e7	Voiceless palatal fricative.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiceless_palatal_fricative.ogg
+x	0078	Voiceless velar fricative.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiceless_velar_fricative.ogg
+ɣ	0263	Voiced velar fricative.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiced_velar_fricative.ogg
+θ	03b8	Voiceless dental fricative.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiceless_dental_fricative.ogg
+ð	00f0	Voiced dental fricative.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiced_dental_fricative.ogg
+β	03b2	Voiced bilabial fricative.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiced_bilabial_fricative.ogg
+ʋ	028b	Labiodental approximant.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Labiodental_approximant.ogg
+t͡s	0074-0361-0073	Voiceless alveolar sibilant affricate.oga	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiceless_alveolar_sibilant_affricate.oga
+t͡ʃ	0074-0361-0283	Voiceless palato-alveolar affricate.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiceless_palato-alveolar_affricate.ogg
+t͡ɕ	0074-0361-0255	Voiceless alveolo-palatal affricate.ogg	CC BY-SA 3.0	Halibutt	https://commons.wikimedia.org/wiki/File:Voiceless_alveolo-palatal_affricate.ogg
+d͡ʒ	0064-0361-0292	Voiced palato-alveolar affricate.ogg	Public domain	Octane	https://commons.wikimedia.org/wiki/File:Voiced_palato-alveolar_affricate.ogg
+c	0063	Voiceless palatal plosive.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiceless_palatal_plosive.ogg
+ʁ	0281	Voiced uvular fricative.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiced_uvular_fricative.ogg
+ʀ	0280	Uvular trill.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Uvular_trill.ogg
+ɾ	027e	Alveolar tap.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Alveolar_tap.ogg
+ɹ	0279	Alveolar approximant.ogg	CC BY-SA 3.0	Erutuon	https://commons.wikimedia.org/wiki/File:Alveolar_approximant.ogg
+a	0061	Open front unrounded vowel.ogg	CC BY-SA 3.0	Denelson83	https://commons.wikimedia.org/wiki/File:Open_front_unrounded_vowel.ogg
+b	0062	Voiced bilabial plosive.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiced_bilabial_plosive.ogg
+d	0064	Voiced alveolar plosive.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiced_alveolar_plosive.ogg
+e	0065	Close-mid front unrounded vowel.ogg	CC BY-SA 3.0	Denelson83	https://commons.wikimedia.org/wiki/File:Close-mid_front_unrounded_vowel.ogg
+f	0066	Voiceless labiodental fricative.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiceless_labiodental_fricative.ogg
+i	0069	Close front unrounded vowel.ogg	CC BY-SA 3.0	Denelson83	https://commons.wikimedia.org/wiki/File:Close_front_unrounded_vowel.ogg
+k	006b	Voiceless velar plosive.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiceless_velar_plosive.ogg
+l	006c	Alveolar lateral approximant.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Alveolar_lateral_approximant.ogg
+m	006d	Bilabial nasal.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Bilabial_nasal.ogg
+n	006e	Alveolar nasal.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Alveolar_nasal.ogg
+o	006f	Close-mid back rounded vowel.ogg	CC BY-SA 3.0	Denelson83	https://commons.wikimedia.org/wiki/File:Close-mid_back_rounded_vowel.ogg
+p	0070	Voiceless bilabial plosive.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiceless_bilabial_plosive.ogg
+r	0072	Alveolar trill.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Alveolar_trill.ogg
+s	0073	Voiceless alveolar sibilant.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiceless_alveolar_sibilant.ogg
+t	0074	Voiceless alveolar plosive.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiceless_alveolar_plosive.ogg
+u	0075	Close back rounded vowel.ogg	CC BY-SA 3.0	Denelson83	https://commons.wikimedia.org/wiki/File:Close_back_rounded_vowel.ogg
+v	0076	Voiced labiodental fricative.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiced_labiodental_fricative.ogg
+z	007a	Voiced alveolar sibilant.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiced_alveolar_sibilant.ogg
+h	0068	Voiceless glottal fricative.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiceless_glottal_fricative.ogg
+w	0077	Voiced labio-velar approximant.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiced_labio-velar_approximant.ogg
+d͡ʑ	0064-0361-0291	Voiced alveolo-palatal affricate.ogg	CC BY-SA 3.0	Halibutt	https://commons.wikimedia.org/wiki/File:Voiced_alveolo-palatal_affricate.ogg
+ʎ	028e	Palatal lateral approximant.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Palatal_lateral_approximant.ogg
+ʑ	0291	Voiced alveolo-palatal sibilant.ogg	CC BY-SA 3.0	Peter Isotalo	https://commons.wikimedia.org/wiki/File:Voiced_alveolo-palatal_sibilant.ogg
+ɯ	026f	Close back unrounded vowel.ogg	CC BY-SA 3.0	Denelson83	https://commons.wikimedia.org/wiki/File:Close_back_unrounded_vowel.ogg

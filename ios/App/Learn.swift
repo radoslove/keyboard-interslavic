@@ -79,10 +79,38 @@ enum Learn {
         func foreign(_ w: String) -> Bool {
             w.unicodeScalars.contains { (0x2C00...0x2C5F).contains($0.value) || (0x0400...0x04FF).contains($0.value) }
         }
-        let bad = cards.filter { Script.offered($0.value.lang)[0] == .latin && foreign($0.value.word) }
-        guard !bad.isEmpty else { return cards }
+        // Not a card of an alphabet (`ABC → ⰀⰁⰂ`): its word IS a Glagolitic or
+        // Cyrillic sign. Read back to Latin it lost its sign and, where a card
+        // of that Latin letter stood already (`IPA → ABC`), it was dropped -
+        // Glagolitic and Cyrillic could not be learned (owner 261205).
+        let bad = cards.filter {
+            !$0.value.cat.contains(" → ") && Script.offered($0.value.lang)[0] == .latin && foreign($0.value.word)
+        }
+        // What that left behind: a card of `… → ⰀⰁⰂ` or `… → АБВ` whose word
+        // is a Latin letter. It asks a letter for itself; the pair gives its
+        // real cards again on the next Study.
+        let wrecked = cards.filter { c in
+            [Script.label(.glagolitic), Script.label(.cyrillic)].contains { c.value.cat.hasSuffix(" → " + $0) }
+                && !foreign(c.value.word)
+        }
+        guard !bad.isEmpty || !wrecked.isEmpty else { return cards }
         var out = cards
         let was = Layout.language
+        for (k, c) in wrecked {
+            out[k] = nil
+            // Back under its sign with its history, where the letter still
+            // gives one sign and no card stands there.
+            let m: Script.Mode = c.cat.hasSuffix(Script.label(.glagolitic)) ? .glagolitic : .cyrillic
+            Layout.language = c.lang
+            let sign = Script.convert(c.word, m)
+            let nk = key(c.lang, sign)
+            guard foreign(sign), out[nk] == nil else { continue }
+            var n = Card(lang: c.lang, word: sign)
+            n.tr = c.tr.isEmpty ? c.word : c.tr; n.deck = c.deck; n.cat = c.cat; n.note = c.note; n.ex = c.ex
+            n.reps = c.reps; n.ivl = c.ivl; n.ease = c.ease; n.due = c.due
+            out[nk] = n
+        }
+        Layout.language = was
         for (k, c) in bad {
             Layout.language = c.lang
             let w = Script.back(Script.back(c.word, .glagolitic), .cyrillic)

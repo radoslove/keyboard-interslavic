@@ -6,7 +6,9 @@
 Every file is kept in dictionary/ipa_sounds/ (see its README: they are not
 MIT). Into the app's assets go only the recordings that may ship without an
 attribution screen - the public-domain ones of dictionary/ipa_sounds_credits.tsv;
-`--all` copies every file, for the day the app names its sources on screen.
+`--all` copies every file: the app names their sources on screen since
+2026-12-05 (settings, "© Wikimedia Commons · Wiktionary · CC BY-SA"), from
+the copy of the credits table this script puts beside the recordings.
 
 The files are the recordings of the IPA chart on Wikimedia Commons, named by
 the sign's code points (025b.ogg); authors and licences are listed in
@@ -51,3 +53,5 @@ for f in sorted(os.listdir(src)):
     if os.path.splitext(f)[0] in free:
         shutil.copy(dst, ASSETS)
     print(f"{f}\t{dur:.2f}\t{a:.2f}-{cut:.2f}")
+# Not `ipa_*.tsv`: those are the pronunciation tables the data gate reads.
+shutil.copy(os.path.join(ROOT, "dictionary", "ipa_sounds_credits.tsv"), os.path.join(ASSETS, "sounds_ipa_credits.tsv"))

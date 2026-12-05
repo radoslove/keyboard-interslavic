@@ -9,7 +9,9 @@ licence of its original - CC BY-SA 3.0 or 4.0, one in the public domain -
 and the changed file is offered under that same licence. Authors, licences
 and the pages of the originals: `dictionary/ipa_sounds_credits.tsv`.
 
-Only the recordings the app may ship without an attribution screen are
-copied into `android-app/app/src/main/assets/` (today: the public-domain
-one). The rest wait here until the app names its sources on screen
-(`python3 tools/build_ipa_sounds.py <folder> --all` copies every file).
+The app ships them together with a screen that names their authors,
+licences, the pages of the originals and the changes made (settings,
+"© Wikimedia Commons · Wiktionary · CC BY-SA"), read from the copy of the
+credits table in the app's assets. `python3 tools/build_ipa_sounds.py <folder> --all`
+copies every recording and the table into `android-app/app/src/main/assets/`;
+without `--all` only the public-domain ones go there.

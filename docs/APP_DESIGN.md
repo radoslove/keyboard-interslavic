@@ -12,6 +12,8 @@ only one does yet, `PLATFORM_PARITY.md` says so. Newest first.
   expects them to turn, so the sleep was taken off again the same day.
 - **Translations follow the screen's language** until the right wheel is
   turned: an English screen translates into English, not into Polish.
+- **The language wheels hold every language of the app**, not only the ones
+  ticked on the keyboard: what is learned does not depend on what is typed.
 - **The alphabet wheels start on ABC → IPA**; ⇄ between them changes their
   places, as between the language wheels.
 - **The right wheel is one choice for every language learned.** Turning the
@@ -81,7 +83,8 @@ only one does yet, `PLATFORM_PARITY.md` says so. Newest first.
 
 ## Settings tab
 
-- **The app's language is the first row**, its list sorted by name.
+- **The app's language is the first row**, its list in the order of the
+  language chips of the writing tab (by code).
 - **No "Letters" section**: the held letters of the language typed are not
   listed in the settings; under a screen in another language they read as
   that language's letters.
@@ -92,11 +95,12 @@ only one does yet, `PLATFORM_PARITY.md` says so. Newest first.
 
 ## Sounds and their licences
 
-- **The app ships only recordings it may ship without naming sources on
-  screen** (owner 261205: fewer sounds rather than a licence problem). The
-  IPA recordings from Wikimedia Commons are CC BY-SA; they stay in
-  `dictionary/ipa_sounds/` and come back into the app together with a screen
-  that names their authors, licences and the changes made to them. Until
-  then an IPA sign without a recording is silent and in no pass of cards,
-  a letter card has its IPA without a speaker, and a Thai vowel sign is read
-  by the system's voice.
+- **The app names the sources of what it carries, on screen**: a row in the
+  settings, "© Wikimedia Commons · Wiktionary · CC BY-SA", opens the authors,
+  licences and pages of the IPA recordings and says how the files were
+  changed; the same row names Wiktionary for meanings and readings. With
+  that row the recordings (CC BY-SA) are in the app; for a few hours of
+  2026-12-05 the app shipped the public-domain one alone.
+- The recordings and their table live in `dictionary/ipa_sounds/` and
+  `dictionary/ipa_sounds_credits.tsv`; `tools/build_ipa_sounds.py --all`
+  copies them into the assets.

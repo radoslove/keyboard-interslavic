@@ -400,8 +400,11 @@ struct LearnView: View {
         let byName: (String, String) -> Bool = { short($0).localizedCompare(short($1)) == .orderedAscending }
         // Thai is always there, as its alphabet is on the other wheels: a
         // language to learn that the keyboard does not write (owner 261202).
-        let rest = Array(Set(langs + [lang, Self.thai])).filter { $0 != "isv" }.sorted(by: byName)
-        let ls = (langs.contains("isv") || lang == "isv" ? ["isv"] : []) + rest
+        // Every language of the app, whatever is ticked on the keyboard (owner
+        // 261205: with four languages ticked the wheels held four - what is
+        // learned is not a matter of what the keyboard types).
+        let rest = Array(Set(AppLangs.codes + [lang, Self.thai])).filter { $0 != "isv" }.sorted(by: byName)
+        let ls = ["isv"] + rest
         // The right wheel: the same languages as the left one, for every
         // language (owner 261202: "jak wszystkie po obu stronach"), Polish
         // always among them, and for Polish also every language of its gloss.
@@ -684,7 +687,7 @@ struct LearnView: View {
                                             .opacity(Speak.hasSound(p.0) ? 0.7 : 0)
                                     } else {
                                     Text(Self.underSign(p, target, to == .script(.latin) ? to : from))
-                                        .font(.system(size: small ? 15 : 20)).foregroundStyle(Look.muted)
+                                        .font(.system(size: small ? 15 : 20, design: small ? .serif : .default)).foregroundStyle(Look.muted)
                                         .lineLimit(1).minimumScaleFactor(0.6)
                                     }
                                 }
@@ -1050,14 +1053,16 @@ struct LearnView: View {
                     // The back: the translation first (what is checked), the word
                     // as normally written under it when it was read in another script.
                     if let tr = trOf(card.lang, card.word, own: card.tr) {
-                        Text(tr).font(.title2).multilineTextAlignment(.center)
+                        // A letter as the answer in a serif face: sans-serif, a small
+                        // `l` is a stroke like a capital `I` (owner 261205).
+                        Text(tr).font(.system(.title2, design: alphabet ? .serif : .default)).multilineTextAlignment(.center)
                         if !alphabet { pronLine(tr, Sets.target(card.lang)) }
                         // A letter learned in another script is heard too, with
                         // its sound in IPA (owner 261205: Glagolitic and Cyrillic
                         // had the Latin letter alone).
                         else if let ipa = Alphabets.letterSound(tr) ?? Alphabets.letterSound(card.word) {
                             HStack(spacing: 10) {
-                                Text("[\(ipa)]").foregroundStyle(Look.muted)
+                                Text("[\(ipa)]").font(.system(.title3, design: .serif)).foregroundStyle(Look.muted)
                                 if Speak.hasSound(ipa) {
                                     Button { Speak.sound(ipa) } label: { Image(systemName: "speaker.wave.2.fill") }
                                         .buttonStyle(.bordered).accessibilityIdentifier("learn_letter_speak")
@@ -1132,10 +1137,13 @@ struct LearnView: View {
             return
         }
         var pool = passable
-        if pool.isEmpty, alphaMode, filter != Self.allAlpha {
+        if alphaMode, filter != Self.allAlpha, pool.isEmpty || study {
             let w = wheelPair
             let name = Alphabets.title(w.from, w.to)
-            let pairs = Alphabets.pair(Self.alphaSrc, w.from, w.to)
+            // Study also fills a pair that has only some of its cards (a deck
+            // cut down by the bug above had one card and never grew).
+            let have = Set(Learn.cards(order: AppLangs.codes).filter { $0.cat == name }.map(\.word))
+            let pairs = Alphabets.pair(Self.alphaSrc, w.from, w.to).filter { !have.contains($0.0) }
             if !pairs.isEmpty {
                 take(name, pairs, from: Self.alphaSrc)
                 pool = Learn.cards(order: AppLangs.codes).filter { $0.cat == name && inPortion($0) && !answerless($0) }
