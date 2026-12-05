@@ -155,14 +155,15 @@ enum Gloss {
         // `making` -> `make`), longest ending first (owner 261205).
         for e in endings[from] ?? [] where low.count > e.count + 2 && low.hasSuffix(e) {
             let stem = String(low.dropLast(e.count))
-            if let v = t[stem] ?? t[stem + "e"] { return v }
+            // The stem with its -e first: `hoped` is `hope`, not `hop` (test review 261205).
+            if let v = t[stem + "e"] ?? t[stem] { return v }
         }
         return nil
     }
 
     private static let endings: [String: [String]] = [
         "nb": ["ene", "ane", "ere", "est", "er", "en", "et", "te", "e", "t", "a", "s"],
-        "en": ["ing", "ies", "es", "ed", "’s", "'s", "s", "d"],
+        "en": ["ing", "ies", "’s", "'s", "d", "ed", "s", "es"],
         "nl": ["en", "er", "st", "e", "s", "t"],
         "es": ["es", "s"], "fr": ["es", "s", "e"], "it": ["i", "e"], "ro": ["ul", "le", "a"],
     ]

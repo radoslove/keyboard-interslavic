@@ -1,7 +1,7 @@
-ก	การ	pl=zadanie|be=задача|bg=задача|cs=úkol|de=Aufgabe|en=task|es=tarea|fr=tâche|hr=zadatak|it=compito|nb=oppgave|nl=opdracht|ru=задание|uk=завдання
-ข	ของ	pl=rzecz|be=рэч|bg=вещ|cs=věc|de=Gegenstand|en=thing|es=cosa|fr=chose|hr=stvar|it=cosa|nb=ting|nl=ding|ro=lucru|ru=вещь|sk=vec|sl=stvar|uk=річ
+ก	การ	pl=praca, sprawa|en=work, matter
+ข	ของ	pl=rzecz|en=thing
 ค	คน	pl=ludzie|be=людзі|bg=хора|cs=lidé|de=Leute|en=people|es=gente|fr=gens|hr=ljudi|it=gente|mk=луѓе|nb=folk|nl=mensen|ro=lume|ru=люди|sk=ľudia|sl=ljudje|sr=људи|uk=люди
-ฆ	ฆ่า	pl=zabić|be=забіць|bg=убия|cs=zabít|de=abmurksen|en=kill|es=palmar|hr=ubiti|it=ammazzare|mk=убива|nl=ombrengen|ro=ucide|ru=убить|sk=zabiť|sl=ubiti|uk=забити
+ฆ	ฆ่า	pl=zabić|en=kill
 ง	งาน	pl=praca|be=праца|bg=работа|cs=práce|de=Arbeit|en=work|es=trabajo|fr=travail|hr=posao|it=lavoro|nb=arbeid|nl=werk|ro=operă|ru=работа|sk=práca|sl=služba|sr=посао|uk=робота
 จ	จริง	pl=prawdziwie|be=праўдзіва|bg=правдиво|de=echt|en=truly|fr=réellement|ru=правдиво|uk=правдиво
 ฉ	ฉัน	pl=ja|be=я|bg=аз|cs=já|de=ich|en=I|es=yo|fr=je|hr=ja|it=io|mk=јас|nb=jeg|nl=ik|ro=eu|ru=я|sk=ja|sl=jaz|sr=ја|uk=я
@@ -9,53 +9,53 @@
 ซ	ซื้อ	pl=kupować|bg=купувам|cs=kupovat|de=kaufen|en=buy|es=comprar|fr=acheter|hr=kupovati|it=comprare|nb=kjøpe|nl=kopen|ro=cumpăra|ru=покупа́ть|sk=kupovať|sl=kupovati|uk=купувати
 ฌ	ฌาปนสถาน	pl=krematorium|be=крэматорый|bg=крематориум|cs=krematorium|de=Krematorium|en=crematorium|es=crematorio|fr=crématorium|it=crematorio|ru=крематорий|sk=krematórium|uk=крематорій
 ญ	ญี่ปุ่น	pl=Japonia|be=Японія|bg=Япония|bs=Japan|cs=Japonsko|de=Japan|en=Japan|es=Japón|fr=Japon|hr=Japan|it=Giappone|mk=Јапонија|nb=Japan|nl=Japan|ro=Japonia|ru=Япония|sk=Japonsko|sl=Japonska|sr=Јапан|uk=Японія
-ฎ	กฎหมาย	pl=prawo|be=права|bg=право|cs=zákon|de=Recht|en=law|es=derecho|fr=droit|hr=pravo|it=diritto|mk=право|nl=recht|ro=lege|ru=право|sk=zákon|sl=pravo|uk=право
-ฏ	ปฏิบัติ	pl=zachowanie|be=паводзіны|bg=поведение|cs=chování|de=Benehmen|en=behaviour|es=comportamiento|fr=comportement|hr=ponašanje|it=comportamento|mk=поведение|nb=adferd|nl=gedrag|ro=comportare|ru=поведение|sk=správanie|uk=поведінка
-ฐ	ฐิติ	pl=utrzymanie|bg=издръжка|cs=údržba|de=Auskommen|en=keep|fr=entretien|it=mantenimento|nl=onderhoud|ru=содержание
-ฑ	กฎเกณฑ์	pl=prawo|be=права|bg=право|cs=zákon|de=Recht|en=rules|es=derecho|fr=droit|hr=pravo|it=diritto|mk=право|nl=recht|ro=lege|ru=право|sk=zákon|sl=pravo|uk=право
+ฎ	กฎหมาย	pl=prawo|en=law
+ฏ	ปฏิบัติ	pl=wykonywać|en=carry out
+ฐ	ฐิติ	pl=utrzymanie (środki do życia)|en=livelihood
+ฑ	กฎเกณฑ์	pl=zasady, reguły|en=rules
 ฒ	วัฒนธรรม	pl=kultura|be=культура|bg=култура|cs=kultura|de=Kultur|en=culture|es=cultura|fr=culture|hr=kultura|it=cultura|mk=култура|nb=kultur|nl=cultuur|ro=cultură|ru=культура|sk=kultúra|sl=kultura|uk=культура
 ณ	ประมาณ	pl=około|be=каля|bg=около|cs=cirka|de=ungefähr|en=about|es=cerca de|fr=environ|hr=neko|it=circa|mk=околу|nb=omtrent|nl=ongeveer|ro=aproximativ|ru=приблизительно|sk=asi|sr=около|uk=приблизно
 ด	ดี	pl=dobry|be=добры|bg=добър|cs=dobrý|de=gut|en=good|es=bueno|fr=bon|hr=dobar|it=buono|mk=добар|nb=god|nl=goed|ro=bun|ru=хороший|sk=dobrý|sl=dober|sr=добар|uk=добрий
-ต	ตัว	pl=ktoś|be=хтосьці|bg=някой|cs=někdo|de=jemand|en=body|es=alguien|fr=quelqu'un|hr=netko|it=qualcuno|nb=en|nl=iemand|ro=cineva|ru=кто-то|sk=niekto|sl=nekdo|sr=неко|uk=хтось
+ต	ตัว	pl=ciało|en=body
 ถ	ถ้า	pl=jeśli|bg=ако|bs=ako|de=wenn|en=if|es=si|hr=ako|it=se|nb=hvis|nl=als|ro=dacă|ru=если|sk=ak|sl=če|uk=якщо
-ท	ทำ	pl=robić|be=рабіць|bg=правя|cs=dělat|de=machen|en=make|es=hacer|fr=faire|it=fare|nb=gjøre|nl=maken|ro=face|ru=делать|sk=robiť|sl=delati|uk=робити
+ท	ทำ	pl=robić|en=do, make
 ธ	ธรรมชาติ	pl=natura|be=натура|bg=натура|de=Natur|en=nature|es=natural|fr=nature|hr=priroda|it=natura|nb=natur|nl=natuur|ro=natură|ru=природа|sk=príroda|sl=narava|uk=приро́да
 น	น้ำ	pl=woda|be=вада|bg=вода|bs=voda|cs=voda|de=Wasser|en=water|es=agua|fr=eau|hr=voda|it=acqua|mk=вода|nb=vann|nl=water|ro=apă|ru=вода|sk=voda|sl=voda|sr=вода|uk=вода
-บ	บอก	pl=mówić|be=гаварыць|bg=говоря|cs=mluvit|de=sagen|en=speak|es=hablar|fr=parler|hr=govoriti|it=parlare|nb=si|nl=praten|ro=vorbi|ru=говорить|sk=hovoriť|sl=govoriti|uk=говорити
+บ	บอก	pl=powiedzieć|en=tell
 ป	ปี	pl=rok|be=год|bg=година|bs=godina|cs=rok|de=Jahr|en=year|es=año|fr=an|hr=godina|it=anno|mk=година|nb=år|nl=jaar|ro=an|ru=год|sk=rok|sl=leto|sr=година|uk=рік
 ผ	ผู้	pl=osoba|be=асоба|bg=лице|cs=osoba|de=Person|en=person|es=persona|fr=personne|hr=osoba|it=persona|nb=person|nl=persoon|ro=persoană|ru=человек|sk=osoba|sl=oseba|sr=лице|uk=особа
 ฝ	ฝน	pl=deszcz|be=дождж|bg=дъжд|bs=kiša|cs=déšť|de=Regen|en=rain|es=lluvia|fr=pluie|hr=kiša|it=pioggia|mk=дожд|nb=regn|nl=regen|ro=ploaie|ru=дождь|sk=dážď|sl=dež|sr=киша|uk=дощ
-พ	พระ	pl=ksiądz|be=свяшчэннік|cs=kněz|de=Pfarrer|en=priest|es=cura|fr=curé|hr=svećenik|it=prete|nb=prest|nl=priester|ro=preot|ru=священник|sk=kňaz|uk=ксьондз
+พ	พระ	pl=mnich|en=monk
 ฟ	ฟัง	pl=słuchać|be=слухаць|bg=слушам|cs=poslouchat|de=hören|en=listen|es=escuchar|fr=écouter|hr=slušati|it=ascoltare|nb=lytte|nl=luisteren|ro=asculta|ru=слушать|sk=počúvať|sl=poslušati|sr=слушати|uk=слухати
-ภ	ภาษา	pl=język|be=язык|bg=език|bs=jezik|cs=jazyk|de=Zunge|en=language|es=lengua|fr=langue|hr=jezik|it=lingua|mk=јазик|nb=språk|nl=tong|ro=limba|ru=язык|sk=jazyk|sl=jezik|sr=језик|uk=язик
+ภ	ภาษา	pl=język|en=language
 ม	มี	pl=mieć|be=валодаць|bg=имам|cs=mít|de=haben|en=have|es=tener|fr=avoir|hr=imati|it=avere|nb=ha|nl=hebben|ro=avea|ru=иметь|sk=mať|sl=imeti|sr=имати|uk=ма́ти
-ย	ยา	pl=lek|be=лек|bg=лек|cs=lék|de=Arzneimittel|en=medicine|es=fármaco|it=lek|ro=medicament|ru=лекарство|sk=liek|uk=лек
+ย	ยา	pl=lek|en=medicine
 ร	รู้	pl=wiedzieć|be=ведаць|bg=зная|cs=vědět|de=wissen|en=know|es=saber|fr=savoir|hr=znati|it=sapere|nb=vite|nl=weten|ro=ști|ru=знать|sk=vedieť|sl=vedeti|sr=знати|uk=знати
 ล	ลูก	pl=dziecko|be=дзіця|bg=дете|cs=dítě|de=Kind|en=child|es=hijo|fr=enfant|hr=dijete|it=bambino|mk=дете|nb=barn|nl=kind|ro=copil|ru=ребёнок|sk=dieťa|sl=otrok|uk=дитина
-ว	วัน	pl=dzień|be=дзень|bg=ден|bs=dan|cs=den|de=Tag|en=day|es=día|fr=jour|hr=dan|it=giorno|mk=ден|nb=dag|nl=dag|ro=zi|ru=день|sk=deň|sl=dan|sr=дан|uk=день
+ว	วัน	pl=dzień|en=day
 ศ	ศึกษา	pl=studiować|bg=изучавам|cs=studovat|de=studieren|en=study|es=estudiar|fr=étudier|hr=studirati|it=studiare|nb=studere|nl=studeren|ru=учиться|sk=študovať|sl=študirati
 ษ	เศรษฐกิจ	pl=gospodarka|be=эканоміка|bg=икономика|cs=ekonomika|de=Wirtschaft|en=economy|es=economía|fr=économie|it=economia|nl=economie|ro=economie|ru=экономика|sk=hospodárstvo|sl=gospodarstvo|uk=економіка
 ส	สอง	pl=dwa|be=два|bg=два|cs=dva|de=zwei|en=two|es=dos|fr=deux|hr=dvȃ|it=due|mk=два|nb=to|nl=twee|ro=doi|ru=два|sk=dva|sl=dvȃ|sr=два̑|uk=два
 ห	หรือ	pl=lub|be=або|bg=или|cs=nebo|de=oder|en=or|es=o|fr=ou|hr=ili|it=o|mk=или|nb=eller|nl=of|ro=ori|ru=или|sk=alebo|sl=àli|sr=или|uk=або
 ฬ	กีฬา	pl=sport|be=спорт|bg=спорт|cs=sport|de=Sport|en=sport|es=deporte|fr=sport|hr=sport|it=sport|mk=спорт|nb=idrett|ro=sport|ru=спорт|sk=šport|sl=šport|uk=спорт
-อ	อยู่	pl=mieszkać|be=жыць|cs=bydlet|de=wohnen|en=live|es=vivir|fr=habiter|hr=stanovati|it=abitare|nb=bo|nl=wonen|ro=trăi|ru=жить|sk=bývať|uk=жити
+อ	อยู่	pl=być (gdzieś)|en=be (somewhere)
 ฮ	ฮอร์โมน	pl=hormon|bg=хормон|cs=hormon|de=Hormon|en=hormone|es=hormona|fr=hormone|hr=hormon|it=ormone|mk=хормон|nb=hormon|ro=hormon|ru=гормо́н|sk=hormón|sl=hormon|uk=гормон
-ะ	และ	pl=i|be=і|bg=и|bs=i|cs=i|de=und|en=and|es=e|fr=et|hr=i|it=e|mk=и|nb=og|nl=en|ro=a|ru=и|sk=i|sl=in|sr=и|uk=та
+ะ	และ	pl=i|en=and
 ั	กับ	pl=z|be=з|bg=с|cs=z|de=mit|en=with|es=de|fr=avec|it=da|mk=со|nb=av|nl=met|ro=din|ru=с|sk=z|uk=з
-า	การ	pl=zadanie|be=задача|bg=задача|cs=úkol|de=Aufgabe|en=task|es=tarea|fr=tâche|hr=zadatak|it=compito|nb=oppgave|nl=opdracht|ru=задание|uk=завдання
-ำ	ทำ	pl=robić|be=рабіць|bg=правя|cs=dělat|de=machen|en=make|es=hacer|fr=faire|it=fare|nb=gjøre|nl=maken|ro=face|ru=делать|sk=robiť|sl=delati|uk=робити
-ิ	คิด	pl=myśleć|be=думаць|bg=мисля|cs=myslet|de=denken|en=think|es=pensar|fr=penser|hr=misliti|it=pensare|mk=мисли|nb=tenke|nl=denken|ro=cugeta|ru=думать|sk=myslieť|sl=misliti|sr=мислити|uk=думати
+า	การ	pl=praca, sprawa|en=work, matter
+ำ	ทำ	pl=robić|en=do, make
+ิ	คิด	pl=myśleć|en=think
 ี	มี	pl=mieć|be=валодаць|bg=имам|cs=mít|de=haben|en=have|es=tener|fr=avoir|hr=imati|it=avere|nb=ha|nl=hebben|ro=avea|ru=иметь|sk=mať|sl=imeti|sr=имати|uk=ма́ти
 ึ	หนึ่ง	pl=jeden|be=адзі́н|bg=еди́н|bs=jedan|cs=jeden|de=eins|en=one|es=uno|fr=un|hr=jèdan|it=uno|mk=еден|nb=en|nl=één|ro=unu|ru=оди́н|sk=jeden|sl=êna|sr=јѐдан|uk=один
 ื	หรือ	pl=lub|be=або|bg=или|cs=nebo|de=oder|en=or|es=o|fr=ou|hr=ili|it=o|mk=или|nb=eller|nl=of|ro=ori|ru=или|sk=alebo|sl=àli|sr=или|uk=або
 ุ	กลุ่ม	pl=grupa|be=група|bg=чета|cs=grupa|de=Gruppe|en=group|es=grupo|fr=groupe|hr=grupa|it=gruppo|mk=група|nb=gruppe|nl=groep|ro=grup|ru=группа|sk=skupina|sl=godba|uk=група
-ู	อยู่	pl=mieszkać|be=жыць|cs=bydlet|de=wohnen|en=live|es=vivir|fr=habiter|hr=stanovati|it=abitare|nb=bo|nl=wonen|ro=trăi|ru=жить|sk=bývať|uk=жити
+ู	อยู่	pl=być (gdzieś)|en=be (somewhere)
 เ	เป็น	pl=być|be=быць|bg=съм|cs=být|de=sein|en=be|es=ser|fr=être|hr=biti|it=essere|mk=е|nb=være|nl=zijn|ro=fi|ru=быть|sk=byť|sl=biti|sr=бити|uk=бути
-แ	และ	pl=i|be=і|bg=и|bs=i|cs=i|de=und|en=and|es=e|fr=et|hr=i|it=e|mk=и|nb=og|nl=en|ro=a|ru=и|sk=i|sl=in|sr=и|uk=та
+แ	และ	pl=i|en=and
 โ	โลก	pl=świat|be=свет|bg=свят|bs=svijet|cs=svět|de=Welt|en=world|es=mundo|fr=monde|hr=svijet|it=mondo|mk=свет|nb=verden|nl=wereld|ro=lume|ru=свет|sk=svet|sl=svet|sr=свет|uk=світ
-ใ	ใน	pl=w|be=в|bg=в|bs=u|cs=v|de=w|en=in|es=en|fr=en|hr=u|it=in|mk=во|nb=i|nl=ten|ro=în|ru=в|sk=v|sl=na|sr=у|uk=в
-ไ	ไม่	pl=nie|be=не|bg=не|cs=ne|de=nein|en=no|es=no|fr=non|hr=ne|it=no|mk=не|nb=ikke|nl=nee|ro=nu|ru=нет|sk=nie|sl=ne|sr=не|uk=ні
-่	ไม่	pl=nie|be=не|bg=не|cs=ne|de=nein|en=no|es=no|fr=non|hr=ne|it=no|mk=не|nb=ikke|nl=nee|ro=nu|ru=нет|sk=nie|sl=ne|sr=не|uk=ні
+ใ	ใน	pl=w|en=in
+ไ	ไม่	pl=nie|en=not
+่	ไม่	pl=nie|en=not
 ้	ให้	pl=dawać|be=даваць|bg=давам|cs=dávat|de=geben|en=give|es=dar|fr=donner|hr=davati|it=dare|mk=дава|nb=gi|nl=geven|ro=da|ru=давать|sk=dávať|sl=davati|sr=давати|uk=давати
 ๊	โต๊ะ	pl=stół|be=стол|bg=маса|bs=hastal|cs=stůl|de=Tisch|en=table|es=mesa|fr=table|hr=stol|it=tavolo|mk=маса|nb=bord|nl=tafel|ro=masă|ru=стол|sk=stôl|sl=miza|sr=сто|uk=стіл
 ๋	กระเป๋า	pl=torba|be=сумка|bg=чанта|cs=taška|de=Tasche|en=bag|es=bolsa|fr=sac|it=borsa|nb=veske|nl=tas|ro=geantă|ru=пакет|sk=taška|uk=торба

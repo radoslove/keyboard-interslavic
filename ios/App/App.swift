@@ -82,6 +82,35 @@ struct SetupView: View {
     @State private var scriptTick = 0
 
     private var typingScripts: [Script.Mode] { Script.offered(typing) }
+    private var typingChoices: [Scripts.Choice] { Scripts.choices(typing) }
+
+    /// The stored value of an alphabet, as the keyboard and the writing tab keep it.
+    private static func raw(_ c: Scripts.Choice) -> String {
+        switch c {
+        case .script(let m): return m.rawValue
+        case .runes(let r): return r.rawValue
+        case .morse: return "morse"
+        default: return ""
+        }
+    }
+
+    /// A script by its word in the screen's language; runes and Morse by their signs.
+    private func choiceName(_ c: Scripts.Choice) -> String {
+        // Proto-Slavic's first mode is Latin on the keys (`Script.offered`).
+        if case .script(let m) = c { return Ui.t("script_" + (typing == "sla" && m == .cyrillic ? "latin" : m.rawValue)) }
+        return c.name
+    }
+
+    /// The language typed, named in the screen's language.
+    private var typingName: String {
+        let ui = Ui.current
+        var n: String?
+        if ui != "isv", typing != "isv", typing != "sla" {
+            n = Locale(identifier: ui == "sr" ? "sr-Latn" : ui).localizedString(forLanguageCode: typing == "nb" ? "no" : typing)
+        }
+        let s = n ?? AppLangs.name(typing)
+        return s.prefix(1).uppercased() + s.dropFirst()
+    }
 
     /// The keyboard's script of the language typed now (its own store key).
     private var typingScript: Binding<String> {
@@ -91,7 +120,7 @@ struct SetupView: View {
             get: {
                 _ = scriptTick
                 let r = Shared.store.string(forKey: key) ?? ""
-                return all.contains { $0.rawValue == r } ? r : (all.first?.rawValue ?? "latin")
+                return typingChoices.contains { Self.raw($0) == r } ? r : (all.first?.rawValue ?? "latin")
             },
             set: { Shared.store.set($0, forKey: key); scriptTick += 1 })
     }
@@ -250,6 +279,20 @@ struct SetupView: View {
             List {
                 // The test box moved to ✎ (`TryView`).
                 // The tab's name is the big title (`brandTitle`); sections keep their own heads.
+                // The app's language is the first row of the settings (owner
+                // 261205: it stood under the steps and the letters, out of sight).
+                Section {
+                    Picker(Ui.t("ui_lang_pick"), selection: $uiLang) {
+                        Text(Ui.t("theme_auto")).tag("")
+                        // In the order of the language chips of the writing tab (by code:
+                        // BE BG BS CS EN ...), Interslavic in its place and not first
+                        // (owner 261205; by name the Latin and Cyrillic names fell apart).
+                        ForEach(Ui.names.sorted { $0.0.lowercased() < $1.0.lowercased() }, id: \.0) {
+                            Text($0.1).tag($0.0)
+                        }
+                    }
+                    .onChange(of: uiLang) { Ui.choose($0); Diag.log("ui_language", ["ui": Ui.current]) }
+                }
                 Section(Ui.head("on_head")) {
                     ForEach(1...4, id: \.self) { n in
                         VStack(alignment: .leading, spacing: 2) {
@@ -260,18 +303,10 @@ struct SetupView: View {
                         }
                     }
                 }
-                Section(Ui.head("letters_head")) {
-                    note("letters_hint")
-                    ForEach(holdRows, id: \.0) {
-                        base, accent in
-                        HStack {
-                            Text("\(Ui.t("hold")) \(base)").monospaced()
-                            Spacer()
-                            Text(accent).font(.title2).bold()
-                        }
-                    }
-                    note("capitals")
-                }
+                // No "Letters" section (owner 261205, asked for more than once): the
+                // held letters of the language typed stood here whatever the screen's
+                // language was - Polish ą ę under an English screen. `holdRows` stays
+                // for the day the list has a place of its own.
                 // Polish in Glagolitic (layout v04): Polish only,
                 // shown when the app screen is Polish.
                 if Ui.current == "pl" {
@@ -279,22 +314,16 @@ struct SetupView: View {
                 }
                 // The app's own language first: the screen everything else is read in.
                 Section {
-                    Picker(Ui.t("ui_lang_pick"), selection: $uiLang) {
-                        Text(Ui.t("theme_auto")).tag("")
-                        ForEach(Ui.names, id: \.0) { Text($0.1).tag($0.0) }
-                    }
-                    .onChange(of: uiLang) { Ui.choose($0); Diag.log("ui_language", ["ui": Ui.current]) }
                     // The alphabets of the language typed NOW, not always
                     // Interslavic's three: beside English the row offered
                     // Cyrillic and Glagolitic (owner 261203). A language with
                     // one alphabet has no row.
-                    if typingScripts.count > 1 {
-                        Picker(Ui.t("script_pick"), selection: typingScript) {
-                            ForEach(typingScripts, id: \.self) { m in
-                                // Proto-Slavic's first mode is Latin on the keys (`Script.offered`).
-                                Text(Ui.t("script_" + (typing == "sla" && m == .cyrillic ? "latin" : m.rawValue)))
-                                    .tag(m.rawValue)
-                            }
+                    // Every alphabet the keyboard writes this language in - runes and
+                    // Morse too, so Norwegian has its row as Polish has (owner 261205).
+                    if typing != "th", typingChoices.count > 1 {
+                        Picker(typingName + ": " + typingChoices.map(choiceName).joined(separator: " / "),
+                               selection: typingScript) {
+                            ForEach(typingChoices, id: \.self) { c in Text(choiceName(c)).tag(Self.raw(c)) }
                         }
                     }
                     Picker(Ui.t("theme_pick"), selection: $theme) {

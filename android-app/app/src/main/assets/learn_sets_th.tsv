@@ -6,21 +6,26 @@ thk01	k01_3	to wait	czekać	รอ	ro
 thk01	k01_4	to fight	walczyć	รบ	rop
 thk01	k01_5	to bake	piec	อบ	op
 thk01	k01_6	round, cycle	runda, cykl	รอบ	rop
+thk01	k01_7	casual word at the end of a sentence (often written อ่ะ)	potoczne słówko na końcu zdania (często pisane อ่ะ)	อะ	a
+thk01	k01_8	syllable met inside words (as in ระบบ)	sylaba spotykana w słowach (jak w ระบบ)	ระ	ra
 thk02	#	Thai 2: ไ อั ค ว ด	Tajski 2: ไ อั ค ว ด
-thk02	k02_1	what	co	อะไร	a-rai
-thk02	k02_2	to receive	przyjąć	รับ	rap
-thk02	k02_3	level	poziom	ระดับ	ra-dap
-thk02	k02_4	family	rodzina	ครอบครัว	khrop-khrua
-thk02	k02_5	temple	świątynia	วัด	wat
-thk02	k02_6	to cough	kaszleć	ไอ	ai
+thk02	k02_1	polite word ending a sentence (said by a man); also “yes”	grzecznościowe zakończenie zdania (mówi mężczyzna), też „tak”	ครับ	khrap
+thk02	k02_2	polite word ending a question (said by a woman)	grzecznościowe zakończenie pytania (mówi kobieta)	คะ	kha
+thk02	k02_3	what	co	อะไร	a-rai
+thk02	k02_4	to receive	przyjąć	รับ	rap
+thk02	k02_5	level	poziom	ระดับ	ra-dap
+thk02	k02_6	family	rodzina	ครอบครัว	khrop-khrua
+thk02	k02_7	temple	świątynia	วัด	wat
+thk02	k02_8	to cough	kaszleć	ไอ	ai
 thk03	#	Thai 3: อี ม อ่ ท ส	Tajski 3: อี ม อ่ ท ส
 thk03	k03_1	no	nie	ไม่	mai
-thk03	k03_2	hello	cześć	สวัสดี	sawatdi
-thk03	k03_3	to have	mieć	มี	mi
-thk03	k03_4	good	dobry	ดี	di
-thk03	k03_5	colour	kolor	สี	si
-thk03	k03_6	to take part	uczestniczyć	ร่วม	ruam
-thk03	k03_7	four	cztery	สี่	si
+thk03	k03_2	polite word ending a statement (said by a woman); also “yes”	grzecznościowe zakończenie zdania oznajmującego (mówi kobieta), też „tak”	ค่ะ	kha
+thk03	k03_3	hello	cześć	สวัสดี	sawatdi
+thk03	k03_4	to have	mieć	มี	mi
+thk03	k03_5	good	dobry	ดี	di
+thk03	k03_6	colour	kolor	สี	si
+thk03	k03_7	to take part	uczestniczyć	ร่วม	ruam
+thk03	k03_8	four	cztery	สี่	si
 thk04	#	Thai 4: อุ ใ ณ ช โ	Tajski 4: อุ ใ ณ ช โ
 thk04	k04_1	yes	tak	ใช่	chai
 thk04	k04_2	thank you	dziękuję	ขอบคุณ	khop khun

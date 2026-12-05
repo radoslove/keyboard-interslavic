@@ -19,10 +19,19 @@ import build_gloss as bg
 CONSONANTS = "กขฃคฅฆงจฉชซฌญฎฏฐฑฒณดตถทธนบปผฝพฟภมยรลวศษสหฬอฮ"
 VOWELS = "ะัาำิีึืุูเแโใไ"
 TONES = "่้๊๋"
-# English through the Polish entry took the wrong homograph for these
-# (`i` the letter gave `et`, `lek` gave `lek`): the sense of the Thai word.
-EN_FIX = {"ของ": "thing", "ฆ่า": "kill", "กฎหมาย": "law", "กฎเกณฑ์": "rules", "ตัว": "body", "ภาษา": "language",
-          "ยา": "medicine", "วัน": "day", "และ": "and", "คิด": "think", "ใน": "in"}
+# The meaning through the Polish entry took a wrong sense or a wrong homograph
+# for these (`i` the letter gave `et`, `ktoś` for ตัว): the sense of the Thai
+# word itself, Polish and English, read against the English Wiktionary
+# (reviewed 261205 by a model, not by a Thai reader). Their other languages
+# are left out - they came through the wrong Polish word - so the card falls
+# back to English there.
+FIX = {"ของ": ("rzecz", "thing"), "ฆ่า": ("zabić", "kill"), "กฎหมาย": ("prawo", "law"),
+       "กฎเกณฑ์": ("zasady, reguły", "rules"), "ตัว": ("ciało", "body"), "ภาษา": ("język", "language"),
+       "ยา": ("lek", "medicine"), "วัน": ("dzień", "day"), "และ": ("i", "and"), "คิด": ("myśleć", "think"),
+       "ใน": ("w", "in"), "การ": ("praca, sprawa", "work, matter"), "อยู่": ("być (gdzieś)", "be (somewhere)"),
+       "บอก": ("powiedzieć", "tell"), "พระ": ("mnich", "monk"),
+       "ฐิติ": ("utrzymanie (środki do życia)", "livelihood"), "ไม่": ("nie", "not"),
+       "ปฏิบัติ": ("wykonywać", "carry out"), "ทำ": ("robić", "do, make")}
 
 
 def main():
@@ -62,7 +71,9 @@ def main():
         tr = ["pl=" + gloss[pick]]
         for part in pl.get(gloss[pick].lower(), "").split("|"):
             if "=" in part and not part.startswith("th="):
-                tr.append("en=" + EN_FIX[pick] if part.startswith("en=") and pick in EN_FIX else part)
+                tr.append(part)
+        if pick in FIX:
+            tr = ["pl=" + FIX[pick][0], "en=" + FIX[pick][1]]
         rows.append((sign, pick, "|".join(tr)))
     with open(os.path.join(bg.OUT, "roman_th_signs.tsv"), "w", encoding="utf-8", newline="\n") as f:
         for r in rows:

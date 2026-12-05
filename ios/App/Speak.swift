@@ -6,11 +6,30 @@ enum Speak {
     /// Replaced after every interruption: a synthesizer stopped in the middle
     /// of a word, many times in a row (a sound per typed sign), can go silent
     /// for good.
-    private static var synth = AVSpeechSynthesizer()
+    private static var synth = fresh()
+
+    /// Tells the system when our sound is over, so music lowered for it
+    /// comes back (test review 261205: it stayed low for good).
+    private final class Done: NSObject, AVSpeechSynthesizerDelegate, AVAudioPlayerDelegate {
+        func speechSynthesizer(_ s: AVSpeechSynthesizer, didFinish u: AVSpeechUtterance) { Speak.rest() }
+        func audioPlayerDidFinishPlaying(_ p: AVAudioPlayer, successfully ok: Bool) { Speak.rest() }
+    }
+    private static let done = Done()
+
+    private static func fresh() -> AVSpeechSynthesizer {
+        let s = AVSpeechSynthesizer()
+        s.delegate = done
+        return s
+    }
+
+    fileprivate static func rest() {
+        guard !synth.isSpeaking, player?.isPlaying != true else { return }
+        try? AVAudioSession.sharedInstance().setActive(false, options: .notifyOthersOnDeactivation)
+    }
 
     private static func hush() {
         player?.stop()
-        if synth.isSpeaking { synth.stopSpeaking(at: .immediate); synth = AVSpeechSynthesizer() }
+        if synth.isSpeaking { synth.stopSpeaking(at: .immediate); synth = fresh() }
     }
     private static let locales: [String: String] = [
         "th": "th-TH", "pl": "pl-PL", "en": "en-GB", "de": "de-DE", "es": "es-ES", "fr": "fr-FR",
@@ -44,6 +63,7 @@ enum Speak {
         try? AVAudioSession.sharedInstance().setActive(true)
         hush()
         player = try? AVAudioPlayer(contentsOf: u)
+        player?.delegate = done
         player?.play()
     }
 

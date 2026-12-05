@@ -93,7 +93,9 @@ enum Ipa {
     ]
 
     /// Polish spelling for a Polish screen or a Polish phone, English otherwise.
-    static var polish: Bool { Ui.current == "pl" || Locale.preferredLanguages.contains { $0.hasPrefix("pl") } }
+    /// The screen's language decides, not the phone's (owner 261205: an
+    /// English screen spelt sounds with Polish letters on a Polish phone).
+    static var polish: Bool { Ui.current == "pl" }
     static func plain(_ sign: String) -> String? {
         guard let p = plain[sign] else { return nil }
         return polish ? p.0 : p.1

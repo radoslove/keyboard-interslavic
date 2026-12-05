@@ -150,9 +150,30 @@ enum Course {
         return out + words.map { Target(text: $0, word: true) }
     }
 
+    /// While the course is open: the keyboard's language before it, and
+    /// whether the course put Thai on the keyboard.
+    static let openKey = "kurs_th_otwarty"
+
+    /// The keyboard back to its language, Thai off again if the course put
+    /// it there. Called when the course closes - and when the learning tab
+    /// comes up, for a course the app was closed in (test review 261205).
+    static func giveBack() {
+        guard let o = UserDefaults.standard.stringArray(forKey: openKey), o.count == 2 else { return }
+        UserDefaults.standard.removeObject(forKey: openKey)
+        let on = Gloss.enabled
+        let before = o[0].isEmpty || o[0] == "th" ? (on.first { $0 != "th" } ?? "isv") : o[0]
+        if o[0] != "th" { Shared.store.set(before, forKey: "language") }
+        if o[1] == "1", o[0] != "th", on.count > 1 { Shared.store.set(on.filter { $0 != "th" }, forKey: "languages") }
+    }
+
     static func meaning(_ word: String) -> String {
-        let to = Sets.target("th")
-        return Sets.live("th", word, own: "", to: to) ?? Sets.live("th", word, own: "", to: "en") ?? ""
+        // In the screen's language first (owner 261205), then the one of the
+        // right wheel, then English.
+        let ui = Ui.current == "sr-Cyrl" ? "sr" : Ui.current
+        for to in [ui, Sets.target("th"), "en"] {
+            if let m = Sets.live("th", word, own: "", to: to) { return m }
+        }
+        return ""
     }
 
     static func done(_ s: State, _ t: Target, _ stage: Int) -> Bool {
@@ -205,6 +226,7 @@ struct TypingCourseView: View {
     /// Every sign typed right is heard, a finished word is read whole (owner 261205).
     @AppStorage("kurs_dzwiek") private var sounds = true
     @State private var heard = 0
+    @State private var addedThai = false
 
     private var stages: [Course.Stage] { Course.thai }
     private var stage: Course.Stage { stages[state.etap] }
@@ -258,7 +280,7 @@ struct TypingCourseView: View {
     private func hear(_ p: (n: Int, wrong: Bool)) {
         let got = Course.clean(text)
         defer { heard = got.count }
-        guard sounds, got.count > heard, let last = got.last, Speak.can("th") else { return }
+        guard sounds, got.count > heard, let last = got.last else { return }
         if target.word, !p.wrong, p.n == target.text.unicodeScalars.count { Speak.say(target.text, "th") }
         else { Self.play(String(last)) }
     }
@@ -270,6 +292,8 @@ struct TypingCourseView: View {
         let ts = targets
         if let i = ts.indices.first(where: { $0 > at && !done(ts[$0]) }) ?? ts.indices.first(where: { !done(ts[$0]) }) { at = i }
         else if review { dismiss() }
+        // A lesson typed to the end and opened again: the next thing in order.
+        else if at + 1 < ts.count { at += 1 }
     }
 
     private func check() {
@@ -434,7 +458,9 @@ struct TypingCourseView: View {
                 let syl = Course.syllables[t.text] ?? []
                 let lat = showLat ? syl.map(\.lat).filter { !$0.isEmpty }.joined(separator: "-") : ""
                 let ipa = showIpa && !syl.isEmpty ? "[" + syl.map(\.ipa).joined(separator: ".") + "]" : ""
-                if !(lat + ipa).isEmpty {
+                // Only for a word of several syllables: for one syllable the tile
+                // above says the same (owner 261205: "po co 2 razy to samo").
+                if syl.count > 1, !(lat + ipa).isEmpty {
                     Text([lat, ipa].filter { !$0.isEmpty }.joined(separator: "  "))
                         .font(.footnote).foregroundStyle(.secondary).lineLimit(1).minimumScaleFactor(0.6)
                 }
@@ -487,7 +513,7 @@ struct TypingCourseView: View {
                             .accessibilityIdentifier("typing_box")
                         // The word typed stays in the box: → takes the next one.
                         if done(target), Course.clean(text).count == target.text.unicodeScalars.count,
-                           review || !all || targets.contains(where: { !done($0) }) {
+                           review || !all || at + 1 < targets.count {
                             Button { advance() } label: { Image(systemName: "arrow.right") }
                                 .buttonStyle(LookStyle(kind: .accent, wide: false)).accessibilityIdentifier("typing_go")
                         }
@@ -509,7 +535,11 @@ struct TypingCourseView: View {
             // The keyboard writes Thai while the course is open, and goes
             // back to its language after it.
             before = Shared.store.string(forKey: "language")
-            if !Gloss.enabled.contains("th") { Shared.store.set(Gloss.enabled + ["th"], forKey: "languages") }
+            if !Gloss.enabled.contains("th") {
+                Shared.store.set(Gloss.enabled + ["th"], forKey: "languages")
+                addedThai = true
+            }
+            UserDefaults.standard.set([before ?? "", addedThai ? "1" : ""], forKey: Course.openKey)
             Shared.store.set("th", forKey: "language")
             if review { again = Course.typedWords(state, state.etap).shuffled().map { Course.Target(text: $0, word: true) } }
             at = targets.firstIndex { !done($0) } ?? 0
@@ -518,7 +548,7 @@ struct TypingCourseView: View {
             DispatchQueue.main.asyncAfter(deadline: .now() + 0.4) { typing = true }
         }
         .onDisappear {
-            if let b = before, b != "th" { Shared.store.set(b, forKey: "language") }
+            Course.giveBack()
         }
     }
 }

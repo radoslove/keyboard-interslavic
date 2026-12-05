@@ -61,6 +61,9 @@ only one does yet, `PLATFORM_PARITY.md` says so. Newest first.
 
 ## Writing tab
 
+- **A language tapped in the box is a guest on the keyboard**: it is there
+  while the box writes in it and leaves when the box goes on. Before, every
+  language tapped stayed ticked in the settings.
 - **The speaker stands before the text, ✕ alone at the far end**: side by
   side, ✕ was hit in place of the speaker.
 - **An emptied box offers its text back where ✕ stood.** The row of arrows
@@ -75,3 +78,14 @@ only one does yet, `PLATFORM_PARITY.md` says so. Newest first.
   readings. No other script writes Thai.
 - **Thai text is cut into dictionary words** before it is translated: Thai is
   written without spaces.
+
+## Settings tab
+
+- **The app's language is the first row**, its list sorted by name.
+- **No "Letters" section**: the held letters of the language typed are not
+  listed in the settings; under a screen in another language they read as
+  that language's letters.
+- **The alphabet row names the language typed** ("Polish: Latin /
+  Glagolitic / ·−"): it is about the keyboard's language, not the screen's,
+  and lists every alphabet the keyboard writes that language in, runes and
+  Morse included.

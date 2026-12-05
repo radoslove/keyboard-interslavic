@@ -145,8 +145,9 @@ struct LearnView: View {
             let found = missing.map { (Learn.key($0.0, $0.1), Gloss.lookup($0.0, $0.1, to: $0.2) ?? "") }
             // A stored answer that is the dictionary's word in another language.
             var old = Set<String>(), fresh = Set<String>()
+            let byHand = Set(UserDefaults.standard.stringArray(forKey: "learn_own_tr") ?? [])
             for (m, f) in zip(missing, found) {
-                guard let tr = own[f.0], !f.1.isEmpty, tr != f.1 else { fresh.insert(f.0); continue }
+                guard !byHand.contains(f.0), let tr = own[f.0], !f.1.isEmpty, tr != f.1 else { fresh.insert(f.0); continue }
                 if others.contains(where: { $0 != m.0 && $0 != m.2 && Gloss.lookup(m.0, m.1, to: $0) == tr }) { old.insert(f.0) }
                 else { fresh.insert(f.0) }
             }
@@ -406,7 +407,10 @@ struct LearnView: View {
         // always among them, and for Polish also every language of its gloss.
         // The language learned stays on the right wheel too (owner 261202:
         // "po obu stronach"): chosen there, the two sides change places.
-        let all = Set(ls + ["pl"] + (lang == "pl" ? Gloss.targets("pl", enabled: langs) : []))
+        // ... and the language the answers come in now, whatever the keyboard
+        // has ticked: without it the wheel fell to Polish while the answers
+        // were English (test review 261205).
+        let all = Set(ls + ["pl", Sets.target(lang)] + (lang == "pl" ? Gloss.targets("pl", enabled: langs) : []))
         let trs = (all.contains("isv") ? ["isv"] : []) + all.filter { $0 != "isv" }.sorted(by: byName)
         let trNow = trs.first { $0 == Sets.target(lang) } ?? trs.first { $0 == "pl" && $0 != lang } ?? trs.first { $0 != lang } ?? trs[0]
         HStack(spacing: 0) {
@@ -892,6 +896,8 @@ struct LearnView: View {
                 }
             }
             .onAppear {
+                // A typing course the app was closed in left the keyboard on Thai.
+                if typingCourse == nil { Course.giveBack() }
                 reload()
                 if alphaMode != isAlphaFilter(filter) { if alphaMode { followWheels() } else { pick(nil) } }
             }
@@ -902,6 +908,11 @@ struct LearnView: View {
                 CardEditor(card: c, offered: c.tr.isEmpty ? trOf(c.lang, c.word) : nil,
                            categories: Learn.categories(cards.filter { $0.lang == lang })) { saved in
                     Learn.update(saved)
+                    // Saved by hand: never taken for a dictionary's answer in another
+                    // language, even when it happens to be one (test review 261205).
+                    var own = Set(UserDefaults.standard.stringArray(forKey: "learn_own_tr") ?? [])
+                    if saved.tr.isEmpty { own.remove(saved.id) } else { own.insert(saved.id) }
+                    UserDefaults.standard.set(Array(own), forKey: "learn_own_tr")
                     if var q = queue, let i = q.firstIndex(where: { $0.id == saved.id }) {
                         q[i] = saved; queue = q
                     }
@@ -1055,7 +1066,8 @@ struct LearnView: View {
                         if card.tr.isEmpty {
                             Text("Wiktionary · CC BY-SA 4.0").font(.caption2).foregroundStyle(.secondary)
                         }
-                    } else {
+                    } else if !card.cat.hasSuffix(Ipa.label) {
+                        // Not under an IPA sign: its answer is its sound alone.
                         Button(Ui.t("learn_notr")) { editing = card }.foregroundStyle(.secondary)
                     }
                     if mode != nil { Text(card.word).font(.title3).foregroundStyle(.secondary) }

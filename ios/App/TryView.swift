@@ -366,10 +366,20 @@ struct TryView: View {
         appOnly = l == Self.thai && Self.thaiOnly ? l : nil
         seenKeyboard = AppLangs.current
         if !(l == Self.thai && Self.thaiOnly) {
-            if !Gloss.enabled.contains(l) {
-                Shared.store.set(Gloss.enabled + [l], forKey: "languages")
-                show("⌨ ＋ \(l.uppercased())")
+            // A language the box put on the keyboard is a guest there: it
+            // leaves when the box goes on to another one. Walking a word
+            // through every language left them all ticked in the settings
+            // (owner 261205). One ticked by hand is never taken off here.
+            var on = Gloss.enabled
+            if let guest = UserDefaults.standard.string(forKey: "try_guest_lang"), guest != l {
+                on.removeAll { $0 == guest }
+                UserDefaults.standard.removeObject(forKey: "try_guest_lang")
             }
+            if !on.contains(l) {
+                on.append(l)
+                UserDefaults.standard.set(l, forKey: "try_guest_lang")
+            }
+            if on != Gloss.enabled { Shared.store.set(on, forKey: "languages"); tick += 1 }
             Shared.store.set(l, forKey: "language")
             seenKeyboard = l
         }
