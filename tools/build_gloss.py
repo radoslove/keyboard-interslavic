@@ -90,6 +90,7 @@ def main():
     gloss = {l: [] for l in LANGS}   # (keys, gloss) per entry
     trans = []                        # (keys, {lang: word}) per Polish entry
     form_of = {}                      # Polish form -> the lemmas it is a form of
+    form_lemma = {}                   # (lang, head, gloss) of a form -> its lemma
     names = {l: set() for l in LANGS}        # (head, gloss) kept out of the X -> Polish table
     capital = {l: set() for l in LANGS}      # (head, gloss) of capitalised headwords
     with gzip.open(SRC, "rt", encoding="utf-8") as f:
@@ -205,6 +206,7 @@ def main():
                 if not g or GRAMMAR.search(g):
                     continue
                 from_form[l].add((keys[0], g))
+                form_lemma[(l, keys[0], g)] = named.lower()
             fixed.append((keys, g))
         gloss[l] = fixed
     # Polish -> X where the Polish entry has no translation into X: the X
@@ -233,11 +235,31 @@ def main():
               for keys, g in gloss["en"]]
     # The cap is for words; a form answered by its lemma (`were` -> `być`)
     # rides along, or the forms would push rarer words out (261129).
+    # The exception to "a tie goes to the form": an -ing word with an entry of
+    # its own goes before the participle when the lemma's gloss is no verb
+    # (`evening` came out as `równy` from `to even`, `boring` as `nudziarz`,
+    # `booking` as `książka` - iPhone 13, 261204) or when the word is commoner
+    # than its lemma (`wedding`, `during`). `doing`, `seeing` stay verbs.
+    def own_first(t):
+        head = t[1][0]
+        if not head.endswith("ing"):
+            return False
+        pairs = [(h, g, lem) for (l, h, g), lem in form_lemma.items() if l == "en" and h == head] \
+            if head not in ing_forms else ing_forms[head]
+        for h, g, lem in pairs:
+            verb = re.search(r"(ć|c)( się)?$", g.split(",")[0].strip()) is not None
+            if not verb or en_rank.get(lem, 10**9) > en_rank.get(head, 10**9):
+                return True
+        return False
+    ing_forms = {}
+    for (l, h, g), lem in form_lemma.items():
+        if l == "en" and h.endswith("ing"):
+            ing_forms.setdefault(h, []).append((h, g, lem))
     words = [t for t in ranked if t[0] is not None and (t[1][0], t[2]) not in from_form["en"]]
     forms = [t for t in ranked if t[0] is not None and (t[1][0], t[2]) in from_form["en"]]
     gloss["en"] = [(k, g) for r, k, g in sorted(sorted(words, key=lambda t: t[0])[:EN_MAX_ENTRIES] + forms,
                                                 # a tie goes to the form: `are` is `być` before the unit `ar`
-                                                key=lambda t: (t[0], (t[1][0], t[2]) not in from_form["en"]))]
+                                                key=lambda t: (t[0], ((t[1][0], t[2]) not in from_form["en"]) != own_first(t)))]
     for l, rows in gloss.items():
         with open(os.path.join(OUT, f"gloss_{l}.tsv"), "w", encoding="utf-8", newline="\n") as f:
             rows = [(keys, g) for keys, g in rows if (keys[0], g) not in names[l]]

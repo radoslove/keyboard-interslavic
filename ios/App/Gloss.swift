@@ -11,6 +11,9 @@ import Foundation
 /// App only (11 MB, the extension's memory limit) and offline.
 enum Gloss {
     private static var tables: [String: [String: String]] = [:]
+    /// The further Polish glosses of a form of a language other than Polish
+    /// (`evening`: `wieczór`, then `równy`), for the way into a third language.
+    private static var more: [String: [String: [String]]] = [:]
     private static let lock = NSLock()
 
     static func url(_ lang: String) -> URL? { Bundle.main.url(forResource: "gloss_\(lang)", withExtension: "tsv") }
@@ -22,7 +25,7 @@ enum Gloss {
     static func table(_ lang: String) -> [String: String] {
         lock.lock(); defer { lock.unlock() }
         if let t = tables[lang] { return t }
-        var m: [String: String] = [:], folded: [String: String] = [:]
+        var m: [String: String] = [:], folded: [String: String] = [:], rest: [String: [String]] = [:]
         // Thai is a language to learn, not a keyboard one: its Polish -> Thai
         // rows are a file of their own (`tools/build_gloss_th.py`), read into
         // the Polish table, where every language meets.
@@ -39,7 +42,10 @@ enum Gloss {
                 let forms = line[..<tab].split(separator: " ").map(String.init)
                 for k in forms where !k.isEmpty {
                     // Polish: a form under several entries keeps all their translations.
-                    if let old = m[k] { if lang == "pl" { m[k] = old + "|" + v } } else { m[k] = v }
+                    if let old = m[k] {
+                        if lang == "pl" { m[k] = old + "|" + v }
+                        else if old != v, (rest[k]?.count ?? 0) < 3 { rest[k, default: []].append(v) }
+                    } else { m[k] = v }
                 }
                 // Without diacritics too (`duzy` finds `duży`); a real spelling wins.
                 for k in forms {
@@ -50,7 +56,23 @@ enum Gloss {
         }
         for (k, v) in folded where m[k] == nil { m[k] = v }
         tables[lang] = m
+        more[lang] = rest
         return m
+    }
+
+    /// [w] of [from] in [to] through Polish, where every language meets: the
+    /// first Polish gloss whose entry has a word in [to]. One gloss only was
+    /// tried before, so a word stayed untranslated wherever that gloss had no
+    /// word (`evening` -> `równy` has no Thai; iPhone 13, 261204).
+    static func through(_ from: String, _ w: String, to: String) -> String? {
+        let tFrom = table(from), tPl = table("pl")
+        guard let first = word(tFrom, w, from: from, to: "pl") else { return nil }
+        lock.lock(); let rest = more[from]?[w.lowercased()] ?? []; lock.unlock()
+        for pl in [first] + rest {
+            let ps = pieces(tPl, pl, from: "pl", to: to)
+            if !ps.contains(where: { !$0.1 && $0.0.contains { $0.isLetter } }) { return ps.map(\.0).joined() }
+        }
+        return nil
     }
 
     /// `duży` -> `duzy`, `Straße` -> `Strasse`, `ł` -> `l`.
@@ -106,6 +128,7 @@ enum Gloss {
         guard has(lang), let pl = word(table(lang), w, from: lang, to: "pl") else { return nil }
         if to == "pl" { return pl }
         if let g = word(table("pl"), pl, from: "pl", to: to) { return g }
+        if let g = through(lang, w, to: to) { return g }
         // `dom, budynek`: the first word of the Polish gloss.
         let first = pl.components(separatedBy: CharacterSet.letters.inverted).first { !$0.isEmpty } ?? ""
         return first.isEmpty || first == pl ? nil : word(table("pl"), first, from: "pl", to: to)

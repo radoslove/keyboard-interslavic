@@ -321,10 +321,13 @@ struct TryView: View {
     /// (owner 261122). A language with no way there keeps the text as it is.
     private var languages: [String] { (AppLangs.codes + [Self.thai]).sorted() }
 
-    /// Thai: translated and learned in the app, not a language of the keyboard
-    /// (it is typed with the system's Thai keyboard). Never written to the
-    /// keyboard's languages.
+    /// Thai: translated and learned in the app. It was a language of the box
+    /// only while the keyboard had no Thai layout ([thaiOnly]); the keyboard
+    /// writes Thai since 1737151, so its chip switches the keyboard as every
+    /// other language's does (owner 261204: "po przełączeniu na tajski został
+    /// czeski").
     private static let thai = "th"
+    private static let thaiOnly = false
 
     /// Long press: off the keyboard (owner 261122: "dodawać inne albo
     /// usuwać"). Not the language being written in, not the last one.
@@ -360,9 +363,9 @@ struct TryView: View {
         Diag.log("try_language", ["from": from, "to": l, "from_script": Self.raw(Self.chosen(from)),
                                   "letters": typed.filter(\.isLetter).count, "spaces": typed.filter { $0 == " " }.count,
                                   "keyboard": AppLangs.current])
-        appOnly = l == Self.thai ? l : nil
+        appOnly = l == Self.thai && Self.thaiOnly ? l : nil
         seenKeyboard = AppLangs.current
-        if l != Self.thai {
+        if !(l == Self.thai && Self.thaiOnly) {
             if !Gloss.enabled.contains(l) {
                 Shared.store.set(Gloss.enabled + [l], forKey: "languages")
                 show("⌨ ＋ \(l.uppercased())")
@@ -469,8 +472,6 @@ struct TryView: View {
     private static func translate(_ src: String, from: String, to: String) -> (String, [String: String]) {
         let direct = from == "pl" || to == "pl"
         let tFrom = Gloss.table(from)
-        let tPl = direct ? tFrom : Gloss.table("pl")
-        func hasLetter(_ s: String) -> Bool { s.contains { $0.isLetter } }
         let pieces: [(String, Bool)] = direct ? Gloss.pieces(tFrom, src, from: from, to: to)
             : Self.words(src).flatMap { w, isWord -> [(String, Bool)] in
                 // Word by word, so the TYPED word is at hand: when the Polish
@@ -478,18 +479,15 @@ struct TryView: View {
                 // Polish gloss stayed in its place (`a` typed in English came
                 // out as "pierwsza litera angielskiego alfabetu", owner 261203).
                 // A single letter is not a word to translate.
-                guard isWord, w.count > 1, let pl = Gloss.word(tFrom, w, from: from, to: "pl") else { return [(w, false)] }
-                let ps = Gloss.pieces(tPl, pl, from: "pl", to: to)
-                return ps.contains { !$0.1 && hasLetter($0.0) } ? [(w, false)] : ps
+                guard isWord, w.count > 1, var g = Gloss.through(from, w, to: to) else { return [(w, false)] }
+                if w.first!.isUppercase, from != "de" { g = g.prefix(1).uppercased() + g.dropFirst() }
+                return [(g, true)]
             }
         var found: [String: String] = [:]
         for w in src.components(separatedBy: CharacterSet.letters.inverted) where !w.isEmpty {
             let g: String?
             if direct { g = Gloss.word(tFrom, w, from: from, to: to) }
-            else if let pl = Gloss.word(tFrom, w, from: from, to: "pl") {
-                let ps = Gloss.pieces(tPl, pl, from: "pl", to: to)
-                g = ps.contains { !$0.1 && hasLetter($0.0) } ? nil : ps.map(\.0).joined()
-            } else { g = nil }
+            else { g = w.count > 1 ? Gloss.through(from, w, to: to) : nil }
             guard let g else { continue }
             let typed = from == "de" ? w : w.lowercased()
             if found[g.lowercased()] == nil { found[g.lowercased()] = typed }
@@ -578,7 +576,7 @@ struct TryView: View {
     private func restore(_ s: Snap) {
         ipaBefore = nil; pron = nil
         if s.lang != lang {
-            if s.lang == Self.thai { appOnly = s.lang }
+            if s.lang == Self.thai, Self.thaiOnly { appOnly = s.lang }
             else { appOnly = nil; Shared.store.set(s.lang, forKey: "language"); seenKeyboard = s.lang }
             lang = s.lang
         }

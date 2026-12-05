@@ -93,32 +93,37 @@ enum Ipa {
     ]
 
     /// Polish spelling for a Polish screen or a Polish phone, English otherwise.
+    static var polish: Bool { Ui.current == "pl" || Locale.preferredLanguages.contains { $0.hasPrefix("pl") } }
     static func plain(_ sign: String) -> String? {
         guard let p = plain[sign] else { return nil }
-        let polish = Ui.current == "pl" || Locale.preferredLanguages.contains { $0.hasPrefix("pl") }
         return polish ? p.0 : p.1
     }
 
-    private static func answer(_ sign: String, _ ex: [(String, String, String)]) -> String {
+    private static func answer(_ sign: String, _ ex: [(String, String, String)], sound: String) -> String {
         var prefer: [String] = []
         for l in [Ui.current, AppLangs.current, "pl", "en", "de", "fr", "es", "it"] where !prefer.contains(l) {
             prefer.append(l)
         }
         let sorted = ex.sorted { (prefer.firstIndex(of: $0.0) ?? 99) < (prefer.firstIndex(of: $1.0) ?? 99) }
         let words = sorted.prefix(3).map { "\($0.0): \($0.1) [\($0.2)]" }.joined(separator: " · ")
-        return [plain(sign) ?? "", words].filter { !$0.isEmpty }.joined(separator: " · ")
+        return [sound, words].filter { !$0.isEmpty }.joined(separator: " · ")
     }
 
     /// Cards: the sign on the front; on the back how it sounds in ordinary
     /// letters, then up to three words it sounds in - the screen's language
     /// first (`ʃ` -> "sz · pl: już [juʃ] · en: she [ʃɪ] · de: ...").
-    static var cards: [(String, String)] { signs.map { ($0.0, answer($0.0, $0.1)) } }
+    /// [sound] writes the sound of a sign in the letters of the script learned from.
+    static func cards(_ sound: (String) -> String) -> [(String, String)] {
+        signs.map { s in (s.0, answer(s.0, s.1, sound: sound(s.0))) }
+    }
 
     /// The answer of today for an IPA card taken earlier (its stored answer
     /// holds the bracketed word of an example).
     static func answer(_ sign: String, stored: String) -> String? {
         guard stored.contains("["), let s = signs.first(where: { $0.0 == sign }) else { return nil }
-        return answer(s.0, s.1)
+        // Ordinary letters taken in another script (runes -> IPA) stay in it.
+        let first = stored.components(separatedBy: " · ").first ?? ""
+        return answer(s.0, s.1, sound: Alphabets.written(first) ? first : plain(sign) ?? "")
     }
 
     /// The first example of a sign, to be heard: (language, word).

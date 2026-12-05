@@ -11,7 +11,8 @@ of that stage as cards, in the course's order.
                             so a greeting stays one card)
 
 Writes android-app/app/src/main/assets/learn_sets_th.tsv, a second table in
-the shape of learn_sets.tsv. Fails when two words of one language would be
+the shape of learn_sets.tsv, and course_th.tsv (stage, its signs, its words)
+for the typing course. Fails when two words of one language would be
 the same card, or a word uses a sign its stage has not given yet.
 
 Usage:  python tools/build_th_course_sets.py <path to kurs_th.json>
@@ -74,6 +75,25 @@ def main():
         sys.exit("\n".join(errors))
     with open(os.path.join(ASSETS, "learn_sets_th.tsv"), "w", encoding="utf-8", newline="\n") as f:
         f.write("\n".join(out) + "\n")
+    # The typing course of the app: every stage with its signs and ALL its
+    # words in the course's order (also the ones with no card), so the app
+    # and the site give the same signs and the same words to type.
+    # The keys: the keyboard's own table is the source, the course's copy
+    # must be the same, and the app draws its picture from what is written here.
+    import re
+    src = open(os.path.join(ROOT, "ios", "Keyboard", "Layout.swift"), encoding="utf-8").read()
+    layers = {}
+    for name, key in (("thaiBase", "base"), ("thaiUpper", "upper")):
+        m = re.search(r"static let %s = \[(.*?)\]\n" % name, src)
+        layers[key] = [bytes(x, "utf-8").decode("unicode_escape").encode("latin-1").decode("utf-8") if "\\" in x else x
+                       for x in re.findall(r'"((?:[^"\\]|\\.)*)"', m.group(1))]
+        if layers[key] != course["uklad"][key]:
+            sys.exit("the course's %s layer is not the keyboard's:\n%s\n%s" % (key, course["uklad"][key], layers[key]))
+    with open(os.path.join(ASSETS, "course_th.tsv"), "w", encoding="utf-8", newline="\n") as f:
+        for key in ("base", "upper"):
+            f.write("#%s\t%s\n" % (key, "\t".join(layers[key])))
+        for n, stage in enumerate(course["etapy"], 1):
+            f.write("%d\t%s\t%s\n" % (n, " ".join(stage["znaki"]), " ".join(w["th"] for w in stage["slowa"])))
     print("%d sets, %d words" % (sum(1 for l in out if "\t#\t" in l), len(used)))
 
 

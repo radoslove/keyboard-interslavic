@@ -5,7 +5,7 @@ thk01	k01_2	system	system	ระบบ	ra-bop
 thk01	k01_3	to wait	czekać	รอ	ro
 thk01	k01_4	to fight	walczyć	รบ	rop
 thk01	k01_5	to bake	piec	อบ	op
-thk01	k01_6	round	runda	รอบ	rop
+thk01	k01_6	round, cycle	runda, cykl	รอบ	rop
 thk02	#	Thai 2: ไ อั ค ว ด	Tajski 2: ไ อั ค ว ด
 thk02	k02_1	what	co	อะไร	a-rai
 thk02	k02_2	to receive	przyjąć	รับ	rap
@@ -47,7 +47,7 @@ thk06	k06_4	to use	używać	ใช้	chai
 thk06	k06_5	we	my	เรา	rao
 thk06	k06_6	to enter	wejść	เข้า	khao
 thk06	k06_7	Thai	tajski	ไทย	thai
-thk06	k06_8	occasion	raz	ครั้ง	khrang
+thk06	k06_8	one time, instance	raz	ครั้ง	khrang
 thk07	#	Thai 7: ต ล แ อิ อื	Tajski 7: ต ล แ อิ อื
 thk07	k07_1	and	i	และ	lae
 thk07	k07_2	or	lub	หรือ	rue
@@ -94,7 +94,7 @@ thk11	k11_6	culture	kultura	วัฒนธรรม	wat-tha-na-tham
 thk11	k11_7	fire, light	ogień, światło	ไฟ	fai
 thk11	k11_8	sky	niebo	ฟ้า	fa
 thk12	#	Thai 12: ฎ ฤ อ๊ ฮ อ๋	Tajski 12: ฎ ฤ อ๊ ฮ อ๋
-thk12	k12_1	law	prawo	กฎหมาย	kot-mai
+thk12	k12_1	law	prawo (ustawy)	กฎหมาย	kot-mai
 thk12	k12_2	English	angielski	อังกฤษ	ang-krit
 thk12	k12_3	behaviour	zachowanie	พฤติกรรม	phruet-ti-kam
 thk12	k12_4	theory	teoria	ทฤษฎี	thrit-sa-di
