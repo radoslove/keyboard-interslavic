@@ -531,7 +531,9 @@ struct LearnView: View {
         let all = Alphabets.scripts(Self.alphaSrc)
         let from = all.first { $0.name == alphaFrom } ?? all[0]
         // Untouched, the wheels stand on ABC -> IPA (owner 261205).
-        let to = all.first { $0.name == alphaTo } ?? (from != .ipa && all.contains(.ipa) ? .ipa : nil)
+        // ... while the app carries the recordings IPA is learned by; without
+        // them (a build that ships few sounds) the first other script.
+        let to = all.first { $0.name == alphaTo } ?? (from != .ipa && all.contains(.ipa) && Speak.hasSound("ʃ") ? .ipa : nil)
             ?? all.first { $0 != from } ?? all[0]
         return (all, from, to)
     }
@@ -1179,7 +1181,7 @@ struct LearnView: View {
     }
 
     private func gradeButton(_ card: Learn.Card, _ g: Int) -> some View {
-        Button { grade(card, g) } label: { Text(Ui.t("learn_g\(g)")).lineLimit(1) }
+        Button { grade(card, g) } label: { Text(Ui.t("learn_g\(g)")).lineLimit(1).minimumScaleFactor(0.75) }
             .buttonStyle(LookStyle(kind: g == 2 ? .accent : .plain))
             .accessibilityIdentifier("learn_g\(g)")
     }

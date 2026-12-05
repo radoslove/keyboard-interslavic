@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
-"""IPA sign recordings -> android-app/app/src/main/assets/ipa_sound_<code points>.m4a
+"""IPA sign recordings -> dictionary/ipa_sounds/ipa_sound_<code points>.m4a
 
-    python3 tools/build_ipa_sounds.py <folder with the .ogg/.oga files>
+    python3 tools/build_ipa_sounds.py <folder with the .ogg/.oga files> [--all]
+
+Every file is kept in dictionary/ipa_sounds/ (see its README: they are not
+MIT). Into the app's assets go only the recordings that may ship without an
+attribution screen - the public-domain ones of dictionary/ipa_sounds_credits.tsv;
+`--all` copies every file, for the day the app names its sources on screen.
 
 The files are the recordings of the IPA chart on Wikimedia Commons, named by
 the sign's code points (025b.ogg); authors and licences are listed in
@@ -9,10 +14,17 @@ dictionary/ipa_sounds_credits.tsv. A recording that says the sound more than
 once ("ga, aga") is cut to its first saying, so every sign is heard the same
 way (owner 261205). Needs ffmpeg.
 """
-import os, re, subprocess, sys
+import os, re, shutil, subprocess, sys
 
 src = sys.argv[1]
-out = os.path.join(os.path.dirname(__file__), "..", "android-app", "app", "src", "main", "assets")
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+out = os.path.join(ROOT, "dictionary", "ipa_sounds")
+ASSETS = os.path.join(ROOT, "android-app", "app", "src", "main", "assets")
+free = set()
+for line in open(os.path.join(ROOT, "dictionary", "ipa_sounds_credits.tsv"), encoding="utf-8"):
+    f = line.rstrip("\n").split("\t")
+    if not line.startswith("#") and len(f) >= 4 and (f[3] == "Public domain" or "--all" in sys.argv):
+        free.add(f[1])
 for f in sorted(os.listdir(src)):
     if not f.endswith((".ogg", ".oga")) or os.path.getsize(os.path.join(src, f)) == 0:
         continue
@@ -36,4 +48,6 @@ for f in sorted(os.listdir(src)):
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", p, "-ss", f"{a:.3f}", "-to", f"{cut:.3f}",
                     "-af", f"afade=t=out:st={max(cut - a - 0.05, 0):.3f}:d=0.05",
                     "-ac", "1", "-ar", "44100", "-c:a", "aac", "-b:a", "64k", dst], check=True)
+    if os.path.splitext(f)[0] in free:
+        shutil.copy(dst, ASSETS)
     print(f"{f}\t{dur:.2f}\t{a:.2f}-{cut:.2f}")

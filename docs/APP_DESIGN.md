@@ -89,3 +89,14 @@ only one does yet, `PLATFORM_PARITY.md` says so. Newest first.
   Glagolitic / ·−"): it is about the keyboard's language, not the screen's,
   and lists every alphabet the keyboard writes that language in, runes and
   Morse included.
+
+## Sounds and their licences
+
+- **The app ships only recordings it may ship without naming sources on
+  screen** (owner 261205: fewer sounds rather than a licence problem). The
+  IPA recordings from Wikimedia Commons are CC BY-SA; they stay in
+  `dictionary/ipa_sounds/` and come back into the app together with a screen
+  that names their authors, licences and the changes made to them. Until
+  then an IPA sign without a recording is silent and in no pass of cards,
+  a letter card has its IPA without a speaker, and a Thai vowel sign is read
+  by the system's voice.

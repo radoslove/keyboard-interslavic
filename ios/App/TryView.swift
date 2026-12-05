@@ -793,7 +793,8 @@ struct TryView: View {
                                     Speak.say(Self.toNative(ipaBefore ?? text, Self.chosen(lang), lang), lang)
                                 } label: {
                                     Image(systemName: "speaker.wave.2.fill").font(.title3).foregroundStyle(.secondary)
-                                        .frame(width: 30, height: 36)
+                                        .frame(width: 36, height: 44, alignment: .topLeading).padding(.top, 2)
+                                        .contentShape(Rectangle())
                                 }
                                 .buttonStyle(.plain).accessibilityIdentifier("try_speak")
                             }
@@ -812,6 +813,8 @@ struct TryView: View {
                                 } label: {
                                     Image(systemName: "xmark.circle.fill").font(.title2)
                                         .foregroundStyle(.secondary)
+                                        // A finger's worth to hit (layout review 261205: 22 pt).
+                                        .frame(width: 44, height: 44, alignment: .topTrailing).contentShape(Rectangle())
                                 }
                                 .buttonStyle(.plain)
                                 .accessibilityLabel("✕")
@@ -823,6 +826,7 @@ struct TryView: View {
                                 Button { undo() } label: {
                                     Image(systemName: "arrow.uturn.backward.circle.fill").font(.title2)
                                         .foregroundStyle(.secondary)
+                                        .frame(width: 44, height: 44, alignment: .topTrailing).contentShape(Rectangle())
                                 }
                                 .buttonStyle(.plain).accessibilityIdentifier("try_undo_box")
                             }
