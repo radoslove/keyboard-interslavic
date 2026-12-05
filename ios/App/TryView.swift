@@ -467,11 +467,48 @@ struct TryView: View {
         return out
     }
 
+    /// Thai is written without spaces: a run of Thai that is no entry itself
+    /// is cut into the longest entries, left to right, a space between them
+    /// (`โต๊ะทำงาน` = `โต๊ะ` + `ทำงาน`; iPhone 13, 261205: the whole run found
+    /// nothing). What no entry covers stays together as typed.
+    private static func cutThai(_ text: String, _ table: [String: String]) -> String {
+        func isThai(_ c: Character) -> Bool { c.unicodeScalars.allSatisfy { (0x0E00...0x0E7F).contains($0.value) } }
+        var out = "", run: [Character] = []
+        func flush() {
+            guard !run.isEmpty else { return }
+            defer { run = [] }
+            if table[String(run)] != nil { out += String(run); return }
+            var parts: [String] = [], rest = "", i = 0
+            while i < run.count {
+                var n = min(run.count - i, 12), hit = false
+                while n >= 1 {
+                    let piece = String(run[i..<(i + n)])
+                    // One sign alone is a word only next to another word.
+                    if table[piece] != nil, n > 1 || piece.unicodeScalars.count > 1 {
+                        if !rest.isEmpty { parts.append(rest); rest = "" }
+                        parts.append(piece); i += n; hit = true
+                        break
+                    }
+                    n -= 1
+                }
+                if !hit { rest.append(run[i]); i += 1 }
+            }
+            if !rest.isEmpty { parts.append(rest) }
+            out += parts.joined(separator: " ")
+        }
+        for ch in text {
+            if isThai(ch) { run.append(ch) } else { flush(); out.append(ch) }
+        }
+        flush()
+        return out
+    }
+
     /// [src] (gloss form of [from]) word by word into [to]; words with no
     /// gloss stay as typed. Off the main thread: the tables are large.
     private static func translate(_ src: String, from: String, to: String) -> (String, [String: String]) {
         let direct = from == "pl" || to == "pl"
         let tFrom = Gloss.table(from)
+        let src = from == thai ? cutThai(src, tFrom) : src
         let pieces: [(String, Bool)] = direct ? Gloss.pieces(tFrom, src, from: from, to: to)
             : Self.words(src).flatMap { w, isWord -> [(String, Bool)] in
                 // Word by word, so the TYPED word is at hand: when the Polish
@@ -698,7 +735,15 @@ struct TryView: View {
         let on = pron ?? Self.face(Self.chosen(lang), lang)
         return ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 6) {
-                ForEach(Self.six + [.thai] + (lang == Self.thai ? [.tones] : []) + [.ipa], id: \.self) { c in
+                // Thai: its own script and its two readings first in sight, without
+                // Cyrillic, Glagolitic and runes to scroll past (owner 261205).
+                let row: [Scripts.Choice] = lang == Self.thai
+                    ? [.thai, .tones, .ipa, .script(.latin), .morse]
+                    // Any other language: the scripts it is written in, and IPA -
+                    // none it cannot be written in (owner 261205, in place of
+                    // "every chip within reach" of 261129).
+                    : (lang == "sla" ? Self.six : Self.six.filter(Scripts.choices(lang).contains)) + [.ipa]
+                ForEach(row, id: \.self) { c in
                     chip(c.name, id: Self.testId(c), on: c == on, shade: c == on ? 1 : 0.55) { tapScript(c) }
                 }
             }
@@ -726,6 +771,22 @@ struct TryView: View {
                     }
                         .frame(minHeight: 120, alignment: .topLeading)
                         .padding(.trailing, text.isEmpty ? 0 : 34)
+                        // The speaker stands before the text, away from ✕ (owner 261205:
+                        // ✕ was hit in its place and the translation was gone).
+                        .padding(.leading, text.isEmpty || !Speak.can(lang) ? 0 : 36)
+                        .overlay(alignment: .topLeading) {
+                            if !text.isEmpty, !busy, Speak.can(lang) {
+                                Button {
+                                    // The box keeps the pronunciation it shows (owner 261205:
+                                    // heard while reading IPA, not thrown back to Thai).
+                                    Speak.say(Self.toNative(ipaBefore ?? text, Self.chosen(lang), lang), lang)
+                                } label: {
+                                    Image(systemName: "speaker.wave.2.fill").font(.title3).foregroundStyle(.secondary)
+                                        .frame(width: 30, height: 36)
+                                }
+                                .buttonStyle(.plain).accessibilityIdentifier("try_speak")
+                            }
+                        }
                         .overlay(alignment: .topTrailing) {
                             if busy { ProgressView() }
                             else if !text.isEmpty {
@@ -743,16 +804,16 @@ struct TryView: View {
                                 }
                                 .buttonStyle(.plain)
                                 .accessibilityLabel("✕")
-                                if Speak.can(lang) {
-                                    Button {
-                                        leaveIpa()
-                                        Speak.say(Self.toNative(text, Self.chosen(lang), lang), lang)
-                                    } label: {
-                                        Image(systemName: "speaker.wave.2.fill").font(.title3).foregroundStyle(.secondary)
-                                    }
-                                    .buttonStyle(.plain).accessibilityIdentifier("try_speak")
                                 }
+                            } else if !undoStack.isEmpty {
+                                // An emptied box offers its text back where ✕ stood: the row
+                                // of arrows below is under the keyboard (owner 261205: ✕ hit
+                                // instead of the speaker, the translation gone).
+                                Button { undo() } label: {
+                                    Image(systemName: "arrow.uturn.backward.circle.fill").font(.title2)
+                                        .foregroundStyle(.secondary)
                                 }
+                                .buttonStyle(.plain).accessibilityIdentifier("try_undo_box")
                             }
                         }
                     // Back and forward over what the chips and ✕ did to the box (owner

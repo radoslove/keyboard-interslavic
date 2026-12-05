@@ -149,8 +149,23 @@ enum Gloss {
             }
             return nil
         }
-        return t[low] ?? t[fold(low)]
+        if let v = t[low] ?? t[fold(low)] { return v }
+        // These tables hold dictionary forms only: an inflected word finds its
+        // entry by its ending (`raskt` -> `rask`, `houses` -> `house`,
+        // `making` -> `make`), longest ending first (owner 261205).
+        for e in endings[from] ?? [] where low.count > e.count + 2 && low.hasSuffix(e) {
+            let stem = String(low.dropLast(e.count))
+            if let v = t[stem] ?? t[stem + "e"] { return v }
+        }
+        return nil
     }
+
+    private static let endings: [String: [String]] = [
+        "nb": ["ene", "ane", "ere", "est", "er", "en", "et", "te", "e", "t", "a", "s"],
+        "en": ["ing", "ies", "es", "ed", "’s", "'s", "s", "d"],
+        "nl": ["en", "er", "st", "e", "s", "t"],
+        "es": ["es", "s"], "fr": ["es", "s", "e"], "it": ["i", "e"], "ro": ["ul", "le", "a"],
+    ]
 
     /// One gloss for [word] in [to], or nil.
     static func word(_ t: [String: String], _ word: String, from: String, to: String) -> String? {

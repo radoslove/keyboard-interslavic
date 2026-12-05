@@ -1,0 +1,35 @@
+# The words of the Thai typing course cut into syllables, as written.
+# word <tab> pieces, space between. A piece followed by *2 covers two
+# syllables of the reading: one letter ends the first and starts the second
+# (ฐ in รัฐบาล). Words of one syllable are not listed.
+# Cut by a model against the reading (IPA of the English Wiktionary); not
+# yet confirmed by a reader of Thai.
+ระบบ	ระ บบ
+อะไร	อะ ไร
+ระดับ	ระ ดับ
+ครอบครัว	ครอบ ครัว
+สวัสดี	ส วัส ดี
+ขอบคุณ	ขอบ คุณ
+ขอโทษ	ขอ โทษ
+เวลา	เว ลา
+ประเทศ	ประ เทศ
+สามารถ	สา มารถ
+ปัญหา	ปัญ หา
+สำคัญ	สำ คัญ
+ภาษา	ภา ษา
+เศรษฐกิจ	เศรษ ฐ กิจ
+รัฐบาล	รัฐ*2 บาล
+ปฏิบัติ	ป ฏิ บัติ
+วัฒนธรรม	วัฒ*2 น ธรรม
+กฎหมาย	กฎ หมาย
+อังกฤษ	อัง กฤษ
+พฤติกรรม	พฤติ*2 กรรม
+ทฤษฎี	ทฤษ*2 ฎี
+กระเป๋า	กระ เป๋า
+ผลิตภัณฑ์	ผ ลิต*2 ภัณฑ์
+กีฬา	กี ฬา
+โฆษณา	โฆษ*2 ณา
+นาฬิกา	นา ฬิ กา
+กฎเกณฑ์	กฎ เกณฑ์
+พิพิธภัณฑ์	พิ พิธ*2 ภัณฑ์
+นักกีฬา	นัก กี ฬา

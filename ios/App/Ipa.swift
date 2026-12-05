@@ -105,6 +105,11 @@ enum Ipa {
             prefer.append(l)
         }
         let sorted = ex.sorted { (prefer.firstIndex(of: $0.0) ?? 99) < (prefer.firstIndex(of: $1.0) ?? 99) }
+        // A sign with a recording of its own is answered by the sound, heard
+        // when the card turns; words stand only where there is no recording
+        // (owner 261205: `ʀ` answered with "de: Anfrage").
+        // No word at all (owner 261205, twice): a sign is its sound.
+        return sound
         let words = sorted.prefix(3).map { "\($0.0): \($0.1) [\($0.2)]" }.joined(separator: " · ")
         return [sound, words].filter { !$0.isEmpty }.joined(separator: " · ")
     }
@@ -120,10 +125,12 @@ enum Ipa {
     /// The answer of today for an IPA card taken earlier (its stored answer
     /// holds the bracketed word of an example).
     static func answer(_ sign: String, stored: String) -> String? {
-        guard stored.contains("["), let s = signs.first(where: { $0.0 == sign }) else { return nil }
+        guard stored.contains("[") else { return nil }
+        // A card of a sign the list no longer has still showed its old words.
+        guard let s = signs.first(where: { $0.0 == sign }) else { return "" }
         // Ordinary letters taken in another script (runes -> IPA) stay in it.
         let first = stored.components(separatedBy: " · ").first ?? ""
-        return answer(s.0, s.1, sound: Alphabets.written(first) ? first : plain(sign) ?? "")
+        return answer(s.0, s.1, sound: Alphabets.written(first) ? first : "")
     }
 
     /// The first example of a sign, to be heard: (language, word).
@@ -131,7 +138,10 @@ enum Ipa {
         guard let s = signs.first(where: { $0.0 == sign }) else { return nil }
         var prefer: [String] = []
         for l in [Ui.current, AppLangs.current, "pl", "en", "de", "fr", "es", "it"] where !prefer.contains(l) { prefer.append(l) }
-        let e = s.1.min { (prefer.firstIndex(of: $0.0) ?? 99) < (prefer.firstIndex(of: $1.0) ?? 99) }
+        // Only a word the phone has a voice for: one in a language without
+        // a voice was a silent tap.
+        let e = s.1.filter { Speak.can($0.0) }
+            .min { (prefer.firstIndex(of: $0.0) ?? 99) < (prefer.firstIndex(of: $1.0) ?? 99) }
         return e.map { ($0.0, $0.1) }
     }
 }

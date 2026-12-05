@@ -77,7 +77,17 @@ struct LearnView: View {
     /// wheels for a UI test (a wheel cannot be turned to a name from outside).
     @State private var alphaFrom: String? = UserDefaults.standard.string(forKey: "uitest_alpha_from")
     @State private var showLetters = false
-    private struct TypingOpen: Identifiable { let id = UUID() }
+    private struct TypingOpen: Identifiable { let id = UUID(); var review = false }
+    /// The third thing to learn, beside words and alphabets: typing a script
+    /// on the keyboard. Chosen like the other two, started by Review and
+    /// Study (owner 261205: not opened by the tap itself).
+    @State private var typingMode = UserDefaults.standard.bool(forKey: "learn_typing_mode")
+    @State private var course = Course.load()
+    private func setTyping(_ on: Bool) {
+        typingMode = on
+        UserDefaults.standard.set(on, forKey: "learn_typing_mode")
+        if on { stopPass(); course = Course.load() }
+    }
     @State private var typingCourse: TypingOpen? = UserDefaults.standard.bool(forKey: "uitest_typing") ? TypingOpen() : nil
     /// The tab shows words (false) or alphabets (true); kept between launches.
     @State private var alphaMode = UserDefaults.standard.bool(forKey: "learn_alpha_mode")
@@ -85,10 +95,17 @@ struct LearnView: View {
     @State private var newWord = ""
     @State private var editing: Learn.Card?
     @State private var toast: String?
+    /// The wheels answer at once again (owner 261205, later the same day:
+    /// on a tile of their own they are expected to turn). The sleep is kept
+    /// behind this one value.
+    @State private var wheelsAwake = true
+    @State private var wakeTick = 0
     @Environment(\.scenePhase) private var phase
     /// Wiktionary glosses already looked up ("" = none), `lang\tword` -> gloss.
     @State private var glosses: [String: String] = [:]
     @State private var looking = false
+    /// Cards whose stored answer is the dictionary's word in another language.
+    @State private var stale = Set<String>()
     private static let paceLearning = 3, paceEvery = 8, paceSlower = 4
     private static let paceBack0 = 2, paceBack1 = 5, paceRest = 4
     /// Morse taught by families: dots, dashes, a dash added, their mirrors, the rest.
@@ -102,21 +119,39 @@ struct LearnView: View {
         if let t = Sets.live(lang, word, own: own, to: Sets.target(lang)) { return t }
         if let t = Thai.answer(word, stored: own) { return t }
         if lang == Self.alphaSrc, let t = Ipa.answer(word, stored: own) { return t }
-        if !own.isEmpty { return own }
+        // A set's translation into another language (the card was taken with
+        // Thai on the right wheel, German is there now) is not shown in its
+        // place: the dictionary is asked instead (owner 261205).
+        // The same for a word taken from ✎: its stored answer is the
+        // dictionary's, in the language that was on the right wheel then
+        // (`coś` -> `noe` came up while learning German, owner 261205).
+        // One the learner wrote stays, whatever the wheel says.
+        if !own.isEmpty, !Sets.given(lang, word, own),
+           !(stale.contains(Learn.key(lang, word)) && !(glosses[Learn.key(lang, word)] ?? "").isEmpty) { return own }
         let g = glosses[Learn.key(lang, word)] ?? ""
         return g.isEmpty ? nil : g
     }
 
     /// Look up every gloss not looked up yet, once, off the main thread.
     private func lookUp() {
-        let want = cards.filter { $0.tr.isEmpty }.map { ($0.lang, $0.word) } + mine.map { (lang, $0) }
+        let own = Dictionary(cards.filter { !Self.isAlphabet($0) && !$0.tr.isEmpty }.map { ($0.id, $0.tr) }, uniquingKeysWith: { a, _ in a })
+        let want = cards.filter { !Self.isAlphabet($0) }.map { ($0.lang, $0.word) } + mine.map { (lang, $0) }
         let missing = want.filter { glosses[Learn.key($0.0, $0.1)] == nil }
             .map { ($0.0, $0.1, Sets.target($0.0)) }
+        let others = Array(Set(Gloss.enabled + ["pl", "en"]))
         guard !missing.isEmpty, !looking else { return }
         looking = true
         DispatchQueue.global(qos: .userInitiated).async {
             let found = missing.map { (Learn.key($0.0, $0.1), Gloss.lookup($0.0, $0.1, to: $0.2) ?? "") }
+            // A stored answer that is the dictionary's word in another language.
+            var old = Set<String>(), fresh = Set<String>()
+            for (m, f) in zip(missing, found) {
+                guard let tr = own[f.0], !f.1.isEmpty, tr != f.1 else { fresh.insert(f.0); continue }
+                if others.contains(where: { $0 != m.0 && $0 != m.2 && Gloss.lookup(m.0, m.1, to: $0) == tr }) { old.insert(f.0) }
+                else { fresh.insert(f.0) }
+            }
             DispatchQueue.main.async {
+                stale.subtract(fresh); stale.formUnion(old)
                 for (k, v) in found { glosses[k] = v }
                 looking = false
             }
@@ -129,6 +164,7 @@ struct LearnView: View {
         // Read once here, not on every redraw (owner 261121: the tab took long to come up).
         allCards = Learn.cards(order: AppLangs.codes)
         thaiOpen = Course.openSigns()
+        course = Course.load()
         cards = allCards.filter { $0.lang == lang || Self.isAlphabet($0) }
         mine = Shared.userWords(lang).sorted()
         // A pair on the wheels stays chosen while it has no cards yet (＋ is right there).
@@ -157,7 +193,10 @@ struct LearnView: View {
     /// English) is in no pass; it stays in the word list, where a translation
     /// can be given (owner 261203: "żeby się stare nie pokazywały").
     private func answerless(_ c: Learn.Card) -> Bool {
-        !Self.isAlphabet(c) && c.tr.isEmpty && glosses[c.id] == "" && trOf(c.lang, c.word) == nil
+        // An IPA sign with no recording (a stress mark, a nasal vowel) has
+        // nothing to answer with since no word stands for a sign.
+        if c.cat.hasSuffix(" → " + Ipa.label) { return !Speak.hasSound(c.word) }
+        return !Self.isAlphabet(c) && (c.tr.isEmpty || Sets.given(c.lang, c.word, c.tr)) && glosses[c.id] == "" && trOf(c.lang, c.word) == nil
     }
     private var passable: [Learn.Card] { shown.filter { !answerless($0) } }
 
@@ -271,7 +310,11 @@ struct LearnView: View {
         if ui != "isv", l != "isv", l != "sla" {
             n = Locale(identifier: ui == "sr" ? "sr-Latn" : ui).localizedString(forLanguageCode: l)
         }
-        let s = n ?? AppLangs.name(l)
+        var s = n ?? AppLangs.name(l)
+        // "Norwegian", while there is one Norwegian here (owner 261205: the
+        // wheel had no room for "Norwegian Bokmål").
+        if l == "nb", let no = Locale(identifier: ui == "sr" ? "sr-Latn" : ui).localizedString(forLanguageCode: "no"),
+           ui != "isv" { s = no }
         return s.prefix(1).uppercased() + s.dropFirst()
     }
 
@@ -345,7 +388,7 @@ struct LearnView: View {
     private func swapSides(_ other: String) {
         let was = lang
         guard other != was else { return }
-        UserDefaults.standard.set(was, forKey: "learn_target_" + other)
+        UserDefaults.standard.set(was, forKey: "learn_target")
         glosses = glosses.filter { !$0.key.hasPrefix(other + "\t") }
         switchTo(other)
     }
@@ -370,21 +413,35 @@ struct LearnView: View {
             wheel(lang, ls, { l in
                 let n = allCards.filter { $0.lang == l && !Self.isAlphabet($0) }.count
                 return short(l) + (n > 0 ? " (\(n))" : "")
-            }) { $0 == trNow ? swapSides(trNow) : switchTo($0) }
+            }) { wake(); $0 == trNow ? swapSides(trNow) : switchTo($0) }
+            .allowsHitTesting(wheelsAwake)
             // The two sides change places: the language learned through becomes
             // the one learned (owner 261202).
             Button("⇄") { swapSides(trNow) }
             .buttonStyle(.borderless).accessibilityIdentifier("learn_swap")
             wheel(trNow, trs, short) { to in
-                guard to != trNow else { return }
-                if to == lang { swapSides(trNow); return }
-                UserDefaults.standard.set(to, forKey: "learn_target_" + lang)
+                wake()
+                // The language learned is not chosen on the right wheel: passing
+                // over it there swapped the sides and another language's cards
+                // came up (owner 261205: `gute Nacht` under English -> Spanish).
+                guard to != trNow, to != lang else { return }
+                UserDefaults.standard.set(to, forKey: "learn_target")
                 if lang == "pl" { UserDefaults.standard.set(to, forKey: "gloss_target_pl") }
                 // Looked-up translations were into the old language.
                 glosses = glosses.filter { !$0.key.hasPrefix(lang + "\t") }
                 reload()
             }
+            .allowsHitTesting(wheelsAwake)
         }
+        // Asleep until tapped, as the alphabet wheels (owner 261205).
+        // A tile of its own, as a button has (owner 261205: dimmed, the wheels
+        // looked switched off): a tap there is expected to do something.
+        .background(Look.surface, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous)
+            .strokeBorder(Look.edge, lineWidth: 1).allowsHitTesting(false))
+        .contentShape(Rectangle())
+        .onTapGesture { wake() }
+        .accessibilityIdentifier("learn_lang_wheels")
     }
 
     /// A topic as a tile: its name, under it the cards due and in all; a ready
@@ -459,13 +516,19 @@ struct LearnView: View {
         .frame(height: 180).clipped()
     }
 
+    private func wake() {
+        wheelsAwake = true
+    }
+
     /// The pair the wheels show now. Both wheels hold every script (owner
     /// 261121, Android): a right wheel without the left one's script shifted
     /// under the finger when the left one turned, and runes -> Latin landed on Morse.
     private var wheelPair: (all: [Scripts.Choice], from: Scripts.Choice, to: Scripts.Choice) {
         let all = Alphabets.scripts(Self.alphaSrc)
         let from = all.first { $0.name == alphaFrom } ?? all[0]
-        let to = all.first { $0.name == alphaTo } ?? all.first { $0 != from } ?? all[0]
+        // Untouched, the wheels stand on ABC -> IPA (owner 261205).
+        let to = all.first { $0.name == alphaTo } ?? (from != .ipa && all.contains(.ipa) ? .ipa : nil)
+            ?? all.first { $0 != from } ?? all[0]
         return (all, from, to)
     }
 
@@ -476,19 +539,31 @@ struct LearnView: View {
         let alpha = cards.filter(Self.isAlphabet)
         // With every alphabet chosen, the wheels are not what is studied.
         let everyOn = filter == Self.allAlpha && !alpha.isEmpty
+        // The wheels turn only after a tap on them (owner 261205: a finger
+        // scrolling the page caught the right wheel and changed the alphabet).
+        // Asleep they pass every touch to the page; a few seconds after the
+        // last turn they sleep again.
         HStack(spacing: 0) {
             wheel(w.from, w.all, { $0.name }) { f in
                 if alphaTo == nil { alphaTo = w.to.name }
                 alphaFrom = f.name
-                followWheels()
+                followWheels(); wake()
             }
+            .allowsHitTesting(wheelsAwake)
             Text("→").foregroundStyle(.secondary)
             wheel(w.to, w.all, { t in t.name }) { t in
                 alphaFrom = w.from.name; alphaTo = t.name
-                followWheels()
+                followWheels(); wake()
             }
+            .allowsHitTesting(wheelsAwake)
         }
         .opacity(everyOn ? 0.45 : 1)
+        .background(Look.surface, in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+        .overlay(RoundedRectangle(cornerRadius: 14, style: .continuous)
+            .strokeBorder(Look.edge, lineWidth: 1).allowsHitTesting(false))
+        .contentShape(Rectangle())
+        .onTapGesture { wake() }
+        .accessibilityIdentifier("learn_wheels")
         // No ＋ button (owner 261203): the pair is named in the header above,
         // and Review or Study takes a pair not taken yet.
         if w.from == w.to {
@@ -578,7 +653,7 @@ struct LearnView: View {
                                 Button {
                                     // A sign of the Thai or IPA sheet is heard on a tap.
                                     if target == .thai { Speak.say(p.0, "th") }
-                                    else if target == .ipa, let (l, w) = Ipa.example(p.0) { Speak.say(w, l) }
+                                    else if target == .ipa { Speak.sound(p.0) }
                                 } label: {
                                 VStack(spacing: 2) {
                                     Text(p.0).font(.system(size: morse ? 20 : runes ? 36 : 30, weight: morse ? .bold : .regular,
@@ -588,9 +663,19 @@ struct LearnView: View {
                                     // IPA answers are "pl: już [juʃ] · en: ...": the word alone.
                                     // IPA: how the sign sounds in ordinary letters; the word it is
                                     // heard in plays on the tap, it is not printed here.
+                                    // Learned from Latin letters, an IPA sign has no letters under it
+                                    // (owner 261205: `e/y`, `a/e` read like translations): a speaker
+                                    // where the sign has a recording of its sound alone - no word is
+                                    // played for it (owner 261205: "wymowa tych dźwięków a nie wyrazy").
+                                    if target == .ipa, from == .script(.latin) || to == .script(.latin) || from == .thai || from == .tones || from == .ipa {
+                                        Image(systemName: "speaker.wave.2.fill").font(.system(size: 11))
+                                            .foregroundStyle(Look.muted).frame(height: 18)
+                                            .opacity(Speak.hasSound(p.0) ? 0.7 : 0)
+                                    } else {
                                     Text(Self.underSign(p, target, to == .script(.latin) ? to : from))
                                         .font(.system(size: small ? 15 : 20)).foregroundStyle(Look.muted)
                                         .lineLimit(1).minimumScaleFactor(0.6)
+                                    }
                                 }
                                 .frame(maxWidth: .infinity)
                                 }
@@ -639,18 +724,38 @@ struct LearnView: View {
         // alphabets' button was cut to "ABC  А..." at the largest text size).
         FitRow {
             ForEach([false, true], id: \.self) { on in
-                Button { if alphaMode != on { setMode(on) } } label: {
-                    Text(on ? "ABC А Ⰰ ᚠ ·− ก" : Ui.t("learn_words")).lineLimit(1).minimumScaleFactor(0.7)
+                Button { if typingMode { setTyping(false); setMode(on) } else if alphaMode != on { setMode(on) } } label: {
+                    Text(on ? "А Ⰰ ᚠ ·− ก" : Ui.t("learn_words")).lineLimit(1).minimumScaleFactor(0.7)
                 }
-                .buttonStyle(LookStyle(kind: alphaMode == on ? .chosen : .plain))
+                .buttonStyle(LookStyle(kind: !typingMode && alphaMode == on ? .chosen : .plain))
                 .accessibilityIdentifier(on ? "learn_mode_alpha" : "learn_mode_words")
             }
             // The typing course: a script learned on the keyboard, stage by
             // stage (owner 261204). Thai is the only one so far.
             if !Course.thai.isEmpty {
-                Button { typingCourse = TypingOpen() } label: { Text("⌨ ก").lineLimit(1) }
-                    .buttonStyle(LookStyle(kind: .plain))
+                Button { if !typingMode { setTyping(true) } } label: { Text("⌨").lineLimit(1) }
+                    .buttonStyle(LookStyle(kind: typingMode ? .chosen : .plain))
                     .accessibilityIdentifier("learn_mode_typing")
+            }
+        }
+    }
+
+    /// The stages of the typing course as tiles: the one chosen is the one
+    /// Study opens.
+    private var stageGrid: some View {
+        LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: 8) {
+            ForEach(Course.thai.indices, id: \.self) { i in
+                Button {
+                    course.etap = i
+                    Course.save(course)
+                    thaiOpen = Course.openSigns()
+                } label: {
+                    Text("\(i + 1)\(Course.stageDone(course, i) ? " ✓" : "")  " + Course.thai[i].signs.map(Course.shown).joined(separator: " "))
+                        .font(.subheadline.weight(i == course.etap ? .bold : .regular)).lineLimit(1).minimumScaleFactor(0.7)
+                        .frame(maxWidth: .infinity, minHeight: 36)
+                }
+                .buttonStyle(LookStyle(kind: i == course.etap ? .chosen : .plain))
+                .accessibilityIdentifier("learn_stage_\(i + 1)")
             }
         }
     }
@@ -667,12 +772,20 @@ struct LearnView: View {
                     Section { cardBox }
                 } else {
                 Section {
-                    dueLine
+                    if typingMode {
+                        Text("⌨ \(course.etap + 1) · " + Course.thai[min(course.etap, Course.thai.count - 1)].signs.map(Course.shown).joined(separator: " ")).bold()
+                    } else { dueLine }
                     cardBox
                 }
                 .listRowSeparator(.hidden)
 
-                if alphaMode {
+                if typingMode {
+                    Section {
+                        modeRow
+                        stageGrid
+                    }
+                    .listRowSeparator(.hidden)
+                } else if alphaMode {
                     Section {
                         if !cards.contains(where: Self.isAlphabet) { small(Ui.body("learn_alpha_body")) }
                         // Only while 🎓 is shown: a wheel is a UIKit view that keeps
@@ -779,7 +892,7 @@ struct LearnView: View {
             }
             .onChange(of: active) { if $0 { reload() } }
             .onChange(of: phase) { if $0 == .active { reload() } }
-            .fullScreenCover(item: $typingCourse, onDismiss: reload) { _ in TypingCourseView() }
+            .fullScreenCover(item: $typingCourse, onDismiss: reload) { o in TypingCourseView(review: o.review) }
             .sheet(item: $editing) { c in
                 CardEditor(card: c, offered: c.tr.isEmpty ? trOf(c.lang, c.word) : nil,
                            categories: Learn.categories(cards.filter { $0.lang == lang })) { saved in
@@ -886,8 +999,10 @@ struct LearnView: View {
                     pronLine(card.word, card.lang)
                 } else if card.cat.hasSuffix(Thai.label), Speak.can("th") {
                     speaker(card.word, "th")
-                } else if card.cat.hasSuffix(Ipa.label), let (l, w) = Ipa.example(card.word), Speak.can(l) {
-                    speaker(w, l)
+                } else if card.cat.hasSuffix(Ipa.label), Speak.hasSound(card.word) {
+                    // The sound alone, not a word it is in (owner 261205).
+                    Button { Speak.sound(card.word) } label: { Image(systemName: "speaker.wave.2.fill") }
+                        .buttonStyle(.bordered).accessibilityIdentifier("learn_speak")
                 }
                 if !revealed {
                     // A hint before the answer, as in Anki (owner 261202): the
@@ -900,13 +1015,35 @@ struct LearnView: View {
                                 .accessibilityIdentifier("learn_hint")
                         }
                     }
-                    Button(Ui.t("learn_show")) { revealed = true }.buttonStyle(LookStyle(kind: .accent))
+                    Button(Ui.t("learn_show")) {
+                        revealed = true
+                        // The answer is heard as it is shown (owner 261205): the
+                        // sound of an IPA sign, a Thai sign, the word's translation.
+                        if card.cat.hasSuffix(Ipa.label) { Speak.sound(card.word) }
+                        else if card.cat.hasSuffix(Thai.label) { Speak.say(card.word, "th") }
+                        else if !alphabet, let tr = trOf(card.lang, card.word, own: card.tr) {
+                            Speak.say(tr, Sets.target(card.lang))
+                        }
+                    }.buttonStyle(LookStyle(kind: .accent))
                 } else {
                     // The back: the translation first (what is checked), the word
                     // as normally written under it when it was read in another script.
                     if let tr = trOf(card.lang, card.word, own: card.tr) {
                         Text(tr).font(.title2).multilineTextAlignment(.center)
                         if !alphabet { pronLine(tr, Sets.target(card.lang)) }
+                        // A letter learned in another script is heard too, with
+                        // its sound in IPA (owner 261205: Glagolitic and Cyrillic
+                        // had the Latin letter alone).
+                        else if let ipa = Alphabets.letterSound(tr) ?? Alphabets.letterSound(card.word) {
+                            HStack(spacing: 10) {
+                                Text("[\(ipa)]").foregroundStyle(Look.muted)
+                                if Speak.hasSound(ipa) {
+                                    Button { Speak.sound(ipa) } label: { Image(systemName: "speaker.wave.2.fill") }
+                                        .buttonStyle(.bordered).accessibilityIdentifier("learn_letter_speak")
+                                }
+                            }
+                            .font(.title3)
+                        }
                         if card.tr.isEmpty {
                             Text("Wiktionary · CC BY-SA 4.0").font(.caption2).foregroundStyle(.secondary)
                         }
@@ -942,8 +1079,14 @@ struct LearnView: View {
             // Both always answer a tap (owner 261127: "aktywne mają być"):
             // see `begin`.
             FitRow {
+                // Typing: a lesson not begun has nothing to review, so only
+                // Study answers there (owner 261205).
+                // The same for words and alphabets with no card taken yet: there
+                // is something to review only after Study (owner 261205).
+                let noReview = typingMode ? Course.typedWords(course, course.etap).isEmpty : passable.isEmpty
                 Button { begin(study: false) } label: { Text(Ui.t("learn_start")).lineLimit(1) }
-                    .buttonStyle(LookStyle(kind: .accent))
+                    .buttonStyle(LookStyle(kind: noReview ? .plain : .accent))
+                    .disabled(noReview).opacity(noReview ? 0.35 : 1)
                     .accessibilityIdentifier("learn_start")
                 Button { begin(study: true) } label: { Text(Ui.t("learn_study")).lineLimit(1) }
                     .buttonStyle(LookStyle(kind: .plain))
@@ -960,6 +1103,12 @@ struct LearnView: View {
     /// - study with every card known today goes through them all again;
     /// - review with nothing due says so.
     private func begin(study: Bool) {
+        // Typing: study opens the stage chosen, review the words typed before.
+        if typingMode {
+            if !study, Course.typedWords(course, course.etap).isEmpty { return }
+            typingCourse = TypingOpen(review: !study)
+            return
+        }
         var pool = passable
         if pool.isEmpty, alphaMode, filter != Self.allAlpha {
             let w = wheelPair
@@ -967,7 +1116,7 @@ struct LearnView: View {
             let pairs = Alphabets.pair(Self.alphaSrc, w.from, w.to)
             if !pairs.isEmpty {
                 take(name, pairs, from: Self.alphaSrc)
-                pool = Learn.cards(order: AppLangs.codes).filter { $0.cat == name && inPortion($0) }
+                pool = Learn.cards(order: AppLangs.codes).filter { $0.cat == name && inPortion($0) && !answerless($0) }
             }
         }
         // The same for words: a language with no card yet takes its first
@@ -1011,7 +1160,7 @@ struct LearnView: View {
 
     private func gradeButton(_ card: Learn.Card, _ g: Int) -> some View {
         Button { grade(card, g) } label: { Text(Ui.t("learn_g\(g)")).lineLimit(1) }
-            .buttonStyle(LookStyle(kind: g == 0 ? .miss : g == 1 ? .plain : .accent))
+            .buttonStyle(LookStyle(kind: g == 2 ? .accent : .plain))
             .accessibilityIdentifier("learn_g\(g)")
     }
 

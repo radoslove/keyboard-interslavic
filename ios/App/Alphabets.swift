@@ -121,10 +121,23 @@ enum Alphabets {
         // is the letter of [from] nearest to that sound, the IPA beside it
         // when the letter is only near; the voice stays the original one.
         if to == .thai || to == .ipa {
-            if from == to || from == .thai || from == .tones { return [] }
+            if from == to || from == .tones || (from == .thai && to == .thai) { return [] }
+            // Thai -> IPA: under the sign the Thai letter with that sound.
+            if from == .thai { return Ipa.cards { Thai.sign($0) ?? "" } }
             return to == .thai ? Thai.cards { sound($0, from, to, lang) } : Ipa.cards { sound($0, from, to, lang) }
         }
         guard from != to, let ls = letters[lang]?.split(separator: " ").map(String.init) else { return [] }
+        // From IPA or from Thai to a script of letters: the letter on the
+        // front, its sound in IPA - or the Thai sign with that sound - as the
+        // answer, so every pair with IPA has cards (owner 261205).
+        if from == .ipa || from == .thai {
+            if to == .tones { return [] }
+            return ls.compactMap { l in
+                guard let f = render(l, to, lang), let ipa = letterIpa[l] else { return nil }
+                guard let a = from == .ipa ? ipa : Thai.sign(ipa) else { return nil }
+                return (f, a)
+            }
+        }
         var order: [String] = [], by: [String: String] = [:]
         var row: Runes.Row?
         if case .runes(let r) = to { row = r }
@@ -179,6 +192,16 @@ enum Alphabets {
         "ɔ̃": ([], ["on"]), "ɛ̃": ([], ["en"]), "ɑ̃": ([], ["an"]), "ã": ([], ["an"]), "ĩ": ([], ["in"]),
         "ʲ": ([], ["j"]), "c": ([], ["k"]),
     ]
+
+    /// Letter -> its sound: the table above read backwards (exact carriers).
+    private static let letterIpa: [String: String] = {
+        var m: [String: String] = ["ě": "jɛ"]
+        for (ipa, c) in carriers where ipa != "g" { for l in c.0 where m[l] == nil { m[l] = ipa } }
+        return m
+    }()
+
+    /// The sound of a letter of the language, in IPA.
+    static func letterSound(_ letter: String) -> String? { letterIpa[letter.lowercased()] }
 
     /// [ipa] cut into the sounds of the table, longest first; nil when a part
     /// of it is no sound the table knows.
@@ -254,7 +277,9 @@ enum Alphabets {
         if ipa.isEmpty { return "" }
         if from == .ipa { return to == .ipa ? "" : ipa }
         let isLatin = from == .script(.latin)
-        if isLatin, to == .ipa { return Ipa.plain(ipa) ?? "" }
+        // An IPA card learned from Latin letters has no letters for the sound
+        // (owner 261205: `e/y` read like a translation): the words alone.
+        if isLatin, to == .ipa { return "" }
         guard let (letters, exact) = isLatin ? latin(ipa) : nearest(ipa, from, lang) else { return to == .ipa ? "" : ipa }
         if exact { return letters }
         return to == .ipa ? "≈" + letters : letters + " · " + ipa
@@ -379,6 +404,12 @@ enum Thai {
         "อู": "uː", "เอ": "eː", "แอ": "ɛː", "โอ": "oː", "ใอ": "aj", "ไอ": "aj",
     ]
 
+    /// The first sign with the sound [ipa], vowel length aside (`ɛ` = แอ).
+    static func sign(_ ipa: String) -> String? {
+        let all = (consonants + vowels).map(\.0)
+        return all.first { Thai.ipa[$0] == ipa } ?? all.first { Thai.ipa[$0]?.replacingOccurrences(of: "ː", with: "") == ipa }
+    }
+
     /// The four tone marks, on อ too: a name only, the tone depends on the consonant.
     static let tones: [(String, String, String)] = [
         ("อ่", "", "mai ek"), ("อ้", "", "mai tho"), ("อ๊", "", "mai tri"),
@@ -409,7 +440,7 @@ enum Thai {
         guard let sign, let (word, tr) = examples[sign] else { return nil }
         let ui = Ui.current == "sr-Cyrl" ? "sr" : Ui.current
         guard let meaning = tr[ui] ?? tr["en"] ?? tr["pl"] else { return nil }
-        return [word, ThaiRoman.of(word), "– " + meaning].compactMap { $0 }.joined(separator: " ")
+        return word + (ThaiRoman.of(word).map { " (\($0))" } ?? "") + " = " + meaning
     }
 
     /// (sign, "k · kʰ · ไข่ kài – egg · kho khai"): the sound - written by
@@ -434,6 +465,8 @@ enum Thai {
         if !own.isEmpty, let first = parts.first, Alphabets.written(first) {
             sound = parts.count > 1 && parts[1] == own ? first + " · " + own : first
         }
-        return [sound, example(s.0) ?? "", s.2].filter { !$0.isEmpty }.joined(separator: " · ")
+        // Shown without the sign's name (`sara ai maimalai` read as part of
+        // the example, owner 261205): the sound, under it a word with the sign.
+        return [sound, example(s.0) ?? ""].filter { !$0.isEmpty }.joined(separator: "\n")
     }
 }

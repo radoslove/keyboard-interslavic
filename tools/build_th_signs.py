@@ -19,6 +19,10 @@ import build_gloss as bg
 CONSONANTS = "กขฃคฅฆงจฉชซฌญฎฏฐฑฒณดตถทธนบปผฝพฟภมยรลวศษสหฬอฮ"
 VOWELS = "ะัาำิีึืุูเแโใไ"
 TONES = "่้๊๋"
+# English through the Polish entry took the wrong homograph for these
+# (`i` the letter gave `et`, `lek` gave `lek`): the sense of the Thai word.
+EN_FIX = {"ของ": "thing", "ฆ่า": "kill", "กฎหมาย": "law", "กฎเกณฑ์": "rules", "ตัว": "body", "ภาษา": "language",
+          "ยา": "medicine", "วัน": "day", "และ": "and", "คิด": "think", "ใน": "in"}
 
 
 def main():
@@ -58,7 +62,7 @@ def main():
         tr = ["pl=" + gloss[pick]]
         for part in pl.get(gloss[pick].lower(), "").split("|"):
             if "=" in part and not part.startswith("th="):
-                tr.append(part)
+                tr.append("en=" + EN_FIX[pick] if part.startswith("en=") and pick in EN_FIX else part)
         rows.append((sign, pick, "|".join(tr)))
     with open(os.path.join(bg.OUT, "roman_th_signs.tsv"), "w", encoding="utf-8", newline="\n") as f:
         for r in rows:

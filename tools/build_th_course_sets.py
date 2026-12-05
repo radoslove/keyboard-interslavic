@@ -94,6 +94,35 @@ def main():
             f.write("#%s\t%s\n" % (key, "\t".join(layers[key])))
         for n, stage in enumerate(course["etapy"], 1):
             f.write("%d\t%s\t%s\n" % (n, " ".join(stage["znaki"]), " ".join(w["th"] for w in stage["slowa"])))
+        # Every word cut into syllables as written, each with its part of
+        # the reading (IPA, Latin letters): the tiles over the word. A word
+        # not in the table is one syllable; the cut must spell the word and
+        # count the syllables the reading has.
+        cuts = {}
+        for line in open(os.path.join(ROOT, "dictionary", "th_course_syllables.tsv"), encoding="utf-8"):
+            if line.strip() and not line.startswith("#"):
+                th, pieces = line.rstrip("\n").split("\t")
+                cuts[th] = pieces.split(" ")
+        bad = []
+        for stage in course["etapy"]:
+            for w in stage["slowa"]:
+                th, ipa, lat = w["th"], w["ipa"].split("."), w["lat"].split("-")
+                pieces = cuts.pop(th, [th])
+                spans = [2 if x.endswith("*2") else 1 for x in pieces]
+                text = [x[:-2] if x.endswith("*2") else x for x in pieces]
+                if "".join(text) != th or sum(spans) != len(ipa):
+                    bad.append("%s: %s against %s" % (th, " ".join(pieces), w["ipa"]))
+                    continue
+                if len(lat) != len(ipa):
+                    lat = [""] * len(ipa)
+                i, ipas, lats = 0, [], []
+                for n in spans:
+                    ipas.append(".".join(ipa[i:i + n])); lats.append("-".join(lat[i:i + n])); i += n
+                f.write("~%s\t%s\t%s\t%s\n" % (th, " ".join(text), " ".join(ipas), " ".join(lats)))
+        if cuts:
+            bad.append("cuts for words the course does not have: " + " ".join(sorted(cuts)))
+        if bad:
+            sys.exit("\n".join(bad))
     print("%d sets, %d words" % (sum(1 for l in out if "\t#\t" in l), len(used)))
 
 

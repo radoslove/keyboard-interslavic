@@ -60,9 +60,9 @@ enum Sets {
         if set.hasPrefix("thk"), target != "th", lang != "th" { return [] }
         return rows.filter { $0.set == set && !$0.id.hasPrefix("#") }.compactMap { r in
             guard let w = r.cells[lang] else { return nil }
-            // Thai has a few words only: no English standing in for it.
-            if target == "th" { return r.cells[target].map { (w, $0) } }
-            return (w, r.cells[target] ?? r.cells["en"] ?? "")
+            // No other language stands in for a missing one (owner 261205:
+            // Polish words came with English answers when German was chosen).
+            return r.cells[target].map { (w, $0) }
         }
     }
 
@@ -85,6 +85,12 @@ enum Sets {
     static func live(_ lang: String, _ word: String, own: String, to target: String) -> String? {
         guard let r = row(lang, word, target), own.isEmpty || r.cells.values.contains(own) else { return nil }
         return r.cells[target]
+    }
+
+    /// Whether [own] is a translation a set gave the card (in whatever
+    /// language it was taken with), not one the learner wrote.
+    static func given(_ lang: String, _ word: String, _ own: String) -> Bool {
+        rows.contains { !$0.id.hasPrefix("#") && $0.cells[lang] == word && $0.cells.values.contains(own) }
     }
 
     /// The hint of a card: a set's word keeps the reading of whichever side has
@@ -122,7 +128,15 @@ enum Sets {
         // learning wheel, it is kept under the same key as the other targets.
         // The right learning wheel holds every language for every language
         // (owner 261202): the one chosen there wins.
-        if let c = UserDefaults.standard.string(forKey: "learn_target_" + lang), c != lang, !c.isEmpty { return c }
+        // One choice for every language learned (owner 261205: the right wheel
+        // moved when the left one was turned). It gives way only where it is
+        // the language learned itself.
+        if let c = UserDefaults.standard.string(forKey: "learn_target"), c != lang, !c.isEmpty { return c }
+        // Untouched, the right wheel is the screen's language (owner 261205:
+        // Polish translations on an English screen); Polish where the screen
+        // is in the language learned.
+        let ui = Ui.current == "sr-Cyrl" ? "sr" : Ui.current
+        if lang != "pl", ui != lang, ui != "pl", Gloss.has(ui) { return ui }
         let t = lang == "pl" ? (Gloss.target("pl") ?? "en") : "pl"
         return t != lang ? t : (lang == "en" ? "pl" : "en")
     }

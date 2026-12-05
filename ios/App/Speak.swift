@@ -3,7 +3,15 @@ import AVFoundation
 /// Hearing a word: the system's own voice of the language, offline, nothing
 /// sent anywhere. A language the phone has no voice for has no button.
 enum Speak {
-    private static let synth = AVSpeechSynthesizer()
+    /// Replaced after every interruption: a synthesizer stopped in the middle
+    /// of a word, many times in a row (a sound per typed sign), can go silent
+    /// for good.
+    private static var synth = AVSpeechSynthesizer()
+
+    private static func hush() {
+        player?.stop()
+        if synth.isSpeaking { synth.stopSpeaking(at: .immediate); synth = AVSpeechSynthesizer() }
+    }
     private static let locales: [String: String] = [
         "th": "th-TH", "pl": "pl-PL", "en": "en-GB", "de": "de-DE", "es": "es-ES", "fr": "fr-FR",
         "it": "it-IT", "nl": "nl-NL", "ro": "ro-RO", "cs": "cs-CZ", "sk": "sk-SK", "hr": "hr-HR",
@@ -18,6 +26,27 @@ enum Speak {
         return v
     }
 
+    private static var player: AVAudioPlayer?
+
+    /// A recording of one IPA sign alone (`ipa_sound_<code points>.m4a`,
+    /// Wikimedia Commons, credits in `dictionary/ipa_sounds_credits.tsv`).
+    private static func soundUrl(_ sign: String) -> URL? {
+        let code = sign.unicodeScalars.map { String(format: "%04x", $0.value) }.joined(separator: "-")
+        return Bundle.main.url(forResource: "ipa_sound_" + code, withExtension: "m4a")
+    }
+
+    static func hasSound(_ sign: String) -> Bool { soundUrl(sign) != nil }
+
+    /// The sound itself, not a word it is in (owner 261205).
+    static func sound(_ sign: String) {
+        guard let u = soundUrl(sign) else { return }
+        try? AVAudioSession.sharedInstance().setCategory(.playback, options: [.duckOthers])
+        try? AVAudioSession.sharedInstance().setActive(true)
+        hush()
+        player = try? AVAudioPlayer(contentsOf: u)
+        player?.play()
+    }
+
     static func can(_ lang: String) -> Bool { voice(lang) != nil }
 
     static func say(_ text: String, _ lang: String) {
@@ -25,7 +54,7 @@ enum Speak {
         // Heard with the silent switch on too: the tap asked for sound.
         try? AVAudioSession.sharedInstance().setCategory(.playback, options: [.duckOthers])
         try? AVAudioSession.sharedInstance().setActive(true)
-        synth.stopSpeaking(at: .immediate)
+        hush()
         let u = AVSpeechUtterance(string: text)
         u.voice = v
         u.rate = AVSpeechUtteranceDefaultSpeechRate * 0.85
