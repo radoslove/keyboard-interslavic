@@ -1402,23 +1402,33 @@ final class KeyboardViewController: UIInputViewController {
         // Alphabetically by the code shown, Interslavic among the rest
         // (owner 261202), so a language is easy to find.
         let langs = Layout.all.map(\.code).sorted()
-        for start in stride(from: 0, to: langs.count, by: 4) {
-            let chunk = langs[start..<min(start + 4, langs.count)]
-            column.addArrangedSubview(choiceRow(chunk.map { code in
-                (code, on.contains(code), { [weak self] in
-                    guard let self else { return }
-                    var next = Layout.enabled
-                    if next.contains(code) {
-                        guard next.count > 1 else { return }
-                        next.removeAll { $0 == code }
-                    } else {
-                        next.append(code)
-                    }
-                    Layout.enabled = next
-                    Layout.forgetLanguage()
-                    self.switchLanguage(to: next.contains(code) ? code : Layout.language)
-                })
-            }))
+        var langItems: [(String, Bool, () -> Void)] = langs.map { code in
+            (code, on.contains(code), { [weak self] in
+                guard let self else { return }
+                var next = Layout.enabled
+                if next.contains(code) {
+                    guard next.count > 1 else { return }
+                    next.removeAll { $0 == code }
+                } else {
+                    next.append(code)
+                }
+                Layout.enabled = next
+                Layout.forgetLanguage()
+                self.switchLanguage(to: next.contains(code) ? code : Layout.language)
+            })
+        }
+        // All at once, after the last code (owner 261205): one tap ticks every
+        // language, a tap when all are ticked leaves only the one in use.
+        langItems.append(("✓✕", false, { [weak self] in
+            guard let self else { return }
+            let current = Layout.language
+            let all = Layout.all.map(\.code)
+            Layout.enabled = Layout.enabled.count == all.count ? [current] : all
+            Layout.forgetLanguage()
+            self.switchLanguage(to: current)
+        }))
+        for start in stride(from: 0, to: langItems.count, by: 4) {
+            column.addArrangedSubview(choiceRow(Array(langItems[start..<min(start + 4, langItems.count)])))
         }
 
         column.addArrangedSubview(header(Self.pt("theme_head")))
@@ -1511,6 +1521,28 @@ final class KeyboardViewController: UIInputViewController {
             x.widthAnchor.constraint(equalToConstant: 44).isActive = true
             x.addAction(UIAction { [weak self] _ in
                 self?.swipeInput.removeUserWord(w)
+                self?.buildKeyboard()
+            }, for: .touchUpInside)
+            row.addArrangedSubview(l)
+            row.addArrangedSubview(x)
+            row.heightAnchor.constraint(equalToConstant: 36).isActive = true
+            column.addArrangedSubview(row)
+        }
+        // Words raised by a tap on the bar (`SwipeInput.picked`), greyed: they
+        // go away by themselves when not tapped again, ✕ takes one off at once.
+        for w in swipeInput.picked.keys.sorted() where !words.contains(w) {
+            let row = UIStackView()
+            row.axis = .horizontal
+            row.spacing = 8
+            let l = UILabel()
+            l.text = Script.out(w)
+            l.font = .systemFont(ofSize: 18)
+            l.textColor = .secondaryLabel
+            let x = styledKey("✕")
+            x.titleLabel?.font = .systemFont(ofSize: 16)
+            x.widthAnchor.constraint(equalToConstant: 44).isActive = true
+            x.addAction(UIAction { [weak self] _ in
+                self?.swipeInput.removePicked(w)
                 self?.buildKeyboard()
             }, for: .touchUpInside)
             row.addArrangedSubview(l)
@@ -2456,6 +2488,9 @@ extension KeyboardViewController: SwipeHost {
             UIImpactFeedbackGenerator(style: .medium).impactOccurred()
             return
         }
+        // A tapped word that stands low in the wordlist is ranked higher from
+        // now on (`SwipeInput.notePick`).
+        swipeInput.notePick(word)
         if let typed = completingPrefix {
             // Replace the partly typed word and treat the result like a swipe:
             // space owed before the next word, backspace takes it whole.

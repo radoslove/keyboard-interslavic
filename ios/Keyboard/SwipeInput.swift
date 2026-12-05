@@ -229,6 +229,7 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
     /// The learned thumb offset stays - it belongs to the thumb, not the language.
     func languageChanged() {
         userWords = Shared.userWords(Layout.language)
+        picked = Self.loadPicked()
         sample = nil
         dictionary = nil
         loadDictionary()
@@ -250,8 +251,62 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
         Shared.setUserWords(userWords, Layout.language)
     }
 
-    private var userWordKeys: [(word: String, keys: [UInt8])] {
-        userWords.compactMap { w in SwipeDictionary.keys(of: w).map { (w, $0.map(UInt8.init)) } }
+    private var userWordKeys: [(word: String, keys: [UInt8], freq: Double)] {
+        let own = userWords.map { ($0, SwipeDecoder.userWordFreq) }
+        return (own + pickedFreqs().sorted { $0.key < $1.key }).compactMap { w, f in
+            SwipeDictionary.keys(of: w).map { (w, $0.map(UInt8.init), f) }
+        }
+    }
+
+    // MARK: - Words picked on the bar
+
+    /// A word of the wordlist that stands low in it and was tapped on the bar
+    /// is ranked like one of the user's own words from then on, in the glide
+    /// and in the completions. Each tap renews it; left alone, it sinks back to
+    /// its place in the list over `pickedDays` and is forgotten. So a word
+    /// tapped by mistake goes away by itself. Kept apart from the `＋` words:
+    /// those are the user's list (and the app's cards), these are habit.
+    /// Word -> time of the last tap. Per language, on this phone only.
+    private(set) var picked: [String: Double] = SwipeInput.loadPicked()
+    static let pickedDays: Double = 30
+
+    private static var pickedKey: String { "pickedWords." + Layout.language }
+
+    private static func loadPicked() -> [String: Double] {
+        let all = Shared.store.dictionary(forKey: pickedKey) as? [String: Double] ?? [:]
+        let oldest = Date().timeIntervalSince1970 - pickedDays * 86_400
+        return all.filter { $0.value > oldest }
+    }
+
+    /// A word was tapped on the bar.
+    func notePick(_ word: String) {
+        let w = word.lowercased()
+        guard !Field.isPrivate, !userWords.contains(w),
+              let f = dictionary?.frequency(of: w), Double(f) < SwipeDecoder.userWordFreq
+        else { return }
+        picked[w] = Date().timeIntervalSince1970
+        Shared.store.set(picked, forKey: Self.pickedKey)
+    }
+
+    /// The settings panel's ✕ on a picked word.
+    func removePicked(_ word: String) {
+        picked[word] = nil
+        Shared.store.set(picked, forKey: Self.pickedKey)
+    }
+
+    /// What each picked word is ranked by now: `userWordFreq` on the day of
+    /// the tap, falling evenly to the word's own frequency in `pickedDays`.
+    func pickedFreqs() -> [String: Double] {
+        guard let dictionary, !picked.isEmpty else { return [:] }
+        let now = Date().timeIntervalSince1970
+        var out: [String: Double] = [:]
+        for (w, at) in picked where !userWords.contains(w) {
+            let left = 1 - (now - at) / (Self.pickedDays * 86_400)
+            guard left > 0, let f = dictionary.frequency(of: w) else { continue }
+            let base = Double(f)
+            out[w] = base + max(0, SwipeDecoder.userWordFreq - base) * left
+        }
+        return out
     }
 
     /// The last gesture's ends, waiting to learn from until its word is kept.
@@ -607,6 +662,7 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
         let exact = lower != folded
         let mine = userWords
         let hidden = Vulgar.filter(mine: mine)
+        let habit = pickedFreqs()
         queue.async {
             var out: [String] = []
             // `rare`: in the list but ranked below the user's own words
@@ -631,6 +687,15 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
                 hits += dictionary.completions(prefix: ue, limit: limit, umlautBlind: true,
                                                penalty: SwipeDictionary.umlautSuggestPenalty)
                 hits.sort { $0.freq > $1.freq }
+            }
+            // Words picked on the bar before stand by their raised frequency.
+            if !habit.isEmpty {
+                var ranked = hits.map { (freq: habit[$0.word.lowercased()] ?? Double($0.freq), word: $0.word) }
+                for (w, f) in habit where w.hasPrefix(lower) && !ranked.contains(where: { $0.word.lowercased() == w }) {
+                    ranked.append((f, w))
+                }
+                ranked.sort { $0.freq != $1.freq ? $0.freq > $1.freq : $0.word < $1.word }
+                hits = ranked.map { (Int($0.freq), $0.word) }
             }
             for hit in hits {
                 let w = hit.word

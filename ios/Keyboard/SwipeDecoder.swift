@@ -50,7 +50,9 @@ struct SwipeDecoder {
     /// The user's own words (`＋` in the bar), with their folded keys. Scored
     /// like a fairly common word - around `kolega` - because adding one is a
     /// deliberate act; it should win its shape, not every shape.
-    var userWords: [(word: String, keys: [UInt8])] = []
+    /// The user's own words and the words picked on the bar, each with the
+    /// frequency it is ranked by.
+    var userWords: [(word: String, keys: [UInt8], freq: Double)] = []
     static let userWordFreq: Double = 140
     /// Cyrillic and Glagolitic: `q` and `w` are the `lj` and `nj` keys. A word
     /// with a digraph then has TWO routes - over the one key, or over `l`/`n`
@@ -354,7 +356,7 @@ struct SwipeDecoder {
                       fit($0, dzh: dzhKey && extra.word.lowercased().contains("dž"))
                   })
             else { continue }
-            best.append((rms - Self.freqWeight * (Self.userWordFreq + 1).squareRoot()
+            best.append((rms - Self.freqWeight * (extra.freq + 1).squareRoot()
                          + (softLast[Int(l)] ?? 0), -1 - i, 0))
         }
 
