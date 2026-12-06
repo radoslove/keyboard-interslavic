@@ -106,6 +106,14 @@ class KeyboardView(
     // Background thread for the swipe decode so the glide never janks.
     private val decodeThread = HandlerThread("swipe-decode").apply { start() }
     private val decodeHandler = Handler(decodeThread.looper)
+    /** The main thread's own handler: a glide's result goes back through it,
+     *  not through `View.post`, which silently queues forever on a view that
+     *  was detached meanwhile (a rebuilt keyboard) - 261206. */
+    private val mainHandler = Handler(android.os.Looper.getMainLooper())
+    /** Decode watchdog (261206): the id of the glide whose result has not
+     *  reached [commitSwipeResult] yet, 0 when none is outstanding. */
+    @Volatile private var decodeOutstanding = 0
+    private var decodeIds = 0
 
     // Prediction bar (M2). The strip is a single persistent view whose three
     // slots are updated on every keystroke; render() only re-parents it.
@@ -874,45 +882,173 @@ class KeyboardView(
         netPts.add(e.x); netPts.add(e.y); netPts.add((e.eventTime - netT0).toFloat())
     }
 
-    private fun netEnd(e: MotionEvent) {
+    /**
+     * A glide that STARTS on the suggestion strip (261206): a glide begun
+     * near the letters is decoded rather than dropped. The keyboard used to refuse every touch
+     * landing above the letters (`refused_above`), because dragging the strip
+     * once typed words; the strip then took the finger and nothing happened.
+     * Measured 261206 with the raw touchscreen events next to the gesture log:
+     * 13 glides started on the letters and all reached the decoder, the two
+     * that were lost started ~40 px above the top row, in the strip.
+     *
+     * Now a touch landing on the strip ([STRIP_BAND_DP] above the letters):
+     *  - stays the strip's (chip tap, strip scroll) while it stays there;
+     *  - becomes a glide the moment the finger enters the letters: the strip
+     *    gets ACTION_CANCEL (no chip fires) and the trail so far is kept;
+     *  - or, if it never left the strip, becomes a glide at the lift when it
+     *    travelled like one ([MIN_GLIDE_KEYS]) and the strip did NOT scroll.
+     * The strip part of the trail is pressed down onto the top edge of the
+     * letters, so the decoder's start anchor lands on the top-row key under it.
+     */
+    private var stripScroller: HorizontalScrollView? = null
+    private val STRIP_BAND_DP = 48
+    private var bandOn = false
+    private var bandTaken = false
+    private var bandT0 = 0L
+    private var bandScroll = 0
+    private var bandShift = false
+    private var bandCaps = false
+    private val bandPts = ArrayList<Float>()
+
+    private fun bandAdd(e: MotionEvent, top: Float) {
+        bandPts.add(e.x); bandPts.add(maxOf(e.y, top + 1f)); bandPts.add((e.eventTime - bandT0).toFloat())
+    }
+
+    /** True when the event was handled here and must not reach the children. */
+    private fun bandDispatch(e: MotionEvent): Boolean {
+        when (e.actionMasked) {
+            MotionEvent.ACTION_DOWN -> {
+                bandOn = false; bandTaken = false
+                if (Field.secret || symbols || emoji || settingsOpen || popupItems != null) return false
+                val top = lettersTop()
+                if (top <= 0f || e.y >= top - dp(2) || e.y < top - dp(STRIP_BAND_DP)) return false
+                bandOn = true
+                bandT0 = e.eventTime
+                bandScroll = stripScroller?.scrollX ?: 0
+                bandShift = shift; bandCaps = capsLocked
+                bandPts.clear(); bandAdd(e, top)
+                return false                      // the strip sees the DOWN as before
+            }
+            MotionEvent.ACTION_MOVE -> {
+                if (!bandOn) return false
+                val top = lettersTop()
+                bandAdd(e, top)
+                if (!bandTaken && e.y >= top) {
+                    bandTaken = true
+                    cancelChildren(e)
+                    hideKeyPreview()
+                    swiping = true
+                    trailPts.clear(); trailPts.addAll(bandPts)
+                    lastPreviewMs = 0L
+                }
+                if (!bandTaken) return false
+                trailPts.clear(); trailPts.addAll(bandPts)
+                invalidate()
+                val now = SystemClock.uptimeMillis()
+                if (now - lastPreviewMs > 80 && trailPts.size >= 12) {
+                    lastPreviewMs = now
+                    previewSwipe(ArrayList(trailPts))
+                }
+                return true
+            }
+            MotionEvent.ACTION_UP -> {
+                if (!bandOn) return false
+                bandOn = false
+                bandAdd(e, lettersTop())
+                val pts = ArrayList(bandPts)
+                val travelled = pts.size >= 9 &&
+                    trailLength(pts) > keyWidth(computeCenters()) * MIN_GLIDE_KEYS
+                val scrolled = (stripScroller?.scrollX ?: 0) != bandScroll
+                if (!bandTaken && (!travelled || scrolled)) return false   // a chip tap or a strip scroll
+                if (!bandTaken) cancelChildren(e)
+                bandTaken = false
+                swiping = false
+                trailPts.clear()
+                invalidate()
+                if (!travelled) return true
+                swipeShift = bandShift; swipeCaps = bandCaps
+                logEvent("strip_start")
+                decodeSwipe(pts)
+                return true
+            }
+            MotionEvent.ACTION_CANCEL -> {
+                if (bandTaken) { swiping = false; trailPts.clear(); invalidate() }
+                bandOn = false; bandTaken = false
+            }
+        }
+        return false
+    }
+
+    /** The children (strip, chips) lose this touch: no click, no scroll fling. */
+    private fun cancelChildren(e: MotionEvent) {
+        val c = MotionEvent.obtain(e)
+        c.action = MotionEvent.ACTION_CANCEL
+        super.dispatchTouchEvent(c)
+        c.recycle()
+    }
+
+    /** Bumped by [decodeSwipe]: this touch went to the decoder, which always
+     *  leaves a line (a word, or `missed`) once it is done. */
+    private var decodeSeq = 0
+    private var netNoKey = false
+    private var netDecode = 0
+
+    /**
+     * Judged right AFTER the touch's own lift was handled (261206). Until then
+     * the net waited 1.2 s and asked whether ANY line had been written since the
+     * touch began - and an immediate second try wrote one, so exactly
+     * the pattern "the first glide is lost, the second goes in" was hidden from
+     * it (`to`, `taka`, `końca`, 261206: nothing on screen, nothing in the log).
+     * Now only what THIS touch did counts: a letter or word committed, a line
+     * written, or a decode started, all synchronous with the lift. [state] is the
+     * keyboard's state at the DOWN-to-UP span, so the line says which exit it was.
+     */
+    private fun netEnd(e: MotionEvent, state: String) {
         if (!netOn) return
         netOn = false
         netAdd(e)
         val pts = ArrayList(netPts)
         val centers = computeCenters()
         if (pts.size < 9 || trailLength(pts) <= keyWidth(centers) * MIN_GLIDE_KEYS) return
-        val why = if (e.actionMasked == MotionEvent.ACTION_CANCEL) "lost_cancel" else "lost_up"
-        val log0 = netLog
-        val in0 = netInput
-        // The glide decodes off the UI thread and commits later: judge once
-        // that has had time to land.
-        postDelayed({
-            if (GestureLog.seq == log0 && inputSeq == in0) {
-                GestureLog.committed(pts, centers, emptyList(), "", -1,
-                    Lang.current(context), Script.mode(context).name.lowercase())
-                GestureLog.resolve(why, null)
-            }
-        }, 1200)
+        if (GestureLog.seq != netLog || inputSeq != netInput || decodeSeq != netDecode) return
+        val why = (if (e.actionMasked == MotionEvent.ACTION_CANCEL) "lost_cancel" else "lost_up") + state
+        GestureLog.committed(pts, centers, emptyList(), "", -1,
+            Lang.current(context), Script.mode(context).name.lowercase())
+        GestureLog.resolve(why, null)
     }
 
     override fun dispatchTouchEvent(e: MotionEvent): Boolean {
         val end = e.actionMasked == MotionEvent.ACTION_UP || e.actionMasked == MotionEvent.ACTION_CANCEL
         if (e.actionMasked == MotionEvent.ACTION_DOWN) {
-            netOn = !symbols && !emoji && !settingsOpen && keyAt(e.x, e.y) != null
+            // Also a touch landing in a gap between keys or just above the top
+            // row (a high thumb on `t`): no key under it, so the old net
+            // ignored it, though a glide may still have been meant.
+            netNoKey = keyAt(e.x, e.y) == null
+            netOn = !symbols && !emoji && !settingsOpen &&
+                (!netNoKey || (e.y >= lettersTop() - dp(24) && e.y <= lettersBottom()))
             netT0 = e.eventTime
             netPts.clear()
             netLog = GestureLog.seq
             netInput = inputSeq
+            netDecode = decodeSeq
             if (netOn) netAdd(e)
         } else if (e.actionMasked == MotionEvent.ACTION_MOVE && netOn) {
             netAdd(e)
         }
-        if (end) netEnd(e)
+        // How the keyboard saw this touch, read before the lift resets it.
+        val state = if (!end) "" else buildString {
+            refused?.let { append("_refused_").append(it) }
+            if (swiping) append("_swiping")
+            if (swipeStartKey == null) append("_nostart")
+            if (popupItems != null) append("_popup")
+            if (netNoKey) append("_nokey")
+        }
         if (e.actionMasked == MotionEvent.ACTION_DOWN) touchActive = true
         // On the lift the touch is over: what a key does on UP (shift, a capital
         // spent, the script key) re-builds at once, as before.
         if (end) touchActive = false
-        val r = super.dispatchTouchEvent(e)
+        val r = if (bandDispatch(e)) true else super.dispatchTouchEvent(e)
+        if (end) netEnd(e, state)
         if (end) {
             if (renderPending) {
                 renderPending = false
@@ -2918,6 +3054,7 @@ class KeyboardView(
             strip.addView(tv)
         }
         val scroller = HorizontalScrollView(context)
+        stripScroller = scroller
         scroller.layoutParams = LayoutParams(LayoutParams.MATCH_PARENT, dp(42))
         scroller.isHorizontalScrollBarEnabled = false
         scroller.setBackgroundColor(cStrip)
@@ -3697,16 +3834,16 @@ class KeyboardView(
         val cap = keyWidth(centers) * PIVOT_CAP
 
         // Cheap: shape only, eight points, no pivots. Decides who gets looked at.
-        val coarse: (String) -> Double = fold@{ folded ->
-            val ideal = idealRoute(folded, centers) ?: return@fold Double.NEGATIVE_INFINITY
-            val idealRp = resamplePath(ideal, COARSE_RESAMPLE) ?: return@fold Double.NEGATIVE_INFINITY
-            -shapeDist(rpCoarse, idealRp)
-        }
+        // CoarseShape (261206) = -shapeDist(trail, resamplePath(idealRoute(..)))
+        // bit for bit, without allocating per candidate.
+        val coarseShape = CoarseShape(centers, rpCoarse)
+        val coarse: (String) -> Double = { folded -> coarseShape.score(folded) }
         // Full resolution plus the velocity-minima term, on the shortlist only.
+        val fineShape = CoarseShape(centers, rpTrail)
         val fine: (String) -> Double = fold@{ folded ->
-            val ideal = idealRoute(folded, centers) ?: return@fold Double.NEGATIVE_INFINITY
-            val idealRp = resamplePath(ideal, SWIPE_RESAMPLE) ?: return@fold Double.NEGATIVE_INFINITY
-            -shapeDist(rpTrail, idealRp) - pivotPenalty(pivots, folded, centers, cap)
+            val shape = fineShape.score(folded)
+            if (shape == Double.NEGATIVE_INFINITY) return@fold shape
+            shape - pivotPenalty(pivots, folded, centers, cap)
         }
 
         val ks = keyPathFromTrail(pointList, centers)
@@ -3811,19 +3948,48 @@ class KeyboardView(
     }
 
     private fun decodeSwipe(rawPts: List<Float>) {
+        decodeSeq++
+        // Watchdog: a glide that went to the decoder and never came back to
+        // the text was the one exit with no line at all (261206: two `opcji`
+        // glides reached this process, per InputDispatcher, and left nothing).
+        val id = ++decodeIds
+        decodeOutstanding = id
+        val pts0 = ArrayList(rawPts)
+        val c0 = computeCenters()
+        mainHandler.postDelayed({
+            if (decodeOutstanding == id) {
+                decodeOutstanding = 0
+                GestureLog.committed(pts0, c0, emptyList(), "", -1,
+                    Lang.current(context), Script.mode(context).name.lowercase())
+                GestureLog.resolve("decode_lost" + (if (isAttachedToWindow) "" else "_detached"), null)
+            }
+        }, 2000)
         // Decode OFF the UI thread so lifting the finger never freezes the
         // keyboard (the dwell decode is heavier); the commit is posted back.
         val centers = computeCenters()
         decodeHandler.removeCallbacksAndMessages(null)   // drop any pending preview
         val liftedAt = SystemClock.uptimeMillis()
+        val lang = Lang.current(context)
         decodeHandler.post {
+            // Two numbers, as on iOS (`SwipeInput.swift`): `queueMs` is the wait
+            // from the finger leaving the glass until the decoder thread is free
+            // (a preview decode may still be running), `decodeMs` the decode
+            // alone. Together they are what the user waits through; apart they
+            // say which of the two to fix.
+            val startedAt = SystemClock.uptimeMillis()
+            val queueMs = (startedAt - liftedAt).toInt()
             val scored = decodeScored(rawPts, centers)
             val words = scored.map { it.first }
-            // From the finger leaving the glass to a decoded list: what the user
-            // waits through (queue + decode). Logged with the gesture so "it
-            // grinds in Polish" becomes a number per language.
-            val decodeMs = (SystemClock.uptimeMillis() - liftedAt).toInt()
-            post { commitSwipeResult(words, rawPts, centers, decodeMs, scored.map { it.second }) }
+            val decodeMs = (SystemClock.uptimeMillis() - startedAt).toInt()
+            // Bench builds only (release code, debug key, own id): the timing
+            // goes to logcat, since a non-debuggable build cannot be read with
+            // run-as. Never in a release.
+            if (BuildConfig.BENCH) android.util.Log.i("isv-bench",
+                "lang=$lang pts=${rawPts.size / 3} queue_ms=$queueMs decode_ms=$decodeMs top=${words.firstOrNull() ?: ""}")
+            mainHandler.post {
+                decodeOutstanding = 0
+                commitSwipeResult(words, rawPts, centers, decodeMs, scored.map { it.second }, queueMs)
+            }
         }
     }
 
@@ -3993,16 +4159,22 @@ class KeyboardView(
         centers: Map<Char, FloatArray> = emptyMap(),
         decodeMs: Int = -1,
         scores: List<Double> = emptyList(),
+        queueMs: Int = -1,
     ) {
         if (words.isEmpty()) {
             // Logged too (2026-11-15): a glide that decoded NOTHING left no
             // trace, so "the first glide is not caught" could not be measured.
             GestureLog.committed(rawPts, centers, emptyList(), "", decodeMs, Lang.current(context),
-                Script.mode(context).name.lowercase())
+                Script.mode(context).name.lowercase(), queueMs)
             GestureLog.resolve("missed", null)
             glideMissed(); return
         }
-        val ic = conn ?: return
+        val ic = conn ?: run {
+            GestureLog.committed(rawPts, centers, words, "", decodeMs, Lang.current(context),
+                Script.mode(context).name.lowercase(), queueMs)
+            GestureLog.resolve("no_conn", null)
+            return
+        }
         // The aorist and the imperfect go to the BACK of the queue, committed
         // only when nothing else was decoded (a glide for
         // `myslimo` kept coming back `myslihmo` - the extra `h` sits right on
@@ -4046,8 +4218,12 @@ class KeyboardView(
         pendingSpace = smartSpace
         currentWord = ""
         showSwipeAlts(alts, highlight = 0)    // a wrong guess is one tap from fixed
+        // What the strip OFFERED after the glide (261206: after `nawy` no
+        // other word was visible, the decoder had `nawet` second - what the
+        // strip showed could not be read from the log).
+        logEvent("glide_strip", best, alts)
         GestureLog.committed(rawPts, centers, words, best, decodeMs, Lang.current(context),
-            Script.mode(context).name.lowercase())
+            Script.mode(context).name.lowercase(), queueMs)
         consumeOneShotShift()                 // one-shot capital ends with this word too
     }
 
@@ -4236,13 +4412,6 @@ class KeyboardView(
             ))
         }
         return out
-    }
-
-    /** A word's ideal route: the polyline through its letter centres. */
-    private fun idealRoute(folded: String, centers: Map<Char, FloatArray>): List<FloatArray>? {
-        val seq = ArrayList<FloatArray>(folded.length)
-        for (c in folded) seq.add(centers[c] ?: return null)
-        return if (seq.size < 2) null else seq
     }
 
     /** Distance the finger actually travelled, over (x, y, t) triples. */

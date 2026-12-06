@@ -55,6 +55,10 @@ class ImeService : InputMethodService() {
         builtScript = Script.chosen(this)
         builtLangs = Lang.enabled(this) + Lang.current(this)
         builtTheme = Theme.choice(this)
+        // A rebuilt keyboard is a new view: a glide in flight on the old one
+        // was the suspect for "the first glide is lost" (261206), so each
+        // build leaves a line.
+        GestureLog.event("view_built", Lang.current(this), Script.chosen(this).name.lowercase())
         return KeyboardView(this, this).also { kv ->
             view = kv
             // From API 35 the keyboard window reaches under the navigation bar:
@@ -93,6 +97,9 @@ class ImeService : InputMethodService() {
         }
         Emails.flush(this)
         Field.read(info)
+        // The editor (re)started input: some editors do it after each change.
+        GestureLog.event("input_start", Lang.current(this), Script.chosen(this).name.lowercase(),
+            if (restarting) "restart" else "start")
         super.onStartInputView(info, restarting)
         // Shift is decided by the text, every time the keyboard appears.
         view?.onInputStarted()

@@ -534,7 +534,21 @@ object Dictionary {
      * the same order.
      */
     private class StartIndex(val list: Array<Entry>, val digraphs: Boolean, val ja: Boolean,
-                             val own: Set<Char>, val byKey: Map<Char, IntArray>)
+                             val own: Set<Char>, val lang: String, val byKey: Map<Char, IntArray>,
+                             val byPair: Map<Int, IntArray>)
+
+    /*
+     * byPair (261206, iOS `SwipeDictionary` buckets): the same entries grouped
+     * by (first key, last key). Before it, PASS 1 walked every word of the
+     * start keys and threw most of them out at the end gate - for a Polish
+     * glide from `p` that is ~90 000 words visited to keep a few thousand.
+     * Each word is filed under EVERY route either end can take (digraph key or
+     * plain letter, umlaut or its base, the German `ue` ending), so the buckets
+     * of (start keys x end keys) hold a superset of what the gates admit; the
+     * gates still run per word, and the indices are merged in ascending order,
+     * so the candidates and their order are exactly the old ones.
+     */
+    private fun pairOf(a: Char, b: Char): Int = (a.code shl 16) or b.code
 
     /** ЙЦУКЕН (261201, set by KeyboardView): the keys of the grid in force -
      *  only for a national Cyrillic grid, empty for every phonetic one - and
@@ -548,29 +562,75 @@ object Dictionary {
 
     private fun startIndexFor(arr: Array<Entry>): StartIndex {
         val have = startIndexes[arr]
-        if (have != null && have.digraphs == digraphKeys && have.ja == jaKey && have.own == ownKeys) return have
+        val lang = current
+        if (have != null && have.digraphs == digraphKeys && have.ja == jaKey && have.own == ownKeys &&
+            have.lang == lang) return have
         val tmp = HashMap<Char, ArrayList<Int>>()
+        val pairs = HashMap<Int, IntArrayList>()
+        val firsts = CharArray(3)
+        val lasts = CharArray(4)
+        val umlauts = lang in BASE_ROUTE
         for (i in arr.indices) {
             val w = arr[i].word
             if (w.isEmpty()) continue
+            var nf = 0
             val a = foldFirst(w)
+            firsts[nf++] = a
             tmp.getOrPut(a) { ArrayList() }.add(i)
             val b = foldBase(w.first())
-            if (b != a) tmp.getOrPut(b) { ArrayList() }.add(i)
-            if (current in BASE_ROUTE) {
+            if (b != a) { firsts[nf++] = b; tmp.getOrPut(b) { ArrayList() }.add(i) }
+            if (umlauts) {
                 val u = plainUmlaut(a)
-                if (u != a && u != b) tmp.getOrPut(u) { ArrayList() }.add(i)
+                if (u != a && u != b) { firsts[nf++] = u; tmp.getOrPut(u) { ArrayList() }.add(i) }
+            }
+            // Every key the end gate (decodeSwipeGeo.endPen) may accept.
+            var nl = 0
+            val x = foldLast(w)
+            lasts[nl++] = x
+            val y = foldBase(w.last())
+            if (y != x) lasts[nl++] = y
+            if (umlauts) {
+                val u = plainUmlaut(x)
+                if (u != x && u != y) lasts[nl++] = u
+                if (lang == Lang.DE && u != x && x != 'e' && y != 'e') lasts[nl++] = 'e'
+            }
+            for (fi in 0 until nf) for (li in 0 until nl) {
+                var dup = false
+                for (lj in 0 until li) if (lasts[lj] == lasts[li]) dup = true
+                if (!dup) pairs.getOrPut(pairOf(firsts[fi], lasts[li])) { IntArrayList() }.add(i)
             }
         }
-        val built = StartIndex(arr, digraphKeys, jaKey, ownKeys, tmp.mapValues { it.value.toIntArray() })
+        val built = StartIndex(arr, digraphKeys, jaKey, ownKeys, lang, tmp.mapValues { it.value.toIntArray() },
+            pairs.mapValues { it.value.toArray() })
         startIndexes[arr] = built
         return built
     }
 
-    /** Indices of every entry starting on one of [keys], ascending, without repeats. */
-    private fun candidatesFor(arr: Array<Entry>, keys: Set<Char>): IntArray {
+    /** Off only in the equivalence test (PairIndexTest), to run the old walk. */
+    @Volatile internal var usePairIndex = true
+
+    /** Unit tests: a list without assets, Context, user words or the swearing
+     *  filter, made the active one. */
+    internal fun useForTest(lang: String, words: List<Pair<String, Int>>) {
+        val arr = words.filter { it.first.isNotEmpty() }.sortedBy { it.first }
+            .map { Entry(it.first, it.second) }.toTypedArray()
+        synchronized(this) { current = lang; loaded[lang] = arr; entries = arr; ready = true }
+    }
+
+    /** A growable int list, so building the pair index does not box 400 000 Integers. */
+    private class IntArrayList {
+        var a = IntArray(4); var n = 0
+        fun add(v: Int) { if (n == a.size) a = a.copyOf(n * 2); a[n++] = v }
+        fun toArray(): IntArray = a.copyOf(n)
+    }
+
+    /** Indices of every entry starting on one of [keys] and (when [ends] is not
+     *  empty) ending on one of [ends], ascending, without repeats. */
+    private fun candidatesFor(arr: Array<Entry>, keys: Set<Char>, ends: Set<Char> = emptySet()): IntArray {
         val idx = startIndexFor(arr)
-        val parts = keys.mapNotNull { idx.byKey[it] }
+        val parts = if (ends.isEmpty() || !usePairIndex) keys.mapNotNull { idx.byKey[it] }
+            else keys.flatMap { f -> ends.mapNotNull { l -> idx.byPair[pairOf(f, l)] } }
+        if (parts.isEmpty()) return IntArray(0)
         if (parts.size == 1) return parts[0]
         var total = 0
         for (q in parts) total += q.size
@@ -626,7 +686,8 @@ object Dictionary {
         val kept = arrayOfNulls<String>(SHORTLIST)
         val keptScore = DoubleArray(SHORTLIST) { Double.NEGATIVE_INFINITY }
         val arr = entries
-        for (ix in candidatesFor(arr, firstKeys)) {
+        for (ix in candidatesFor(arr, firstKeys,
+            if (lastKeys.isEmpty()) emptySet() else lastKeys + softLastKeys)) {
             val e = arr[ix]
             val w = e.word
             if (w.length < 2 || w.length > maxLen) continue

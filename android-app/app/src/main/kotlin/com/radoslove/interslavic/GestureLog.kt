@@ -148,6 +148,7 @@ object GestureLog {
         decodeMs: Int = -1,
         lang: String = "",
         script: String = "",
+        queueMs: Int = -1,
     ) {
         if (Field.private) return   // password / PIN / incognito field (Field)
         val toFile = appContext?.let { fileOn(it) } == true
@@ -178,7 +179,8 @@ object GestureLog {
             val t = System.currentTimeMillis() / 1000.0
             appendLine("""{"t":$t,"lang":${quote(lang)},"script":${quote(script)},""" +
                 """"keys":$keys,"path":$trail,"words":$cands,"committed":${quote(committed)}""" +
-                (if (decodeMs >= 0) ""","decode_ms":$decodeMs""" else "") + "}")
+                (if (decodeMs >= 0) ""","decode_ms":$decodeMs""" else "") +
+                (if (queueMs >= 0) ""","queue_ms":$queueMs""" else "") + "}")
         }
     }
 

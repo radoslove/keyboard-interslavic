@@ -30,7 +30,7 @@ val diagnosticsProps = Properties().apply {
 // Two apps are built from this one code (product flavors below), each with its
 // own test number: flavor -> (TEST_BASE, TEST_BUILD, label prefix).
 val TESTS = mapOf(
-    "interslove" to Triple("3.12", 94, "Interslove test"),
+    "interslove" to Triple("3.12", 100, "Interslove test"),
     "isc" to Triple("0.1", 36, "ISC test"),
 )
 
@@ -60,6 +60,7 @@ android {
         targetSdk = 36
         buildConfigField("String", "CRASH_REPORT_URL", "\"\"")
         buildConfigField("String", "GESTURE_REPORT_URLS", "\"\"")
+        buildConfigField("boolean", "BENCH", "false")
     }
 
     // Two apps, one code. Per flavor only src/<flavor>/ differs: App.kt (main
@@ -122,6 +123,20 @@ android {
             buildConfigField("String", "GESTURE_REPORT_URLS",
                 javaString(diagnosticsProps.getProperty("gestureReportUrls", "")))
         }
+        // Release code with a debug key and its own id, to MEASURE the release
+        // (a debuggable build runs slower and every glide time so far came
+        // from one). Same as release in everything that runs: not debuggable,
+        // no INTERNET (that lives only in src/debug), no diagnostics sinks.
+        // The one difference: glide timings go to logcat (tag isv-bench).
+        // Installs next to both the published keyboard and the test build.
+        // Never published.
+        create("bench") {
+            initWith(getByName("release"))
+            applicationIdSuffix = ".bench"
+            signingConfig = signingConfigs.getByName("debug")
+            matchingFallbacks += "release"
+            buildConfigField("boolean", "BENCH", "true")
+        }
     }
 
     compileOptions {
@@ -138,15 +153,18 @@ android {
 // the SERVICE and is what the system keyboard list shows. Short on purpose:
 // the keyboard list truncates, and the version is the part that matters.
 androidComponents {
-    onVariants(selector().withBuildType("debug")) { variant ->
-        val (base, build, prefix) = TESTS.getValue(variant.flavorName ?: "interslove")
+    onVariants { variant ->
+        val bench = variant.buildType == "bench"
+        if (variant.buildType != "debug" && !bench) return@onVariants
+        val (base, build, prefix0) = TESTS.getValue(variant.flavorName ?: "interslove")
+        val prefix = if (bench) prefix0.replace("test", "bench") else prefix0
         val version = "$base.$build"
-        variant.outputs.forEach { it.versionName.set("$version-test") }
+        variant.outputs.forEach { it.versionName.set(if (bench) "$version-bench" else "$version-test") }
         val flavor = variant.flavorName ?: "interslove"
         variant.resValues.put(variant.makeResValueKey("string", "app_name"), ResValue("$prefix $version", null))
         variant.resValues.put(
             variant.makeResValueKey("string", "ime_name"),
-            ResValue("${IME_NAMES.getValue(flavor)} $version", null),
+            ResValue("${IME_NAMES.getValue(flavor)} $version" + (if (bench) " bench" else ""), null),
         )
     }
 }
