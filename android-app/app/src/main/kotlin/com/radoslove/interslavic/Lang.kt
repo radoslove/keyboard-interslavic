@@ -120,6 +120,9 @@ object Lang {
      *  в w, ы y, і i, х h, ь x, ж v; ш ч ў ю э ё held. Like Ukrainian, the
      *  apostrophe inside a word (`сям'я`) is part of it. */
     const val BE = "be"
+    /** Thai, a trial (iOS 261202-261203): Kedmanee, no capitals, no space
+     *  between words. Not a Slavic language and not in the public count. */
+    const val TH = "th"
 
     /** Languages whose every key writes ONE letter, so the Interslavic digraph
      *  keys and routes (`lj` `nj` over `q` `w`) stay off (iOS `singleLetterKeys`). */
@@ -266,6 +269,7 @@ object Lang {
         UK -> "Українська"
         BG -> "Български"
         BE -> "Беларуская"
+        TH -> "ไทย"
         // No living speaker to name it in its own tongue: the Interslavic name.
         SLA -> "Praslovjansky"
         ISV -> "Medžuslovjansky"

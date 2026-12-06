@@ -35,6 +35,8 @@ object Dictionary {
     @Volatile private var current = Lang.MAIN
     @Volatile private var ready = false
     @Volatile private var entries: Array<Entry> = emptyArray()
+    /** Words tapped on the strip, at their raised frequency ([Picked]). */
+    @Volatile var raised: Map<String, Int> = emptyMap()
 
     /** Idempotent; makes the keyboard's current language the active list and
      *  kicks off its background load the first time. */
@@ -48,8 +50,9 @@ object Dictionary {
     fun use(context: Context, lang: String) {
         current = lang
         val have = loaded[lang]
-        if (have != null) { entries = have; ready = true; return }
+        if (have != null) { entries = have; ready = true; raised = Picked.freqs(context, lang); return }
         ready = false
+        raised = emptyMap()
         entries = emptyArray()
         if (!loading.add(lang)) return
         val app = context.applicationContext
@@ -97,6 +100,7 @@ object Dictionary {
                 if (current == lang) { entries = arr; ready = true }
             }
         }
+        if (arr != null && current == lang) raised = Picked.freqs(context, lang)
     }
 
     /**
@@ -152,7 +156,8 @@ object Dictionary {
                 // common present-tense forms are shorter than the aorist/imperfect
                 // ones. (64 > any word length, so frequency still wins outright.)
                 // + adaptive usage: words the user actually uses climb the ranking.
-                var score = e.freq * 64 - e.word.length + boost(e.word)
+                val f = if (raised.isEmpty()) e.freq else raised[e.word] ?: e.freq
+                var score = f * 64 - e.word.length + boost(e.word)
                 if (score > topScore[n - 1] && isArchaicPast(e.word)) score -= ARCHAIC_PENALTY
                 if (!exact) score -= UMLAUT_SUGGEST_PENALTY
                 if (score > topScore[n - 1]) {
@@ -347,6 +352,8 @@ object Dictionary {
     // a few held letters sit on another key than in the phonetic grid.
     foldOverride[c]?.let { return it }
     if (c in ownKeys) return c
+    // Thai: a sign of the shift layer is drawn across the key it sits on.
+    if (current == Lang.TH) return Layout.thaiFold[c] ?: c
     return when (c) {
         'č', 'ć' -> 'c'; 'š', 'ś' -> 's'; 'ž', 'ż', 'ź' -> 'z'; 'ě', 'ę', 'é', 'è', 'ê' -> 'e'
         'ą', 'à', 'á' -> 'a'; 'ł', 'ľ', 'ĺ' -> 'l'; 'ń', 'ň' -> 'n'; 'ó', 'ò', 'ô' -> 'o'
@@ -726,7 +733,7 @@ object Dictionary {
                 }
             }
             if (geo == Double.NEGATIVE_INFINITY) continue
-            val s = geo + freqTerm(e.freq) - ep
+            val s = geo + freqTerm(if (raised.isEmpty()) e.freq else raised[w] ?: e.freq) - ep
             if (s > keptScore[SHORTLIST - 1]) {
                 var j = SHORTLIST - 1
                 while (j > 0 && keptScore[j - 1] < s) {
@@ -847,6 +854,7 @@ object Dictionary {
     private const val FREQ_W = 3.5
 
     private fun freqOf(word: String): Int {
+        raised[word]?.let { return it }
         val arr = entries
         val i = lowerBound(arr, word)
         return if (i < arr.size && arr[i].word == word) arr[i].freq else 0

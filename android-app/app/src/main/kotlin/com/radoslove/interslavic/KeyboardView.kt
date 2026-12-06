@@ -1072,7 +1072,7 @@ class KeyboardView(
     private fun refreshShift() {
         val sk = shiftKeyView
         if (sk == null || renderPending) { render(); return }
-        for ((ch, tv) in letterKeyViews) tv.text = Script.label(context, keyText(ch))
+        for ((ch, tv) in letterKeyViews) tv.text = keyLabel(ch)
         sk.text = if (capsLocked) "⇪" else "⇧"
         sk.setBackgroundColor(when {
             capsLocked -> cShiftLock
@@ -1233,10 +1233,16 @@ class KeyboardView(
         val national = qwertz && Layout.jcukenOffered(lang)
         Dictionary.ownKeys = if (national) Layout.jcukenKeys(lang) else emptySet()
         Dictionary.foldOverride = if (national) Layout.jcukenFold(lang) else emptyMap()
-        Layout.letterRows(lang, script, qwertz).forEachIndexed { index, row ->
+        val rows = Layout.letterRows(lang, script, qwertz)
+        // Shift and backspace sit on the LAST letter row: the third in every
+        // grid so far, the fourth in Thai (iOS `isLastLetterRow`, 261203).
+        val last = rows.lastIndex
+        rows.forEachIndexed { index, row ->
             val rv = makeRow()
-            val pad = (full[index].length - row.length) / 2f
-            if (index == 2) {
+            // Thai: rows of 12 / 12 / 11 / 10 keep one key width (iOS `rowUnits` 12).
+            val pad = if (lang == Lang.TH) (12 - row.length - (if (index == last) 2 else 0)) / 2f
+                else (full[index].length - row.length) / 2f
+            if (index == last) {
                 val glyph = if (capsLocked) "⇪" else "⇧"
                 val sk = functionKey(glyph, Layout.row3Side(lang, qwertz) + pad) { onShiftTap() }
                 shiftKeyView = sk
@@ -1249,7 +1255,7 @@ class KeyboardView(
                 rv.addView(spacer(pad))
             }
             row.forEach { ch -> rv.addView(letterKey(ch)) }
-            if (index == 2) {
+            if (index == last) {
                 rv.addView(backspaceKey(Layout.row3Side(lang, qwertz) + pad))
             } else if (pad > 0f) {
                 rv.addView(spacer(pad))
@@ -1584,7 +1590,7 @@ class KeyboardView(
 
         header(pt("words_head"))
         val words = UserWords.all(context, lang).sorted()
-        if (words.isEmpty()) {
+        if (words.isEmpty() && Picked.all(context, lang).isEmpty()) {
             val tv = TextView(context)
             tv.text = "—"
             tv.setTextColor(cBorder)
@@ -1604,6 +1610,25 @@ class KeyboardView(
             rv.addView(functionKey("✕", 0.9f) {
                 UserWords.remove(context, lang, w)
                 Dictionary.use(context, lang)      // `remove` dropped the loaded list
+                render()
+            })
+            column.addView(rv)
+        }
+        // Words raised by a tap on the strip ([Picked]), greyed: they go away
+        // by themselves when not tapped again, ✕ takes one off at once (iOS).
+        for (w in Picked.all(context, lang).keys.sorted()) {
+            if (words.any { it.lowercase() == w }) continue
+            val rv = makeRow()
+            val label = TextView(context)
+            label.text = Script.out(context, w)
+            label.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18f)
+            label.setTextColor(cBorder)
+            label.gravity = Gravity.CENTER_VERTICAL
+            label.setPadding(dp(8), 0, dp(8), 0)
+            label.layoutParams = LayoutParams(0, dp(44), 1f)
+            rv.addView(label)
+            rv.addView(functionKey("✕", 0.9f) {
+                Picked.remove(context, lang, w)
                 render()
             })
             column.addView(rv)
@@ -1755,8 +1780,11 @@ class KeyboardView(
                     val listed = langItems != null
                     val pick = closeLangList()
                     feedback()
+                    // Still on the key itself: nothing is chosen, the script
+                    // stays (iOS, 261203). Only a slide onto the list picks.
+                    val onKey = e.x >= 0f && e.x <= tv.width && e.y >= 0f && e.y <= tv.height
                     if (listed) {
-                        if (pick != null && pick != Script.chosen(context).name) {
+                        if (!onKey && pick != null && pick != Script.chosen(context).name) {
                             Script.setMode(context, Script.Mode.valueOf(pick))
                             render()
                             refreshSuggestions()
@@ -1811,7 +1839,9 @@ class KeyboardView(
         var downY = 0f
         var moved = false
         val hold = Runnable {
-            showLangList(tv, Lang.enabled(context) + LANG_GEAR)
+            // Alphabetically by code, Interslavic among the rest (iOS
+            // `showLanguageList`, 261202), so a language is easy to find.
+            showLangList(tv, Lang.enabled(context).sorted() + LANG_GEAR)
             tv.isPressed = false
         }
         tv.setOnTouchListener { _, e ->
@@ -1985,17 +2015,28 @@ class KeyboardView(
         return row
     }
 
+    /** A key's label. A Thai vowel or tone sign alone has nothing to sit on:
+     *  it gets a no-break space as its carrier (iOS, 261203). */
+    private fun keyLabel(ch: Char): String {
+        val t = keyText(ch)
+        if (Lang.current(context) == Lang.TH && t.length == 1 &&
+            Character.getType(t[0]) == Character.NON_SPACING_MARK.toInt()) return " " + t
+        return Script.label(context, t)
+    }
+
     /** The Latin text a letter key writes, with the shift applied: its own
      *  character, or in Cyrillic the digraph behind `љ` / `њ` (`Layout.keyText`).
      *  `Lj` titlecases the way `Script.cased` expects, so `Љ` comes out right. */
     private fun keyText(ch: Char): String {
-        val base = Layout.keyText(ch, Script.mode(context), Lang.current(context))
+        val lang = Lang.current(context)
+        if (lang == Lang.TH) return Layout.thaiKey(ch, shift).toString()
+        val base = Layout.keyText(ch, Script.mode(context), lang)
         return if (shift) base.replaceFirstChar { it.uppercaseChar() } else base
     }
 
     private fun letterKey(ch: Char): TextView {
         // Label in the chosen script; the key itself stays the Latin letter `ch`.
-        val label = Script.label(context, keyText(ch))
+        val label = keyLabel(ch)
         val tv = baseKey(label, 1f)
         // Morse: the letter over its code, two lines (Morse.keyLabel).
         if (Script.morse(context)) {
@@ -2785,7 +2826,8 @@ class KeyboardView(
             (pendingSpace && lines.length == before.length)
         val afterStop = (lines.lastOrNull() in listOf('.', '!', '?')) && gap
         // Settings: the capital at the start of a sentence can be turned off.
-        val wanted = (atStart || afterStop) && prefOn("auto_cap") && !Field.noCaps
+        val wanted = (atStart || afterStop) && prefOn("auto_cap") && !Field.noCaps &&
+            Layout.hasCase(Lang.current(context))
         // Only act on a real transition, or every keystroke rebuilds the view.
         if (wanted != shift) {
             shift = wanted
@@ -2852,7 +2894,7 @@ class KeyboardView(
         swipeCommitAtMs = SystemClock.uptimeMillis()
         // Smart space owes the space forward only if the restored run does not
         // already end in one (classic mode, and held-backspace, take it along).
-        pendingSpace = smartSpace && !text.last().isWhitespace()
+        pendingSpace = smartSpace && !text.last().isWhitespace() && Layout.spacedWords(Lang.current(context))
         currentWord = ""
         clearSlots()
     }
@@ -3362,6 +3404,10 @@ class KeyboardView(
     private fun onSlotTap(i: Int) {
         val w = slotWord[i] ?: return
         logEvent("slot", w)
+        // A tapped word that stands low in the wordlist ranks higher for a
+        // while (iOS `SwipeInput.notePick`, 261203; [Picked]).
+        if (!slotIsSave[i] && !slotIsUndo[i] && !slotIsEmail[i])
+            Picked.note(context, Lang.current(context), Script.toLatin(context, w))
         // Taking another candidate from the strip is not a lost sample - it is a
         // LABELLED one: the gesture is the same and now the true word is known.
         // Dropping it was the deadlock behind "the swipe does not catch": while
@@ -3431,7 +3477,7 @@ class KeyboardView(
         Popularity.record(context, word)
         currentWord = ""
         // Smart space owes it forward; classic already wrote it.
-        pendingSpace = smartSpace
+        pendingSpace = smartSpace && Layout.spacedWords(Lang.current(context))
         clearSlots()
     }
 
@@ -4090,9 +4136,12 @@ class KeyboardView(
     /**
      * What the strip shows after a glide (iOS 0.6.11 `SwipeInput.strip`:
      * `ide` -> `otče`, `osě` were shapes the finger never drew):
-     * the winner; the shorter form that begins it (Android,
-     * `myslim` behind `myslimo`); alternatives within [STRIP_MARGIN] key widths
-     * of the winner; longer forms of the winner, most frequent first (`ide` ->
+     * the winner; the decoder's runner-up, always, then its other alternatives
+     * within [STRIP_MARGIN] key widths of the winner (261206: only two chips fit
+     * on a phone, and the forms of the winner filled them - after `klocki` the
+     * strip offered five forms of `klocki` and not the decoder's own second
+     * choice `opcji`); the shorter form that begins the winner (Android,
+     * `myslim` behind `myslimo`) and the ending row; longer forms of the winner, most frequent first (`ide` ->
      * `idemo`, `idete`); then farther shapes only if they are COMMON words.
      *
      * The margin is measured, not copied: the Android score is px of path
@@ -4109,7 +4158,7 @@ class KeyboardView(
         if (scoreOf.isEmpty() || keyW <= 0f) {
             val alts = words.toMutableList()
             Dictionary.bestPrefix(words[0])?.let { short ->
-                if (short !in alts) alts.add(minOf(1, alts.size), short)
+                if (short !in alts) alts.add(minOf(2, alts.size), short)
             }
             return alts
         }
@@ -4126,6 +4175,8 @@ class KeyboardView(
                     if (german) it == w else it.equals(w, ignoreCase = true) }) out.add(w)
         }
         if (german) caseTwin(best)?.let { add(it) }
+        words.getOrNull(1)?.let { add(it) }
+        for (w in words.drop(2)) if (top - (scoreOf[w] ?: Double.NEGATIVE_INFINITY) <= margin) add(w)
         Dictionary.bestPrefix(best)?.let { add(it) }
         // An inflected language: the glide cannot tell the ENDING apart
         // (`dobru` / `dobry` / `dobro`, 2026-11-15 - `dobry` was 4th of the
@@ -4191,11 +4242,13 @@ class KeyboardView(
         // Smart space: a glide is a fresh word, so put the space BEFORE it (unless
         // at field start or already after a space), and none after it.
         val prev = ic.getTextBeforeCursor(1, 0)?.toString().orEmpty()
-        val lead = if (elidedBefore(ic)) ""
+        // Thai writes its words without a space between them (iOS `spacedWords`).
+        val spaced = Layout.spacedWords(Lang.current(context))
+        val lead = if (!spaced || elidedBefore(ic)) ""
             else if (pendingSpace || (prev.isNotEmpty() && !prev[0].isWhitespace())) " " else ""
         glagWord = null
         val shownBest = outWord(best)
-        val written = if (smartSpace) "$lead$shownBest" else "$lead$shownBest "
+        val written = if (smartSpace || !spaced) "$lead$shownBest" else "$lead$shownBest "
         ic.commitText(written, 1)
         afterSelfEdit(written.length)
         clearUndo()
@@ -4215,7 +4268,7 @@ class KeyboardView(
         rememberLiftSample(rawPts, centers, words[0])
         swipeJustCommitted = true
         swipeCommitAtMs = SystemClock.uptimeMillis()
-        pendingSpace = smartSpace
+        pendingSpace = smartSpace && Layout.spacedWords(Lang.current(context))
         currentWord = ""
         showSwipeAlts(alts, highlight = 0)    // a wrong guess is one tap from fixed
         // What the strip OFFERED after the glide (261206: after `nawy` no
@@ -4364,7 +4417,7 @@ class KeyboardView(
         lastSwipeWord = shownOut
         swipeJustCommitted = true    // still a swipe result — backspace wipes it whole
         swipeCommitAtMs = SystemClock.uptimeMillis()
-        pendingSpace = smartSpace
+        pendingSpace = smartSpace && Layout.spacedWords(Lang.current(context))
         clearSlots()
     }
 

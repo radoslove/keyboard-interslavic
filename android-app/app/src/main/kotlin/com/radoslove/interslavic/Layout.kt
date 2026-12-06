@@ -233,6 +233,8 @@ object Layout {
     /** Width of shift and of backspace in the third letter row. */
     fun row3Side(lang: String, national: Boolean): Float =
         when {
+            // Thai: shift and backspace one key each on the 10-key row (1 + 10 + 1 = 12).
+            lang == Lang.TH -> 1f
             lang == Lang.FR && national -> 2f
             // ЙЦУКЕН: 1 + 9 + 1 = 11, the width of the rows above.
             national && jcukenOffered(lang) -> 1f
@@ -425,6 +427,26 @@ object Layout {
 
     fun jcukenOffered(lang: String) = lang in JCUKEN_CYR
 
+    /**
+     * Thai Kedmanee (TIS 820-2538) as in the CLDR table of the Windows layout,
+     * copied sign for sign from iOS `Layout.thaiBase` / `thaiUpper` (261203):
+     * four rows of 12 / 12 / 11 / 10, and a second layer under shift - Thai has
+     * no capitals. Every sign is one UTF-16 unit, so one Char per key. The
+     * obsolete ฃ ฅ have no key yet.
+     */
+    val THAI_ROWS: List<String> = listOf("ๅ/-ภถุึคตจขช", "ๆไำพะัีรนยบล", "ฟหกดเ้่าสวง", "ผปแอิืทมใฝ")
+    private val THAI_UPPER: List<String> = listOf("+๑๒๓๔ู฿๕๖๗๘๙", "๐\"ฎฑธํ๊ณฯญฐ,", "ฤฆฏโฌ็๋ษศซ.", "()ฉฮฺ์?ฒฬฦ")
+    private val thaiShift: Map<Char, Char> =
+        THAI_ROWS.joinToString("").zip(THAI_UPPER.joinToString("")).toMap()
+    /** A sign of the shift layer, folded onto the key it sits on (the glide). */
+    val thaiFold: Map<Char, Char> = thaiShift.entries.associate { (b, u) -> u to b }
+    /** What a Thai key carries: under shift its second sign. */
+    fun thaiKey(ch: Char, shifted: Boolean): Char = if (shifted) thaiShift[ch] ?: ch else ch
+    /** Capitals, and with them the capital at the start of a sentence (iOS `hasCase`). */
+    fun hasCase(lang: String) = lang != Lang.TH
+    /** A space between words; Thai has none (iOS `spacedWords`). */
+    fun spacedWords(lang: String) = lang != Lang.TH
+
     private fun internal(cyr: String, lang: String) =
         if (cyr == "'") cyr else Script.back(cyr, Script.Mode.CYRILLIC, lang)
 
@@ -451,6 +473,7 @@ object Layout {
         script: Script.Mode = Script.Mode.LATIN,
         qwertz: Boolean = false,
     ): List<String> = when {
+        lang == Lang.TH -> THAI_ROWS
         qwertz && jcukenOffered(lang) -> jcukenRows(lang)
         lang == Lang.DE -> if (qwertz) deQwertzRows else deQwertyRows
         lang == Lang.ES -> esRows
