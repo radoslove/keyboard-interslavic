@@ -166,9 +166,8 @@ object Layout {
     fun periodHold(lang: String): List<String> =
         if (lang == Lang.ES) periodLetterHoldEs else periodLetterHold
 
-    /** Held on `,`: the rest of the sentence punctuation. Unused since the
-     *  comma key left the bottom row - kept, not deleted,
-     *  for the day a comma key comes back; iOS keeps its `commaAccents` too. */
+    /** Held on `,`: the rest of the sentence punctuation. The comma key is
+     *  back beside shift (iOS `commaAccents`, owner 261202). */
     val commaHold = listOf(":", ";", "-", "–", "(", ")")
 
 
@@ -575,7 +574,7 @@ object Layout {
     val numericRows: List<String> = listOf(
         "1234567890",
         "-/:;()€&@\"",
-        ",'!?,",
+        ".'!?,",
     )
 
     /** `#+=` page, second symbol page as on iOS. The third row used to

@@ -1249,21 +1249,30 @@ class KeyboardView(
             // Thai: rows of 12 / 12 / 11 / 10 keep one key width (iOS `rowUnits` 12).
             val pad = if (lang == Lang.TH) (12 - row.length - (if (index == last) 2 else 0)) / 2f
                 else (full[index].length - row.length) / 2f
+            // The comma has a key of its own again, between shift and the first
+            // letter (iOS, owner 261202). Shift 1, comma 0.8, backspace 1.2 where
+            // the sides are 1.5 keys (the letters stand 0.3 of a key to the
+            // right); where they are two keys, shift and comma one each and the
+            // letters do not move. A row with no room (ЙЦУКЕН, Thai: one key
+            // each side) keeps the comma held on `.` only.
+            val side = Layout.row3Side(lang, qwertz) + pad
+            val comma = index == last && side >= 1.5f
             if (index == last) {
                 val glyph = if (capsLocked) "⇪" else "⇧"
-                val sk = functionKey(glyph, Layout.row3Side(lang, qwertz) + pad) { onShiftTap() }
+                val sk = functionKey(glyph, if (comma) 1f else side) { onShiftTap() }
                 shiftKeyView = sk
                 when {
                     capsLocked -> sk.setBackgroundColor(cShiftLock)  // locked: stronger
                     shift -> sk.setBackgroundColor(cShiftOne)         // one-shot: light
                 }
                 rv.addView(sk)
+                if (comma) rv.addView(symbolKey(',', if (side >= 2f) side - 1f else 0.8f, Layout.commaHold))
             } else if (pad > 0f) {
                 rv.addView(spacer(pad))
             }
             row.forEach { ch -> rv.addView(letterKey(ch)) }
             if (index == last) {
-                rv.addView(backspaceKey(Layout.row3Side(lang, qwertz) + pad))
+                rv.addView(backspaceKey(if (comma && side < 2f) 1.2f else side))
             } else if (pad > 0f) {
                 rv.addView(spacer(pad))
             }
@@ -1507,10 +1516,11 @@ class KeyboardView(
         // A language just ticked becomes the one typed, as on iOS.
         header(pt("langs_head"))
         val on = Lang.enabled(context)
-        // isv first, the rest by code (iOS 0.6.9: easier to find);
-        // only the panel is sorted - the space bar and 🌐 keep Lang.ALL order.
+        // Alphabetically by the code shown, Interslavic among the rest
+        // (iOS, 261202), so a language is easy to find; only the panel is
+        // sorted - the space bar and 🌐 keep Lang.ALL order.
         val langItems: List<Triple<String, Boolean, () -> Unit>> =
-            (listOf(Lang.ISV) + Lang.ALL.filter { it != Lang.ISV }.sorted()).map { code ->
+            Lang.ALL.sorted().map { code ->
                 Triple<String, Boolean, () -> Unit>(code, code in on, {
                     val next = on.toMutableList()
                     val adding = code !in next
@@ -1548,7 +1558,7 @@ class KeyboardView(
 
         // Swearing (owner 261130): off by default for a 13+ rating; the
         // words stay in the dictionary and come back when this is on.
-        header("🤬 (${pt("vulgar_head")})")
+        header("🙊 (${pt("vulgar_head")})")
         val sw = Vulgar.on(context)
         choices(listOf(
             Triple("✕", !sw, { Vulgar.set(context, false); service.rebuildView(true) }),
@@ -1660,6 +1670,32 @@ class KeyboardView(
             rv.addView(label)
             rv.addView(functionKey("✕", 0.9f) {
                 Picked.remove(context, lang, w)
+                render()
+            })
+            column.addView(rv)
+        }
+        // E-mail addresses typed into e-mail fields: remembered only when
+        // switched on here, listed below, each removable (iOS, owner 261202).
+        header("@ (${pt("emails_head")})")
+        val em = Emails.on(context)
+        choices(listOf(
+            Triple("✕", !em, { Emails.set(context, false); render() }),
+            Triple("✓", em, { Emails.set(context, true); render() }),
+        ))
+        for (address in Emails.list(context)) {
+            val rv = makeRow()
+            val label = TextView(context)
+            label.text = address
+            label.setTextSize(TypedValue.COMPLEX_UNIT_SP, 16f)
+            label.setTextColor(cText)
+            label.isSingleLine = true
+            label.ellipsize = android.text.TextUtils.TruncateAt.MIDDLE
+            label.gravity = Gravity.CENTER_VERTICAL
+            label.setPadding(dp(8), 0, dp(8), 0)
+            label.layoutParams = LayoutParams(0, dp(44), 1f)
+            rv.addView(label)
+            rv.addView(functionKey("✕", 0.9f) {
+                Emails.forget(context, address)
                 render()
             })
             column.addView(rv)
@@ -2085,10 +2121,18 @@ class KeyboardView(
         val oldCyr = (Script.mode(context) == Script.Mode.CYRILLIC && lang != Lang.SLA) ||
             (latin && Script.offered(lang).contains(Script.Mode.CYRILLIC) && Script.runes(context) == null &&
                 !Script.morse(context))
-        fun holdItems(up: Boolean): List<String> =
-            Layout.variants(ch, up, lang, latin, titlo, Script.runes(context),
+        // Runes: the key's own Latin letter closes every hold, after the runes,
+        // written as it is - most rune keys hold nothing else (iOS, owner 261202).
+        fun runePlain(up: Boolean): String? =
+            if (!ch.isLetter() || Script.runes(context) == null) null
+            else if (up) ch.uppercaseChar().toString() else ch.lowercaseChar().toString()
+        fun holdItems(up: Boolean): List<String> {
+            val own = Layout.variants(ch, up, lang, latin, titlo, Script.runes(context),
                 KeyRows.isQwertz(context, lang)) +
                 (if (oldCyr) Layout.oldCyrillic(Script.out(context, ch.toString()), up) else emptyList())
+            val plain = runePlain(up)
+            return if (plain != null && plain !in own) own + plain else own
+        }
         val holds = holdItems(false).isNotEmpty()
         val flickThreshold = dp(22)
 
@@ -2145,7 +2189,13 @@ class KeyboardView(
                     if (stripWasUp) logHoldTravel(ArrayList(holdPts), chosen)
                     chosen?.let { item ->
                         val t = Titlo.split(item)
-                        if (t != null) putTitlo(t.first, t.second) else commit(Script.out(context, item), item)
+                        if (item == runePlain(shift) && item !in Layout.variants(ch, shift, lang, latin, titlo,
+                                Script.runes(context), KeyRows.isQwertz(context, lang))) {
+                            // The Latin letter of a rune key: past the runes, and the
+                            // record of rune letters ends here (iOS `insertLiteral`).
+                            Runes.tail = ""
+                            tapEmoji(item, remember = false, raw = true)
+                        } else if (t != null) putTitlo(t.first, t.second) else commit(Script.out(context, item), item)
                     }
                     if (!handled) {
                         val dx = e.x - downX

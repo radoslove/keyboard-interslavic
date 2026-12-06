@@ -6,6 +6,10 @@ import android.content.Context
  * E-mail addresses typed into e-mail fields, offered on the bar the next time
  * (owner 261201: "żeby nie trzeba było za każdym razem wpisywać").
  *
+ * Off until the user switches it on in the keyboard's ⚙ panel (`@`), where
+ * the kept addresses are listed and can be removed one by one; switching it
+ * off forgets them all (iOS, owner 261202).
+ *
  * Kept on the phone only, in a file of their own: never in the wordlist,
  * never in the collector, never in a gesture log or an export. Newest first,
  * at most [MAX].
@@ -19,13 +23,34 @@ object Emails {
     /** What the current e-mail field holds, saved when the field is left. */
     @Volatile var draft: String = ""
 
-    fun list(context: Context): List<String> =
+    /** The switch: nothing is remembered or offered while it is off (the default). */
+    fun on(context: Context): Boolean =
+        context.getSharedPreferences(FILE, Context.MODE_PRIVATE).getBoolean("on", false)
+
+    /** Switching it off forgets every address. */
+    fun set(context: Context, on: Boolean) {
+        val e = context.getSharedPreferences(FILE, Context.MODE_PRIVATE).edit().putBoolean("on", on)
+        if (!on) { e.remove(KEY); draft = "" }
+        e.apply()
+    }
+
+    /** One address is taken off the list. */
+    fun forget(context: Context, address: String) {
         context.getSharedPreferences(FILE, Context.MODE_PRIVATE)
+            .edit().putString(KEY, list(context).filter { it != address }.joinToString("\n")).apply()
+    }
+
+    fun list(context: Context): List<String> =
+        if (!on(context)) emptyList<String>().also {
+            // Kept by a build from before the switch: forgotten, as switching off does.
+            context.getSharedPreferences(FILE, Context.MODE_PRIVATE).edit().remove(KEY).apply()
+        }
+        else context.getSharedPreferences(FILE, Context.MODE_PRIVATE)
             .getString(KEY, "").orEmpty().split('\n').filter { it.isNotEmpty() }
 
     fun remember(context: Context, address: String) {
         val a = address.trim()
-        if (!SHAPE.matches(a)) return
+        if (!on(context) || !SHAPE.matches(a)) return
         val next = (listOf(a) + list(context).filter { !it.equals(a, ignoreCase = true) }).take(MAX)
         context.getSharedPreferences(FILE, Context.MODE_PRIVATE)
             .edit().putString(KEY, next.joinToString("\n")).apply()
