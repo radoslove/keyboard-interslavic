@@ -67,7 +67,46 @@ object Learn {
         } catch (_: Throwable) {
             // A broken file must not take the app down; the words are safe in UserWords.
         }
-        return out
+        return repaired(context, out)
+    }
+
+    private fun foreign(w: String) = w.any { it.code in 0x2C00..0x2C5F || it.code in 0x0400..0x04FF }
+
+    /**
+     * A card of a Latin-written language kept in Glagolitic or Cyrillic (the
+     * box once held another language's alphabet when the word was added) is
+     * read back into Latin, history kept (iOS `Learn.repaired`). NOT a card of
+     * an alphabet (`ABC → ⰀⰁⰂ`): its word IS the sign - read back it lost the
+     * sign and Glagolitic could not be learned (owner 261205). Cards of
+     * `… → ⰀⰁⰂ` / `… → АБВ` left with a Latin letter go back under their sign.
+     */
+    private fun repaired(context: Context, cards: MutableMap<String, Card>): MutableMap<String, Card> {
+        val glag = " → " + Script.name(Script.Mode.GLAGOLITIC)
+        val cyr = " → " + Script.name(Script.Mode.CYRILLIC)
+        val bad = cards.filter { (_, c) ->
+            " → " !in c.cat && Script.offered(c.lang).first() == Script.Mode.LATIN && foreign(c.word)
+        }
+        val wrecked = cards.filter { (_, c) -> (c.cat.endsWith(glag) || c.cat.endsWith(cyr)) && !foreign(c.word) }
+        if (bad.isEmpty() && wrecked.isEmpty()) return cards
+        for ((k, c) in wrecked) {
+            cards.remove(k)
+            val m = if (c.cat.endsWith(glag)) Script.Mode.GLAGOLITIC else Script.Mode.CYRILLIC
+            val sign = Script.convert(c.word, m, c.lang)
+            val nk = key(c.lang, sign)
+            if (!foreign(sign) || nk in cards) continue
+            cards[nk] = c.copy(word = sign, tr = c.tr.ifEmpty { c.word })
+        }
+        for ((k, c) in bad) {
+            val w = Script.back(Script.back(c.word, Script.Mode.GLAGOLITIC, c.lang), Script.Mode.CYRILLIC, c.lang)
+            if (foreign(w) || w.isEmpty()) continue
+            cards.remove(k)
+            val nk = key(c.lang, w)
+            val there = cards[nk]
+            if (there == null) cards[nk] = c.copy(word = w)
+            else if (c.deck) there.deck = true
+        }
+        save(context, cards)
+        return cards
     }
 
     @Synchronized
@@ -177,21 +216,14 @@ object Learn {
         if (f.exists()) f.readLines().count { it.isNotBlank() } else 0
     } catch (_: Throwable) { 0 }
 
-    /** The language a [lang] word is translated into: Polish for every other
-     *  language, and for Polish the target last chosen under the writing box. */
-    fun target(context: Context, lang: String): String? {
-        if (lang != Lang.PL) return Lang.PL
-        val ts = Gloss.targets(context, Lang.PL)
-        val chosen = context.getSharedPreferences("isv_collector", Context.MODE_PRIVATE)
-            .getString("gloss_target_pl", null)
-        return ts.firstOrNull { it == chosen } ?: ts.firstOrNull { it in Lang.enabled(context) } ?: ts.firstOrNull()
-    }
+    /** The language a [lang] word is translated into: the right wheel of the
+     *  learning tab, one choice for every language (iOS `Sets.target`). */
+    fun target(context: Context, lang: String): String = Sets.target(context, lang)
 
-    /** The Wiktionary gloss of [word], or null. Loads the table: off the UI thread. */
-    fun gloss(context: Context, lang: String, word: String): String? = try {
-        val to = target(context, lang)
-        if (to == null || !Gloss.has(context, lang)) null
-        else Gloss.word(Gloss.table(context, lang), word, lang, to)
+    /** The gloss of [word] into [to] (default: the right wheel), or null.
+     *  Loads the tables: off the UI thread. */
+    fun gloss(context: Context, lang: String, word: String, to: String = target(context, lang)): String? = try {
+        Gloss.lookup(context, lang, word, to)
     } catch (_: Throwable) { null }
 
     /*

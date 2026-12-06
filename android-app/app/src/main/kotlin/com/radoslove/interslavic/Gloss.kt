@@ -18,28 +18,40 @@ object Gloss {
         context.assets.open("gloss_$lang.tsv").close(); true
     } catch (_: Throwable) { false }
 
+    /** The further Polish glosses of a form of a language other than Polish
+     *  (`evening`: `wieczór`, then `równy`), for the way into a third language. */
+    private val more = HashMap<String, Map<String, List<String>>>()
+
     /** Every form of the file -> its line's gloss; the first line wins. Slow the
-     *  first time (hundreds of thousands of forms): call it off the UI thread. */
+     *  first time (hundreds of thousands of forms): call it off the UI thread.
+     *  Polish also reads the Polish -> Thai files (iOS 261203): Thai is a
+     *  language to learn, its rows are files of their own. */
     @Synchronized
     fun table(context: Context, lang: String): Map<String, String> = tables.getOrPut(lang) {
         val m = HashMap<String, String>()
         val folded = HashMap<String, String>()
-        try {
-            context.assets.open("gloss_$lang.tsv").bufferedReader().useLines { lines ->
+        val rest = HashMap<String, MutableList<String>>()
+        val files = listOf("gloss_$lang.tsv") +
+            if (lang == Lang.PL) listOf("gloss_pl_th.tsv", "gloss_pl_th_checked.tsv", "gloss_pl_th_en.tsv") else emptyList()
+        for (file in files) try {
+            context.assets.open(file).bufferedReader().useLines { lines ->
                 for (line in lines) {
                     val t = line.indexOf('\t')
                     if (t <= 0) continue
                     val v = line.substring(t + 1)
-                    for (k in line.substring(0, t).split(' ')) {
+                    val forms = line.substring(0, t).split(' ')
+                    for (k in forms) {
                         if (k.isEmpty()) continue
                         val old = m[k]
                         // Polish: a form under several entries (`jest` alone and in
                         // `być`) keeps the translations of all of them, first first.
-                        m[k] = if (old == null) v else if (lang == Lang.PL) "$old|$v" else old
+                        if (old == null) m[k] = v
+                        else if (lang == Lang.PL) m[k] = "$old|$v"
+                        else if (old != v && (rest[k]?.size ?: 0) < 3) rest.getOrPut(k) { ArrayList() }.add(v)
                     }
                     // The same forms without diacritics, so `duzy` finds `duży`
                     // - a real spelling always wins over a fold.
-                    for (k in line.substring(0, t).split(' ')) {
+                    for (k in forms) {
                         val f = fold(k)
                         if (f != k && f.isNotEmpty()) folded.putIfAbsent(f, v)
                     }
@@ -49,7 +61,46 @@ object Gloss {
             // No asset, no gloss - never a crash.
         }
         for ((k, v) in folded) m.putIfAbsent(k, v)
+        more[lang] = rest
         m
+    }
+
+    /** [w] of [from] in [to] through Polish: the first Polish gloss whose entry
+     *  has a word in [to] (iOS `through`, 261204: `evening` -> `równy` had no Thai). */
+    fun through(context: Context, from: String, w: String, to: String): String? {
+        val tFrom = table(context, from)
+        val tPl = table(context, Lang.PL)
+        val first = word(tFrom, w, from, Lang.PL) ?: return null
+        val rest = synchronized(this) { more[from]?.get(w.lowercase()) ?: emptyList() }
+        for (pl in listOf(first) + rest) {
+            val ps = pieces(tPl, pl, Lang.PL, to)
+            if (ps.none { (q, k) -> !k && q.any { it.isLetter() } }) return ps.joinToString("") { it.first }
+        }
+        return null
+    }
+
+    /** The language a [from] word is glossed into: Polish for every other
+     *  language, for Polish the target last chosen (iOS `Gloss.target`). */
+    fun target(context: Context, from: String): String? {
+        val ts = targets(context, from)
+        val chosen = context.getSharedPreferences("isv_collector", Context.MODE_PRIVATE)
+            .getString("gloss_target_$from", null)
+        return ts.firstOrNull { it == chosen } ?: ts.firstOrNull { it in Lang.enabled(context) && it != from } ?: ts.firstOrNull()
+    }
+
+    /** One word of [lang] into [to], whatever the pair: through the Polish
+     *  entry, where every language meets (iOS `lookup(_:_:to:)`). */
+    fun lookup(context: Context, lang: String, w: String, to: String): String? {
+        if (to == lang || !has(context, Lang.PL)) return null
+        if (lang == Lang.PL) return word(table(context, Lang.PL), w, Lang.PL, to)
+        if (!has(context, lang)) return null
+        val pl = word(table(context, lang), w, lang, Lang.PL) ?: return null
+        if (to == Lang.PL) return pl
+        word(table(context, Lang.PL), pl, Lang.PL, to)?.let { return it }
+        through(context, lang, w, to)?.let { return it }
+        // `dom, budynek`: the first word of the Polish gloss.
+        val first = pl.split(Regex("[^\\p{L}]+")).firstOrNull { it.isNotEmpty() } ?: ""
+        return if (first.isEmpty() || first == pl) null else word(table(context, Lang.PL), first, Lang.PL, to)
     }
 
     /** `duży` -> `duzy`, `Straße` -> `Strasse`, `ł` -> `l`: what is typed without diacritics. */
@@ -73,7 +124,7 @@ object Gloss {
         // alphabetical order (owner 261118), the keyboard's own ones no longer first.
         from == Lang.PL -> listOf(Lang.BE, Lang.BG, Lang.BS, Lang.CS, Lang.DE, Lang.EN, Lang.ES,
             Lang.FR, Lang.HR, Lang.IT, Lang.MK, Lang.NB, Lang.NL, Lang.RO, Lang.RU, Lang.SK,
-            Lang.SL, Lang.SR, Lang.UK)
+            Lang.SL, Lang.SR, Lang.TH, Lang.UK).filter { has(context, it) }
         else -> listOf(Lang.PL)
     }
 
@@ -94,8 +145,24 @@ object Gloss {
             }
             return null
         }
-        return table[low] ?: table[fold(low)]
+        (table[low] ?: table[fold(low)])?.let { return it }
+        // These tables hold dictionary forms only: an inflected word finds its
+        // entry by its ending (`raskt` -> `rask`, `houses` -> `house`), longest
+        // ending first, the stem with its -e first (iOS 261205: `hoped` = `hope`).
+        for (e in ENDINGS[from] ?: emptyList()) if (low.length > e.length + 2 && low.endsWith(e)) {
+            val stem = low.dropLast(e.length)
+            (table[stem + "e"] ?: table[stem])?.let { return it }
+        }
+        return null
     }
+
+    private val ENDINGS = mapOf(
+        Lang.NB to listOf("ene", "ane", "ere", "est", "er", "en", "et", "te", "e", "t", "a", "s"),
+        Lang.EN to listOf("ing", "ies", "’s", "'s", "d", "ed", "s", "es"),
+        Lang.NL to listOf("en", "er", "st", "e", "s", "t"),
+        Lang.ES to listOf("es", "s"), Lang.FR to listOf("es", "s", "e"), Lang.IT to listOf("i", "e"),
+        Lang.RO to listOf("ul", "le", "a"),
+    )
 
     /** One gloss for [word] in [to], or null. */
     fun word(table: Map<String, String>, word: String, from: String, to: String): String? {

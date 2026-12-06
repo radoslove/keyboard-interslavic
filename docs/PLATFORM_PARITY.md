@@ -12,7 +12,8 @@ from a deliberate choice. Anything not named here works the same way on both pla
 | Interscandinavian as a language | flavor `isc` |
 | Linear frequency weighting for the Polish and Czech wordlists | `Dictionary.LINEAR_FREQ` |
 | Both glide anchors read the slowest sample near their end | `KeyboardView.anchorPoint` — ported to iOS and switched off again there: iOS sends no `touchesMoved` while the finger rests, so the end of the glide is never sampled (`SwipeDecoder.slowAnchors = false`) |
-| Mark counter, "my words" list and theme choice shown in the APP | iOS keeps all three inside the keyboard; the app can only show them with Full Access |
+| "My words" list and theme choice shown in the APP | iOS keeps both inside the keyboard; the app can only show them with Full Access |
+| Key sound and vibration, and the space after a word, as switches in the keyboard's settings panel | iOS has neither switch |
 | App screen in four languages | `Ui.kt` |
 
 ## Only on iOS so far
@@ -20,12 +21,10 @@ from a deliberate choice. Anything not named here works the same way on both pla
 | Feature | Where |
 |---|---|
 | Keyboard settings drawn inside the keyboard (theme, script, layout, own words) | `holdLayer`, `settingsPanel` |
-| Write tab: the language row always shows every language (from Interslavic, which has no gloss, it showed only the keyboard's own); a long press takes a language off the keyboard (2026-11-22) | `TryView.languages`, `drop` — Android `addLanguageRow` still builds from `glossReach(cur)` |
 | Thai as a typing language, a trial: Kedmanee in four rows of twelve, the second layer under shift, no capitals, no space between words, backspace by sign, glide wordlist (2026-12-03) | `Layout.thaiRows`, `thaiShift`, `Layout.strokes`, `th_swipe.bin`, `tools/build_th_wordlist.py` |
 | Glide wordlist as a binary file mapped from disk, indexed by first key × last key, so a glide reads only the buckets of its two ends. Android keeps an array indexed by the first letter and is to move to the same structure | `SwipeDictionary`, `SwipeDecoder`, `build_swipe_dictionary.py` — Android `Dictionary.kt` |
 | A word tapped on the suggestion bar is raised to the weight of an own word and sinks back over 30 days unless tapped again, kept per language and listed in the keyboard's settings (2026-12-03) | `SwipeInput.notePick`, `pickedFreqs` |
 | One key after the last language code in the keyboard's settings ticks every language at once, and when all are ticked leaves only the one in use (2026-12-05) | `KeyboardViewController`, language list in the settings panel — Android ticks languages in the system settings |
-| Learn tab: the alphabet pair on the wheels is the pair studied, even before it is taken; "all alphabets" only when tapped (a Morse card came up in a Glagolitic pass, 2026-11-22) | `LearnView.follow`, `followWheels` |
 
 ## In code on both, released on iOS test builds first
 

@@ -85,6 +85,7 @@ class SetupActivity : Activity() {
         // One bar, ours (icon, "Interslove", the tab's name): the system's
         // action bar above it showed the app's name a second time.
         actionBar?.hide()
+        AppCtx.app = applicationContext
         ui = Ui.current(this)
 
         val pad = (16 * resources.displayMetrics.density).toInt()
@@ -121,7 +122,19 @@ class SetupActivity : Activity() {
         // capitals) after it; privacy last. No title or intro on top: the
         // tab's name is already in the bar.
         val prefs = getSharedPreferences("isv_collector", MODE_PRIVATE)
-        val hasScripts = Lang.ISV in Lang.ALL
+
+        // The app's language is the first row of the settings (owner 261205: it
+        // stood under the steps, out of sight); its list in the order of the
+        // language chips of the writing tab, by code.
+        if (Ui.PICK.isNotEmpty()) {
+            val now = Ui.chosen(this)
+            val pick = Ui.PICK.sortedBy { it.first.lowercase() }
+            val codes = listOf("") + pick.map { it.first }
+            val names = listOf(t("theme_auto")) + pick.map { it.second }
+            root.addView(pickRow(t("ui_lang_pick"), names, codes.indexOf(now).coerceAtLeast(0)) { k ->
+                if (codes[k] != now) { Ui.choose(this, codes[k]); recreate() }
+            })
+        }
 
         // Turning it on, first as on iOS (`on_head`), in Android's two steps:
         // on in the phone's keyboard list, then picked in a text field. Each
@@ -149,30 +162,9 @@ class SetupActivity : Activity() {
             refreshOn()
         }
 
-        // Letters with a mark sit under the plain letter (iOS `letters_head`).
-        if (hasScripts && t("letters_head") != "letters_head") {
-            section(root, "letters_head", null)
-            for ((base, marked) in listOf("c" to "č", "s" to "š", "z" to "ž", "e" to "ě",
-                                          "d" to "dž", "l" to "lj", "n" to "nj")) {
-                root.addView(LinearLayout(this).apply {
-                    orientation = LinearLayout.HORIZONTAL
-                    gravity = Gravity.CENTER_VERTICAL
-                    addView(TextView(this@SetupActivity).apply {
-                        text = "${t("hold")} $base"
-                        typeface = android.graphics.Typeface.MONOSPACE
-                        textSize = 17f
-                        setTextColor(cText)
-                    }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-                    addView(TextView(this@SetupActivity).apply {
-                        text = marked
-                        textSize = 24f
-                        typeface = android.graphics.Typeface.DEFAULT_BOLD
-                        setTextColor(cText)
-                    })
-                })
-            }
-            root.addView(body(t("capitals")))
-        }
+        // No "Letters" section (owner 261205, asked for more than once): the
+        // held letters of the language typed stood here whatever the screen's
+        // language was.
 
         // Polish in Glagolitic: how the add-on alphabet types (iOS 0.6.30). The
         // text exists in Polish only, so the section shows on a Polish screen.
@@ -180,23 +172,26 @@ class SetupActivity : Activity() {
             section(root, "glag_pl_head", "glag_pl_body")
         }
 
-        // One block, as on iOS: the app's language, the script, the theme -
-        // each a row with its value and a mark on the right, a list on tap.
-        if (Ui.PICK.isNotEmpty()) {
-            val now = Ui.chosen(this)
-            val codes = listOf("") + Ui.PICK.map { it.first }
-            val names = listOf(t("theme_auto")) + Ui.PICK.map { it.second }
-            root.addView(pickRow(t("ui_lang_pick"), names, codes.indexOf(now).coerceAtLeast(0)) { k ->
-                if (codes[k] != now) { Ui.choose(this, codes[k]); recreate() }
-            })
-        }
-        if (hasScripts) {
-            val modes = listOf(Script.Mode.LATIN to "s_latin", Script.Mode.CYRILLIC to "s_cyrillic",
-                               Script.Mode.GLAGOLITIC to "s_glagolitic")
-            val cur = prefs.getString("script", "latin")
-            root.addView(pickRow(t("script_pick"), modes.map { t(it.second) },
-                modes.indexOfFirst { it.first.name.lowercase() == cur }.coerceAtLeast(0)) { k ->
-                Script.setMode(this, modes[k].first)
+        // The alphabet row names the language TYPED and every alphabet the
+        // keyboard writes it in, runes and Morse too ("Polish: Latin /
+        // Glagolitic / ·−", owner 261205). A language with one alphabet, and
+        // Thai, has no row.
+        val typing = Lang.current(this)
+        val typingModes = Script.choices(typing)
+        if (typing != Lang.TH && typingModes.size > 1) {
+            fun modeName(m: Script.Mode) = when (if (typing == Lang.SLA && m == Script.Mode.CYRILLIC) Script.Mode.LATIN else m) {
+                Script.Mode.LATIN -> t("s_latin")
+                Script.Mode.CYRILLIC -> t("s_cyrillic")
+                Script.Mode.GLAGOLITIC -> t("s_glagolitic")
+                else -> Script.name(m)
+            }
+            val n = Ui.langName(ui, typing)
+            val typingName = (if (n.endsWith(")") && "(" in n) n.substringAfterLast("(").removeSuffix(")") else n)
+                .replaceFirstChar { it.uppercase() }
+            val names = typingModes.map { modeName(it) }
+            root.addView(pickRow(typingName + ": " + names.joinToString(" / "), names,
+                typingModes.indexOf(Script.chosen(this, typing)).coerceAtLeast(0)) { k ->
+                Script.setMode(this, typing, typingModes[k])
             })
         }
         val themes = listOf(Theme.AUTO to "theme_auto", Theme.LIGHT to "theme_light", Theme.DARK to "theme_dark")
@@ -250,92 +245,19 @@ class SetupActivity : Activity() {
         })
 
 
-        // Only on Android: the languages ticked here, QWERTY or QWERTZ, the
-        // marks counted, sounds, the space, capitals.
-        // Languages: ticked HERE (and in the keyboard's own panel), one
-        // keyboard in the system (parity with iOS 0.6.3).
-        // At least one stays ticked.
-        section(root, "langs_head", "langs_body")
-        langsNow = body("")
-        root.addView(langsNow)
-        langBoxes.clear()
-        for (lang in Lang.ALL) {
-            val box = CheckBox(this).apply {
-                text = langName(lang)
-                textSize = 17f
-                setOnClickListener {
-                    val on = Lang.enabled(this@SetupActivity).toMutableList()
-                    if (isChecked) on.add(lang) else if (on.size > 1) on.remove(lang)
-                    // Unticking the keyboard's current language moves the
-                    // keyboard to another one; that move must not rebuild this
-                    // screen (it closed the list under the finger, 261201).
-                    trySwitching = true
-                    try { Lang.setEnabled(this@SetupActivity, on) } finally { trySwitching = false }
-                    refreshLangs()
-                }
-            }
-            langBoxes[lang] = box
-            root.addView(box)
-        }
-
-        // QWERTY or QWERTZ per language; the default is that language's own
-        // keyboards. Read when the keyboard next draws.
-        section(root, "layout_head", "layout_body")
-        for (lang in Lang.ALL.filter { KeyRows.offered(it) }) {
-            root.addView(Switch(this).apply {
-                text = "${langName(lang)} · ${KeyRows.nationalName(lang)}"
-                textSize = 17f
-                isChecked = KeyRows.isQwertz(this@SetupActivity, lang)
-                setOnCheckedChangeListener { _, on -> KeyRows.set(this@SetupActivity, lang, on) }
-            })
-        }
-
-        // Which marks are typed how often - the measurement behind key placement.
-        section(root, "sym_head", "sym_body")
-        symbolsNow = body("")
-        root.addView(symbolsNow)
-
-        section(root, "sound_head", "sound_body")
-        root.addView(Switch(this).apply {
-            text = labelled("sound_sw")
-            textSize = 17f
-            isChecked = prefs.getBoolean("feedback", true)
-            setOnCheckedChangeListener { _, on ->
-                prefs.edit().putBoolean("feedback", on).apply()
-            }
-        })
-
-        section(root, "space_head", "space_body")
-        root.addView(Switch(this).apply {
-            text = labelled("space_sw")
-            textSize = 17f
-            isChecked = prefs.getBoolean("smart_space", true)
-            setOnCheckedChangeListener { _, on ->
-                prefs.edit().putBoolean("smart_space", on).apply()
-            }
-        })
-
-        section(root, "caps_head", "caps_body")
-        root.addView(Switch(this).apply {
-            text = labelled("caps_sw")
-            textSize = 17f
-            isChecked = prefs.getBoolean("auto_cap", true)
-            setOnCheckedChangeListener { _, on ->
-                prefs.edit().putBoolean("auto_cap", on).apply()
-            }
-        })
-        root.addView(Switch(this).apply {
-            text = labelled("de_nouns_sw")
-            textSize = 17f
-            isChecked = prefs.getBoolean("de_nouns", true)
-            setOnCheckedChangeListener { _, on ->
-                prefs.edit().putBoolean("de_nouns", on).apply()
-            }
-        })
+        // Languages, QWERTY/QWERTZ, the mark counter, sounds, the space and capitals
+        // are the KEYBOARD's settings: they live in its own ⚙ panel, as on iOS
+        // (owner 261206: the app's settings as on the iPhone, without the lists).
 
         // The privacy policy, linked from inside the app as Google Play asks
         // ("on your store listing and within your app", 2026-11-18). The page
         // opens in the browser: the keyboard itself has no network permission.
+        // Sources and licences: what the licences of the recordings and of the
+        // dictionary data ask to be shown in the app itself - authors, licence,
+        // the page of the original, and that the files were changed. Proper
+        // names and a legal note, the same in every screen language (iOS 1a63276).
+        addSources(root)
+
         section(root, "privacy_head", null)
         root.addView(Button(this).apply {
             text = t("privacy_link")
@@ -445,6 +367,9 @@ class SetupActivity : Activity() {
         // From the keyboard's own panel: follow once the panel is closed,
         // rebuilding now would close the keyboard under the finger (261201).
         if (ImeService.panelChanging) { followPending = true; return@OnSharedPreferenceChangeListener }
+        // The typing course switches the keyboard to Thai and back: rebuilding
+        // the screen then would close the course under the finger.
+        if (typingOpen) return@OnSharedPreferenceChangeListener
         followKeyboard()
     }
 
@@ -504,25 +429,9 @@ class SetupActivity : Activity() {
         }
         refreshStatus()
         refreshOn()
-        refreshLangs()
         learnRefresh()
         refreshLog()
-        val top = Symbols.top(this, 15)
-        symbolsNow.text = if (top.isEmpty()) t("sym_none")
-            else top.joinToString("   ") { (mark, n) -> "$mark $n" }
-        symbolsNow.textSize = 17f
     }
-
-    private lateinit var langsNow: TextView
-    private val langBoxes = LinkedHashMap<String, android.widget.CheckBox>()
-
-    /** The ticks as the keyboard has them - its own panel may have changed them. */
-    private fun refreshLangs() {
-        val on = Lang.enabled(this)
-        langsNow.text = "${t("langs_now")}: " + on.joinToString(", ") { langName(it) }
-        for ((lang, box) in langBoxes) box.isChecked = lang in on
-    }
-    private lateinit var symbolsNow: TextView
 
     internal fun t(key: String) = Ui.t(ui, key)
     private fun glossOf(key: String) = Ui.gloss(ui, key)

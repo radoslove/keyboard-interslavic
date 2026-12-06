@@ -1088,7 +1088,7 @@
   },
   "sound_sw": {
    "platforms": [
-    "android"
+    "android", "panel"
    ],
    "isv": "Zvuk i vibracija klaviatury",
    "en": "Key sound and vibration",
@@ -1148,7 +1148,7 @@
   },
   "space_sw": {
    "platforms": [
-    "android"
+    "android", "panel"
    ],
    "isv": "Umny odstup",
    "en": "Smart space",

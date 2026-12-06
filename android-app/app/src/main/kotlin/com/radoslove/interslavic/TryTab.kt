@@ -9,9 +9,12 @@ import android.widget.LinearLayout
 import android.widget.TextView
 
 /*
- * The app's first tab (2026-11-15): write, see the text in the language's other
- * alphabets, translate it word by word, copy. Kept apart from SetupActivity so the
- * translator can grow in its own file; the second tab is the keyboard settings.
+ * The app's first tab: write, see the text in the language's other alphabets,
+ * translate it word by word, copy, hear it. The twin of iOS `TryView.swift`
+ * (1.0 (5), 261205); decisions with reasons in docs/APP_DESIGN.md.
+ * The screen is rebuilt on every change of language; what has to live across
+ * that (the last translation, the undo stacks, the pronunciation shown) is kept
+ * in the variables below.
  */
 
 /** The try box's text across a language switch (the screen is rebuilt);
@@ -21,8 +24,7 @@ internal var tryKeptText: CharSequence? = null
 /** Reads the try box; set when the tab is built. */
 internal var tryText: () -> String = { "" }
 
-/** What the try tab was built for (languages, current one, its script): the
- *  settings tab can change these without rebuilding the screen. */
+/** What the try tab was built for (languages, current one, its script). */
 internal var tryBuiltSig: String? = null
 
 internal fun SetupActivity.trySig(): String {
@@ -30,14 +32,14 @@ internal fun SetupActivity.trySig(): String {
     return Lang.enabled(this).sorted().joinToString(",") + "|" + cur + "|" + Script.chosen(this, cur)
 }
 
-/** The last translation in the box, to turn it back exactly instead of
- *  translating a translation: from [from] ([before]) into [to] ([after]). */
+/** The last translation in the box, from [from] ([before], written in
+ *  [script]) into [to] ([after]): turned back exactly, and the start of a
+ *  chain of languages (pl -> th -> es -> cs is pl -> cs, owner 261203). */
 internal data class TryTurn(val from: String, val before: CharSequence, val to: String, val after: String,
     val script: Script.Mode)
 internal var tryTurn: TryTurn? = null
 
-/** Words of the last translation (lowercase) -> the word they came from, so a
- *  card made from the box gets its translation. */
+/** Words of the last translation (lowercase) -> the word they came from. */
 internal var tryPairs: Map<String, String> = emptyMap()
 internal var tryPairsLang: String? = null
 
@@ -48,32 +50,37 @@ internal var trySwitching = false
 /** Switches the write tab to a language as its row does (translating the box). */
 internal var tryGo: ((String) -> Unit)? = null
 
-/** The script the keyboard switched to (its key next to 🌐): the box and the
- *  alphabet row follow; set while the write tab is built. */
+/** The script the keyboard switched to (its key next to 🌐). */
 internal var tryScriptFollow: ((Script.Mode) -> Unit)? = null
 
-/** The word-by-word translation in the write box (Wiktionary). On; Interslavic
- *  stays out of it until its dictionary's licence is settled (owner 261127).
- *  Off: the language row holds the keyboard's languages only and switches
- *  the keyboard, the text stays as typed; an alphabet the language has not
- *  goes to Interslavic. */
+/** The word-by-word translation in the write box (Wiktionary). */
 internal const val TRY_TRANSLATE = true
+
+/** The box's text in its language's own alphabet, and what the box showed
+ *  after the last change of alphabet: runes and Morse do not read back
+ *  exactly (Norwegian `hav` came back as `hau`), so every next alphabet is
+ *  written from the native text while the box is untouched (iOS `written`). */
+private var tryWritten: Triple<String, String, String>? = null
+
+/** The pronunciation the box shows (IPA or Thai with tones) and the text as written. */
+private var tryPron: Choice? = null
+private var tryIpaBefore: String? = null
+
+/** Back and forward over what the chips, ✕ and a translation did to the box. */
+private data class TrySnap(val text: String, val lang: String, val script: Script.Mode)
+private val tryUndo = ArrayList<TrySnap>()
+private val tryRedo = ArrayList<TrySnap>()
+private var tryPrev: TrySnap? = null
+private var tryRestoring = false
 
 /** Builds the try tab into [root]. */
 internal fun SetupActivity.buildTryTab(root: LinearLayout) {
-    // Callbacks of the screen built before this one must not fire.
     tryGo = null
     tryFollow = null
     tryScriptFollow = null
-    // A box to try the keyboard right here (iOS `try_head`): it tells "the
-    // keyboard is broken" from "it is not switched on", and is a place to
-    // write without opening another app.
-    // Owner 261121: the translation goes INTO the box, as the alphabets do -
-    // a translation shown above the box was hidden under the top of the
-    // screen once the keyboard was up. So above the box: the languages (a tap
-    // translates the text and switches the keyboard), then the alphabets.
-    val mirrors = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-    root.addView(mirrors)
+    Speak.init(this)
+    val d = resources.displayMetrics.density
+    val lang = Lang.current(this)
     val tryBox = android.widget.EditText(this)
     addLanguageRow(root, tryBox)
     val frame = FrameLayout(this)
@@ -81,13 +88,10 @@ internal fun SetupActivity.buildTryTab(root: LinearLayout) {
     frame.addView(tryBox.apply {
         hint = t("try_hint")
         textSize = 20f
-        // Glagolitic and the titlo from the bundled Noto 2.004 (GlagFont), the rest
-        // from the system fonts it falls back to.
         GlagFont.get(context)?.let { typeface = it }
         minLines = 4
         maxLines = 10
         gravity = Gravity.TOP or Gravity.START
-        val d = resources.displayMetrics.density
         setPadding((14 * d).toInt(), (12 * d).toInt(), (14 * d).toInt(), (12 * d).toInt())
         background = android.graphics.drawable.GradientDrawable().apply {
             cornerRadius = 14 * d
@@ -97,21 +101,79 @@ internal fun SetupActivity.buildTryTab(root: LinearLayout) {
         inputType = android.text.InputType.TYPE_CLASS_TEXT or
             android.text.InputType.TYPE_TEXT_FLAG_MULTI_LINE or
             android.text.InputType.TYPE_TEXT_FLAG_CAP_SENTENCES
+    }, FrameLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT))
+    // The speaker stands before the text, ✕ alone at the far end (owner 261205:
+    // side by side ✕ was hit in place of the speaker). A finger's worth, 44 dp.
+    fun corner(label: String, g: Int, onTap: () -> Unit) = TextView(this).apply {
+        text = label
+        textSize = 20f
+        setTextColor(cGloss)
+        gravity = Gravity.CENTER
+        setOnClickListener { onTap() }
+    }.also { frame.addView(it, FrameLayout.LayoutParams((44 * d).toInt(), (44 * d).toInt(), g)) }
+    val speak = corner("🔊", Gravity.TOP or Gravity.START) {
+        // Heard as written, whatever pronunciation the box shows (owner 261205).
+        val plain = boxNative(tryIpaBefore ?: tryBox.text.toString(), Script.chosen(this, lang), lang)
+        Speak.say(plain, lang)
+    }
+    val clear = corner("⊗", Gravity.TOP or Gravity.END) {
+        tryBox.setText("")
+        tryTurn = null; tryPairs = emptyMap(); tryPairsLang = null
+    }
+    lateinit var undoRow: LinearLayout
+    fun restore(s: TrySnap) {
+        tryPron = null; tryIpaBefore = null
+        tryTurn = null; tryWritten = null; tryPairs = emptyMap(); tryPairsLang = null
+        Script.setMode(this, s.lang, s.script)
+        tryPrev = s
+        if (s.lang != lang) {
+            trySwitching = true
+            tryKeptText = s.text
+            Course.switchKeyboard(this, s.lang)
+            recreate()
+            return
+        }
+        tryRestoring = s.text != tryBox.text.toString()
+        tryBox.setText(s.text)
+        tryBox.setSelection(tryBox.text?.length ?: 0)
+    }
+    fun undo() { val s = tryUndo.removeLastOrNull() ?: return; tryRedo.add(TrySnap(tryBox.text.toString(), lang, Script.chosen(this, lang))); restore(s) }
+    fun redo() { val s = tryRedo.removeLastOrNull() ?: return; tryUndo.add(TrySnap(tryBox.text.toString(), lang, Script.chosen(this, lang))); restore(s) }
+    // An emptied box offers its text back where ✕ stood: the row of arrows
+    // below is under the keyboard (owner 261205).
+    val back = corner("↶", Gravity.TOP or Gravity.END) { undo() }
+    fun corners() {
+        val empty = tryBox.text.isNullOrEmpty()
+        val canSpeak = !empty && Speak.can(lang)
+        speak.visibility = if (canSpeak) View.VISIBLE else View.GONE
+        clear.visibility = if (empty) View.GONE else View.VISIBLE
+        back.visibility = if (empty && tryUndo.isNotEmpty()) View.VISIBLE else View.GONE
+        tryBox.setPadding(((if (canSpeak) 44 else 14) * d).toInt(), (12 * d).toInt(),
+            ((if (empty) 14 else 44) * d).toInt(), (12 * d).toInt())
+        undoRow.visibility = if (tryUndo.isNotEmpty() || tryRedo.isNotEmpty()) View.VISIBLE else View.GONE
+    }
+    // Back and forward (owner 261203); letter by letter is the keyboard's own ⌫.
+    undoRow = LinearLayout(this).apply {
+        orientation = LinearLayout.HORIZONTAL
+        for ((label, f) in listOf("↶" to { undo() }, "↷" to { redo() })) addView(Button(this@buildTryTab).apply {
+            text = label; textSize = 20f; isAllCaps = false; narrow(this); background = null; setTextColor(cGloss)
+            setOnClickListener { f() }
+        })
+    }
+    root.addView(undoRow)
+    // Thai in Latin letters or IPA: what the five tone marks mean, without words.
+    if (lang == Lang.TH && tryPron != null) root.addView(TextView(this).apply {
+        text = "a –   à ↓   â ↘   á ↑   ǎ ↗"; textSize = 13f; setTextColor(cGloss)
     })
     // Attribution the licence asks for, under the box the translation lands in.
-    if (TRY_TRANSLATE && glossReach(Lang.current(this)).isNotEmpty()) root.addView(TextView(this).apply {
+    if (TRY_TRANSLATE && glossReach(lang).isNotEmpty()) root.addView(TextView(this).apply {
         text = "Wiktionary · CC BY-SA 4.0"
         textSize = 11f
         setTextColor(cGloss)
-        setPadding(0, (2 * resources.displayMetrics.density).toInt(), 0, 0)
+        setPadding(0, (2 * d).toInt(), 0, 0)
     })
-
-    // No word chips above the box any more: they repeated the text in it
-    // (owner 261127); words to learn are added in 🎓. Kept for later.
-    if (false) addLearnChips(mirrors, tryBox)
     addScriptRow(root, tryBox, root.indexOfChild(frame))
-    // A language switched from this screen rebuilds it; the text typed so
-    // far comes back, with the keyboard up.
+
     tryKeptText?.takeIf { it.isNotEmpty() }?.let {
         tryBox.setText(it)
         tryBox.setSelection(tryBox.text?.length ?: 0)
@@ -122,15 +184,35 @@ internal fun SetupActivity.buildTryTab(root: LinearLayout) {
         }, 250)
     }
     tryKeptText = null
+    // A change larger than one letter (a chip, ✕, a translation) puts the
+    // state before it on the stack.
+    tryBox.addTextChangedListener(object : android.text.TextWatcher {
+        override fun beforeTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
+        override fun onTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
+        override fun afterTextChanged(s: android.text.Editable?) {
+            val now = TrySnap(s?.toString().orEmpty(), lang, Script.chosen(this@buildTryTab, lang))
+            val p = tryPrev
+            tryPrev = now
+            if (tryRestoring) { tryRestoring = false; corners(); return }
+            if (p != null && p != now && p.text.isNotEmpty() &&
+                (p.lang != now.lang || p.script != now.script || kotlin.math.abs(now.text.length - p.text.length) > 1)) {
+                tryUndo.add(p); tryRedo.clear()
+                if (tryUndo.size > 50) tryUndo.removeAt(0)
+            }
+            corners()
+        }
+    })
+    if (tryPrev == null || tryPrev?.lang != lang) tryPrev = TrySnap(tryBox.text.toString(), lang, Script.chosen(this, lang))
+    corners()
     tryText = { tryBox.text?.toString().orEmpty() }
     tryBuiltSig = trySig()
     trySwitching = false
+    // The gloss tables load once, in the background, before the first tap.
+    Thread { if (Gloss.has(this, lang)) Gloss.table(this, lang); Gloss.table(this, Lang.PL) }.start()
 }
 
-/** The languages [from]'s text can be translated into: Polish into the 19
- *  of its Wiktionary, the others into Polish and on through Polish into the
- *  rest. None for a language without a gloss (Interslavic: its dictionary's
- *  licence is open). */
+/** The languages [from]'s text can be translated into: Polish into the
+ *  languages of its Wiktionary, the others into Polish and through it. */
 internal fun SetupActivity.glossReach(from: String): List<String> = when {
     from == Lang.PL -> Gloss.targets(this, Lang.PL)
     !Gloss.has(this, from) -> emptyList()
@@ -141,68 +223,122 @@ internal fun SetupActivity.glossReach(from: String): List<String> = when {
 private fun glossForm(lang: String) =
     if (lang == Lang.SR) Script.Mode.CYRILLIC else Script.offered(lang).first()
 
-/** Box text in [lang]'s chosen script -> the alphabet of its gloss entries. */
-private fun SetupActivity.toGlossForm(s: String, lang: String): String {
-    val m = Script.chosen(this, lang)
-    val g = glossForm(lang)
-    return if (m == g) s else Script.convert(Script.back(s, m, lang), g, lang)
+/** Box text written in [m] of [lang] -> [lang]'s own alphabet (Latin for a
+ *  Latin language: Glagolitic and Cyrillic read back). Decoded only when the
+ *  text IS in that script (iOS `toNative`). */
+internal fun boxNative(s: String, m: Script.Mode, lang: String): String {
+    if (lang == Lang.TH) return s
+    val own = Script.offered(lang).first()
+    return when {
+        m == Script.Mode.MORSE -> if (s.any { it.isLetter() }) s else Morse.decode(s, lang)
+        Script.runeRow(m) != null -> if (s.any { it.code in 0x16A0..0x16FF }) Runes.decodeLossy(s, Script.runeRow(m)!!) else s
+        own == Script.Mode.LATIN -> Script.back(Script.back(s, Script.Mode.GLAGOLITIC, lang), Script.Mode.CYRILLIC, lang)
+        m == own -> s
+        else -> Script.convert(Script.back(s, Script.Mode.GLAGOLITIC, lang), own, lang)
+    }
 }
 
-/** The other way: gloss text -> [lang]'s chosen script (runes, Morse,
- *  Glagolitic, Serbian Latin...). */
-private fun SetupActivity.fromGlossForm(s: String, lang: String): String {
-    val m = Script.chosen(this, lang)
-    val g = glossForm(lang)
-    return if (m == g) s else Script.convert(Script.back(s, g, lang), m, lang)
+/** [lang]'s own alphabet -> [m]. */
+internal fun boxFrom(s: String, m: Script.Mode, lang: String): String {
+    if (lang == Lang.TH) return s
+    val own = Script.offered(lang).first()
+    return when {
+        m == Script.Mode.MORSE -> Morse.encode(s, lang)
+        Script.runeRow(m) != null -> Runes.encode(s, Script.runeRow(m)!!)
+        m == own -> s
+        else -> Script.convert(if (own == Script.Mode.LATIN) s else Script.back(s, own, lang), m, lang)
+    }
 }
 
-/** [text] (in [from]'s script) translated word by word into [to], in [to]'s
- *  script. Words with no gloss stay as typed, greyed while the script shows
- *  them as they are. Sets [tryPairs]. */
-internal fun SetupActivity.translateBox(text: String, from: String, to: String): CharSequence {
-    val src = toGlossForm(text, from)
+/** Thai is written without spaces: a run that is no entry is cut into the
+ *  longest entries, left to right, a space between them (iOS `cutThai`). */
+private fun cutThai(text: String, table: Map<String, String>): String {
+    val out = StringBuilder()
+    val run = StringBuilder()
+    fun flush() {
+        if (run.isEmpty()) return
+        val r = run.toString()
+        run.clear()
+        if (table[r] != null) { out.append(r); return }
+        val parts = ArrayList<String>()
+        val rest = StringBuilder()
+        var i = 0
+        while (i < r.length) {
+            var n = minOf(r.length - i, 12)
+            var hit = false
+            while (n >= 1) {
+                val piece = r.substring(i, i + n)
+                // One sign alone is a word only next to another word.
+                if (table[piece] != null && (n > 1)) {
+                    if (rest.isNotEmpty()) { parts.add(rest.toString()); rest.clear() }
+                    parts.add(piece); i += n; hit = true
+                    break
+                }
+                n--
+            }
+            if (!hit) { rest.append(r[i]); i++ }
+        }
+        if (rest.isNotEmpty()) parts.add(rest.toString())
+        out.append(parts.joinToString(" "))
+    }
+    for (c in text) if (ThaiRoman.isThai(c)) run.append(c) else { flush(); out.append(c) }
+    flush()
+    return out.toString()
+}
+
+/** [text] (in script [script] of [from]) translated word by word into [to], in
+ *  [to]'s script. Words with no gloss stay as typed, greyed while the script
+ *  shows them as they are. Sets [tryPairs]; null when no word was found. */
+internal fun SetupActivity.translateBox(text: String, from: String, to: String,
+                                        script: Script.Mode = Script.chosen(this, from)): Pair<CharSequence, Int> {
+    val native = boxNative(text, script, from)
     if (to !in glossReach(from)) {
         // No gloss (Interslavic): the words stay as typed. Only a code of
-        // letters (Latin, Morse, runes) follows the new language; Cyrillic or
-        // Glagolitic would spell another language's words in it (owner 261127:
-        // English came out in Cyrillic under ISV).
+        // letters (Latin, Morse, runes) follows the new language (owner 261127).
         tryPairs = emptyMap(); tryPairsLang = null
-        val latin = boxLatin(text, Script.chosen(this, from), from)
+        val latin = if (Script.offered(from).first() == Script.Mode.LATIN) native else Script.back(native, Script.offered(from).first(), from)
         val m = Script.chosen(this, to)
-        return if (m == Script.Mode.LATIN || m == Script.Mode.MORSE || Script.runeRow(m) != null)
-            Script.convert(latin, m, to) else latin
+        return (if (m == Script.Mode.LATIN || m == Script.Mode.MORSE || Script.runeRow(m) != null)
+            boxFrom(latin, m, to) else latin) to -1
     }
-    val tPl = if (from == Lang.PL || to != Lang.PL) Gloss.table(this, Lang.PL) else emptyMap()
-    val tFrom = if (from != Lang.PL) Gloss.table(this, from) else tPl
+    var src = if (from == Lang.SR) Script.convert(native, Script.Mode.CYRILLIC, Lang.SR) else native
     val direct = from == Lang.PL || to == Lang.PL
-    fun one(w: String): String? =
-        if (direct) Gloss.word(tFrom, w, from, to)
-        else Gloss.word(tFrom, w, from, Lang.PL)?.let { pl ->
-            val ps = Gloss.pieces(tPl, pl, Lang.PL, to)
-            if (ps.any { (q, k) -> !k && q.any { it.isLetter() } }) null else ps.joinToString("") { it.first }
+    val tPl = Gloss.table(this, Lang.PL)
+    val tFrom = if (from != Lang.PL) Gloss.table(this, from) else tPl
+    if (from == Lang.TH) src = cutThai(src, tFrom)
+    val token = Regex("\\p{L}+")
+    val pieces: List<Pair<String, Boolean>> = if (direct) Gloss.pieces(tFrom, src, from, to) else {
+        // Word by word, so the TYPED word stays when the Polish entry has no
+        // word in [to] (owner 261203: `a` came out as a Polish definition);
+        // a single letter is not a word to translate.
+        val out = ArrayList<Pair<String, Boolean>>()
+        var last = 0
+        for (m in token.findAll(src)) {
+            if (m.range.first > last) out.add(src.substring(last, m.range.first) to true)
+            val w = m.value
+            val g = if (w.length > 1) Gloss.through(this, from, w, to) else null
+            out.add(if (g == null) w to false
+                else (if (w[0].isUpperCase() && from != Lang.DE) g.replaceFirstChar { it.uppercaseChar() } else g) to true)
+            last = m.range.last + 1
         }
-    // Not Polish on either side: through Polish, word by word.
-    val pieces: List<Pair<String, Boolean>> =
-        if (direct) Gloss.pieces(tFrom, src, from, to)
-        else Gloss.pieces(tFrom, src, from, Lang.PL).flatMap { (p, known) ->
-            if (!known || p.none { it.isLetter() }) listOf(p to known)
-            else Gloss.pieces(tPl, p, Lang.PL, to).let { ps ->
-                // A Polish word with no gloss in [to] would stay Polish: the
-                // typed word is honester then.
-                if (ps.any { (q, k) -> !k && q.any { it.isLetter() } }) listOf(p to false) else ps
-            }
-        }
+        if (last < src.length) out.add(src.substring(last) to true)
+        out
+    }
     val pairs = HashMap<String, String>()
-    for (m in Regex("\\p{L}+").findAll(src)) {
-        val g = one(m.value) ?: continue
-        val w = if (from == Lang.DE) m.value else m.value.lowercase()
-        val typed = if (from == Lang.SR) Script.back(w, Script.Mode.CYRILLIC, Lang.SR) else w
+    for (m in token.findAll(src)) {
+        val w = m.value
+        val g = if (direct) Gloss.word(tFrom, w, from, to) else if (w.length > 1) Gloss.through(this, from, w, to) else null
+        if (g == null) continue
+        val typed0 = if (from == Lang.DE) w else w.lowercase()
+        val typed = if (from == Lang.SR) Script.back(typed0, Script.Mode.CYRILLIC, Lang.SR) else typed0
         pairs.putIfAbsent(g.lowercase(), typed)
         if (to == Lang.SR) pairs.putIfAbsent(Script.back(g, Script.Mode.CYRILLIC, Lang.SR).lowercase(), typed)
     }
     tryPairs = pairs; tryPairsLang = to
     val joined = pieces.joinToString("") { it.first }
-    if (Script.chosen(this, to) != glossForm(to)) return fromGlossForm(joined, to)
+    val toNative = if (to == Lang.SR) Script.back(joined, Script.Mode.CYRILLIC, Lang.SR) else joined
+    val m = Script.chosen(this, to)
+    if (m != Script.offered(to).first() || to == Lang.SR) return boxFrom(toNative, m, to) to pairs.size
     val sb = android.text.SpannableStringBuilder()
     for ((piece, known) in pieces) {
         val a = sb.length
@@ -210,21 +346,9 @@ internal fun SetupActivity.translateBox(text: String, from: String, to: String):
         if (!known) sb.setSpan(android.text.style.ForegroundColorSpan(cGloss), a, sb.length,
             android.text.Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
     }
-    return sb
+    return sb to pairs.size
 }
 
-/**
- * Under the try box: the same text, live, in another alphabet of the
- * keyboard's language - ABC / АБВ / ⰀⰁⰂ - with a copy button, to write in
- * one script and paste the other. Offline, exact: it is
- * the keyboard's own transliteration. Shown only for languages with more
- * than one alphabet (Interslavic, Serbian, Polish).
- */
-/** The keyboard's ticked languages as buttons right above the try box: a
- *  tap makes that language the one typed (switching had
- *  to be easier here), and the screen follows. */
-/** Buttons as wide as their label: the default minimum width pushed the
- *  copy button off the screen. */
 internal fun SetupActivity.narrow(b: Button) {
     val d = resources.displayMetrics.density
     b.minWidth = 0
@@ -232,110 +356,97 @@ internal fun SetupActivity.narrow(b: Button) {
     b.setPadding((14 * d).toInt(), b.paddingTop, (14 * d).toInt(), b.paddingBottom)
 }
 
-
-/** Box text written in [m] of [lang] back to Latin - unless it is not in [m]
- *  at all (a kept text in Latin under a Morse or rune language). */
-private fun boxLatin(s: String, m: Script.Mode, lang: String): String = when {
-    m == Script.Mode.MORSE && s.any { it.isLetter() } -> s
-    Script.runeRow(m) != null && s.none { it in 'ᚠ'..'᛿' } -> s
-    else -> Script.back(s, m, lang)
-}
-
+/** Every language of the app, alphabetical with Interslavic among the rest
+ *  (owner 261121); a tap translates the text and switches the keyboard. */
 internal fun SetupActivity.addLanguageRow(root: LinearLayout, box: android.widget.EditText) {
-    val d = resources.displayMetrics.density
-    // Alphabetical, as every list of languages (owner 261118): the keyboard's
-    // languages, then the ones the text can only be translated into.
     val on = Lang.enabled(this)
     val cur = Lang.current(this)
-    // One row: Interslavic first, as in the keyboard's language list (the
-    // project's own language), then the keyboard's languages and the ones
-    // the text can only be translated into, all alphabetical together
-    // (owner 261121); the second kind is paler.
-    val all = (on + (if (TRY_TRANSLATE) glossReach(cur) else emptyList())).distinct()
-        .sortedWith(compareBy({ it != Lang.ISV }, { it }))
-    if (all.size < 2) return
-    val chips = LinearLayout(this).apply {
-        orientation = LinearLayout.HORIZONTAL
-        gravity = Gravity.CENTER_VERTICAL
-    }
-    // [l] chosen here ([switch]: the keyboard follows) or on the keyboard
-    // itself (the screen follows): the text is translated either way. From
-    // the language the screen was built for, not the stored one - the
-    // keyboard may have switched it already.
-    fun go(l: String, switch: Boolean) {
-            val from = cur
-            if (l == from) return
-            // The screen is about to be rebuilt for [l]: the keyboard's own
-            // switch, made below, must not start a second one.
-            tryFollow = null
-            trySwitching = true
-            val typed = box.text?.toString().orEmpty()
-            // Back to the language just translated from, text untouched since:
-            // the original comes back, not a translation of a translation.
-            val turn = tryTurn
-            val result: CharSequence =
-                // No translation: the text stays as typed, never put into
-                // another language's alphabet (words are not letters).
-                if (!TRY_TRANSLATE) {
-                    // ...but the letters follow the new language's alphabet
-                    // when it is a code of letters (Latin, Morse, runes: owner
-                    // 261127, PL Glagolitic -> EN Morse converted nothing).
-                    // Cyrillic or Glagolitic for another language's words
-                    // would misspell them: those stay in Latin.
-                    val newM = Script.chosen(this@addLanguageRow, l)
-                    val latin = boxLatin(typed, Script.chosen(this@addLanguageRow, from), from)
-                    if (typed.isBlank()) ""
-                    else if (newM == Script.Mode.LATIN || newM == Script.Mode.MORSE || Script.runeRow(newM) != null)
-                        Script.convert(latin, newM, l)
-                    else latin
-                }
-                else if (turn != null && turn.to == from && turn.from == l && turn.after == typed) {
-                    // ...in the alphabet chosen for it now (Glagolitic picked in
-                    // the row below brings Polish back in Glagolitic).
-                    val now = Script.chosen(this@addLanguageRow, l)
-                    if (now == turn.script) turn.before
-                    else Script.convert(Script.back(turn.before.toString(), turn.script, l), now, l)
-                }
-                else if (typed.isBlank()) "" else translateBox(typed, from, l)
-            tryTurn = if (typed.isBlank() || !TRY_TRANSLATE) null
-                else TryTurn(from, android.text.SpannableString(box.text ?: typed), l, result.toString(),
-                    Script.chosen(this@addLanguageRow, from))
-            // The box is always in the keyboard's language: a translation
-            // language not on the keyboard yet joins it.
-            if (switch && l !in Lang.enabled(this@addLanguageRow)) {
-                Lang.setEnabled(this@addLanguageRow, Lang.enabled(this@addLanguageRow) + l)
-                toast("⌨ ＋ ${l.uppercase()}")
+    val all = (Lang.ALL + Lang.TH).filter { it != Lang.ISC || Lang.MAIN == Lang.ISC }.distinct().sorted()
+    val chips = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
+    /** [l] chosen here: the text is translated and the keyboard switches. */
+    fun go(l: String) {
+        val from = cur
+        if (l == from) return
+        tryFollow = null
+        trySwitching = true
+        // Back from the pronunciation to the text as written.
+        val typed = tryIpaBefore ?: box.text?.toString().orEmpty()
+        tryPron = null; tryIpaBefore = null
+        val turn = tryTurn
+        val fromScript = Script.chosen(this, from)
+        // A chain is translated from where it STARTED while the text is still
+        // the last translation untouched (owner 261203).
+        val chain = turn?.takeIf { it.to == from && it.after == typed }
+        val srcLang = chain?.from ?: from
+        val srcText = chain?.before?.toString() ?: typed
+        val srcScript = chain?.script ?: fromScript
+        var found = 0
+        val result: CharSequence = when {
+            // Back to the language just translated from: the original comes
+            // back, in the alphabet chosen for it now.
+            turn != null && turn.to == from && turn.from == l && turn.after == typed -> {
+                val now = Script.chosen(this, l)
+                if (now == turn.script) turn.before
+                else boxFrom(boxNative(turn.before.toString(), turn.script, l), now, l)
             }
-            // Through the running keyboard when there is one, so its view and
-            // dictionary follow at once - setting the stored choice alone
-            // left the open keyboard on the old language.
-            if (switch) {
-                val ime = ImeService.running
-                if (ime == null || !ime.switchToLanguage(l)) Lang.setCurrent(this@addLanguageRow, l)
-            }
-            tryKeptText = result
-            recreate()
+            typed.isBlank() -> ""
+            else -> translateBox(srcText, srcLang, l, srcScript).also { found = it.second }.first
+        }
+        tryWritten = null
+        tryTurn = if (typed.isBlank()) null else TryTurn(srcLang, srcText, l, result.toString(), srcScript)
+        // A language tapped here is a GUEST on the keyboard: it leaves when the
+        // box goes on to another one; one ticked by hand is never taken off (owner 261205).
+        val prefs = getSharedPreferences("isv_collector", android.content.Context.MODE_PRIVATE)
+        val list = Lang.enabled(this).toMutableList()
+        prefs.getString("try_guest_lang", null)?.let { guest ->
+            if (guest != l) { list.remove(guest); prefs.edit().remove("try_guest_lang").apply() }
+        }
+        if (l !in list) { list.add(l); prefs.edit().putString("try_guest_lang", l).apply() }
+        if (list.toSet() != Lang.enabled(this).toSet()) Lang.setEnabled(this, list)
+        Course.switchKeyboard(this, l)
+        // Not one word found: said, instead of a tap that seems to do nothing.
+        if (found == 0 && typed.isNotBlank() && turn?.from != l) toast("∅ ${l.uppercase()}")
+        tryKeptText = result
+        recreate()
     }
-    tryFollow = { go(it, false) }
-    tryGo = { go(it, true) }
-    fun chip(l: String, keyboard: Boolean) = Button(this).apply {
+    // The keyboard switched by itself (space bar, 🌐): the words are not
+    // translated behind the user's back, but Glagolitic or Cyrillic left in the
+    // box of a language written in Latin letters is read back (iOS `adopt`).
+    tryFollow = { now ->
+        trySwitching = true
+        var text = box.text?.toString().orEmpty()
+        val hasOther = text.any { it.code in 0x2C00..0x2C5F || it.code in 0x0400..0x04FF }
+        if (text.isNotEmpty() && hasOther && Script.offered(now).first() == Script.Mode.LATIN &&
+            Script.Mode.GLAGOLITIC !in Script.choices(now)) {
+            val latin = Script.back(Script.back(text, Script.Mode.GLAGOLITIC, cur), Script.Mode.CYRILLIC, cur)
+            text = boxFrom(latin, Script.chosen(this, now), now)
+        }
+        tryTurn = null; tryWritten = null; tryPron = null; tryIpaBefore = null
+        tryKeptText = text
+        recreate()
+    }
+    tryGo = { go(it) }
+    /** Long press: off the keyboard; not the language written in, not the last one. */
+    fun drop(l: String) {
+        val list = Lang.enabled(this)
+        if (l !in list || l == cur || list.size < 2) return
+        Lang.setEnabled(this, list - l)
+        toast("⌨ − ${l.uppercase()}")
+        tryKeptText = box.text
+        recreate()
+    }
+    for (l in all) chips.addView(Button(this).apply {
         text = l.uppercase()
         isAllCaps = false
         narrow(this)
         textSize = 16f
-        alpha = if (l == cur) 1f else if (keyboard) 0.55f else 0.4f
+        alpha = if (l == cur) 1f else if (l in on) 0.75f else 0.4f
         if (l == cur) setTypeface(typeface, android.graphics.Typeface.BOLD)
-        setOnClickListener { go(l, true) }
-    }
-    for (l in all) chips.addView(chip(l, l in on))
-    val row = LinearLayout(this).apply {
-        orientation = LinearLayout.HORIZONTAL
-        gravity = Gravity.CENTER_VERTICAL
-    }
-    val scroll = android.widget.HorizontalScrollView(this).apply {
-        isHorizontalScrollBarEnabled = false
-        addView(chips)
-    }
+        setOnClickListener { go(l) }
+        setOnLongClickListener { drop(l); true }
+    })
+    val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
+    val scroll = android.widget.HorizontalScrollView(this).apply { isHorizontalScrollBarEnabled = false; addView(chips) }
     row.addView(scroll, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
     row.addView(Button(this).apply {
         text = "⧉"
@@ -344,11 +455,10 @@ internal fun SetupActivity.addLanguageRow(root: LinearLayout, box: android.widge
         setOnClickListener {
             val cm = getSystemService(android.content.Context.CLIPBOARD_SERVICE) as android.content.ClipboardManager
             cm.setPrimaryClip(android.content.ClipData.newPlainText("Interslove", box.text?.toString().orEmpty()))
-            toast("✓ ${Lang.current(this@addLanguageRow).uppercase()}")
+            toast("✓ ${cur.uppercase()}")
         }
     })
     root.addView(row)
-    // The language on now in sight, also when it is far down the alphabet.
     scroll.post {
         for (i in 0 until chips.childCount) {
             val v = chips.getChildAt(i)
@@ -360,92 +470,115 @@ internal fun SetupActivity.addLanguageRow(root: LinearLayout, box: android.widge
     }
 }
 
-
 /**
- * Every alphabet as buttons right above the try box (owner 261121: always
- * all of them, as the languages above). One the language has turns the text
- * IN the box into it and the keyboard switches with it; one it has not
- * switches to a language that has it - the website's rule for its chips.
+ * The scripts the language is written in, and IPA (owner 261205, in place of
+ * 261129's every chip within reach); with Thai: Thai and its two readings.
+ * A script chip turns the text in the box into it; IPA and àâá show how the
+ * text is pronounced, tapped again (or any other chip) the text comes back.
  */
 internal fun SetupActivity.addScriptRow(root: LinearLayout, box: android.widget.EditText, at: Int) {
     val lang = Lang.current(this)
     val own = Script.choices(lang)
-    val all = listOf(Script.Mode.LATIN, Script.Mode.CYRILLIC, Script.Mode.GLAGOLITIC,
+    val six = listOf(Script.Mode.LATIN, Script.Mode.CYRILLIC, Script.Mode.GLAGOLITIC,
         Script.Mode.RUNES_E, Script.Mode.RUNES_B, Script.Mode.RUNES_A, Script.Mode.RUNES_F, Script.Mode.MORSE)
-    // As on the website (owner 261201): the alphabets THIS language is written
-    // in first, at full strength; after a gap the rest, dimmed - they still
-    // work and open a language that has them. The count never changes.
-    val modes = all.filter { it in own } + all.filter { it !in own }
+    val chips: List<Choice> = if (lang == Lang.TH) listOf(Choice.THAI, Choice.TONES, Choice.IPA)
+        else (if (lang == Lang.SLA) six else six.filter { it in own }).map { Choice.of(it) } + Choice.IPA
     val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
     val buttons = ArrayList<Button>()
-    // The one on: full and bold; the language's own: full; the others: 45 %,
-    // the website's dim (owner 261201, replacing 261129's equal shade).
-    fun shade(m: Script.Mode, on: Script.Mode) = if (m == on || m in own) 1f else 0.45f
-    fun weight(b: Button, m: Script.Mode, on: Script.Mode) =
-        b.setTypeface(android.graphics.Typeface.DEFAULT, if (m == on) android.graphics.Typeface.BOLD else android.graphics.Typeface.NORMAL)
-    // The script the box is written in now; the text is rewritten from it.
-    var shown = Script.chosen(this, lang)
-    fun rewrite(to: Script.Mode) {
-        if (to == shown) return
-        val latin = boxLatin(box.text?.toString().orEmpty(), shown, lang)
-        shown = to
-        box.setText(Script.convert(latin, to, lang))
-        box.setSelection(box.text?.length ?: 0)
-        for ((i, b) in buttons.withIndex()) { b.alpha = shade(modes[i], to); weight(b, modes[i], to) }
+    /** Proto-Slavic is Latin, its first mode is the keyboard's "Cyrillic" table: shown as ABC. */
+    fun face(m: Script.Mode): Choice = when {
+        lang == Lang.TH -> Choice.THAI
+        lang == Lang.SLA && m == Script.Mode.CYRILLIC -> Choice.LATIN
+        else -> Choice.of(m)
     }
-    tryScriptFollow = { rewrite(it) }
-    for (m in modes) buttons.add(Button(this).apply {
-        text = Script.name(m)
+    var shown = Script.chosen(this, lang)
+    fun mark() {
+        val on = tryPron ?: face(shown)
+        for ((i, b) in buttons.withIndex()) {
+            val c = chips[i]
+            b.alpha = if (c == on) 1f else 0.55f
+            b.setTypeface(android.graphics.Typeface.DEFAULT, if (c == on) android.graphics.Typeface.BOLD else android.graphics.Typeface.NORMAL)
+        }
+    }
+    /** The whole box from alphabet [old] into [to], from the native text kept. */
+    fun rewrite(old: Script.Mode, to: Script.Mode) {
+        val before = box.text?.toString().orEmpty()
+        val native = tryWritten?.takeIf { it.first == lang && it.third == before }?.second ?: boxNative(before, old, lang)
+        val out = boxFrom(native, to, lang)
+        tryWritten = Triple(lang, native, out)
+        shown = to
+        box.setText(out)
+        box.setSelection(box.text?.length ?: 0)
+        val t = tryTurn
+        tryTurn = if (t != null && t.to == lang && t.after == before) t.copy(after = out) else null
+        mark()
+    }
+    fun leavePron() {
+        tryIpaBefore?.let { box.setText(it); box.setSelection(box.text?.length ?: 0) }
+        tryIpaBefore = null; tryPron = null
+    }
+    tryScriptFollow = { m ->
+        if (m != shown) {
+            val old = shown
+            if (box.text.isNullOrEmpty()) { shown = m; mark() } else rewrite(old, m)
+        }
+    }
+    for (c in chips) buttons.add(Button(this).apply {
+        text = c.name
         isAllCaps = false
         textSize = 16f
         narrow(this)
-        alpha = shade(m, Script.chosen(this@addScriptRow, lang))
-        weight(this, m, Script.chosen(this@addScriptRow, lang))
         setOnClickListener {
+            if (c == Choice.IPA || c == Choice.TONES) {
+                val same = tryPron == c
+                leavePron()
+                val text = box.text?.toString().orEmpty()
+                if (!same && text.isNotEmpty()) {
+                    tryIpaBefore = text
+                    tryPron = c
+                    val plain = boxNative(text, Script.chosen(this@addScriptRow, lang), lang)
+                    box.setText(if (c == Choice.IPA) Ipa.convert(plain, lang) else ThaiRoman.convert(plain))
+                    box.setSelection(box.text?.length ?: 0)
+                }
+                mark()
+                // The tone legend shows under the box with Thai.
+                if (lang == Lang.TH) { tryKeptText = box.text; recreate() }
+                return@setOnClickListener
+            }
+            leavePron()
+            if (c == Choice.THAI) { mark(); return@setOnClickListener }
+            var m = c.mode!!
+            if (lang == Lang.SLA) {
+                if (m == Script.Mode.CYRILLIC) { otherScript(m, lang); return@setOnClickListener }
+                if (m == Script.Mode.LATIN) m = Script.Mode.CYRILLIC
+            }
             if (m !in own) { otherScript(m, lang); return@setOnClickListener }
             val old = shown
-            // Tapping the alphabet already on turns it off: back to the
-            // language's own script, as a switch is expected to behave.
+            // The alphabet already on, tapped again: back to the language's own.
             val to = if (m == old) own.first() else m
-            if (to == old) return@setOnClickListener
-            rewrite(to)
-            Script.setMode(this@addScriptRow, to)
+            if (to == old) { mark(); return@setOnClickListener }
+            rewrite(old, to)
+            trySwitching = true
+            try { Script.setMode(this@addScriptRow, lang, to) } finally { trySwitching = false }
             ImeService.running?.rebuildView(false)
         }
-        // The gap between the two groups, before the first foreign alphabet.
-        if (m !in own && modes.indexOf(m) == own.size && own.isNotEmpty())
-            row.addView(android.view.View(this@addScriptRow),
-                LinearLayout.LayoutParams((12 * resources.displayMetrics.density).toInt(), 1))
         row.addView(this)
     })
+    mark()
     root.addView(android.widget.HorizontalScrollView(this).apply {
         isHorizontalScrollBarEnabled = false
         addView(row)
     }, at)
 }
 
-/** Alphabet [m], which [lang] is not written in: to a language that has it -
- *  one on the keyboard the text can be translated into first (Norwegian ->
- *  Glagolitic goes to Polish), else one on the keyboard, else Interslavic
- *  (Cyrillic, Glagolitic) or Norwegian (runes), which then joins the keyboard. */
+/** Alphabet [m], which [lang] is not written in: to a language that has it. */
 private fun SetupActivity.otherScript(m: Script.Mode, lang: String) {
     val has = Lang.ALL.filter { it != lang && m in Script.choices(it) }
     if (has.isEmpty()) return
-    // Interslavic first among the keyboard's languages (owner 261121: АБВ on
-    // Polish went to Belarusian).
     val on = Lang.enabled(this).sortedWith(compareBy({ it != Lang.ISV }, { it }))
     val reach = glossReach(lang)
-    // A language for which [m] is an added alphabet (Polish and Glagolitic,
-    // Interslavic and Cyrillic) before one written only in it (Belarusian):
-    // the text changes alphabet, not people.
     fun added(l: String) = Script.offered(l).first() != m
-    // Without translation: Interslavic, the safe place for an alphabet when
-    // nothing says where else (owner 261127), the runes' Norwegian otherwise.
-    val to = if (!TRY_TRANSLATE) (if (Lang.ISV in has) Lang.ISV else on.firstOrNull { it in has } ?: has.sorted().first())
-        else on.firstOrNull { it in has && added(it) && it in reach }
-        // With text in the box, a language it can be translated into: the
-        // keyboard's, else Bulgarian for Cyrillic (owner 261127: English +
-        // АБВ should change the text, not land untranslated on Interslavic).
+    val to = on.firstOrNull { it in has && added(it) && it in reach }
         ?: (if (tryText().isBlank()) null else on.firstOrNull { it in has && it in reach }
             ?: Lang.BG.takeIf { m == Script.Mode.CYRILLIC && it in has && it in reach })
         ?: on.firstOrNull { it in has && added(it) }
@@ -455,74 +588,7 @@ private fun SetupActivity.otherScript(m: Script.Mode, lang: String) {
     val go = tryGo
     if (go != null) { go(to); return }
     if (to !in on) Lang.setEnabled(this, Lang.enabled(this) + to)
-    val ime = ImeService.running
-    if (ime == null || !ime.switchToLanguage(to)) Lang.setCurrent(this, to)
+    Course.switchKeyboard(this, to)
     tryKeptText = tryText()
     recreate()
-}
-
-/** Under the translation, every word of the box as a button: a tap puts it
- *  among the learning cards (unknown words are met while
- *  reading and writing, not in the `＋` chip, which only collects words the
- *  keyboard was missing). Works for every language, with or without a gloss. */
-internal fun SetupActivity.addLearnChips(root: LinearLayout, box: android.widget.EditText) {
-    val d = resources.displayMetrics.density
-    val lang = Lang.current(this)
-    val label = TextView(this).apply {
-        text = t("try_learn")
-        textSize = 13f
-        setTextColor(cGloss)
-        setPadding(0, (8 * d).toInt(), 0, 0)
-    }
-    val chips = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-    val scroll = android.widget.HorizontalScrollView(this).apply {
-        isHorizontalScrollBarEnabled = false
-        addView(chips)
-    }
-    root.addView(label)
-    root.addView(scroll)
-    val token = Regex("\\p{L}+")
-    fun update() {
-        chips.removeAllViews()
-        var typed = box.text?.toString().orEmpty()
-        // Decoded only when the text IS in that script: a language switched
-        // with the text kept leaves Latin in the box of a Morse language, and
-        // "jak sie pisze" decoded as Morse came out as one word.
-        if (Script.chosen(this, lang) == Script.Mode.MORSE && typed.none { it.isLetter() })
-            typed = Morse.decode(typed, lang)
-        Script.runeRow(Script.chosen(this, lang))?.let { row ->
-            if (typed.any { it in 'ᚠ'..'᛿' }) typed = Runes.decodeLossy(typed, row)
-        }
-        if (lang == Lang.PL && Script.mode(this, lang) == Script.Mode.GLAGOLITIC)
-            typed = Script.back(typed, Script.Mode.GLAGOLITIC, Lang.PL)
-        val words = token.findAll(typed).map { it.value }
-            .distinctBy { it.lowercase() }.filter { it.length > 1 }.toList().takeLast(12)
-        label.visibility = if (words.isEmpty()) View.GONE else View.VISIBLE
-        val known = Learn.cards(this).filter { it.lang == lang }.map { it.word.lowercase() }.toSet()
-        for (w in words) chips.addView(Button(this).apply {
-            val inDeck = w.lowercase() in known
-            text = if (inDeck) "✓ $w" else w
-            isAllCaps = false
-            textSize = 15f
-            narrow(this)
-            alpha = if (inDeck) 0.5f else 1f
-            setOnClickListener {
-                if (inDeck) return@setOnClickListener
-                val word = if (lang == Lang.DE) w else w.lowercase()
-                // A word the box was translated into carries the word it
-                // came from as its translation.
-                val from = if (tryPairsLang == lang) tryPairs[word.lowercase()] else null
-                Learn.add(this@addLearnChips, lang, word, from)
-                toast("${t("learn_added")}: $word")
-                update()
-                learnRefresh()
-            }
-        })
-    }
-    box.addTextChangedListener(object : android.text.TextWatcher {
-        override fun beforeTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
-        override fun onTextChanged(s: CharSequence?, a: Int, b: Int, c: Int) {}
-        override fun afterTextChanged(s: android.text.Editable?) = update()
-    })
-    update()
 }

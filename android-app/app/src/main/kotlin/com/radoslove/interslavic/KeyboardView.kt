@@ -1568,6 +1568,20 @@ class KeyboardView(
             Triple("Aa", autoCap, { prefs.edit().putBoolean("auto_cap", true).apply(); render() }),
             Triple("aa", !autoCap, { prefs.edit().putBoolean("auto_cap", false).apply(); render() }),
         ))
+        // Sound and vibration, the space after a word: moved here from the
+        // app's settings, which keep only what iOS shows there (owner 261206).
+        header(pt("sound_sw"))
+        val fb = prefs.getBoolean("feedback", true)
+        choices(listOf(
+            Triple("✕", !fb, { prefs.edit().putBoolean("feedback", false).apply(); render() }),
+            Triple("✓", fb, { prefs.edit().putBoolean("feedback", true).apply(); render() }),
+        ))
+        header(pt("space_sw"))
+        val sp = prefs.getBoolean("smart_space", true)
+        choices(listOf(
+            Triple("✕", !sp, { prefs.edit().putBoolean("smart_space", false).apply(); render() }),
+            Triple("✓", sp, { prefs.edit().putBoolean("smart_space", true).apply(); render() }),
+        ))
         if (lang == Lang.DE) {
             header(pt("de_nouns_sw"))
             val nouns = prefs.getBoolean("de_nouns", true)

@@ -1,6 +1,6 @@
 # Privacy policy — Interslove keyboard
 
-**Last updated: 2026-11-17 · Publisher: Interslove · Contact:
+**Last updated: 2026-12-06 · Publisher: Interslove · Contact:
 interslove.keyboard@gmail.com**
 
 This policy covers the **Interslove** keyboard apps for Android and iPhone,
@@ -24,6 +24,10 @@ The file leaves your phone only when **you** send it with your own e-mail app.
 - Word prediction, swipe typing, the word translator and the learning cards
   work **offline**, from dictionaries shipped inside the app and from data kept
   in the app's private storage on your device.
+- Hearing a word (🔊) uses the text-to-speech engine of your phone. The app
+  itself sends nothing. The engine is part of your system: some engines use the
+  internet for some voices, under the rules of their maker. The recordings of
+  single IPA sounds are inside the app and play offline.
 - Your own words, your learning cards and the counts that help the keyboard
   rank words for you stay on your device.
 

@@ -2,13 +2,13 @@ package com.radoslove.interslavic
 
 import android.app.AlertDialog
 import android.graphics.Color
+import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
 import android.graphics.drawable.InsetDrawable
 import android.text.SpannableStringBuilder
 import android.text.Spanned
 import android.text.style.ForegroundColorSpan
 import android.text.style.StyleSpan
-import android.graphics.Typeface
 import android.view.Gravity
 import android.view.View
 import android.view.ViewGroup
@@ -16,16 +16,16 @@ import android.widget.Button
 import android.widget.EditText
 import android.widget.HorizontalScrollView
 import android.widget.LinearLayout
+import android.widget.NumberPicker
 import android.widget.TextView
 
 /*
- * The app's learning tab (2026-11-15): flashcards with spaced repetition.
- *
- * The cards are words the user chose to learn - typed in here, or tapped under
- * the writing box of the try tab - each with a translation to check oneself
- * against. Below them, the `＋` words (UserWords): the keyboard was missing
- * them, so they are not necessarily unknown; one tap puts one among the cards.
- * Storage and schedule: Learn.kt.
+ * The app's learning tab: flashcards with spaced repetition - the twin of iOS
+ * `LearnView.swift` (1.0 (5), 261205). Three things to learn, chosen in one
+ * row: words of a language (two wheels: the language learned -> the language
+ * of the answers), alphabets (two wheels of scripts, IPA and Thai by sound),
+ * and typing a script on the keyboard (the Thai course, `TypingCourse.kt`).
+ * Storage and schedule: Learn.kt. Decisions with their reasons: docs/APP_DESIGN.md.
  */
 
 /** Rebuilds the tab; set when the tab is built. */
@@ -34,42 +34,32 @@ internal var learnRefresh: () -> Unit = {}
 /** Category filter: null = all, "" = cards without a category. */
 private var learnFilter: String? = null
 
-/** The running review: cards left, whether the shown one is turned over. */
+/** The running pass: cards left, whether the shown one is turned over. */
 private var learnQueue: MutableList<Learn.Card>? = null
 private var learnRevealed = false
 private var learnJustDone = false
-/** The running pass is "study" (every card, outside the schedule), not a review. */
 private var learnStudy = false
-/** Cards in the running pass when it began, for the "3 / 12" over the card. */
 private var learnPassTotal = 0
-/** Ends the running pass on the system Back key; true = it was ended (else
- *  Back left the whole app in the middle of a card). */
+/** The card whose hint is open (by key: the next card starts closed). */
+private var learnHintFor: String? = null
+/** Ends the running pass on the system Back key; true = it was ended. */
 internal var learnBack: (() -> Boolean)? = null
 
 /*
- * Pacing inside one pass. The cards not shown yet wait in [learnQueue]; the
- * ones already met wait in [learnLine], each put back a few places ahead
- * after its grade, so a card not known comes back soon and a known one later.
- * A new card comes in while few are still being learned, and now and then
- * anyway so a pass does not turn into one long drill, unless the last
- * answers were mostly "don't know". "Know" ends a card's pass; it comes
- * back the next day at the earliest. Nothing blocks: the numbers only set the order.
+ * Pacing inside one pass (iOS `LearnView`): the cards not shown yet wait in
+ * [learnQueue]; the ones met wait in [learnLine], each put back a few places
+ * after its grade. "Know" ends a card's pass. Nothing blocks.
  */
 private val learnLine = ArrayList<Learn.Card>()
 private val learnFirstGrade = HashMap<String, Int>()
-/** How often each card was not known in this pass: it then comes back a little later each time. */
 private val learnMisses = HashMap<String, Int>()
 private val learnRecent = ArrayList<Int>()
 private var learnSinceNew = 0
 private var learnCurrent: Learn.Card? = null
 
-/** The last grade, to take it back once (iOS `LearnView.Undo`, owner 261127:
- *  "in case someone has second thoughts a moment later"). One step, not a
- *  history: the card and its twins as stored before the grade, today's
- *  "known" set and the pass as it stood. `learn_log.tsv` is not taken back,
- *  as on iOS. */
+/** The last grade, to take it back once (iOS `LearnView.Undo`). */
 private class LearnUndo(
-    val cards: List<Learn.Card>, val known: Set<String>,
+    val cards: List<Learn.Card>, val known: Set<String>, val current: Learn.Card,
     val queue: List<Learn.Card>, val line: List<Learn.Card>,
     val firstGrade: Map<String, Int>, val misses: Map<String, Int>, val recent: List<Int>,
     val sinceNew: Int, val study: Boolean, val total: Int, val filter: String?,
@@ -77,7 +67,6 @@ private class LearnUndo(
 private var learnUndo: LearnUndo? = null
 private const val PACE_LEARNING = 3
 private const val PACE_EVERY = 8
-/** Each card in play beyond [PACE_LEARNING] puts this many more cards before the next new one. */
 private const val PACE_SLOWER = 4
 private const val PACE_BACK_0 = 2
 private const val PACE_BACK_1 = 5
@@ -86,88 +75,44 @@ private const val PACE_REST = 4
 private const val MORSE_ORDER = "eishtmoauvndbwgkrjpzqcylfx"
 
 private fun learnKey(c: Learn.Card) = c.lang + "\t" + c.word
+private fun isAlphabet(c: Learn.Card) = c.cat.contains(" → ")
+private fun isAlphaFilter(f: String?) = f != null && (f == ALL_ALPHA || f.contains(" → "))
 /** One sign with one answer is one card to the learner, whatever language it
- *  was taken under (Morse `··` = i in isv, nb, es...): a pass and its counts. */
+ *  was taken under (Morse `··` = i in isv, nb, es...). */
 private fun learnOnce(cards: List<Learn.Card>) = cards.distinctBy {
     if (isAlphabet(it)) "a\t${it.word}\t${it.tr}" else "w\t${it.lang}\t${it.word}"
 }
 
-private fun learnStart(cards: List<Learn.Card>) {
-    // Alphabet cards whose answer is a letter: Morse in families, not A to Z.
-    fun rank(c: Learn.Card): Int {
-        if (!c.cat.endsWith(Script.name(Script.Mode.MORSE))) return 0
-        val i = MORSE_ORDER.indexOf(c.tr.lowercase().firstOrNull() ?: ' ')
-        return if (c.tr.length == 1 && i >= 0) i else MORSE_ORDER.length
-    }
-    // Learned cards due again first, then the ones missed before (never
-    // learned yet), then the new ones in teaching order.
-    val (old, rest) = cards.partition { it.reps > 0 }
-    val (missed, new) = rest.partition { !it.isNew }
-    learnQueue = (old + missed.sortedBy { rank(it) } + new.sortedBy { rank(it) }).toMutableList()
-    learnPassTotal = cards.size
-    learnLine.clear()
-    learnFirstGrade.clear()
-    learnMisses.clear()
-    learnRecent.clear()
-    learnSinceNew = 0
-    learnCurrent = null
-    learnUndo = null
-}
-
-/** The next card of the pass, or null when it is over. */
-private fun learnNext(): Learn.Card? {
-    val pool = learnQueue ?: return null
-    val struggling = learnRecent.takeLast(5).count { it == 0 } >= 3
-    val takeNew = pool.isNotEmpty() && (learnLine.isEmpty() ||
-        learnLine.size <= PACE_LEARNING ||
-        (!struggling && learnSinceNew >= PACE_EVERY + PACE_SLOWER * (learnLine.size - PACE_LEARNING)))
-    return if (takeNew) {
-        learnSinceNew = 0
-        pool.removeAt(0)
-    } else {
-        learnSinceNew++
-        learnLine.removeFirstOrNull()
-    }
-}
-/** The language being learned; null = the keyboard's current language. */
-private var learnLang: String? = null
-/** Whether the word lists under the card are opened. */
+/** The script word cards are shown in (null = the language's own), to practise reading. */
+private var learnScript: Script.Mode? = null
 private var learnShowWords = false
 private var learnShowMine = false
 private var learnShowLetters = false
-/** The script word cards are shown in (null = the language's own), to practise reading. */
-private var learnScript: Script.Mode? = null
-/** The tab shows words (false) or alphabets (true); kept between launches (iOS `learn_alpha_mode`). */
-private var learnAlphaMode: Boolean? = null
-/** The two alphabet wheels: from which script, into which. */
-private var learnAlphaFrom: Script.Mode? = null
-private var learnAlphaTo: Script.Mode? = null
-/** The filter value for every alphabet card at once. */
+/** The two alphabet wheels, by the script's name. */
+private var learnAlphaFrom: String? = null
+private var learnAlphaTo: String? = null
 private const val ALL_ALPHA = "\u0001alphabets"
+/** The letters of the alphabets come from Interslavic, written in Latin,
+ *  Cyrillic and Glagolitic alike. */
+private const val ALPHA_SRC = Lang.ISV
 
-/** Wiktionary glosses already looked up ("" = none), "lang\tword" -> gloss. */
+/** Glosses already looked up ("" = none), "lang\tword" -> gloss. */
 private val learnGlosses = HashMap<String, String>()
+/** Cards whose stored answer is the dictionary's word in another language. */
+private val learnStale = HashSet<String>()
 private var learnLooking = false
-
-private fun isAlphabet(c: Learn.Card) = c.cat.contains(" → ")
-private fun isAlphaFilter(f: String?) = f != null && (f == ALL_ALPHA || f.contains(" → "))
 
 internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
     val d = resources.displayMetrics.density
     val ui = Ui.current(this)
     val prefs = getSharedPreferences("isv_collector", android.content.Context.MODE_PRIVATE)
-    if (learnAlphaMode == null) learnAlphaMode = prefs.getBoolean("learn_alpha_mode", false)
-    fun lname(lang: String) = Ui.langName(ui, lang)
-    // Colour only where there is something to press or a state to read (owner
-    // 261127: the buttons should stand out, the rest stay quiet). The blue is
-    // the icon's own: white text on it 5.1:1. The other buttons get a surface
-    // with an outline 3:1 to the page (the grey button was 1.2:1, recognised
-    // only by its round corners). The yellow of the icon marks the cards due.
+    Speak.init(this) { runOnUiThread { learnRefresh() } }
+    // Colour only where there is something to press or a state to read (owner 261127).
     val cAccent = Color.parseColor("#3A66D9")
     val cCount = col("#8A6D00", "#F5C400")
     val cMuted = col("#5F6B73", "#8A99A1")
-    val cMiss = col("#B3261E", "#FF8A80")
     val cEdge = col("#7D8C96", "#5F6B73")
+    val cSurface = col("#ECEFF1", "#262A2E")
     fun look(b: Button, fill: Int, edge: Int, width: Float, ink: Int) {
         b.background = InsetDrawable(GradientDrawable().apply {
             cornerRadius = 18 * d
@@ -179,10 +124,16 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
         b.stateListAnimator = null
         b.alpha = if (b.isEnabled) 1f else 0.4f
     }
-    fun plain(b: Button, edge: Int = cEdge, ink: Int = cText) = look(b, col("#ECEFF1", "#262A2E"), edge, 1f, ink)
+    fun plain(b: Button, edge: Int = cEdge, ink: Int = cText) = look(b, cSurface, edge, 1f, ink)
     fun accent(b: Button) = if (b.isEnabled) look(b, cAccent, cAccent, 0f, Color.WHITE) else plain(b)
     fun chosen(b: Button) = look(b, col("#DCE5FB", "#2A3550"), cAccent, 2f, col("#2F57C4", "#AFC4FF"))
-    /** "3 / 11": the cards due now in the count colour, then how many there are. */
+    fun tile(v: View) {
+        v.background = GradientDrawable().apply {
+            cornerRadius = 14 * d
+            setColor(cSurface)
+            setStroke((1 * d).toInt(), cEdge)
+        }
+    }
     fun counts(all: List<Learn.Card>): CharSequence = SpannableStringBuilder().apply {
         val cards = learnOnce(all)
         val due = Learn.due(cards).size.toString()
@@ -197,22 +148,78 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
         setTextColor(cMuted)
         setPadding(0, 4, 0, 8)
     }
+    fun centered(s: CharSequence, size: Float, color: Int = cText, face: Typeface? = null, style: Int = Typeface.NORMAL) =
+        TextView(this).apply {
+            text = s
+            textSize = size
+            setTextColor(color)
+            gravity = Gravity.CENTER_HORIZONTAL
+            if (face != null || style != Typeface.NORMAL) setTypeface(face ?: typeface, style)
+        }
     lateinit var refresh: () -> Unit
 
-    /** The card's own translation, else the gloss already looked up, else null. */
-    fun trOf(lang: String, word: String, own: String = ""): String? {
-        if (own.isNotEmpty()) return own
-        return learnGlosses["$lang\t$word"]?.takeIf { it.isNotEmpty() }
+    // ---- state read in reload() ----
+    var allCards: List<Learn.Card> = emptyList()
+    var cards: List<Learn.Card> = emptyList()
+    var mine: List<String> = emptyList()
+    var thaiOpen: Set<String>? = Course.openSigns(this)
+    var course = Course.load(this)
+    fun alphaMode() = prefs.getBoolean("learn_alpha_mode", false)
+    fun typingMode() = prefs.getBoolean("learn_typing_mode", false)
+    /** The language being learned; its own choice, not the keyboard's (iOS `learn_lang`). */
+    fun lang(): String = prefs.getString("learn_lang", null)?.takeIf { it in Lang.ALL } ?: Lang.current(this)
+    fun target(l: String = lang()) = Sets.target(this, l)
+    fun uiNow() = Ui.current(this)
+    fun topic(c: Learn.Card) = Sets.titleNow(this, c.cat, uiNow())
+    fun ownTr(): Set<String> = prefs.getStringSet("learn_own_tr", emptySet()) ?: emptySet()
+
+    /** A language's name for a wheel, in the screen's language, one word. */
+    fun short(l: String): String {
+        if (l == Lang.TH) {
+            val loc = java.util.Locale.forLanguageTag(AppCtx.uiCode.let { if (it == Lang.ISV) "en" else it })
+            return java.util.Locale("th").getDisplayLanguage(loc).replaceFirstChar { it.uppercase() }
+        }
+        val n = Ui.langName(ui, l)
+        val s = if (n.endsWith(")") && "(" in n) n.substringAfterLast("(").removeSuffix(")") else n
+        // "Norwegian", while there is one Norwegian here (owner 261205).
+        val t = if (l == Lang.NB) s.replace(Regex("\\s*(bokmål|Bokmål)"), "") else s
+        return t.replaceFirstChar { it.uppercase() }
     }
 
-    /** Look up every gloss not looked up yet, once, then redraw. */
-    fun lookUp(words: List<Pair<String, String>>) {
-        val missing = words.filter { (l, w) -> "$l\t$w" !in learnGlosses }
+    /** The card's answer: a set's word in the language of the right wheel NOW,
+     *  a Thai or IPA sign by sound, the learner's own translation, else the
+     *  dictionary's (iOS `trOf`). */
+    fun trOf(l: String, word: String, own: String = ""): String? {
+        Sets.live(this, l, word, own, target(l))?.let { return it }
+        Thai.answer(word, own)?.let { return it }
+        if (l == ALPHA_SRC) Ipa.answer(word, own)?.let { return it.ifEmpty { null } }
+        val k = "$l\t$word"
+        if (own.isNotEmpty() && !Sets.given(this, l, word, own) &&
+            !(k in learnStale && !learnGlosses[k].isNullOrEmpty())) return own
+        return learnGlosses[k]?.takeIf { it.isNotEmpty() }
+    }
+
+    /** Look up every gloss not looked up yet, once, off the UI thread; a stored
+     *  answer that is the dictionary's word in another language is stale. */
+    fun lookUp() {
+        val own = cards.filter { !isAlphabet(it) && it.tr.isNotEmpty() }.associate { learnKey(it) to it.tr }
+        val want = cards.filter { !isAlphabet(it) }.map { it.lang to it.word } + mine.map { lang() to it }
+        val missing = want.filter { (l, w) -> "$l\t$w" !in learnGlosses }.map { Triple(it.first, it.second, target(it.first)) }
         if (missing.isEmpty() || learnLooking) return
         learnLooking = true
+        val others = (Lang.enabled(this) + Lang.PL + Lang.EN).distinct()
+        val byHand = ownTr()
         Thread {
-            val found = missing.map { (l, w) -> "$l\t$w" to (Learn.gloss(this, l, w) ?: "") }
+            val found = missing.map { (l, w, to) -> "$l\t$w" to (Learn.gloss(this, l, w, to) ?: "") }
+            val old = HashSet<String>(); val fresh = HashSet<String>()
+            for ((m, f) in missing.zip(found)) {
+                val tr = own[f.first]
+                if (f.first in byHand || tr == null || f.second.isEmpty() || tr == f.second) { fresh.add(f.first); continue }
+                if (others.any { it != m.first && it != m.third && Learn.gloss(this, m.first, m.second, it) == tr }) old.add(f.first)
+                else fresh.add(f.first)
+            }
             runOnUiThread {
+                learnStale.removeAll(fresh); learnStale.addAll(old)
                 for ((k, v) in found) learnGlosses[k] = v
                 learnLooking = false
                 refresh()
@@ -220,31 +227,56 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
         }.start()
     }
 
-    // One language at a time: the cards, the review and new words follow the
-    // language chosen with 🌐 (the keyboard switches with it, the screen follows).
-    // Alphabet cards of every language are there too, each kept under its own
-    // language: alphabets do not depend on the language being learned.
-    fun curLang(): String = learnLang ?: Lang.current(this)
-    fun langCards() = Learn.cards(this).filter { it.lang == curLang() || isAlphabet(it) }
-    /** The topic a card is shown under: its category, and for an alphabet of
-     *  another language that language's code in front ("NB · ABC → ᚠᚢᚦ"). */
-    // Alphabets do not belong to a language (owner 261127: "język tutaj nie
-    // powinien być uwzględniany w ogóle"): one deck per pair of scripts,
-    // whatever language a card was once taken under.
-    fun topic(c: Learn.Card) = c.cat
-    /** Words and alphabets never mix: "all" is every word, the alphabets have
-     *  their own "all" (owner 261118: learning alphabets, the words barged in). */
-    fun filtered(all: List<Learn.Card>) = when (val f = learnFilter) {
-        null -> all.filter { !isAlphabet(it) }
-        ALL_ALPHA -> all.filter { isAlphabet(it) }
-        else -> all.filter { topic(it) == f }
+    fun inPortion(c: Learn.Card) = !c.cat.endsWith(" → " + Thai.LABEL) || Course.isOpen(c.word, thaiOpen)
+
+    /** A card with nothing to answer with is in no pass (iOS `answerless`). */
+    fun answerless(c: Learn.Card): Boolean {
+        if (c.cat.endsWith(" → " + Ipa.LABEL)) return !Speak.hasSound(c.word)
+        return !isAlphabet(c) && (c.tr.isEmpty() || Sets.given(this, c.lang, c.word, c.tr)) &&
+            learnGlosses[learnKey(c)] == "" && trOf(c.lang, c.word) == null
     }
+
+    /** Words and alphabets never mix: "all" is every word, the alphabets have their own. */
+    fun shown(): List<Learn.Card> = when (val f = learnFilter) {
+        null -> cards.filter { !isAlphabet(it) }
+        ALL_ALPHA -> cards.filter { isAlphabet(it) && inPortion(it) }
+        else -> cards.filter { topic(it) == f && inPortion(it) }
+    }
+    fun passable() = shown().filter { !answerless(it) }
+    fun dueNow() = learnOnce(Learn.due(passable()).filter { !Learn.knownToday(this, it) })
+    fun twins(c: Learn.Card) = if (!isAlphabet(c)) emptyList() else
+        allCards.filter { learnKey(it) != learnKey(c) && isAlphabet(it) && it.word == c.word && it.tr == c.tr }
+
+    fun topics(): List<String> {
+        val l = lang()
+        return cards.sortedWith(compareBy({ if (it.lang != l) 1 else 0 }, { topic(it).lowercase() }))
+            .map { topic(it) }.filter { it.isNotEmpty() }.distinct()
+    }
+
+    fun reload() {
+        allCards = Learn.cards(this)
+        thaiOpen = Course.openSigns(this)
+        course = Course.load(this)
+        val l = lang()
+        cards = allCards.filter { it.lang == l || isAlphabet(it) }
+        mine = UserWords.all(this, l).sorted()
+        val f = learnFilter
+        if (f != null && f.isNotEmpty() && f != ALL_ALPHA && !f.contains(" → ") && f !in topics()) learnFilter = null
+        lookUp()
+    }
+
+    fun deckName(): String = when (val f = learnFilter) {
+        null, ALL_ALPHA -> t("learn_all")
+        "" -> t("learn_nocat")
+        else -> f
+    }
+
     fun pick(f: String?) {
         learnFilter = f; learnQueue = null; learnCurrent = null; learnJustDone = false; learnUndo = null
         refresh()
     }
 
-    // The review first, high up: what the tab is for (iOS 261118).
+    // ---- what the tab shows, top to bottom ----
     val dueLine = TextView(this).apply {
         textSize = 18f
         setTextColor(cText)
@@ -257,90 +289,121 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
     }
     root.addView(cardBox)
 
-    // Then what to learn: words of a language, or alphabets.
+    // What to learn: words, alphabets, typing. One sign per script on the
+    // alphabets' button, no "ABC"; the keyboard sign alone for typing.
     val modeRow = LinearLayout(this).apply {
         orientation = LinearLayout.HORIZONTAL
         setPadding(0, (8 * d).toInt(), 0, (4 * d).toInt())
     }
-    // What to learn comes first: it says what the count under it is about.
-    root.addView(modeRow, root.indexOfChild(dueLine))
-    val modeButtons = listOf(false to t("learn_words"), true to "ABC  А  Ⰰ  ᚠ  ·−").map { (on, label) ->
-        Button(this).apply {
-            text = label
+    val modeButtons = listOf(0 to t("learn_words"), 1 to "А Ⰰ ᚠ ·− ก", 2 to "⌨").filter { it.first != 2 || Course.thai.isNotEmpty() }
+        .map { (m, label) ->
+            m to Button(this).apply {
+                text = label
+                isAllCaps = false
+                textSize = 15f
+                maxLines = 1
+                setOnClickListener {
+                    val ed = prefs.edit()
+                    if (m == 2) { if (typingMode()) return@setOnClickListener; ed.putBoolean("learn_typing_mode", true) }
+                    else {
+                        if (!typingMode() && alphaMode() == (m == 1)) return@setOnClickListener
+                        ed.putBoolean("learn_typing_mode", false).putBoolean("learn_alpha_mode", m == 1)
+                    }
+                    ed.apply()
+                    learnScript = null
+                    learnQueue = null; learnCurrent = null; learnUndo = null; learnJustDone = false
+                    learnFilter = null
+                    refresh()
+                }
+            }.also { modeRow.addView(it, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT,
+                if (m == 2) 0.5f else 1f)) }
+        }
+
+    fun wheel() = NumberPicker(this).apply {
+        wrapSelectorWheel = false
+        descendantFocusability = ViewGroup.FOCUS_BLOCK_DESCENDANTS
+    }
+    val handler = android.os.Handler(mainLooper)
+    /** Two wheels on a tile with an edge, ⇄ between them (they change places). */
+    fun wheelRow(a: NumberPicker, b: NumberPicker, swap: () -> Unit) = LinearLayout(this).apply {
+        orientation = LinearLayout.HORIZONTAL
+        gravity = Gravity.CENTER_VERTICAL
+        setPadding((6 * d).toInt(), 0, (6 * d).toInt(), 0)
+        tile(this)
+        addView(a, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+        addView(Button(this@buildLearnTab).apply {
+            text = "⇄"
+            textSize = 20f
             isAllCaps = false
-            textSize = 15f
-            maxLines = 1
-            setOnClickListener {
-                if (learnAlphaMode == on) return@setOnClickListener
-                learnAlphaMode = on
-                prefs.edit().putBoolean("learn_alpha_mode", on).apply()
-                learnScript = null
-                pick(null)
-            }
-        }.also { modeRow.addView(it, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f)) }
+            narrow(this)
+            background = null
+            setTextColor(cMuted)
+            setOnClickListener { swap() }
+        })
+        addView(b, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+    }
+    fun setWheel(p: NumberPicker, labels: Array<String>, v: Int) {
+        if (!(p.displayedValues?.contentEquals(labels) ?: false)) {
+            p.displayedValues = null
+            p.minValue = 0
+            p.maxValue = maxOf(0, labels.size - 1)
+            p.displayedValues = labels
+        }
+        if (p.value != v) p.value = v
     }
 
     // ---- Words ----
     val wordsSec = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-    root.addView(wordsSec)
-    // The how-to only while there is nothing yet (it took 13 % of the screen
-    // above 23 cards).
     val wordsBody = small(t("learn_body"))
     wordsSec.addView(wordsBody)
-    fun wheel() = android.widget.NumberPicker(this).apply {
-        wrapSelectorWheel = false
-        descendantFocusability = ViewGroup.FOCUS_BLOCK_DESCENDANTS
-    }
-    fun wheelRow(a: android.widget.NumberPicker, b: android.widget.NumberPicker) = LinearLayout(this).apply {
-        orientation = LinearLayout.HORIZONTAL
-        gravity = Gravity.CENTER_VERTICAL
-        addView(a, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-        addView(TextView(this@buildLearnTab).apply {
-            text = "→"
-            textSize = 20f
-            setTextColor(cGloss)
-            setPadding((8 * d).toInt(), 0, (8 * d).toInt(), 0)
-        })
-        addView(b, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-    }
-    val handler = android.os.Handler(mainLooper)
-    // Two wheels, as for the alphabets: the language learned -> the language
-    // its words are translated into (owner 261127: only Polish was shown and
-    // nothing said the words came in English).
     val langWheel = wheel()
     val trWheel = wheel()
-    wordsSec.addView(wheelRow(langWheel, trWheel))
     var wheelLangs: List<String> = emptyList()
     var wheelTrs: List<String> = emptyList()
-    var onLangWheel: (String) -> Unit = {}
-    val langStop = Runnable {
-        wheelLangs.getOrNull(langWheel.value)?.let { if (it != curLang()) onLangWheel(it) }
-    }
-    langWheel.setOnValueChangedListener { _, _, _ ->
-        handler.removeCallbacks(langStop)
-        handler.postDelayed(langStop, 450)
-    }
-    // Only Polish has more than one language to translate into (Wiktionary);
-    // the choice is the writing box's one, so both say the same.
-    val trStop = Runnable {
-        val to = wheelTrs.getOrNull(trWheel.value) ?: return@Runnable
-        if (curLang() != Lang.PL || to == Learn.target(this, Lang.PL)) return@Runnable
-        prefs.edit().putString("gloss_target_pl", to).apply()
-        learnGlosses.keys.removeAll { it.startsWith(Lang.PL + "\t") }
+    var trNowRef = Lang.PL
+
+    fun switchTo(l: String) {
+        if (l == lang()) return
+        val running = if (learnQueue != null) learnStudy else null
+        prefs.edit().putString("learn_lang", l).apply()
+        if (!isAlphaFilter(learnFilter)) learnFilter = null
+        learnQueue = null; learnCurrent = null; learnJustDone = false; learnScript = null
+        reload()
+        if (running != null) beginRef(running)
         refresh()
     }
-    trWheel.setOnValueChangedListener { _, _, _ ->
-        handler.removeCallbacks(trStop)
-        handler.postDelayed(trStop, 450)
+    /** The language learned through becomes the one learned, and back. */
+    fun swapSides(other: String) {
+        val was = lang()
+        if (other == was) return
+        prefs.edit().putString("learn_target", was).apply()
+        learnGlosses.keys.removeAll { it.startsWith("$other\t") }
+        switchTo(other)
     }
-    // Topics as tiles: own categories and ready sets in one place; a set not
-    // taken yet is a tile with ＋.
+    val langStop = Runnable {
+        val l = wheelLangs.getOrNull(langWheel.value) ?: return@Runnable
+        if (l == lang()) return@Runnable
+        if (l == trNowRef) swapSides(trNowRef) else switchTo(l)
+    }
+    langWheel.setOnValueChangedListener { _, _, _ -> handler.removeCallbacks(langStop); handler.postDelayed(langStop, 350) }
+    val trStop = Runnable {
+        val to = wheelTrs.getOrNull(trWheel.value) ?: return@Runnable
+        // The language learned is not chosen on the right wheel (owner 261205).
+        if (to == trNowRef || to == lang()) { refresh(); return@Runnable }
+        val ed = prefs.edit().putString("learn_target", to)
+        if (lang() == Lang.PL) ed.putString("gloss_target_pl", to)
+        ed.apply()
+        learnGlosses.keys.removeAll { it.startsWith(lang() + "\t") }
+        reload()
+        refresh()
+    }
+    trWheel.setOnValueChangedListener { _, _, _ -> handler.removeCallbacks(trStop); handler.postDelayed(trStop, 350) }
+    val langWheels = wheelRow(langWheel, trWheel) { swapSides(trNowRef) }
+    wordsSec.addView(langWheels)
     val topicsHead = header(t("learn_topics"))
     wordsSec.addView(topicsHead)
     val topicGrid = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
     wordsSec.addView(topicGrid)
-
-    // The lists stay folded until asked for.
     fun fold(toggle: () -> Unit) = TextView(this).apply {
         textSize = 16f
         setTextColor(cMuted)
@@ -351,17 +414,8 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
     wordsSec.addView(wordsHead)
     val wordsBox = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
     wordsSec.addView(wordsBox)
-
-    // Add a word to the chosen language (and topic, when one is chosen).
-    val addRow = LinearLayout(this).apply {
-        orientation = LinearLayout.HORIZONTAL
-        gravity = Gravity.CENTER_VERTICAL
-    }
-    val addBox = EditText(this).apply {
-        hint = t("learn_add_hint")
-        isSingleLine = true
-        textSize = 18f
-    }
+    val addRow = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL; gravity = Gravity.CENTER_VERTICAL }
+    val addBox = EditText(this).apply { hint = t("learn_add_hint"); isSingleLine = true; textSize = 18f }
     addRow.addView(addBox, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
     addRow.addView(Button(this).apply {
         text = t("learn_add")
@@ -370,25 +424,20 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
         setOnClickListener {
             val w = addBox.text.toString().trim()
             if (w.isEmpty()) return@setOnClickListener
-            val lang = curLang()
+            val l = lang()
             addBox.setText("")
-            // The gloss is looked up for display, not copied into the card:
-            // a card's own translation is the user's, the gloss keeps its credit.
-            Learn.add(this@buildLearnTab, lang, w, null)
-            // With a word topic chosen, the new word goes into it: that is how a
-            // ready set or one's own topic grows. Never into an alphabet.
+            Learn.add(this@buildLearnTab, l, w, null)
             learnFilter?.takeIf { it.isNotEmpty() && !isAlphaFilter(it) }?.let { cat ->
-                val c = Learn.card(this@buildLearnTab, lang, w)
+                val c = Learn.card(this@buildLearnTab, l, w)
                 if (c.cat.isEmpty()) { c.cat = cat; Learn.update(this@buildLearnTab, c) }
             }
             toast("${t("learn_added")}: $w")
-            refresh()
+            reload(); refresh()
         }
     })
     wordsBox.addView(addRow)
     val deckBox = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
     wordsBox.addView(deckBox)
-
     val mineHead = fold { learnShowMine = !learnShowMine; refresh() }
     wordsSec.addView(mineHead)
     val mineSection = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
@@ -399,20 +448,43 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
 
     // ---- Alphabets ----
     val alphaSec = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-    root.addView(alphaSec)
-    // No heading: the mode switch above already names the alphabets, and the
-    // wheels below show them (owner 261121).
     val alphaBody = small(t("learn_alpha_body"))
     alphaSec.addView(alphaBody)
-    // The wheels stay on the screen (owner 261127: the alphabets need them);
-    // under them the pairs taken, as tiles like the word topics, each with its
-    // cards due and in all.
     val fromWheel = wheel()
     val toWheel = wheel()
-    val alphaWheels = wheelRow(fromWheel, toWheel)
+    fun alphaAll() = Alphabets.scripts(ALPHA_SRC)
+    /** The pair on the wheels. Untouched: ABC -> IPA while the app carries the
+     *  recordings IPA is learned by; without them the first other script. */
+    fun wheelPair(): Triple<List<Choice>, Choice, Choice> {
+        val all = alphaAll()
+        val from = all.firstOrNull { it.name == learnAlphaFrom } ?: all.first()
+        val to = all.firstOrNull { it.name == learnAlphaTo }
+            ?: (if (from != Choice.IPA && Choice.IPA in all && Speak.hasSound("ʃ")) Choice.IPA else null)
+            ?: all.firstOrNull { it != from } ?: all.first()
+        return Triple(all, from, to)
+    }
+    fun followWheels() { val (_, f, t2) = wheelPair(); pick(Alphabets.title(f, t2)) }
+    val follow = Runnable { followWheels() }
+    fromWheel.setOnValueChangedListener { _, _, n ->
+        val (all, _, to) = wheelPair()
+        if (learnAlphaTo == null) learnAlphaTo = to.name
+        learnAlphaFrom = all.getOrNull(n)?.name ?: return@setOnValueChangedListener
+        handler.removeCallbacks(follow); handler.postDelayed(follow, 300)
+    }
+    toWheel.setOnValueChangedListener { _, _, n ->
+        val (all, from, _) = wheelPair()
+        learnAlphaFrom = from.name
+        learnAlphaTo = all.getOrNull(n)?.name ?: return@setOnValueChangedListener
+        handler.removeCallbacks(follow); handler.postDelayed(follow, 300)
+    }
+    val alphaWheels = wheelRow(fromWheel, toWheel) {
+        val (_, f, t2) = wheelPair()
+        learnAlphaFrom = t2.name; learnAlphaTo = f.name
+        followWheels()
+    }
     alphaSec.addView(alphaWheels)
-    val alphaGrid = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
-    alphaSec.addView(alphaGrid)
+    val alphaNote = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+    alphaSec.addView(alphaNote)
     val sheetBox = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
     alphaSec.addView(sheetBox)
     val lettersHead = fold { learnShowLetters = !learnShowLetters; refresh() }
@@ -420,171 +492,196 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
     val lettersBox = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
     alphaSec.addView(lettersBox)
 
-    /** The letters' language and its scripts, as the wheels show them now. */
-    // The letters come from Interslavic, the one language written in Latin,
-    // Cyrillic and Glagolitic alike: ABC, АБВ, ⰀⰁⰂ, the runes, Morse.
-    fun alphaSrc() = Lang.ISV
-    fun alphaAll() = Alphabets.scripts(alphaSrc())
-    fun alphaFrom() = alphaAll().let { all -> all.firstOrNull { it == learnAlphaFrom } ?: all.first() }
-    // Both wheels hold every script (owner 261121): a right wheel without the
-    // left one's script shifted under the finger when the left one turned,
-    // and runes -> Latin landed on Morse.
-    fun alphaTos() = alphaAll()
-    fun alphaTo() = alphaAll().let { all -> all.firstOrNull { it == learnAlphaTo }
-        ?: all.firstOrNull { it != alphaFrom() } ?: all.first() }
-    @Suppress("UNUSED_PARAMETER")
-    fun shownAs(src: String, name: String) = name
-    fun taken(src: String, name: String): Int {
-        val t = shownAs(src, name)
-        return langCards().count { topic(it) == t }
-    }
+    // ---- Typing ----
+    val typingSec = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+    val stageGrid = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+    typingSec.addView(stageGrid)
 
-    fun setWheel(p: android.widget.NumberPicker, labels: Array<String>, v: Int) {
-        if (!(p.displayedValues?.contentEquals(labels) ?: false)) {
-            p.displayedValues = null
-            p.minValue = 0
-            p.maxValue = labels.size - 1
-            p.displayedValues = labels
-        }
-        if (p.value != v) p.value = v
-    }
+    // Order: the count, the card, then what to learn (the mode row right above the wheels).
+    root.addView(modeRow)
+    root.addView(wordsSec)
+    root.addView(alphaSec)
+    root.addView(typingSec)
 
-    /** A ready set or an alphabet into the cards, under [from]'s language
-     *  (an alphabet of another language stays that language's). */
-    fun take(name: String, pairs: List<Pair<String, String>>, from: String) {
-        for ((w, tr) in pairs) {
-            val c = Learn.card(this, from, w)
-            c.deck = true
-            if (c.tr.isEmpty()) c.tr = tr
-            if (c.cat.isEmpty()) c.cat = name
-            Learn.update(this, c)
-        }
-        val shown = shownAs(from, name)
-        toast("${t("learn_added")}: $shown")
-        pick(shown)
-    }
-
-    /** The cheat sheet under the wheels: the script translated INTO (the right
-     *  wheel) with the Latin letters under each sign, whatever the left wheel
-     *  says, redrawn as the wheel turns (owner 261127). With ABC on the right,
-     *  the left wheel's script. Runes big: two of them can differ only by the
-     *  slant of one twig (ᛅ a / ᚾ n). */
-    fun drawSheet() {
-        sheetBox.removeAllViews()
-        val src = alphaSrc()
-        val to = alphaTo().let { if (it == Script.Mode.LATIN) alphaFrom() else it }
-        if (to == Script.Mode.LATIN) return
-        var pairs = Alphabets.pair(src, Script.Mode.LATIN, to)
-        // Glagolitic: then the Polish letters Interslavic has not (ą ę ł ń ó
-        // ś ź ż), in the Polish spelling the keyboard writes (owner 261127).
-        if (to == Script.Mode.GLAGOLITIC) {
+    /** The cheat sheet's signs: the script translated INTO (the right wheel),
+     *  under each the letter of the LEFT wheel's script (Latin where the pair
+     *  has no table); with ABC on the right, the left wheel's script. */
+    fun sheetPairs(from: Choice, to: Choice): Pair<Choice, List<Pair<String, String>>>? {
+        val target = if (to == Choice.LATIN) from else to
+        if (target == Choice.LATIN) return null
+        var under = if (to == Choice.LATIN) Choice.LATIN else from
+        if (under != Choice.LATIN && Alphabets.pair(ALPHA_SRC, under, target).isEmpty()) under = Choice.LATIN
+        var pairs = Alphabets.pair(ALPHA_SRC, under, target)
+        if (target == Choice.of(Script.Mode.GLAGOLITIC)) {
             val known = pairs.flatMap { it.second.split(" / ") }.toSet()
-            pairs = pairs + Alphabets.pair(Lang.PL, Script.Mode.LATIN, to)
-                .filter { p -> p.second.split(" / ").none { it in known } }
+            pairs = pairs + Alphabets.pair(Lang.PL, under, target).filter { p -> p.second.split(" / ").none { it in known } }
         }
-        val morse = to == Script.Mode.MORSE
-        val runes = Script.runeRow(to) != null
-        // Five columns for every script but Morse, so the sheets look alike
-        // (owner 261127); Morse codes are wider, four fit.
+        return target to pairs
+    }
+    /** Under a sign of a sheet: the first part of its answer; for Thai and IPA
+     *  the sound in the letters of the script learned from. */
+    fun underSign(p: Pair<String, String>, target: Choice, from: Choice): String {
+        val first = p.second.split(" · ")[0]
+        if (target != Choice.THAI && target != Choice.IPA) return first
+        val under = if (from == Choice.THAI || from == Choice.TONES || from == target) Choice.LATIN else from
+        val ipa = if (target == Choice.THAI) Thai.IPA[p.first] ?: "" else p.first
+        return Alphabets.sound(ipa, under, target, ALPHA_SRC).split(" · ")[0]
+    }
+    fun drawSheet(from: Choice, to: Choice) {
+        sheetBox.removeAllViews()
+        val (target, pairs) = sheetPairs(from, to) ?: return
+        val morse = target.mode == Script.Mode.MORSE
+        val runes = target.mode?.let { Script.runeRow(it) } != null
         val cols = if (morse) 4 else 5
+        val smallUnder = from == Choice.LATIN || to == Choice.LATIN || target == Choice.THAI || target == Choice.IPA
+        // Learned from Latin, an IPA sign has a speaker under it, no letters (owner 261205).
+        val ipaSpeaker = target == Choice.IPA && (from == Choice.LATIN || to == Choice.LATIN ||
+            from == Choice.THAI || from == Choice.TONES || from == Choice.IPA)
         for (chunk in pairs.chunked(cols)) sheetBox.addView(LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             setPadding(0, (8 * d).toInt(), 0, 0)
-            for ((sign, letter) in chunk) addView(LinearLayout(this@buildLearnTab).apply {
+            for (p in chunk) addView(LinearLayout(this@buildLearnTab).apply {
                 orientation = LinearLayout.VERTICAL
                 gravity = Gravity.CENTER_HORIZONTAL
                 addView(TextView(this@buildLearnTab).apply {
-                    text = sign
+                    text = p.first
                     textSize = if (morse) 20f else if (runes) 36f else 30f
                     if (morse) setTypeface(Typeface.MONOSPACE, Typeface.BOLD)
                     setTextColor(cText)
                     gravity = Gravity.CENTER_HORIZONTAL
+                    maxLines = 1
                 })
                 addView(TextView(this@buildLearnTab).apply {
-                    text = letter
-                    textSize = 15f
+                    if (ipaSpeaker) { text = "🔊"; textSize = 11f; alpha = if (Speak.hasSound(p.first)) 0.7f else 0f }
+                    else {
+                        text = underSign(p, target, if (to == Choice.LATIN) to else from)
+                        textSize = if (smallUnder) 15f else 20f
+                        if (smallUnder) typeface = Typeface.SERIF
+                    }
                     setTextColor(cMuted)
                     gravity = Gravity.CENTER_HORIZONTAL
+                    maxLines = 1
                 })
+                // A sign of the Thai or IPA sheet is heard on a tap.
+                setOnClickListener {
+                    if (target == Choice.THAI) Speak.say(p.first, Lang.TH)
+                    else if (target == Choice.IPA) Speak.sound(p.first)
+                }
             }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
             for (i in chunk.size until cols) addView(View(this@buildLearnTab), LinearLayout.LayoutParams(0, 0, 1f))
         })
     }
 
-    // A turned wheel landing on a pair already taken studies that pair; one
-    // not taken is offered as the "＋" tile. Waits until the wheel stops.
-    val follow = Runnable {
-        val src = alphaSrc()
-        val name = Alphabets.title(alphaFrom(), alphaTo())
-        pick(shownAs(src, name))
-    }
-    fun followSoon() { handler.removeCallbacks(follow); handler.postDelayed(follow, 350) }
-    fromWheel.setOnValueChangedListener { _, _, n ->
-        learnAlphaFrom = alphaAll().getOrNull(n) ?: return@setOnValueChangedListener
-        if (learnAlphaTo == null) learnAlphaTo = alphaTo()
-        drawSheet()
-        followSoon()
-    }
-    toWheel.setOnValueChangedListener { _, _, n ->
-        learnAlphaFrom = alphaFrom()
-        learnAlphaTo = alphaTos().getOrNull(n) ?: return@setOnValueChangedListener
-        drawSheet()
-        followSoon()
-    }
-
-    /** The name of the deck being studied, as its tile says it. */
-    fun deckName(): String = when (val f = learnFilter) {
-        null, ALL_ALPHA -> t("learn_all")
-        "" -> t("learn_nocat")
-        else -> f
+    /** A ready set or an alphabet into the cards, under [from]'s language. */
+    fun take(name: String, pairs: List<Pair<String, String>>, from: String = lang(), hints: Map<String, String> = emptyMap()) {
+        for ((w, tr) in pairs) {
+            val c = Learn.card(this, from, w)
+            c.deck = true
+            if (c.tr.isEmpty()) c.tr = tr
+            if (c.ex.isEmpty()) hints[w]?.let { c.ex = it }
+            if (c.cat.isEmpty()) c.cat = name
+            Learn.update(this, c)
+        }
+        toast("${t("learn_added")}: $name")
+        reload()
+        pick(name)
     }
 
     fun stopPass() {
-        learnQueue = null
-        learnCurrent = null
-        learnUndo = null
-        learnLine.clear()
-        learnRevealed = false
+        learnQueue = null; learnCurrent = null; learnUndo = null
+        learnLine.clear(); learnRevealed = false
         refresh()
     }
     learnBack = { if (learnQueue != null && cardBox.isShown) { stopPass(); true } else false }
 
-    // showCard is declared below and these call it back.
-    var showCardRef: () -> Unit = {}
-
-    /** "Review" / "Study", as iOS `begin(study:)`: with no cards in the deck
-     *  and a pair on the alphabet wheels, a tap takes that pair (what ＋ does);
-     *  study with everything known today goes through the deck again; review
-     *  leaves out what is known today; nothing to do = a toast, not a grey button. */
-    fun begin(study: Boolean) {
-        var pool = filtered(langCards())
-        if (pool.isEmpty() && learnAlphaMode == true && learnFilter != ALL_ALPHA) {
-            val from = alphaFrom()
-            val to = alphaTo()
-            val pairs = Alphabets.pair(alphaSrc(), from, to)
-            if (pairs.isNotEmpty()) {
-                take(Alphabets.title(from, to), pairs, alphaSrc())
-                pool = filtered(langCards())
-            }
-        }
-        if (pool.isEmpty()) { toast(t("learn_empty")); return }
-        val cards = if (study) pool.filter { !Learn.knownToday(this, it) }.ifEmpty { pool }.shuffled()
-            else Learn.due(pool).filter { !Learn.knownToday(this, it) }
-        if (cards.isEmpty()) { toast(t("learn_done")); return }
-        // One sign with one answer is one card to the learner, whatever
-        // language it was taken under (Morse `··` = i in isv, nb, es...).
-        learnStart(learnOnce(cards))
-        learnStudy = study
-        learnRevealed = false
-        learnJustDone = false
-        showCardRef()
+    fun learnNext(): Learn.Card? {
+        val pool = learnQueue ?: return null
+        val struggling = learnRecent.takeLast(5).count { it == 0 } >= 3
+        val takeNew = pool.isNotEmpty() && (learnLine.isEmpty() || learnLine.size <= PACE_LEARNING ||
+            (!struggling && learnSinceNew >= PACE_EVERY + PACE_SLOWER * (learnLine.size - PACE_LEARNING)))
+        return if (takeNew) { learnSinceNew = 0; pool.removeAt(0) }
+        else { learnSinceNew++; learnLine.removeFirstOrNull() }
     }
 
-    /** ↶: the last grade taken back - the card returns with its answer shown. */
+    fun start(list: List<Learn.Card>, study: Boolean) {
+        fun rank(c: Learn.Card): Int {
+            if (!c.cat.endsWith(Script.name(Script.Mode.MORSE))) return 0
+            val i = MORSE_ORDER.indexOf(c.tr.lowercase().firstOrNull() ?: ' ')
+            return if (c.tr.length == 1 && i >= 0) i else MORSE_ORDER.length
+        }
+        val (old, rest) = list.partition { it.reps > 0 }
+        val (missed, new) = rest.partition { !it.isNew }
+        learnQueue = (old + missed.sortedBy { rank(it) } + new.sortedBy { rank(it) }).toMutableList()
+        learnPassTotal = list.size
+        learnLine.clear(); learnFirstGrade.clear(); learnMisses.clear(); learnRecent.clear()
+        learnSinceNew = 0
+        learnStudy = study
+        learnUndo = null
+        learnRevealed = false
+        learnJustDone = false
+        learnCurrent = learnNext()
+        if (learnCurrent == null) learnQueue = null
+    }
+
+    fun openCourse(review: Boolean) {
+        openTypingCourse(review) { reload(); refresh() }
+    }
+
+    /** Review takes the cards due now; study goes through every card of the
+     *  chosen deck in random order (iOS `begin(study:)`). */
+    fun begin(study: Boolean) {
+        if (typingMode()) {
+            if (!study && Course.typedWords(course, course.etap).isEmpty()) return
+            openCourse(!study)
+            return
+        }
+        var pool = passable()
+        if (alphaMode() && learnFilter != ALL_ALPHA && (pool.isEmpty() || study)) {
+            val (_, f, to) = wheelPair()
+            val name = Alphabets.title(f, to)
+            val have = Learn.cards(this).filter { it.cat == name }.map { it.word }.toSet()
+            val pairs = Alphabets.pair(ALPHA_SRC, f, to).filter { it.first !in have }
+            if (pairs.isNotEmpty()) {
+                take(name, pairs, ALPHA_SRC)
+                pool = Learn.cards(this).filter { it.cat == name && inPortion(it) && !answerless(it) }
+            }
+        }
+        val l = lang(); val tg = target(l)
+        if (study && !alphaMode() && learnFilter == null) {
+            val ready = Sets.names(this, l).filter { Sets.words(this, it, l, tg).isNotEmpty() }
+            val titles = ready.map { Sets.title(this, it, uiNow()) }.toSet()
+            val set = ready.firstOrNull()
+            if (set != null && cards.none { it.lang == l && Sets.titleNow(this, it.cat, uiNow()) in titles }) {
+                val name = Sets.title(this, set, uiNow())
+                take(name, Sets.words(this, set, l, tg), l, Sets.readings(this, set, l, tg))
+                pool = Learn.cards(this).filter { it.lang == l && Sets.titleNow(this, it.cat, uiNow()) == name }
+            }
+        } else if (pool.isEmpty() && !alphaMode() && cards.none { !isAlphabet(it) }) {
+            val set = Sets.names(this, l).firstOrNull { Sets.words(this, it, l, tg).isNotEmpty() }
+            if (set != null) {
+                val name = Sets.title(this, set, uiNow())
+                take(name, Sets.words(this, set, l, tg), l, Sets.readings(this, set, l, tg))
+                pool = Learn.cards(this).filter { it.lang == l && Sets.titleNow(this, it.cat, uiNow()) == name }
+            }
+        }
+        if (study) {
+            val list = learnOnce(pool.filter { !Learn.knownToday(this, it) }).ifEmpty { learnOnce(pool) }
+            if (list.isEmpty()) { toast(t("learn_empty")); return }
+            start(list.shuffled(), true)
+        } else {
+            val list = learnOnce(Learn.due(pool).filter { !Learn.knownToday(this, it) })
+            if (list.isEmpty()) { toast(if (pool.isEmpty()) t("learn_empty") else t("learn_done")); return }
+            start(list, false)
+        }
+        refresh()
+    }
+    beginRef = { begin(it) }
+
     fun takeBack() {
         val u = learnUndo ?: return
         for (c in u.cards) Learn.update(this, c)
         Learn.restoreKnown(this, u.known)
+        learnFilter = u.filter
         learnQueue = u.queue.toMutableList()
         learnLine.clear(); learnLine.addAll(u.line)
         learnFirstGrade.clear(); learnFirstGrade.putAll(u.firstGrade)
@@ -593,76 +690,120 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
         learnSinceNew = u.sinceNew
         learnStudy = u.study
         learnPassTotal = u.total
-        learnFilter = u.filter
-        learnCurrent = u.cards.first()
+        learnCurrent = u.current
         learnRevealed = true
         learnJustDone = false
         learnUndo = null
-        showCardRef()
+        reload(); refresh()
+    }
+    fun undoButton(): Button? = if (learnUndo == null) null else Button(this).apply {
+        text = "↶"; isAllCaps = false; textSize = 16f; plain(this)
+        setOnClickListener { takeBack() }
+    }
+
+    fun grade(card: Learn.Card, g: Int) {
+        val key = learnKey(card)
+        val tw = twins(card)
+        learnUndo = LearnUndo((listOf(card) + tw).map { Learn.card(this, it.lang, it.word).copy() },
+            Learn.knownSnapshot(this), card.copy(), learnQueue?.toList() ?: emptyList(), learnLine.toList(),
+            HashMap(learnFirstGrade), HashMap(learnMisses), learnRecent.toList(), learnSinceNew, learnStudy,
+            learnPassTotal, learnFilter)
+        val first = learnFirstGrade[key]
+        // Only the first answer of a pass sets the schedule; studying ahead
+        // must not stretch the intervals, so there only "don't know" counts -
+        // but a card already due is not studied ahead.
+        if (first == null) {
+            learnFirstGrade[key] = g
+            if (!learnStudy || g == 0 || card.due <= System.currentTimeMillis())
+                for (c in listOf(card) + tw) Learn.grade(this, c, g)
+        } else if (g == 0) for (c in listOf(card) + tw) Learn.grade(this, c, 0)
+        learnRecent.add(g)
+        if (g == 2) {
+            for (c in listOf(card) + tw) Learn.markKnown(this, c)
+            // "Know": not back before tomorrow, in either mode; a card once
+            // forgotten starts again from one day, not a minute.
+            val cal = java.util.Calendar.getInstance().apply {
+                set(java.util.Calendar.HOUR_OF_DAY, 0); set(java.util.Calendar.MINUTE, 0)
+                set(java.util.Calendar.SECOND, 0); set(java.util.Calendar.MILLISECOND, 0)
+                add(java.util.Calendar.DAY_OF_MONTH, 1)
+            }
+            val tomorrow = cal.timeInMillis
+            for (c in listOf(card) + tw) if (c.due < tomorrow) Learn.grade(this, c, 1)
+        } else {
+            val m = (learnMisses[key] ?: 0) + 1
+            learnMisses[key] = m
+            val back = (if (g == 0) PACE_BACK_0 else PACE_BACK_1) + m - 1
+            learnLine.add(if (m >= PACE_REST) learnLine.size else minOf(back, learnLine.size), card)
+        }
+        learnRevealed = false
+        learnCurrent = learnNext()
+        if (learnCurrent == null) { learnQueue = null; learnJustDone = true }
+        reload()
         refresh()
     }
 
-    /** ↶ only while there is a grade to take back; no label, no new text. */
-    fun undoButton(): Button? = if (learnUndo == null) null else Button(this).apply {
-        text = "↶"
-        isAllCaps = false
-        textSize = 16f
-        plain(this)
-        setOnClickListener { takeBack() }
+    fun speaker(onTap: () -> Unit) = Button(this).apply {
+        text = "🔊"; isAllCaps = false; textSize = 16f; narrow(this); plain(this)
+        setOnClickListener { onTap() }
+    }
+
+    /** How [word] of [l] is read: Thai in Latin letters with tones, IPA in
+     *  brackets where the dictionary has it, and the voice of the language. */
+    fun pronLine(word: String, l: String): View? {
+        val roman = if (l == Lang.TH) ThaiRoman.of(word) else null
+        val ipa = Ipa.of(l, word)
+        if (roman == null && ipa == null && !Speak.can(l)) return null
+        return LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER
+            if (roman != null) addView(TextView(this@buildLearnTab).apply { text = roman; textSize = 19f; setTextColor(cText); setPadding(0, 0, (10 * d).toInt(), 0) })
+            if (ipa != null) addView(TextView(this@buildLearnTab).apply { text = "[$ipa]"; textSize = 19f; setTextColor(cMuted); setPadding(0, 0, (10 * d).toInt(), 0) })
+            if (Speak.can(l)) addView(speaker { Speak.say(word, l) })
+        }
     }
 
     fun showCard() {
         cardBox.removeAllViews()
         val q = learnQueue
-        // A pass has the screen to itself: what to learn waits under it only
-        // while no pass runs (it took 53 % of the screen under the card).
         val running = q != null
         learnPassing(running)
         modeRow.visibility = if (running) View.GONE else View.VISIBLE
         dueLine.visibility = if (running) View.GONE else View.VISIBLE
-        if (running) { wordsSec.visibility = View.GONE; alphaSec.visibility = View.GONE }
-        else {
-            wordsSec.visibility = if (learnAlphaMode == true) View.GONE else View.VISIBLE
-            alphaSec.visibility = if (learnAlphaMode == true) View.VISIBLE else View.GONE
-        }
+        val tm = typingMode(); val am = alphaMode()
+        wordsSec.visibility = if (running || tm || am) View.GONE else View.VISIBLE
+        alphaSec.visibility = if (!running && !tm && am) View.VISIBLE else View.GONE
+        typingSec.visibility = if (!running && tm) View.VISIBLE else View.GONE
         if (q == null) {
             if (learnJustDone) cardBox.addView(LinearLayout(this).apply {
                 orientation = LinearLayout.HORIZONTAL
                 gravity = Gravity.CENTER_VERTICAL
-                addView(TextView(this@buildLearnTab).apply {
-                    text = t("learn_done")
-                    textSize = 17f
-                    setTextColor(cText)
-                }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-                // After the last card, ↶ next to "done" (iOS).
+                addView(TextView(this@buildLearnTab).apply { text = t("learn_done"); textSize = 17f; setTextColor(cText) },
+                    LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
                 undoButton()?.let { addView(it) }
             })
-            // Review takes the cards due now; study goes through every card of the
-            // chosen topic in random order, so there is always something to do
-            // after the review is over - except what was known today already.
-            // Never greyed out (iOS `begin(study:)`, owner 261127: "they are to
-            // be active, not grey and impossible to work through"): a tap that
-            // finds nothing says so.
+            // Review greyed while there is nothing to review (owner 261205).
+            val noReview = if (tm) Course.typedWords(course, course.etap).isEmpty() else passable().isEmpty()
             val buttons = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
             for ((key, study) in listOf("learn_start" to false, "learn_study" to true)) buttons.addView(Button(this).apply {
                 text = t(key)
                 isAllCaps = false
                 textSize = 17f
                 maxLines = 1
-                if (!study) accent(this) else plain(this)
+                if (!study) { isEnabled = !noReview; accent(this); if (noReview) alpha = 0.35f } else plain(this)
                 setOnClickListener { begin(study) }
             }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
             cardBox.addView(buttons)
             return
         }
-        val card = learnCurrent ?: learnNext()?.also { learnCurrent = it }
-        if (card == null) {
-            learnQueue = null
-            learnJustDone = true
-            refresh()
-            return
-        }
-        // Where the pass is, and the way out of it.
+        val card = learnCurrent
+        if (card == null) { learnQueue = null; learnJustDone = true; refresh(); return }
+        val alphabet = isAlphabet(card)
+        val tg = target(card.lang)
+        val own = Sets.liveHint(this, card.lang, card.word, card.ex, tg)
+        val ex = if (Sets.isReading(this, card.lang, card.word, own)) "" else own
+        val scripts = if (alphabet) emptyList() else Script.offered(card.lang)
+        val mode = learnScript?.takeIf { it in scripts && it != scripts.firstOrNull() }
+        val morse = card.cat.endsWith(Script.name(Script.Mode.MORSE))
         val left = q.size + learnLine.size + 1
         cardBox.addView(LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
@@ -676,101 +817,104 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
             }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
             undoButton()?.let { addView(it) }
             addView(Button(this@buildLearnTab).apply {
-                text = "✕"
-                isAllCaps = false
-                textSize = 16f
-                plain(this)
+                text = "✕"; isAllCaps = false; textSize = 16f; plain(this)
                 setOnClickListener { stopPass() }
             })
         })
-        cardBox.addView(small(lname(card.lang) + if (card.cat.isNotEmpty()) " · ${card.cat}" else ""))
-        // Reading practice: a word card can be shown in another script of its
-        // language (Interslavic in Cyrillic or Glagolitic, Polish in Glagolitic).
-        // Alphabet cards are already in their script.
-        val scripts = Script.offered(card.lang)
-        val alphabetCard = isAlphabet(card)
-        if (scripts.size > 1 && !alphabetCard) cardBox.addView(LinearLayout(this).apply {
+        // The topic is not said twice: the line above names it when one is studied.
+        if (!alphabet) cardBox.addView(small(short(card.lang) +
+            if (card.cat.isEmpty() || topic(card) == deckName()) "" else " · ${topic(card)}"))
+        else if (card.cat != deckName()) cardBox.addView(small(card.cat))
+        if (scripts.size > 1) cardBox.addView(LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_HORIZONTAL
             for (m in scripts) addView(Button(this@buildLearnTab).apply {
-                text = Script.name(m)
-                isAllCaps = false
-                narrow(this)
-                val on = (learnScript ?: scripts.first()) == m
-                alpha = if (on) 1f else 0.5f
+                text = Script.name(m); isAllCaps = false; narrow(this)
+                alpha = if ((mode ?: scripts.first()) == m) 1f else 0.45f
                 setOnClickListener { learnScript = if (m == scripts.first()) null else m; showCard() }
             })
         })
-        val mode = learnScript?.takeIf { it in scripts && !alphabetCard }
-        val morse = card.cat.endsWith(Script.name(Script.Mode.MORSE))
-        cardBox.addView(TextView(this).apply {
-            text = if (mode == null) card.word else Script.convert(card.word, mode, card.lang)
-            // A sign to learn is drawn big: a Morse "−−" at 32 sp was 11 px
-            // high. 56 sp is a step on a ladder (48/56/64) for the eye to settle.
-            textSize = if (alphabetCard) 56f else 32f
-            if (alphabetCard && morse) letterSpacing = 0.15f
-            setTypeface(if (morse) Typeface.MONOSPACE else typeface, Typeface.BOLD)
-            setTextColor(cText)
-            gravity = Gravity.CENTER_HORIZONTAL
-            setPadding(0, (12 * d).toInt(), 0, (12 * d).toInt())
+        cardBox.addView(centered(if (mode == null) card.word else Script.convert(card.word, mode, card.lang),
+            if (alphabet) 56f else 34f, cText, if (morse) Typeface.MONOSPACE else null, Typeface.BOLD).apply {
+            if (alphabet && morse) letterSpacing = 0.15f
+            setPadding(0, (if (alphabet) 12 else 0) * d.toInt(), 0, (if (alphabet) 12 else 4) * d.toInt())
         })
+        // Under the word: Latin letters, IPA, a button to hear it (owner 261203).
+        if (!alphabet) pronLine(card.word, card.lang)?.let { cardBox.addView(it) }
+        else if (card.cat.endsWith(Thai.LABEL) && Speak.can(Lang.TH))
+            cardBox.addView(LinearLayout(this).apply { gravity = Gravity.CENTER; addView(speaker { Speak.say(card.word, Lang.TH) }) })
+        else if (card.cat.endsWith(Ipa.LABEL) && Speak.hasSound(card.word))
+            cardBox.addView(LinearLayout(this).apply { gravity = Gravity.CENTER; addView(speaker { Speak.sound(card.word) }) })
         if (!learnRevealed) {
+            // A hint before the answer: the card's own example.
+            if (ex.isNotEmpty()) {
+                if (learnHintFor == learnKey(card)) cardBox.addView(centered(ex, 16f, cMuted, null, Typeface.ITALIC))
+                else cardBox.addView(LinearLayout(this).apply {
+                    gravity = Gravity.CENTER
+                    addView(Button(this@buildLearnTab).apply {
+                        text = "💡"; narrow(this); plain(this)
+                        setOnClickListener { learnHintFor = learnKey(card); showCard() }
+                    })
+                })
+            }
             cardBox.addView(Button(this).apply {
                 text = t("learn_show")
                 isAllCaps = false
                 textSize = 17f
                 accent(this)
-                setOnClickListener { learnRevealed = true; showCard() }
+                setOnClickListener {
+                    learnRevealed = true
+                    // The answer is heard as it is shown (owner 261205).
+                    val tr = trOf(card.lang, card.word, card.tr)
+                    when {
+                        card.cat.endsWith(Ipa.LABEL) -> Speak.sound(card.word)
+                        card.cat.endsWith(Thai.LABEL) -> Speak.say(card.word, Lang.TH)
+                        !alphabet && tr != null -> Speak.say(tr, tg)
+                        else -> (Alphabets.letterSound(tr ?: "") ?: Alphabets.letterSound(card.word))?.let { Speak.sound(it) }
+                    }
+                    showCard()
+                }
             })
             return
         }
-        // The back: the translation first (what is checked), the word as
-        // normally written under it when it was read in another script (iOS
-        // 261118; owner: Latin first is no gain for a Pole).
+        // The back: the translation first, the word as normally written under
+        // it when it was read in another script.
         val tr = trOf(card.lang, card.word, card.tr)
-        cardBox.addView(TextView(this).apply {
-            text = tr ?: t("learn_notr")
-            textSize = if (tr != null) 24f else 17f
-            setTextColor(if (tr != null) cText else cGloss)
-            gravity = Gravity.CENTER_HORIZONTAL
-            if (tr == null) setOnClickListener { learnEdit(card, refresh) }
-        })
-        if (card.tr.isEmpty() && tr != null) cardBox.addView(TextView(this).apply {
-            text = "Wiktionary · CC BY-SA 4.0"
-            textSize = 11f
-            setTextColor(cGloss)
-            gravity = Gravity.CENTER_HORIZONTAL
-        })
-        if (mode != null) cardBox.addView(TextView(this).apply {
-            text = card.word
-            textSize = 18f
-            setTextColor(cGloss)
-            gravity = Gravity.CENTER_HORIZONTAL
-            setPadding(0, (4 * d).toInt(), 0, 0)
-        })
+        if (tr != null) {
+            // A letter as the answer in a serif face: `l` looked like `I` (owner 261205).
+            cardBox.addView(centered(tr, 24f, cText, if (alphabet) Typeface.SERIF else null))
+            if (!alphabet) pronLine(tr, tg)?.let { cardBox.addView(it) }
+            else (Alphabets.letterSound(tr) ?: Alphabets.letterSound(card.word))?.let { ipa ->
+                cardBox.addView(LinearLayout(this).apply {
+                    orientation = LinearLayout.HORIZONTAL
+                    gravity = Gravity.CENTER
+                    addView(TextView(this@buildLearnTab).apply {
+                        text = "[$ipa]"; textSize = 19f; typeface = Typeface.SERIF; setTextColor(cMuted)
+                        setPadding(0, 0, (10 * d).toInt(), 0)
+                    })
+                    if (Speak.hasSound(ipa)) addView(speaker { Speak.sound(ipa) })
+                })
+            }
+            if (card.tr.isEmpty()) cardBox.addView(centered("Wiktionary · CC BY-SA 4.0", 11f, cGloss))
+        } else if (!card.cat.endsWith(Ipa.LABEL)) {
+            cardBox.addView(centered(t("learn_notr"), 17f, cGloss).apply { setOnClickListener { learnEdit(card) { reload(); refresh() } } })
+        }
+        if (mode != null) cardBox.addView(centered(card.word, 18f, cGloss))
         if (card.note.isNotEmpty()) cardBox.addView(TextView(this).apply {
-            text = card.note
-            textSize = 17f
-            setTextColor(cText)
-            setPadding(0, (8 * d).toInt(), 0, 0)
+            text = card.note; textSize = 17f; setTextColor(cText); setPadding(0, (8 * d).toInt(), 0, 0)
         })
-        if (card.ex.isNotEmpty()) cardBox.addView(TextView(this).apply {
-            text = card.ex
-            textSize = 16f
-            setTypeface(typeface, Typeface.ITALIC)
-            setTextColor(cText)
+        if (ex.isNotEmpty()) cardBox.addView(TextView(this).apply {
+            text = ex; textSize = 16f; setTypeface(typeface, Typeface.ITALIC); setTextColor(cText)
             setPadding(0, (4 * d).toInt(), 0, 0)
         })
-        // Side by side: Don't know / So-so / Know. When a label does not fit a
-        // third of the width (the largest system text), one under the other,
-        // Know on top (iOS `ViewThatFits`, owner 261127). Measured, not guessed.
+        // Don't know / So-so / Know; "don't know" neutral (owner 261205: red
+        // read as a reprimand). One under the other when a label does not fit.
         val grades = listOf(0 to "learn_g0", 1 to "learn_g1", 2 to "learn_g2")
         val gradePaint = android.text.TextPaint().apply {
-            textSize = android.util.TypedValue.applyDimension(
-                android.util.TypedValue.COMPLEX_UNIT_SP, 15f, resources.displayMetrics)
+            textSize = android.util.TypedValue.applyDimension(android.util.TypedValue.COMPLEX_UNIT_SP, 15f, resources.displayMetrics)
         }
         val third = (resources.displayMetrics.widthPixels - 32 * d) / 3 - 34 * d
-        val stacked = grades.any { gradePaint.measureText(t(it.second)) > third }
+        val stacked = grades.any { gradePaint.measureText(t(it.second)) > third * 1.33f }
         val row = LinearLayout(this).apply {
             orientation = if (stacked) LinearLayout.VERTICAL else LinearLayout.HORIZONTAL
             setPadding(0, (10 * d).toInt(), 0, 0)
@@ -779,69 +923,18 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
             text = t(key)
             isAllCaps = false
             textSize = 15f
-            if (!stacked) maxLines = 1
-            when (g) { 0 -> plain(this, cMiss, cMiss); 1 -> plain(this); else -> accent(this) }
-            setOnClickListener {
-                val key = learnKey(card)
-                val first = learnFirstGrade[key]
-                // What ↶ puts back: the card and its twins as stored, today's
-                // "known" set and the pass, all before this grade.
-                learnUndo = LearnUndo(
-                    (listOf(card) + Learn.cards(this@buildLearnTab).filter {
-                        isAlphabet(card) && it !== card && isAlphabet(it) && it.word == card.word && it.tr == card.tr
-                    }).map { it.copy() },
-                    Learn.knownSnapshot(this@buildLearnTab),
-                    q.toList(), learnLine.toList(), HashMap(learnFirstGrade), HashMap(learnMisses),
-                    learnRecent.toList(), learnSinceNew, learnStudy, learnPassTotal, learnFilter)
-                // Only the first answer of a pass sets the schedule; the repeats
-                // inside the pass only bring a forgotten card back sooner.
-                // Studying ahead of the schedule must not stretch the intervals,
-                // so there only "don't know" counts - but a card already due is
-                // not studied ahead, so its answer counts (iOS 261118: "h" known
-                // in study, again and again).
-                // The same sign with the same answer under other languages
-                // (owner 261121: "i" known several times today, shown again).
-                val twins = if (isAlphabet(card)) Learn.cards(this@buildLearnTab)
-                    .filter { it !== card && isAlphabet(it) && it.word == card.word && it.tr == card.tr }
-                    else emptyList()
-                if (first == null) {
-                    learnFirstGrade[key] = g
-                    if (!learnStudy || g == 0 || card.due <= System.currentTimeMillis())
-                        for (c in listOf(card) + twins) Learn.grade(this@buildLearnTab, c, g)
-                } else if (g == 0) for (c in listOf(card) + twins) Learn.grade(this@buildLearnTab, c, 0)
-                learnRecent.add(g)
-                learnCurrent = null
-                // "Know" ends the card's pass: it comes back the next day at
-                // the earliest, then less and less often - and not today in
-                // "study" either.
-                if (g == 2) {
-                    for (c in listOf(card) + twins) Learn.markKnown(this@buildLearnTab, c)
-                    // Learned in this pass: a card once forgotten here starts
-                    // again from one day, not from a minute.
-                    if (!learnStudy && first != null && first < 2 && card.due - System.currentTimeMillis() < 3_600_000L)
-                        Learn.grade(this@buildLearnTab, card, 1)
-                } else {
-                    // Not to drill one card to boredom: every miss in this pass
-                    // puts it one place further back, and after PACE_REST misses
-                    // it waits at the end of the pass.
-                    val misses = (learnMisses[key] ?: 0) + 1
-                    learnMisses[key] = misses
-                    val back = (if (g == 0) PACE_BACK_0 else PACE_BACK_1) + misses - 1
-                    learnLine.add(if (misses >= PACE_REST) learnLine.size else minOf(back, learnLine.size), card)
-                }
-                learnRevealed = false
-                showCard()
-                refresh()
+            if (!stacked) {
+                maxLines = 1
+                // Labels shrink to 0,75 instead of being cut (iOS minimumScaleFactor).
+                setAutoSizeTextTypeUniformWithConfiguration(11, 15, 1, android.util.TypedValue.COMPLEX_UNIT_SP)
             }
+            if (g == 2) accent(this) else plain(this)
+            setOnClickListener { grade(card, g) }
         }, if (stacked) LinearLayout.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.WRAP_CONTENT)
            else LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
         cardBox.addView(row)
     }
-    showCardRef = { showCard() }
 
-    /** One line of a list: the word, its translation under it, the topic small
-     *  and grey at the right (not glued to the word: a Morse word "·" next to
-     *  " · ABC → ·−" read as one string), buttons last. */
     fun line(word: String, tr: String?, cat: String, morse: Boolean, onTap: (() -> Unit)?, vararg buttons: Button) =
         LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
@@ -849,274 +942,210 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
             addView(LinearLayout(this@buildLearnTab).apply {
                 orientation = LinearLayout.VERTICAL
                 addView(TextView(this@buildLearnTab).apply {
-                    text = word
-                    textSize = 17f
-                    setTextColor(cText)
+                    text = word; textSize = 17f; setTextColor(cText)
                     if (morse) setTypeface(Typeface.MONOSPACE, Typeface.BOLD)
                 })
                 addView(TextView(this@buildLearnTab).apply {
-                    text = tr ?: "…"
-                    textSize = 14.5f
+                    text = tr ?: "…"; textSize = 14.5f
                     setTextColor(if (tr != null) cText else cGloss)
                     alpha = if (tr != null) 0.8f else 1f
                 })
                 if (onTap != null) setOnClickListener { onTap() }
             }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
             if (cat.isNotEmpty()) addView(TextView(this@buildLearnTab).apply {
-                text = cat
-                textSize = 12f
-                setTextColor(cGloss)
-                maxLines = 1
+                text = cat; textSize = 12f; setTextColor(cGloss); maxLines = 1
                 ellipsize = android.text.TextUtils.TruncateAt.END
                 maxWidth = (130 * d).toInt()
                 setPadding((6 * d).toInt(), 0, (4 * d).toInt(), 0)
             })
             for (b in buttons) addView(b)
         }
-
     fun smallButton(label: String, onClick: () -> Unit) = Button(this).apply {
-        text = label
-        isAllCaps = false
-        narrow(this)
-        setOnClickListener { onClick() }
+        text = label; isAllCaps = false; narrow(this); setOnClickListener { onClick() }
     }
-
     fun unlearn(c: Learn.Card) {
         Learn.drop(this, c)
         learnUndo = null
         toast("${t("learn_unlearn")}: ${c.word}")
-        learnQueue?.removeAll { it.lang == c.lang && it.word == c.word }
-        learnLine.removeAll { it.lang == c.lang && it.word == c.word }
-        if (learnCurrent?.let { it.lang == c.lang && it.word == c.word } == true) learnCurrent = null
-        refresh()
+        learnQueue?.removeAll { learnKey(it) == learnKey(c) }
+        learnLine.removeAll { learnKey(it) == learnKey(c) }
+        if (learnCurrent?.let { learnKey(it) == learnKey(c) } == true) {
+            learnRevealed = false
+            learnCurrent = learnNext()
+            if (learnCurrent == null) learnQueue = null
+        }
+        reload(); refresh()
+    }
+
+    class Tile(val label: CharSequence, val on: Boolean, val add: Boolean = false, val tap: () -> Unit)
+    fun fill(grid: LinearLayout, tiles: List<Tile>) {
+        grid.removeAllViews()
+        for (row in tiles.chunked(2)) grid.addView(LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            for (tl in row) addView(Button(this@buildLearnTab).apply {
+                text = tl.label; isAllCaps = false; textSize = 15f; maxLines = 3
+                when { tl.on -> chosen(this); tl.add -> plain(this, ink = cMuted); else -> plain(this) }
+                setTypeface(typeface, if (tl.on) Typeface.BOLD else Typeface.NORMAL)
+                setOnClickListener { tl.tap() }
+            }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+            if (row.size == 1) addView(View(this@buildLearnTab), LinearLayout.LayoutParams(0, 0, 1f))
+        })
+    }
+
+    refresh = draw@{
+        val tm = typingMode(); val am = alphaMode()
+        // The filter belongs to the mode shown; alphabets: the pair on the wheels.
+        if (!tm && am && !isAlphaFilter(learnFilter)) { val (_, f, t2) = wheelPair(); learnFilter = Alphabets.title(f, t2) }
+        if (!am && isAlphaFilter(learnFilter)) learnFilter = null
+        for ((m, b) in modeButtons) {
+            val on = if (m == 2) tm else !tm && am == (m == 1)
+            if (on) chosen(b) else plain(b, ink = col("#37474F", "#B0BEC5"))
+        }
+        if (tm) {
+            val st = Course.thai.getOrNull(course.etap)
+            dueLine.text = SpannableStringBuilder("⌨ ${course.etap + 1} · " +
+                (st?.signs?.joinToString(" ") { Course.shown(it) } ?: "")).apply {
+                setSpan(StyleSpan(Typeface.BOLD), 0, length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+            }
+            // The stages as tiles: the one chosen is the one Study opens.
+            val tiles = Course.thai.indices.map { i ->
+                Tile("${i + 1}${if (Course.stageDone(this, course, i)) " ✓" else ""}  " +
+                    Course.thai[i].signs.joinToString(" ") { Course.shown(it) }, i == course.etap) {
+                    course.etap = i
+                    Course.save(this, course)
+                    thaiOpen = Course.openSigns(this)
+                    refresh()
+                }
+            }
+            fill(stageGrid, tiles)
+        } else {
+            val shownCards = shown()
+            dueLine.text = SpannableStringBuilder().apply {
+                append(deckName())
+                setSpan(StyleSpan(Typeface.BOLD), 0, length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+                append(" · ")
+                val due = t("learn_due").replace("{к}", "{k}").split("{k}")
+                append(due[0])
+                val n = dueNow().size.toString()
+                val at = length
+                append(n)
+                setSpan(ForegroundColorSpan(cCount), at, length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+                setSpan(StyleSpan(Typeface.BOLD), at, length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+                if (due.size > 1) append(due[1])
+            }
+            val l = lang()
+            if (!am) {
+                // The language wheels hold every language of the app (owner 261205),
+                // by the name shown, Interslavic first.
+                val byName = compareBy<String> { short(it).lowercase() }
+                val ls = listOf(Lang.ISV) + (Lang.ALL + l + Lang.TH).distinct().filter { it != Lang.ISV && it != Lang.ISC }.sortedWith(byName)
+                val tgNow = target(l)
+                val all = (ls + Lang.PL + tgNow + (if (l == Lang.PL) Gloss.targets(this, Lang.PL) else emptyList())).toSet()
+                val trs = (if (Lang.ISV in all) listOf(Lang.ISV) else emptyList()) + all.filter { it != Lang.ISV }.sortedWith(byName)
+                val trNow = trs.firstOrNull { it == tgNow } ?: trs.firstOrNull { it == Lang.PL && it != l } ?: trs.firstOrNull { it != l } ?: trs[0]
+                trNowRef = trNow
+                wheelLangs = ls; wheelTrs = trs
+                setWheel(langWheel, ls.map { x ->
+                    short(x) + allCards.count { it.lang == x && !isAlphabet(it) }.let { if (it > 0) " ($it)" else "" }
+                }.toTypedArray(), ls.indexOf(l).coerceAtLeast(0))
+                setWheel(trWheel, trs.map { short(it) }.toTypedArray(), trs.indexOf(trNow).coerceAtLeast(0))
+
+                // Tiles: all words, every word topic, no topic, then the ready sets not taken.
+                val tps = topics()
+                val cats = tps.filter { !it.contains(" → ") }
+                val words = cards.filter { !isAlphabet(it) }
+                val tiles = ArrayList<Tile>()
+                fun label(name: String, cs: List<Learn.Card>) = SpannableStringBuilder(name + "\n").append(counts(cs))
+                if (words.isNotEmpty()) tiles.add(Tile(label(t("learn_all"), words), learnFilter == null) { pick(null) })
+                for (c in cats) tiles.add(Tile(label(c, cards.filter { topic(it) == c }), learnFilter == c) { pick(c) })
+                if (cats.isNotEmpty() && words.any { it.cat.isEmpty() })
+                    tiles.add(Tile(label(t("learn_nocat"), words.filter { it.cat.isEmpty() }), learnFilter == "") { pick("") })
+                for (set in Sets.names(this, l)) {
+                    val name = Sets.title(this, set, uiNow())
+                    if (name in cats) continue
+                    val pairs = Sets.words(this, set, l, tgNow)
+                    if (pairs.isEmpty()) continue
+                    tiles.add(Tile("＋ $name", false, true) { take(name, pairs, l, Sets.readings(this, set, l, tgNow)) })
+                }
+                fill(topicGrid, tiles)
+                topicsHead.visibility = if (tiles.isEmpty()) View.GONE else View.VISIBLE
+                wordsBody.visibility = if (words.isEmpty()) View.VISIBLE else View.GONE
+
+                val wordList = (if (isAlphaFilter(learnFilter)) cards else shownCards).filter { !isAlphabet(it) }
+                wordsHead.text = (if (learnShowWords) "▾ " else "▸ ") + t("words_head") + " (${wordList.size})"
+                wordsBox.visibility = if (learnShowWords) View.VISIBLE else View.GONE
+                deckBox.removeAllViews()
+                if (cards.isEmpty()) deckBox.addView(small(t("learn_empty")))
+                if (learnShowWords) for (c in wordList) {
+                    val tr = trOf(c.lang, c.word, c.tr) ?: if (learnKey(c) in learnGlosses) t("learn_notr") else null
+                    deckBox.addView(line(c.word, tr, if (learnFilter == topic(c)) "" else topic(c),
+                        c.cat.endsWith(Script.name(Script.Mode.MORSE)), { learnEdit(c) { reload(); refresh() } },
+                        smallButton("✎") { learnEdit(c) { reload(); refresh() } },
+                        smallButton("✕") { unlearn(c) }))
+                }
+                myBox.removeAllViews()
+                val inDeck = cards.map { learnKey(it) }.toSet()
+                if (mine.isEmpty()) myBox.addView(small(t("words_none")))
+                mineHead.text = (if (learnShowMine) "▾ " else "▸ ") + t("learn_kbd_words") + " (${mine.size})"
+                mineSection.visibility = if (learnShowMine) View.VISIBLE else View.GONE
+                if (learnShowMine) for (w in mine) {
+                    val k = "$l\t$w"
+                    val tr = trOf(l, w) ?: if (k in learnGlosses) "—" else null
+                    val buttons = ArrayList<Button>()
+                    if (k !in inDeck) buttons.add(smallButton(t("learn_add")) {
+                        Learn.add(this, l, w, null); toast("${t("learn_added")}: $w"); reload(); refresh()
+                    })
+                    buttons.add(smallButton(t("words_remove")) {
+                        UserWords.remove(this, l, w); toast("${t("words_removed")}: $w"); reload(); refresh()
+                    })
+                    myBox.addView(line(w, tr, "", false, null, *buttons.toTypedArray()))
+                }
+            } else {
+                val alpha = cards.filter { isAlphabet(it) }
+                alphaBody.visibility = if (alpha.isEmpty()) View.VISIBLE else View.GONE
+                val (all, from, to) = wheelPair()
+                setWheel(fromWheel, all.map { it.name }.toTypedArray(), all.indexOf(from))
+                setWheel(toWheel, all.map { it.name }.toTypedArray(), all.indexOf(to))
+                val everyOn = learnFilter == ALL_ALPHA && alpha.isNotEmpty()
+                alphaWheels.alpha = if (everyOn) 0.45f else 1f
+                alphaNote.removeAllViews()
+                if (from == to) alphaNote.addView(small("${from.name} = ${to.name}"))
+                drawSheet(from, to)
+                val letterList = (if (isAlphaFilter(learnFilter)) shownCards else cards).filter { isAlphabet(it) }
+                    .sortedWith(compareBy({ topic(it) }, { it.tr }))
+                lettersHead.text = (if (learnShowLetters) "▾ " else "▸ ") + t("learn_my_letters") + " (${letterList.size})"
+                lettersBox.visibility = if (learnShowLetters) View.VISIBLE else View.GONE
+                lettersBox.removeAllViews()
+                if (learnShowLetters) {
+                    if (letterList.isEmpty()) lettersBox.addView(small(t("learn_empty")))
+                    for (c in letterList) lettersBox.addView(line(c.word, c.tr,
+                        if (learnFilter == topic(c)) "" else topic(c), c.cat.endsWith(Script.name(Script.Mode.MORSE)), null,
+                        smallButton("✕") { unlearn(c) }))
+                }
+            }
+        }
         showCard()
     }
-
-    refresh = {
-        val every = Learn.cards(this)
-        val langs = Lang.enabled(this)
-        learnLang = null
-        val alphaMode = learnAlphaMode == true
-        fun switchTo(l: String) {
-            learnFilter = null
-            learnQueue = null
-            learnUndo = null
-            learnJustDone = false
-            val ime = ImeService.running
-            if (ime == null || !ime.switchToLanguage(l)) Lang.setCurrent(this, l)
-            if (Ui.current(this) != ui) recreate() else refresh()
-        }
-        fun counted(l: String) = lname(l) + every.count { it.lang == l && !isAlphabet(it) }.let { if (it > 0) " ($it)" else "" }
-        // The keyboard's languages, Interslavic first as in the keyboard. A
-        // wheel is narrow: the name in the screen's language only ("Español
-        // (hiszpański)" was cut on both sides).
-        fun short(l: String): String {
-            val n = lname(l)
-            val s = if (n.endsWith(")") && "(" in n) n.substringAfterLast("(").removeSuffix(")") else n
-            return s.replaceFirstChar { it.uppercase() }
-        }
-        wheelLangs = langs.sortedWith(compareBy({ it != Lang.ISV }, { it }))
-        onLangWheel = { switchTo(it) }
-        setWheel(langWheel, wheelLangs.map { l ->
-            short(l) + every.count { it.lang == l && !isAlphabet(it) }.let { if (it > 0) " ($it)" else "" }
-        }.toTypedArray(),
-            wheelLangs.indexOf(curLang()).coerceAtLeast(0))
-        wheelTrs = if (curLang() == Lang.PL) Gloss.targets(this, Lang.PL) else listOf(Lang.PL)
-        val trNow = Learn.target(this, curLang()) ?: wheelTrs.firstOrNull()
-        if (wheelTrs.isNotEmpty()) setWheel(trWheel, wheelTrs.map { short(it) }.toTypedArray(),
-            wheelTrs.indexOf(trNow).coerceAtLeast(0))
-
-        val all = langCards()
-        val lang = curLang()
-        // Every topic in use, the language's own first, alphabetically.
-        val topics = all.sortedWith(compareBy({ if (it.lang != lang) 1 else 0 }, { topic(it).lowercase() }))
-            .map { topic(it) }.filter { it.isNotEmpty() }.distinct()
-        val f = learnFilter
-        if (f != null && f != "" && !isAlphaFilter(f) && f !in topics) learnFilter = null
-        // The filter belongs to the section shown.
-        // Alphabets: the pair on the wheels is the one studied (iOS 261122).
-        if (alphaMode && !isAlphaFilter(learnFilter)) {
-            learnFilter = shownAs(alphaSrc(), Alphabets.title(alphaFrom(), alphaTo()))
-            learnQueue = null
-        }
-        if (!alphaMode && isAlphaFilter(learnFilter)) { learnFilter = null; learnQueue = null }
-        val shown = filtered(all)
-        // The count says which deck it is about (it jumped 243 -> 23 between
-        // the modes with nothing saying why).
-        dueLine.text = SpannableStringBuilder().apply {
-            append(deckName())
-            setSpan(StyleSpan(Typeface.BOLD), 0, length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
-            append(" · ")
-            val due = t("learn_due").replace("{к}", "{k}").split("{k}")
-            append(due[0])
-            val n = Learn.due(learnOnce(shown)).size.toString()
-            val at = length
-            append(n)
-            setSpan(ForegroundColorSpan(cCount), at, length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
-            setSpan(StyleSpan(Typeface.BOLD), at, length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
-            if (due.size > 1) append(due[1])
-        }
-        for ((i, b) in modeButtons.withIndex()) {
-            if ((i == 1) == alphaMode) chosen(b) else plain(b, ink = col("#37474F", "#B0BEC5"))
-        }
-        val running = learnQueue != null
-        wordsSec.visibility = if (alphaMode || running) View.GONE else View.VISIBLE
-        alphaSec.visibility = if (alphaMode && !running) View.VISIBLE else View.GONE
-
-        class Tile(val label: CharSequence, val on: Boolean, val add: Boolean = false, val tap: () -> Unit)
-        fun fill(grid: LinearLayout, tiles: List<Tile>) {
-            grid.removeAllViews()
-            for (row in tiles.chunked(2)) grid.addView(LinearLayout(this).apply {
-                orientation = LinearLayout.HORIZONTAL
-                for (tile in row) addView(Button(this@buildLearnTab).apply {
-                    text = tile.label
-                    isAllCaps = false
-                    textSize = 15f
-                    maxLines = 3
-                    when {
-                        tile.on -> chosen(this)
-                        tile.add -> plain(this, ink = cMuted)
-                        else -> plain(this)
-                    }
-                    setTypeface(typeface, if (tile.on) Typeface.BOLD else Typeface.NORMAL)
-                    setOnClickListener { tile.tap() }
-                }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-                if (row.size == 1) addView(View(this@buildLearnTab), LinearLayout.LayoutParams(0, 0, 1f))
-            })
-        }
-
-        if (!alphaMode) {
-            // Tiles: all words, every word topic in use, no topic, then the ready sets not taken.
-            val words = all.filter { !isAlphabet(it) }
-            val target = Learn.target(this, lang)?.takeIf { it != lang } ?: if (lang == "en") Lang.PL else "en"
-            val tiles = ArrayList<Tile>()
-            fun tile(name: String, cards: List<Learn.Card>) = SpannableStringBuilder(name + "\n").append(counts(cards))
-            if (words.isNotEmpty()) tiles.add(Tile(tile(t("learn_all"), words), learnFilter == null) { pick(null) })
-            for (c in topics) if (!c.contains(" → "))
-                tiles.add(Tile(tile(c, all.filter { topic(it) == c }), learnFilter == c) { pick(c) })
-            if (topics.any { !it.contains(" → ") } && words.any { it.cat.isEmpty() })
-                tiles.add(Tile(tile(t("learn_nocat"), words.filter { it.cat.isEmpty() }), learnFilter == "") { pick("") })
-            for (set in Sets.names(this, lang)) {
-                val name = Sets.title(this, set, ui)
-                if (name in topics) continue
-                tiles.add(Tile("＋ $name", false, true) { take(name, Sets.words(this, set, lang, target), lang) })
-            }
-            fill(topicGrid, tiles)
-            // A language with no word set and no cards yet: no empty heading.
-            topicsHead.visibility = if (tiles.isEmpty()) View.GONE else View.VISIBLE
-            wordsBody.visibility = if (words.isEmpty()) View.VISIBLE else View.GONE
-
-            // "My words": only word cards, never letters; with an alphabet chosen, every word.
-            val wordList = (if (isAlphaFilter(learnFilter)) all else shown).filter { !isAlphabet(it) }
-            wordsHead.text = (if (learnShowWords) "▾ " else "▸ ") + t("words_head") + " (${wordList.size})"
-            wordsBox.visibility = if (learnShowWords) View.VISIBLE else View.GONE
-            deckBox.removeAllViews()
-            if (words.isEmpty()) deckBox.addView(small(t("learn_empty")))
-            for (c in wordList) {
-                val tr = trOf(c.lang, c.word, c.tr) ?: if ("${c.lang}\t${c.word}" in learnGlosses) t("learn_notr") else null
-                deckBox.addView(line(c.word, tr, if (learnFilter == topic(c)) "" else topic(c), false, { learnEdit(c, refresh) },
-                    smallButton("✎") { learnEdit(c, refresh) },
-                    smallButton("✕") { unlearn(c) }))
-            }
-
-            // "Words from the keyboard": the ＋ words, each with its translation;
-            // ＋ Learn puts one among the cards.
-            myBox.removeAllViews()
-            val inDeck = all.map { "${it.lang}\t${it.word}" }.toSet()
-            val mine = UserWords.all(this, lang).sorted().map { lang to it }
-            if (mine.isEmpty()) myBox.addView(small(t("words_none")))
-            mineHead.text = (if (learnShowMine) "▾ " else "▸ ") + t("learn_kbd_words") + " (${mine.size})"
-            mineSection.visibility = if (learnShowMine) View.VISIBLE else View.GONE
-            for ((l, w) in mine) {
-                val key = "$l\t$w"
-                val tr = trOf(l, w) ?: if (key in learnGlosses) "—" else null
-                val buttons = ArrayList<Button>()
-                if (key !in inDeck) buttons.add(smallButton(t("learn_add")) {
-                    Learn.add(this, l, w, null)
-                    toast("${t("learn_added")}: $w")
-                    refresh()
-                })
-                buttons.add(smallButton(t("words_remove")) {
-                    UserWords.remove(this, l, w)
-                    toast("${t("words_removed")}: $w")
-                    refresh()
-                })
-                myBox.addView(line(w, tr, "", false, null, *buttons.toTypedArray()))
-            }
-            lookUp(words.filter { it.tr.isEmpty() }.map { it.lang to it.word } + mine)
-        } else {
-            // Tiles: every alphabet card, then each pair taken (of whatever
-            // language), then ＋ for the wheels.
-            val alphaCards = all.filter { isAlphabet(it) }
-            val alphaCount = alphaCards.size
-            alphaBody.visibility = if (alphaCount == 0) View.VISIBLE else View.GONE
-            val src = alphaSrc()
-            val allS = alphaAll()
-            val from = alphaFrom()
-            val to = alphaTo()
-            setWheel(fromWheel, allS.map { Script.name(it) }.toTypedArray(), allS.indexOf(from))
-            // Script names only: the ✓ for a pair already taken was not
-            // understood (owner 261201: "nobody knows what it means").
-            setWheel(toWheel, allS.map { Script.name(it) }.toTypedArray(), allS.indexOf(to))
-            // With every alphabet chosen, the wheels are not what is studied.
-            val everyOn = learnFilter == ALL_ALPHA && alphaCount > 0
-            alphaWheels.alpha = if (everyOn) 0.45f else 1f
-            // No tiles (owner 261127): the pair on the wheels is studied; under
-            // them ＋ for a pair not taken yet and "all" for every alphabet,
-            // then the pair's whole table as a cheat sheet.
-            alphaGrid.removeAllViews()
-            val name = Alphabets.title(from, to)
-            val pairs = Alphabets.pair(src, from, to)
-            val row = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
-            if (from == to) row.addView(small("${Script.name(from)} = ${Script.name(to)}"),
-                LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-            else if (taken(src, name) == 0 && pairs.isNotEmpty()) row.addView(Button(this).apply {
-                text = "＋ ${shownAs(src, name)} (${pairs.size})"
-                isAllCaps = false
-                textSize = 15f
-                accent(this)
-                setOnClickListener { take(name, pairs, src) }
-            }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-            if (alphaCount > 0) row.addView(Button(this).apply {
-                text = SpannableStringBuilder(t("learn_all") + " ").append(counts(alphaCards))
-                isAllCaps = false
-                textSize = 15f
-                if (everyOn) chosen(this) else plain(this)
-                setOnClickListener { if (everyOn) pick(shownAs(src, name)) else pick(ALL_ALPHA) }
-            }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-            if (row.childCount > 0) alphaGrid.addView(row)
-            drawSheet()
-
-            // "My letters": the cards of the pair chosen, or all of them.
-            val letterList = (if (isAlphaFilter(learnFilter)) shown else all).filter { isAlphabet(it) }
-                .sortedWith(compareBy({ topic(it) }, { it.tr }))
-            lettersHead.text = (if (learnShowLetters) "▾ " else "▸ ") + t("learn_my_letters") + " (${letterList.size})"
-            lettersBox.visibility = if (learnShowLetters) View.VISIBLE else View.GONE
-            lettersBox.removeAllViews()
-            if (letterList.isEmpty()) lettersBox.addView(small(t("learn_empty")))
-            for (c in letterList) lettersBox.addView(line(c.word, c.tr,
-                if (learnFilter == topic(c)) "" else topic(c), c.cat.endsWith(Script.name(Script.Mode.MORSE)), null,
-                smallButton("✕") { unlearn(c) }))
-        }
-
-        if (learnQueue == null) showCard()
-    }
-    learnRefresh = refresh
+    learnRefresh = { reload(); refresh() }
+    // A typing course the app was closed in left the keyboard on Thai.
+    if (!typingOpen) Course.giveBack(this)
+    reload()
     refresh()
 }
 
-/** Edit a card: translation, category (with the ones in use as buttons), note, example. */
+/** Study after a language switch in the middle of a pass; set when the tab is built. */
+private var beginRef: (Boolean) -> Unit = {}
+
+/** Edit a card: translation, category (the ones in use as buttons), note, example. */
 internal fun SetupActivity.learnEdit(card: Learn.Card, after: () -> Unit) {
     val d = resources.displayMetrics.density
     val pad = (20 * d).toInt()
-    val cats = Learn.categories(Learn.cards(this))
-    val form = LinearLayout(this).apply {
-        orientation = LinearLayout.VERTICAL
-        setPadding(pad, pad / 2, pad, 0)
-    }
+    val prefs = getSharedPreferences("isv_collector", android.content.Context.MODE_PRIVATE)
+    val cats = Learn.categories(Learn.cards(this).filter { it.lang == card.lang })
+    val form = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(pad, pad / 2, pad, 0) }
     val trBox = EditText(this).apply { hint = t("learn_tr"); setText(card.tr) }
     form.addView(trBox)
-    // Offered from Wiktionary; kept as the card's own only when changed.
+    // Offered from the dictionary; kept as the card's own only when changed.
     var offered: String? = null
     if (card.tr.isEmpty()) Thread {
         val g = Learn.gloss(this, card.lang, card.word)
@@ -1127,10 +1156,7 @@ internal fun SetupActivity.learnEdit(card: Learn.Card, after: () -> Unit) {
     if (cats.isNotEmpty()) {
         val chips = LinearLayout(this).apply { orientation = LinearLayout.HORIZONTAL }
         for (c in cats) chips.addView(Button(this).apply {
-            text = c
-            isAllCaps = false
-            narrow(this)
-            setOnClickListener { catBox.setText(c) }
+            text = c; isAllCaps = false; narrow(this); setOnClickListener { catBox.setText(c) }
         })
         form.addView(HorizontalScrollView(this).apply { addView(chips) })
     }
@@ -1148,6 +1174,12 @@ internal fun SetupActivity.learnEdit(card: Learn.Card, after: () -> Unit) {
             card.note = noteBox.text.toString().trim()
             card.ex = exBox.text.toString().trim()
             Learn.update(this, card)
+            // Saved by hand: never taken for a dictionary's answer in another
+            // language (iOS test review 261205).
+            val own = HashSet(prefs.getStringSet("learn_own_tr", emptySet()) ?: emptySet())
+            val k = card.lang + "\t" + card.word
+            if (card.tr.isEmpty()) own.remove(k) else own.add(k)
+            prefs.edit().putStringSet("learn_own_tr", own).apply()
             after()
         }
         .setNegativeButton(t("learn_cancel"), null)
