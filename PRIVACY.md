@@ -76,8 +76,11 @@ them. F-Droid and GitHub provide no data at all.
 ## Children
 
 The keyboard has no accounts and no content shared with other people. The
-optional features above involve sending e-mail, so they are meant for users
-aged 13 and over.
+optional features above involve sending e-mail to the project, so they are
+meant only for users aged 16 and over. Sending a file is your consent to its
+use for the dictionaries and for fixing the keyboard, and you can withdraw it
+at any time by asking for your label to be deleted. If you are under 16, please do not send
+these files. If a file turns out to come from someone under 16, it is deleted.
 
 ## Changes
 
