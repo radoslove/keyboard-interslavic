@@ -34,6 +34,27 @@ object Dictionary {
 
     @Volatile private var current = Lang.MAIN
     @Volatile private var ready = false
+    private val readyLock = Object()
+
+    /**
+     * Wait (decoder thread only, never the UI) until the current language has
+     * loaded, at most [ms]. A glide made right after the keyboard process
+     * started, or right after switching to a language not used yet, used to
+     * decode against an EMPTY list and come back `missed` in 2 ms (261206:
+     * Polish after Thai, two `praca` glides lost, the third caught once the
+     * list was in).
+     */
+    fun awaitReady(ms: Long): Boolean {
+        val until = System.currentTimeMillis() + ms
+        synchronized(readyLock) {
+            while (!ready) {
+                val left = until - System.currentTimeMillis()
+                if (left <= 0) return false
+                readyLock.wait(left)
+            }
+        }
+        return true
+    }
     @Volatile private var entries: Array<Entry> = emptyArray()
     /** Words tapped on the strip, at their raised frequency ([Picked]). */
     @Volatile var raised: Map<String, Int> = emptyMap()
@@ -100,6 +121,7 @@ object Dictionary {
                 if (current == lang) { entries = arr; ready = true }
             }
         }
+        synchronized(readyLock) { readyLock.notifyAll() }
         if (arr != null && current == lang) raised = Picked.freqs(context, lang)
     }
 

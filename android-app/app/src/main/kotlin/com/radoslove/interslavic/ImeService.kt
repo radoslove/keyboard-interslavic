@@ -102,7 +102,7 @@ class ImeService : InputMethodService() {
             if (restarting) "restart" else "start")
         super.onStartInputView(info, restarting)
         // Shift is decided by the text, every time the keyboard appears.
-        view?.onInputStarted()
+        view?.onInputStarted(info, restarting)
     }
 
     /** The field is left: an e-mail address typed into it is kept (Emails). */

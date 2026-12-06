@@ -23,6 +23,10 @@ object Field {
         private set
     @Volatile var incognito = false
         private set
+    /** The field asked for no suggestions (TYPE_TEXT_FLAG_NO_SUGGESTIONS, e.g.
+     *  a typing drill): the strip offers no words and no `＋ save` chip. */
+    @Volatile var noSuggest = false
+        private set
 
     /** Nothing typed here may be learned, counted, collected or logged.
      *  Addresses too: an e-mail is remembered by [Emails] only. */
@@ -52,6 +56,7 @@ object Field {
             cls == InputType.TYPE_CLASS_TEXT && v == InputType.TYPE_TEXT_VARIATION_URI -> Kind.URL
             else -> Kind.TEXT
         }
+        noSuggest = cls == InputType.TYPE_CLASS_TEXT && (t and InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS) != 0
         incognito = ((info?.imeOptions ?: 0) and EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING) != 0
     }
 }

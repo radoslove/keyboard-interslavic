@@ -1509,9 +1509,9 @@ class KeyboardView(
         val on = Lang.enabled(context)
         // isv first, the rest by code (iOS 0.6.9: easier to find);
         // only the panel is sorted - the space bar and 🌐 keep Lang.ALL order.
-        (listOf(Lang.ISV) + Lang.ALL.filter { it != Lang.ISV }.sorted()).chunked(4).forEach { chunk ->
-            choices(chunk.map { code ->
-                Triple(code, code in on, {
+        val langItems: List<Triple<String, Boolean, () -> Unit>> =
+            (listOf(Lang.ISV) + Lang.ALL.filter { it != Lang.ISV }.sorted()).map { code ->
+                Triple<String, Boolean, () -> Unit>(code, code in on, {
                     val next = on.toMutableList()
                     val adding = code !in next
                     if (adding) next.add(code) else if (next.size > 1) next.remove(code)
@@ -1523,8 +1523,18 @@ class KeyboardView(
                     Dictionary.use(context, Lang.current(context))
                     service.rebuildView(true)
                 })
+            } + Triple<String, Boolean, () -> Unit>("✓✕", false, {
+                // All at once, after the last code (iOS 261205): one tap ticks
+                // every language, a tap when all are ticked leaves only the one
+                // in use. The language typed does not change.
+                val cur = Lang.current(context)
+                ImeService.panelChanging = true
+                try {
+                    Lang.setEnabled(context, if (on.size == Lang.ALL.size) listOf(cur) else Lang.ALL)
+                } finally { ImeService.panelChanging = false }
+                service.rebuildView(true)
             })
-        }
+        langItems.chunked(4).forEach { choices(it) }
 
         header(pt("theme_head"))
         choices(listOf(
@@ -2713,6 +2723,20 @@ class KeyboardView(
     private var selEnd = 0
 
     /**
+     * Where the word being typed may begin, as a cursor position; -1 = no
+     * limit. For a language written without spaces between words (Thai) the
+     * text gives no boundary, so the keyboard keeps its own (261206): at the
+     * start of a new field session (no word carried over from text left there
+     * before) and after a word it wrote itself (a glide, a strip word). Only the
+     * suggestion strip reads it; a cursor moved back before it lifts it.
+     */
+    private var wordFloor = -1
+
+    private fun markWordEnd() {
+        if (!Layout.spacedWords(Lang.current(context))) wordFloor = selEnd
+    }
+
+    /**
      * Cursor positions OUR OWN edits produced, newest last.
      *
      * The editor reports every caret change and nothing in that report says who
@@ -2742,8 +2766,14 @@ class KeyboardView(
      * used to type the rest of it lowercase forever, and one that opens armed
      * puts a capital in the middle of a word (iOS `viewWillAppear`, `byh Dobra`).
      */
-    fun onInputStarted() {
+    fun onInputStarted(info: android.view.inputmethod.EditorInfo? = null, restarting: Boolean = true) {
         dropJournal()
+        // A new field session: text already in the field is not the word typed now.
+        if (!restarting) {
+            val at = info?.initialSelEnd ?: -1
+            if (at >= 0) { selStart = info?.initialSelStart ?: at; selEnd = at }
+            wordFloor = if (at >= 0) at else -1
+        }
         // Numbers, phone, date: open on the `123` page; back to letters for
         // the next ordinary field if it was this that opened it (Field).
         if (Field.digits) {
@@ -3259,11 +3289,22 @@ class KeyboardView(
             }
             return
         }
+        // A field that asked for no suggestions (a typing drill): no words and
+        // no `＋ save` chip, only the undo of a word that has just vanished.
+        if (Field.noSuggest) {
+            currentWord = ""; clearSlots()
+            if (canUndo()) setUndoSlot(0)
+            return
+        }
         // Glagolitic only; also after a language or script switch (iOS 3c25a28).
         titloBtn?.visibility = if (Titlo.offered(context)) VISIBLE else GONE
         val before = conn
             ?.getTextBeforeCursor(48, 0)?.toString().orEmpty()
-        val word = trailingWord(before)
+        var word = trailingWord(before)
+        if (wordFloor >= 0) {
+            if (selEnd < wordFloor) wordFloor = -1
+            else if (selEnd - word.length < wordFloor) word = word.takeLast(selEnd - wordFloor)
+        }
         currentWord = word
         clearSlots()
         // The undo chip takes the front slot: a word that has just vanished is
@@ -3493,6 +3534,7 @@ class KeyboardView(
         ic.commitText(out, 1)
         ic.endBatchEdit()
         afterSelfEdit(out.length - if (replacing) currentWord.length else 0)
+        markWordEnd()
         clearUndo()
         Usage.record(context, word)
         Popularity.record(context, word)
@@ -4030,7 +4072,7 @@ class KeyboardView(
                     Lang.current(context), Script.mode(context).name.lowercase())
                 GestureLog.resolve("decode_lost" + (if (isAttachedToWindow) "" else "_detached"), null)
             }
-        }, 2000)
+        }, 12_000)   // past the longest wait for a list still loading (awaitReady 10 s)
         // Decode OFF the UI thread so lifting the finger never freezes the
         // keyboard (the dwell decode is heavier); the commit is posted back.
         val centers = computeCenters()
@@ -4043,6 +4085,10 @@ class KeyboardView(
             // (a preview decode may still be running), `decodeMs` the decode
             // alone. Together they are what the user waits through; apart they
             // say which of the two to fix.
+            // The list may still be loading (process just started, language
+            // just switched): wait for it rather than decode against nothing.
+            // The wait counts as queue time.
+            if (!Dictionary.isReady()) Dictionary.awaitReady(10_000)
             val startedAt = SystemClock.uptimeMillis()
             val queueMs = (startedAt - liftedAt).toInt()
             val scored = decodeScored(rawPts, centers)
@@ -4272,6 +4318,7 @@ class KeyboardView(
         val written = if (smartSpace || !spaced) "$lead$shownBest" else "$lead$shownBest "
         ic.commitText(written, 1)
         afterSelfEdit(written.length)
+        markWordEnd()
         clearUndo()
         Usage.record(context, best)
         Popularity.record(context, best)
@@ -4432,6 +4479,7 @@ class KeyboardView(
         ic.commitText(written, 1)   // leading space before the old word stays
         ic.endBatchEdit()
         afterSelfEdit(written.length - removed)
+        markWordEnd()
         clearUndo()
         Usage.record(context, out)
         Popularity.record(context, out)
