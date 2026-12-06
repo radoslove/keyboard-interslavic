@@ -1,0 +1,7 @@
+Glagolitic for all Slovianic languages, emoji, faster glides.
+
+- Keyboard: ЙЦУКЕН too, a comma key beside shift, swear words off by default, e-mail addresses kept only when switched on, tapped suggestions rank higher, no lost glides after start-up.
+- Learning: IPA with recordings, starter word sets in six more languages.
+- Writing: every language in the app, one tap away.
+- Settings: app language first.
+- Thai (preview): keyboard, alphabet and typing course.

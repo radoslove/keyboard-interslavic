@@ -30,7 +30,7 @@ val diagnosticsProps = Properties().apply {
 // Two apps are built from this one code (product flavors below), each with its
 // own test number: flavor -> (TEST_BASE, TEST_BUILD, label prefix).
 val TESTS = mapOf(
-    "interslove" to Triple("3.13", 121, "Interslove test"),
+    "interslove" to Triple("3.13", 123, "Interslove test"),
     "isc" to Triple("0.1", 36, "ISC test"),
 )
 
@@ -72,8 +72,8 @@ android {
         create("interslove") {
             dimension = "app"
             applicationId = "com.radoslove.interslavic"
-            versionCode = 43
-            versionName = "3.12"
+            versionCode = 44
+            versionName = "3.12.1"
         }
         create("isc") {
             dimension = "app"

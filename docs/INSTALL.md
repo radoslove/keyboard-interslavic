@@ -197,12 +197,12 @@ A plain XKB symbols file, installed with a copy into `/usr/share/X11/xkb/symbols
 Only needed for the **files** (Android APK, Windows DLLs, macOS keylayout).
 App-store routes (Keyman) are verified by the store.
 
-**Android APK — current release `v3.12`:**
+**Android APK — current release `v3.12.1`:**
 
 | What | Value |
 |---|---|
-| File | `interslove-3.12.apk` (and `app-release.apk`, the same bytes under the old name) |
-| SHA-256 | `b6970f58136cb1214e33fcad876c033b0702cfcb0fd1acb62374635d3f254e32` |
+| File | `interslove-3.12.1.apk` (and `app-release.apk`, the same bytes under the old name) |
+| SHA-256 | `a5004007794fb834e23500cb8af8aae525af38cc1109a6f2949b612f180615bb` |
 | Signing-certificate SHA-256 | `5fa81cd2fd62cbdd3580076b941c1711b4ddc625609b5c80ec7c135a56e3b98a` |
 
 The signing-certificate fingerprint is the same one registered in our F-Droid
