@@ -895,19 +895,23 @@ class KeyboardView(
      *  - stays the strip's (chip tap, strip scroll) while it stays there;
      *  - becomes a glide the moment the finger enters the letters: the strip
      *    gets ACTION_CANCEL (no chip fires) and the trail so far is kept;
-     *  - or, if it never left the strip, becomes a glide at the lift when it
-     *    travelled like one ([MIN_GLIDE_KEYS]) and the strip did NOT scroll.
+     *  - but once the strip has scrolled, the touch is a scroll for good, even
+     *    when the finger then drifts down onto the letters (261206: scrolling the
+     *    strip turned into a glide and typed odd words);
+     *  - a touch that never reaches the letters is never decoded.
      * The strip part of the trail is pressed down onto the top edge of the
      * letters, so the decoder's start anchor lands on the top-row key under it.
      */
     private var stripScroller: HorizontalScrollView? = null
-    private val STRIP_BAND_DP = 48
+    private val STRIP_BAND_DP = 24
     private var bandOn = false
     private var bandTaken = false
     private var bandT0 = 0L
     private var bandScroll = 0
     private var bandShift = false
     private var bandCaps = false
+    /** This touch ended as the strip's own (tap or scroll): not a lost glide. */
+    private var bandStrip = false
     private val bandPts = ArrayList<Float>()
 
     private fun bandAdd(e: MotionEvent, top: Float) {
@@ -918,7 +922,7 @@ class KeyboardView(
     private fun bandDispatch(e: MotionEvent): Boolean {
         when (e.actionMasked) {
             MotionEvent.ACTION_DOWN -> {
-                bandOn = false; bandTaken = false
+                bandOn = false; bandTaken = false; bandStrip = false
                 if (Field.secret || symbols || emoji || settingsOpen || popupItems != null) return false
                 val top = lettersTop()
                 if (top <= 0f || e.y >= top - dp(2) || e.y < top - dp(STRIP_BAND_DP)) return false
@@ -933,6 +937,10 @@ class KeyboardView(
                 if (!bandOn) return false
                 val top = lettersTop()
                 bandAdd(e, top)
+                if (!bandTaken && (stripScroller?.scrollX ?: 0) != bandScroll) {
+                    bandOn = false; bandStrip = true      // a strip scroll: the strip keeps it
+                    return false
+                }
                 if (!bandTaken && e.y >= top) {
                     bandTaken = true
                     cancelChildren(e)
@@ -958,9 +966,7 @@ class KeyboardView(
                 val pts = ArrayList(bandPts)
                 val travelled = pts.size >= 9 &&
                     trailLength(pts) > keyWidth(computeCenters()) * MIN_GLIDE_KEYS
-                val scrolled = (stripScroller?.scrollX ?: 0) != bandScroll
-                if (!bandTaken && (!travelled || scrolled)) return false   // a chip tap or a strip scroll
-                if (!bandTaken) cancelChildren(e)
+                if (!bandTaken) { bandStrip = true; return false }   // a chip tap or a strip scroll
                 bandTaken = false
                 swiping = false
                 trailPts.clear()
@@ -1048,6 +1054,7 @@ class KeyboardView(
         // spent, the script key) re-builds at once, as before.
         if (end) touchActive = false
         val r = if (bandDispatch(e)) true else super.dispatchTouchEvent(e)
+        if (end && bandStrip) netOn = false
         if (end) netEnd(e, state)
         if (end) {
             if (renderPending) {
