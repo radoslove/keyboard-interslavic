@@ -169,6 +169,10 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
     /** The language being learned; its own choice, not the keyboard's (iOS `learn_lang`). */
     fun lang(): String = prefs.getString("learn_lang", null)?.takeIf { it in Lang.ALL } ?: Lang.current(this)
     fun target(l: String = lang()) = Sets.target(this, l)
+    /** The cache key of a looked-up answer: the language of the answers is part
+     *  of it, or an answer looked up for another right wheel came back (owner
+     *  261206: Czech `koupelna` for English under Thai). */
+    fun gk(l: String, w: String) = "$l\t$w\t${target(l)}"
     fun uiNow() = Ui.current(this)
     fun topic(c: Learn.Card) = Sets.titleNow(this, c.cat, uiNow())
     fun ownTr(): Set<String> = prefs.getStringSet("learn_own_tr", emptySet()) ?: emptySet()
@@ -193,28 +197,36 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
         Sets.live(this, l, word, own, target(l))?.let { return it }
         Thai.answer(word, own)?.let { return it }
         if (l == ALPHA_SRC) Ipa.answer(word, own)?.let { return it.ifEmpty { null } }
-        val k = "$l\t$word"
-        if (own.isNotEmpty() && !Sets.given(this, l, word, own) &&
-            !(k in learnStale && !learnGlosses[k].isNullOrEmpty())) return own
+        val k = gk(l, word)
+        // A stored answer that is the dictionary's word in another language
+        // (taken while another language stood on the right wheel) never stands
+        // in for the one chosen now, even when the dictionary has none in it:
+        // the card is then answerless (owner 261206: Czech `koupelna` under
+        // English -> Thai). iOS still falls back to the old answer there.
+        if (own.isNotEmpty() && !Sets.given(this, l, word, own) && k !in learnStale) return own
         return learnGlosses[k]?.takeIf { it.isNotEmpty() }
     }
 
     /** Look up every gloss not looked up yet, once, off the UI thread; a stored
      *  answer that is the dictionary's word in another language is stale. */
     fun lookUp() {
-        val own = cards.filter { !isAlphabet(it) && it.tr.isNotEmpty() }.associate { learnKey(it) to it.tr }
+        val own = cards.filter { !isAlphabet(it) && it.tr.isNotEmpty() }.associate { gk(it.lang, it.word) to it.tr }
         val want = cards.filter { !isAlphabet(it) }.map { it.lang to it.word } + mine.map { lang() to it }
-        val missing = want.filter { (l, w) -> "$l\t$w" !in learnGlosses }.map { Triple(it.first, it.second, target(it.first)) }
+        val missing = want.filter { (l, w) -> gk(l, w) !in learnGlosses }.map { Triple(it.first, it.second, target(it.first)) }
         if (missing.isEmpty() || learnLooking) return
         learnLooking = true
-        val others = (Lang.enabled(this) + Lang.PL + Lang.EN).distinct()
+        // Every language of the app: an old answer in a language not ticked on
+        // the keyboard is just as foreign to the wheel of now.
+        val others = (Lang.ALL + Lang.TH).distinct()
         val byHand = ownTr()
         Thread {
-            val found = missing.map { (l, w, to) -> "$l\t$w" to (Learn.gloss(this, l, w, to) ?: "") }
+            val found = missing.map { (l, w, to) -> "$l\t$w\t$to" to (Learn.gloss(this, l, w, to) ?: "") }
             val old = HashSet<String>(); val fresh = HashSet<String>()
             for ((m, f) in missing.zip(found)) {
                 val tr = own[f.first]
-                if (f.first in byHand || tr == null || f.second.isEmpty() || tr == f.second) { fresh.add(f.first); continue }
+                // Checked also when the dictionary has no word in the language
+                // of now: that is exactly when an old answer would stand in.
+                if ("${m.first}\t${m.second}" in byHand || tr == null || tr == f.second) { fresh.add(f.first); continue }
                 if (others.any { it != m.first && it != m.third && Learn.gloss(this, m.first, m.second, it) == tr }) old.add(f.first)
                 else fresh.add(f.first)
             }
@@ -232,8 +244,8 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
     /** A card with nothing to answer with is in no pass (iOS `answerless`). */
     fun answerless(c: Learn.Card): Boolean {
         if (c.cat.endsWith(" → " + Ipa.LABEL)) return !Speak.hasSound(c.word)
-        return !isAlphabet(c) && (c.tr.isEmpty() || Sets.given(this, c.lang, c.word, c.tr)) &&
-            learnGlosses[learnKey(c)] == "" && trOf(c.lang, c.word) == null
+        return !isAlphabet(c) && (c.tr.isEmpty() || Sets.given(this, c.lang, c.word, c.tr) || gk(c.lang, c.word) in learnStale) &&
+            learnGlosses[gk(c.lang, c.word)] == "" && trOf(c.lang, c.word) == null
     }
 
     /** Words and alphabets never mix: "all" is every word, the alphabets have their own. */
@@ -322,6 +334,13 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
     fun wheel() = NumberPicker(this).apply {
         wrapSelectorWheel = false
         descendantFocusability = ViewGroup.FOCUS_BLOCK_DESCENDANTS
+        // The page must not take the drag from a turning wheel: it scrolled
+        // along with it (owner 261206: the screen ran off while the left wheel turned).
+        setOnTouchListener { v, e ->
+            if (e.actionMasked == android.view.MotionEvent.ACTION_DOWN)
+                v.parent?.requestDisallowInterceptTouchEvent(true)
+            false
+        }
     }
     val handler = android.os.Handler(mainLooper)
     /** Two wheels on a tile with an edge, ⇄ between them (they change places). */
@@ -1069,7 +1088,10 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
                 }
                 fill(topicGrid, tiles)
                 topicsHead.visibility = if (tiles.isEmpty()) View.GONE else View.VISIBLE
-                wordsBody.visibility = if (words.isEmpty()) View.VISIBLE else View.GONE
+                // The how-to only while there is no word card in ANY language: tied
+                // to the language on the wheel it came and went above the wheels as
+                // they turned, and the page jumped under the finger (owner 261206).
+                wordsBody.visibility = if (allCards.none { !isAlphabet(it) }) View.VISIBLE else View.GONE
 
                 val wordList = (if (isAlphaFilter(learnFilter)) cards else shownCards).filter { !isAlphabet(it) }
                 wordsHead.text = (if (learnShowWords) "▾ " else "▸ ") + t("words_head") + " (${wordList.size})"
@@ -1077,7 +1099,7 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
                 deckBox.removeAllViews()
                 if (cards.isEmpty()) deckBox.addView(small(t("learn_empty")))
                 if (learnShowWords) for (c in wordList) {
-                    val tr = trOf(c.lang, c.word, c.tr) ?: if (learnKey(c) in learnGlosses) t("learn_notr") else null
+                    val tr = trOf(c.lang, c.word, c.tr) ?: if (gk(c.lang, c.word) in learnGlosses) t("learn_notr") else null
                     deckBox.addView(line(c.word, tr, if (learnFilter == topic(c)) "" else topic(c),
                         c.cat.endsWith(Script.name(Script.Mode.MORSE)), { learnEdit(c) { reload(); refresh() } },
                         smallButton("✎") { learnEdit(c) { reload(); refresh() } },
@@ -1089,7 +1111,7 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
                 mineHead.text = (if (learnShowMine) "▾ " else "▸ ") + t("learn_kbd_words") + " (${mine.size})"
                 mineSection.visibility = if (learnShowMine) View.VISIBLE else View.GONE
                 if (learnShowMine) for (w in mine) {
-                    val k = "$l\t$w"
+                    val k = gk(l, w)
                     val tr = trOf(l, w) ?: if (k in learnGlosses) "—" else null
                     val buttons = ArrayList<Button>()
                     if (k !in inDeck) buttons.add(smallButton(t("learn_add")) {

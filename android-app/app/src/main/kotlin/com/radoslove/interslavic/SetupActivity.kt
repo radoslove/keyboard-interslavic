@@ -18,7 +18,9 @@ import android.widget.TextView
 import android.widget.Toast
 
 /** The app's privacy policy (website, section "privacy"). */
-internal const val PRIVACY_URL = "https://interslove.vercel.app/#privacy"
+// The project's own domain since 3.12 (2026-12-06); the old vercel.app address
+// stays served for the versions released with it.
+internal const val PRIVACY_URL = "https://www.interslove.org/#privacy"
 
 /**
  * The container app (android_PLAN.md M3). Its whole job is the collection
@@ -518,7 +520,14 @@ class SetupActivity : Activity() {
      *  it for a batch of words (iOS `sendLog`). */
     private fun openPrivacyPolicy() {
         try {
-            startActivity(Intent(Intent.ACTION_VIEW, android.net.Uri.parse(PRIVACY_URL)))
+            // In the screen's language (owner 261206: it opened in Interslavic):
+            // the site reads `?lang=` first. Its Serbian codes are the other way
+            // round: `sr` is Cyrillic there, `sr-Latn` Latin.
+            val lang = when (val u = Ui.current(this)) {
+                Ui.MS -> Lang.ISV; "sr" -> "sr-Latn"; "sr-Cyrl" -> "sr"; else -> u
+            }
+            val url = PRIVACY_URL.replace("/#privacy", "/?lang=$lang#privacy")
+            startActivity(Intent(Intent.ACTION_VIEW, android.net.Uri.parse(url)))
         } catch (_: android.content.ActivityNotFoundException) {
             // No browser at all: show the address, so it can be typed elsewhere.
             Toast.makeText(this, PRIVACY_URL, Toast.LENGTH_LONG).show()
