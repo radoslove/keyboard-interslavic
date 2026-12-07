@@ -168,6 +168,8 @@ final class KeyboardViewController: UIInputViewController {
     /// e-mail field keeps its address (`Emails`).
     private func readField() {
         guard Field.read(textDocumentProxy) else { return }
+        // A new field: what it already holds is not the word typed now.
+        wordFloor = contextBefore ?? ""
         Emails.flush()
         if Field.digits {
             if !showingSettings, !showingNumeric || showingEmoji {
@@ -875,6 +877,37 @@ final class KeyboardViewController: UIInputViewController {
         var w = String(text.reversed().prefix { wordChar($0) }.reversed())
         while w.first == "'" { w.removeFirst() }
         return w
+    }
+
+    /// Where the word being typed may begin: the text before the cursor at
+    /// that moment, nil = no limit (Android `wordFloor`). Set when a new field
+    /// opens, so text left there before is not taken for the word typed now,
+    /// and in a language written without spaces (Thai) after a word the
+    /// keyboard wrote itself, where the text shows no boundary. Only the
+    /// suggestion bar reads it. iOS gives no cursor position, so the floor is
+    /// the text itself, and it is lifted once that text is no longer there.
+    private var wordFloor: String?
+
+    private func markWordEnd(_ before: String) {
+        if !Layout.spacedWords { wordFloor = before }
+    }
+
+    /// `trailingWord`, cut at the floor.
+    private func typedWord(_ before: String) -> String {
+        let w = trailingWord(before)
+        guard let floor = wordFloor else { return w }
+        let room: Int
+        if before.hasPrefix(floor) {
+            room = before.count - floor.count
+        } else if floor.count >= 8,
+                  let r = before.range(of: String(floor.suffix(8)), options: .backwards) {
+            // The host handed back a shorter stretch of the same text.
+            room = before.distance(from: r.upperBound, to: before.endIndex)
+        } else {
+            wordFloor = nil
+            return w
+        }
+        return w.count > room ? String(w.suffix(room)) : w
     }
 
     // MARK: - Wider word space in Polish Glagolitic
@@ -1941,7 +1974,7 @@ final class KeyboardViewController: UIInputViewController {
         }
         titloButton?.isHidden = !Titlo.offered
         let before = contextBefore ?? ""
-        let typedShown = trailingWord(before)
+        let typedShown = typedWord(before)
         let typed = Script.toLatin(typedShown)
         barToken += 1
         let token = barToken
@@ -2281,6 +2314,8 @@ final class KeyboardViewController: UIInputViewController {
 extension KeyboardViewController: SwipeHost {
 
     static let suggestionBarHeight: CGFloat = 38
+    /// How far above the top letter row a glide may still start.
+    static let glideAboveLetters: CGFloat = 24
 
     /// The bar sits INSIDE our own frame, above the keys, and the extension is
     /// made taller to hold it. That is the difference between this and the
@@ -2499,10 +2534,12 @@ extension KeyboardViewController: SwipeHost {
             // Caret put back inside a word (`E|ssen`): the letters after it
             // belong to the word being replaced (Android 3.9.31, `essenssen`).
             let tail = (contextAfter ?? "").prefix { $0.isLetter }.count
+            let kept = String((contextBefore ?? "").dropLast(typed.count))
             if tail > 0 { ownCaretMoveAt = Date(); doc.adjustTextPosition(byCharacterOffset: tail) }
             for _ in 0..<(Layout.strokes(typed) + tail) { doc.deleteBackward() }
             let shown = outWord(word)
             put(shown)
+            markWordEnd(kept + shown)
             lastSwipedWord = shown
             swipeSuffix = ""
             swipeCommittedAt = Date()
@@ -2547,6 +2584,7 @@ extension KeyboardViewController: SwipeHost {
         swipeSuffix = trail ? " " : ""
         let shown = outWord(cased)
         put((lead ? " " : "") + shown + swipeSuffix)
+        markWordEnd(before + (lead ? " " : "") + shown + swipeSuffix)
         lastSwipedWord = shown
         swipeCommittedAt = Date()
         pendingSpace = spaced && !trail
@@ -2565,12 +2603,14 @@ extension KeyboardViewController: SwipeHost {
             commitSwipe(word)
             return
         }
+        let kept = String((contextBefore ?? "").dropLast(previous.count + swipeSuffix.count))
         for _ in 0..<(Layout.strokes(previous) + swipeSuffix.count) { doc.deleteBackward() }
         // Exactly as tapped. Copying the old word's capital here is why
         // tapping `dobra` under a wrongly capitalised `Dobra` changed nothing;
         // the bar already shows the candidates in the case they went in.
         let shown = outWord(word)
         put(shown + swipeSuffix)
+        markWordEnd(kept + shown + swipeSuffix)
         lastSwipedWord = shown
         pendingSpace = Layout.spacedWords && swipeSuffix.isEmpty
     }
@@ -2640,8 +2680,11 @@ extension KeyboardViewController: SwipeHost {
         if Date().timeIntervalSince(lastLetterTapAt) < Self.tapRun { return false }
         for k in noGlideKeys where k.convert(k.bounds, to: view).contains(point) { return false }
         guard let bottom = bottomRowView else { return true }
-        // Nor above the letters (the suggestion bar).
-        if let top = topLetterRowView, point.y < top.convert(top.bounds, to: view).minY - 3 {
+        // Nor on the suggestion bar, but a thumb aiming at the top row often
+        // lands a little above it: up to 24 pt over the letters still starts
+        // a glide (Android 3.12.99).
+        if let top = topLetterRowView,
+           point.y < top.convert(top.bounds, to: view).minY - Self.glideAboveLetters {
             return false
         }
         return point.y < bottom.convert(bottom.bounds, to: view).minY - 3

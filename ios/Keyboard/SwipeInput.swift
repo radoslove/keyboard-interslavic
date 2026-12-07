@@ -563,9 +563,27 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
     /// further off, but with sense). Byte = frequency quantile.
     static let farAlternativeFreq: UInt8 = 150
 
-    /// What the strip shows after a glide: the winner, close alternatives, then
-    /// longer forms of the winner, most frequent first (`ide` -> `idemo`,
-    /// `idete`), then far alternatives only if common.
+    /// Endings of the aorist and imperfect, the two past tenses nobody writes
+    /// in everyday Interslavic (Android `Dictionary.PAST_ENDS`, the same list).
+    static let pastEnds: Set<String> = [
+        "hmo", "hu", "ste", "sta", "hte", "še", "šę", "h",
+        "ahmo", "ahu", "aste", "aše", "ah",
+        "ěhmo", "ěhu", "ěste", "ěše", "ěh",
+        "jahmo", "jahu", "jaste", "jaše", "jah",
+    ]
+
+    /// `longer` is `base` plus an aorist or imperfect ending (`ide` + `h`,
+    /// `hu`, `hmo`, `še`, `ste`): not offered as a longer form of the winner.
+    static func addsPastEnding(_ base: String, _ longer: String) -> Bool {
+        guard longer.count > base.count, longer.hasPrefix(base) else { return false }
+        return pastEnds.contains(String(longer.dropFirst(base.count)))
+    }
+
+    /// What the strip shows after a glide: the winner, the decoder's runner-up
+    /// always (the forms of the winner used to fill the two chips that fit on
+    /// a phone), close alternatives, then longer forms of the winner, most
+    /// frequent first (`ide` -> `idemo`, `idete`), then far alternatives only
+    /// if common.
     static func strip(_ all: [SwipeDecoder.Candidate], _ dictionary: SwipeDictionary,
                       size: Int = 4, hidden: (String) -> Bool = { _ in false }) -> [String] {
         // Swear words are not guessed from a glide while the switch is off.
@@ -582,12 +600,14 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
             }
         }
         if german, let twin = caseTwin(best.word, dictionary) { add(twin) }
+        if found.count > 1 { add(found[1].word) }
         for c in found.dropFirst() where c.score - best.score <= alternativeMargin { add(c.word) }
         let lower = best.word.lowercased()
         if let keys = SwipeDictionary.keys(of: lower) {
             for hit in dictionary.completions(prefix: keys, limit: size * 2) {
                 let w = hit.word
-                if w.count > best.word.count, w.lowercased().hasPrefix(lower) { add(w) }
+                if w.count > best.word.count, w.lowercased().hasPrefix(lower),
+                   !(Layout.language == "isv" && addsPastEnding(lower, w.lowercased())) { add(w) }
             }
         }
         for c in found.dropFirst() where c.score - best.score > alternativeMargin {

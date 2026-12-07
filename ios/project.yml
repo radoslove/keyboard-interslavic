@@ -16,7 +16,7 @@ options:
 settings:
   base:
     MARKETING_VERSION: "1.0"
-    CURRENT_PROJECT_VERSION: "5"
+    CURRENT_PROJECT_VERSION: "6"
     SWIFT_VERSION: "5.0"
     CODE_SIGN_STYLE: Automatic
     # Read from the environment so it never lands in the repo, and - more
@@ -59,7 +59,11 @@ targets:
       # the SAME files as Android - read from there, not copied (11 MB). APP ONLY:
       # never in the keyboard extension (its memory limit).
       - path: ../android-app/app/src/main/assets
-        includes: ["gloss_*.tsv", "ipa_*.tsv", "ipa_sound_*.m4a", "sounds_ipa_credits.tsv", "roman_*.tsv", "learn_sets.tsv", "learn_sets_th.tsv", "course_th.tsv"]
+        # Of the IPA recordings only the public-domain one goes into the iOS
+        # package: the others are CC BY-SA, and the App Store wraps every app
+        # in its own copy protection. The rest of the signs are read by the
+        # system voice. Android ships all of them (see dictionary/ipa_sounds/README.md).
+        includes: ["gloss_*.tsv", "ipa_*.tsv", "ipa_sound_0064-0361-0292.m4a", "sounds_ipa_credits.tsv", "roman_*.tsv", "learn_sets.tsv", "learn_sets_th.tsv", "course_th.tsv"]
         buildPhase: resources
     # One App Group for the app and both keyboards: the words added with `＋`,
     # the theme and the script. A keyboard reaches it only with Full Access.

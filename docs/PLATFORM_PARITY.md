@@ -15,7 +15,6 @@ from a deliberate choice. Anything not named here works the same way on both pla
 | "My words" list and theme choice shown in the APP | iOS keeps both inside the keyboard; the app can only show them with Full Access |
 | Key sound and vibration, and the space after a word, as switches in the keyboard's settings panel | iOS has neither switch |
 | App screen in four languages | `Ui.kt` |
-| After a glide, the decoder's runner-up always stands second on the strip | `KeyboardView` swipe strip order |
 | A field that asks for no suggestions (`TYPE_TEXT_FLAG_NO_SUGGESTIONS`) gets a strip without words and without the `＋` chip | `Field.noSuggest`, `refreshSuggestions` |
 
 ## Only on iOS so far
