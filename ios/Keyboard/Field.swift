@@ -20,6 +20,10 @@ enum Field {
     private(set) static var secret = false
     /// The field asked for no capitals (`autocapitalizationType = .none`).
     private(set) static var plainCase = false
+    /// The field asked for no suggestions (`autocorrectionType = .no`, a
+    /// typing drill): the bar shows no words and no `＋` (Android
+    /// `Field.noSuggest`). Text fields only, as on Android.
+    private(set) static var noSuggest = false
     /// Which document the traits were read for; a new one is a new field.
     private(set) static var document: UUID?
 
@@ -50,6 +54,7 @@ enum Field {
         default:
             kind = secret ? .password : .text
         }
+        noSuggest = kind == .text && proxy.autocorrectionType == UITextAutocorrectionType.no
         // Read through key-value coding: some hosts hand back no identifier,
         // and the non-optional Swift property traps on that nil.
         document = (proxy as? NSObject)?.value(forKey: "documentIdentifier") as? UUID

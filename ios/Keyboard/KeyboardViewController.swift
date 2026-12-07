@@ -1972,6 +1972,14 @@ final class KeyboardViewController: UIInputViewController {
                             current: nil, emails: true)
             return
         }
+        // A field that asked for no suggestions (a typing drill): no words
+        // and no `＋` chip (Android 3.12.115).
+        if Field.noSuggest {
+            completingPrefix = nil
+            barToken += 1
+            showSuggestions([])
+            return
+        }
         titloButton?.isHidden = !Titlo.offered
         let before = contextBefore ?? ""
         let typedShown = typedWord(before)

@@ -904,7 +904,9 @@ private struct BoxView: UIViewRepresentable {
         v.adjustsFontForContentSizeCategory = true
         v.backgroundColor = .clear
         v.isScrollEnabled = false
-        v.autocorrectionType = .no
+        // Autocorrection is left as the system has it, as on Android: the
+        // keyboard reads `.no` as a field that asks for no suggestions (the
+        // typing course), and this box wants its suggestions.
         v.autocapitalizationType = .sentences
         v.textContainerInset = .zero
         v.textContainer.lineFragmentPadding = 0

@@ -834,11 +834,13 @@ enum Titlo {
     static let plain = "\u{0483}", open = "\u{FE2E}", close = "\u{FE2F}"
     /// Over the letters between the halves: the conjoining macron, which
     /// joins into one line (the opening half there left a knob at every
-    /// letter - owner 261124: "ciągła linia"; measured on Noto, `mc`).
+    /// letter and the line has to be continuous; measured on Noto Sans
+    /// Glagolitic, 2026-11-24).
     static let middle = "\u{FE26}"
     /// Added to the opening half on the first letter: with it the line starts
     /// over the first letter at the height of the rest (alone, the first
-    /// letter's mark sat low and apart - owner 261124, Noto measured on `mc`).
+    /// letter's mark sat low and apart; measured on Noto Sans Glagolitic,
+    /// 2026-11-24).
     static let lift = "\u{0305}"
     static let marks = [plain, open, close]
     private static let scalars: Set<Unicode.Scalar> = ["\u{0483}", "\u{FE2E}", "\u{FE2F}", "\u{FE26}", "\u{0305}"]
@@ -890,8 +892,7 @@ enum Titlo {
         return out
     }
 
-    /// A number 1-999 in Glagolitic letters, capitals (owner 261124), table
-    /// `vault_002/Projects/INTERSLOVE/glagolica_liczby_261122_v01.md`: units
+    /// A number 1-999 in Glagolitic letters, capitals (2026-11-24): units
     /// Ⰰ-Ⰸ, tens Ⰹ Ⰻ-Ⱂ (Ⰺ has no value), hundreds Ⱃ-Ⱋ; 11-19 put the unit
     /// before the ten, as the number is said. Nil outside 1-999 (the values
     /// above 900 are not settled).
