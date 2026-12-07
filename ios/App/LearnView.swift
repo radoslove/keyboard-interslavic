@@ -101,8 +101,15 @@ struct LearnView: View {
     @State private var wheelsAwake = true
     @State private var wakeTick = 0
     @Environment(\.scenePhase) private var phase
-    /// Wiktionary glosses already looked up ("" = none), `lang\tword` -> gloss.
+    /// Wiktionary glosses already looked up ("" = none), `lang\tword\ttarget`
+    /// -> gloss. The answer's language is in the key: without it, a word looked
+    /// up while Thai was on the right wheel kept that answer after the left
+    /// wheel went to another language and back (Android 3.12.112, owner 261206:
+    /// Czech `koupelna` for English `bathroom`).
     @State private var glosses: [String: String] = [:]
+    private func gk(_ lang: String, _ word: String) -> String {
+        Learn.key(lang, word) + "\t" + Sets.target(lang)
+    }
     @State private var looking = false
     /// Cards whose stored answer is the dictionary's word in another language.
     @State private var stale = Set<String>()
@@ -126,9 +133,11 @@ struct LearnView: View {
         // dictionary's, in the language that was on the right wheel then
         // (`coś` -> `noe` came up while learning German, owner 261205).
         // One the learner wrote stays, whatever the wheel says.
-        if !own.isEmpty, !Sets.given(lang, word, own),
-           !(stale.contains(Learn.key(lang, word)) && !(glosses[Learn.key(lang, word)] ?? "").isEmpty) { return own }
-        let g = glosses[Learn.key(lang, word)] ?? ""
+        // A stored answer that is the dictionary's word in another language
+        // never stands in for the wheel's language, also when the dictionary
+        // has no word in it: the card is then without an answer.
+        if !own.isEmpty, !Sets.given(lang, word, own), !stale.contains(gk(lang, word)) { return own }
+        let g = glosses[gk(lang, word)] ?? ""
         return g.isEmpty ? nil : g
     }
 
@@ -136,24 +145,25 @@ struct LearnView: View {
     private func lookUp() {
         let own = Dictionary(cards.filter { !Self.isAlphabet($0) && !$0.tr.isEmpty }.map { ($0.id, $0.tr) }, uniquingKeysWith: { a, _ in a })
         let want = cards.filter { !Self.isAlphabet($0) }.map { ($0.lang, $0.word) } + mine.map { (lang, $0) }
-        let missing = want.filter { glosses[Learn.key($0.0, $0.1)] == nil }
+        let missing = want.filter { glosses[gk($0.0, $0.1)] == nil }
             .map { ($0.0, $0.1, Sets.target($0.0)) }
-        let others = Array(Set(Gloss.enabled + ["pl", "en"]))
+        let others = Array(Set(AppLangs.codes + Gloss.enabled + ["pl", "en", Self.thai]))
         guard !missing.isEmpty, !looking else { return }
         looking = true
         DispatchQueue.global(qos: .userInitiated).async {
-            let found = missing.map { (Learn.key($0.0, $0.1), Gloss.lookup($0.0, $0.1, to: $0.2) ?? "") }
+            let found = missing.map { (Learn.key($0.0, $0.1), Gloss.lookup($0.0, $0.1, to: $0.2) ?? "", $0.2) }
             // A stored answer that is the dictionary's word in another language.
             var old = Set<String>(), fresh = Set<String>()
             let byHand = Set(UserDefaults.standard.stringArray(forKey: "learn_own_tr") ?? [])
             for (m, f) in zip(missing, found) {
-                guard !byHand.contains(f.0), let tr = own[f.0], !f.1.isEmpty, tr != f.1 else { fresh.insert(f.0); continue }
-                if others.contains(where: { $0 != m.0 && $0 != m.2 && Gloss.lookup(m.0, m.1, to: $0) == tr }) { old.insert(f.0) }
-                else { fresh.insert(f.0) }
+                let k = f.0 + "\t" + f.2
+                guard !byHand.contains(f.0), let tr = own[f.0], tr != f.1 else { fresh.insert(k); continue }
+                if others.contains(where: { $0 != m.0 && $0 != m.2 && Gloss.lookup(m.0, m.1, to: $0) == tr }) { old.insert(k) }
+                else { fresh.insert(k) }
             }
             DispatchQueue.main.async {
                 stale.subtract(fresh); stale.formUnion(old)
-                for (k, v) in found { glosses[k] = v }
+                for f in found { glosses[f.0 + "\t" + f.2] = f.1 }
                 looking = false
             }
         }
@@ -197,7 +207,7 @@ struct LearnView: View {
         // An IPA sign with no recording (a stress mark, a nasal vowel) has
         // nothing to answer with since no word stands for a sign.
         if c.cat.hasSuffix(" → " + Ipa.label) { return !Speak.hasSound(c.word) }
-        return !Self.isAlphabet(c) && (c.tr.isEmpty || Sets.given(c.lang, c.word, c.tr)) && glosses[c.id] == "" && trOf(c.lang, c.word) == nil
+        return !Self.isAlphabet(c) && (c.tr.isEmpty || Sets.given(c.lang, c.word, c.tr) || stale.contains(gk(c.lang, c.word))) && glosses[gk(c.lang, c.word)] == "" && trOf(c.lang, c.word) == nil
     }
     private var passable: [Learn.Card] { shown.filter { !answerless($0) } }
 
@@ -847,7 +857,7 @@ struct LearnView: View {
                         if cards.isEmpty { small(Ui.t("learn_empty")) }
                         ForEach(wordList) { c in
                             let tr = trOf(c.lang, c.word, own: c.tr)
-                            let looked = glosses[c.id] != nil
+                            let looked = glosses[gk(c.lang, c.word)] != nil
                             // The topic apart and small, not glued to the word: a Morse
                             // word "·" next to " · ABC → ·−" read as one string (owner 261118).
                             row(c.word, tr ?? (looked ? Ui.t("learn_notr") : "…"), known: tr != nil,
@@ -870,7 +880,7 @@ struct LearnView: View {
                         ForEach(mine, id: \.self) { w in
                             HStack {
                                 let tr = trOf(lang, w)
-                                row(w, tr ?? (glosses[Learn.key(lang, w)] != nil ? "—" : "…"), known: tr != nil)
+                                row(w, tr ?? (glosses[gk(lang, w)] != nil ? "—" : "…"), known: tr != nil)
                                 Spacer()
                                 if !inDeck.contains(Learn.key(lang, w)) {
                                     Button(Ui.t("learn_add")) {

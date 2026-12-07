@@ -386,6 +386,15 @@ struct SetupView: View {
                             .font(.footnote).foregroundStyle(.secondary)
                         Text("Word meanings, pronunciations (IPA) and Thai readings: Wiktionary (Polish and English editions), CC BY-SA 4.0, selected and rearranged for this app.")
                             .font(.footnote).foregroundStyle(.secondary)
+                        // The text of each licence and the two dictionaries, as
+                        // both versions of the licence ask (3.0 §4(a), 4.0
+                        // §3(a)(1)(C)); Android `Sources.kt`.
+                        ForEach([("CC BY-SA 3.0 · creativecommons.org/licenses/by-sa/3.0/", "https://creativecommons.org/licenses/by-sa/3.0/"),
+                                 ("CC BY-SA 4.0 · creativecommons.org/licenses/by-sa/4.0/", "https://creativecommons.org/licenses/by-sa/4.0/"),
+                                 ("Wiktionary (pl) · pl.wiktionary.org", "https://pl.wiktionary.org/"),
+                                 ("Wiktionary (en) · en.wiktionary.org", "https://en.wiktionary.org/")], id: \.1) { l in
+                            Button(l.0) { webPage = Outgoing(url: URL(string: l.1)!) }.font(.footnote)
+                        }
                         ForEach(Self.soundCredits, id: \.0) { c in
                             Button {
                                 if let u = URL(string: c.4) { webPage = Outgoing(url: u) }
@@ -407,7 +416,14 @@ struct SetupView: View {
                     // The full policy, linked from inside the app as the stores
                     // ask (Android 3.10.1, `PRIVACY_URL`).
                     Button(Ui.t("privacy_link")) {
-                        webPage = Outgoing(url: URL(string: "https://interslove.vercel.app/#privacy")!)
+                        // The project's own domain, in the screen's language
+                        // (Android 3.12.114): the site reads `?lang=` first. Its
+                        // Serbian codes are the other way round: `sr` is
+                        // Cyrillic there, `sr-Latn` Latin. The old address keeps
+                        // working for the versions already out.
+                        let ui = Ui.current
+                        let code = ui == "sr" ? "sr-Latn" : ui == "sr-Cyrl" ? "sr" : ui
+                        webPage = Outgoing(url: URL(string: "https://www.interslove.org/?lang=\(code)#privacy")!)
                     }
                 }
                 Section {

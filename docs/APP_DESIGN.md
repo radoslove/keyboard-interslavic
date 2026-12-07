@@ -42,6 +42,14 @@ only one does yet, `PLATFORM_PARITY.md` says so. Newest first.
   in front; the one for typing is the keyboard sign alone, no letter of any
   one language.
 
+- **A looked-up translation belongs to the pair of wheels it was looked up
+  for.** The cache is keyed by language, word and the language of the answer:
+  keyed by the first two alone, a word kept the answer of the right wheel's
+  former language after the left wheel had gone elsewhere and come back. A
+  stored answer that is the dictionary's word in a third language never stands
+  in for the right wheel's language. With no word in that language the card has
+  no answer and stays out of a pass.
+
 ## Typing course (Thai)
 
 - **The course is a mode of the learning tab**, beside words and alphabets:
@@ -104,3 +112,9 @@ only one does yet, `PLATFORM_PARITY.md` says so. Newest first.
 - The recordings and their table live in `dictionary/ipa_sounds/` and
   `dictionary/ipa_sounds_credits.tsv`; `tools/build_ipa_sounds.py --all`
   copies them into the assets.
+- **The sources row links the text of both licences (CC BY-SA 3.0 and 4.0) and
+  both Wiktionary editions**, above the list of authors: each version of the
+  licence asks for a link to itself.
+- **The privacy policy opens on the project's own domain, in the language of the
+  screen** (`?lang=`). The site's Serbian codes are the other way round (`sr` is
+  Cyrillic there), so the link swaps them.
