@@ -1,0 +1,395 @@
+lang	neighbour	rank	word	verdict	target	reason	source	conf
+sk	cs	1	tedy	remove		czeska forma, sk: teda	https://slovnik.juls.savba.sk/?w=tedy	medium
+sk	cs	3	hlavní	keep		sk mianownik l.mn. rodz. męskoosobowego od hlavný (hlavní hrdinovia)	https://slovnik.juls.savba.sk/?w=hlavní	medium
+sk	cs	4	dnešní	keep		sk mianownik l.mn. męskoosobowy od dnešný	https://slovnik.juls.savba.sk/?w=dnešní	medium
+sk	cs	5	perfektní	keep		sk mianownik l.mn. męskoosobowy od perfektný	https://slovnik.juls.savba.sk/?w=perfektní	medium
+sk	cs	7	kapse	keep		sk kapsa (torba) w miejscowniku, choć w napisach to głównie czeska kieszeń	https://slovnik.juls.savba.sk/?w=kapse	medium
+sk	cs	8	roli	keep		sk miejscownik od roľa (pole uprawne), na roli	https://slovnik.juls.savba.sk/?w=roli	medium
+sk	cs	9	mise	remove		czeska forma, sk: misia	https://slovnik.juls.savba.sk/?w=mise	medium
+sk	cs	12	obchodní	keep		sk mianownik l.mn. męskoosobowy od obchodný	https://slovnik.juls.savba.sk/?w=obchodní	medium
+sk	cs	16	sluší	keep		sk slušať sa (nesluší sa), poprawne w znaczeniu „wypada”	https://slovnik.juls.savba.sk/?w=sluší	medium
+sk	cs	17	arogantní	keep		sk mianownik l.mn. męskoosobowy od arogantný	https://slovnik.juls.savba.sk/?w=arogantní	medium
+sk	cs	23	základní	keep		sk mianownik l.mn. męskoosobowy od základný (rzadkie)	https://slovnik.juls.savba.sk/?w=základní	medium
+sk	cs	24	anonymní	keep		sk mianownik l.mn. męskoosobowy od anonymný	https://slovnik.juls.savba.sk/?w=anonymní	medium
+sk	cs	25	vypadala	remove		czeskie „wyglądała”, sk: vyzerala	https://slovnik.juls.savba.sk/?w=vypadala	medium
+sk	cs	27	pozoru	keep		sk dopełniacz od pozor (do pozoru)	https://slovnik.juls.savba.sk/?w=pozoru	medium
+sk	cs	28	ručník	remove		czeska forma, sk: uterák	https://slovnik.juls.savba.sk/?w=ručník	medium
+sk	cs	31	inteligentní	keep		sk mianownik l.mn. męskoosobowy od inteligentný	https://slovnik.juls.savba.sk/?w=inteligentní	medium
+sk	cs	39	naivní	keep		sk mianownik l.mn. męskoosobowy od naivný	https://slovnik.juls.savba.sk/?w=naivní	medium
+cs	sk	2	zlatko	remove		w cs tylko wołacz od zlatka (dawna moneta), w napisach to słowackie „kochanie”	https://prirucka.ujc.cas.cz/?slovo=zlatko	medium
+cs	sk	3	sila	keep		cs l.mn. od silo (rzadkie, nie mylić z síla)	https://prirucka.ujc.cas.cz/?slovo=sila	low
+cs	sk	11	prvý	remove		w cs książkowe i przestarzałe (ÚJČ: kniž.), standard to první	https://prirucka.ujc.cas.cz/?slovo=prvý	medium
+cs	sk	14	živote	keep		cs wołacz od život (ó živote)	https://prirucka.ujc.cas.cz/?slovo=živote	medium
+cs	sk	17	nohami	keep		cs oboczna forma narzędnika l.mn. (o kończynach tylko nohama)	https://prirucka.ujc.cas.cz/?slovo=nohami	medium
+cs	sk	19	prázdna	keep		cs dopełniacz od prázdno albo krótka forma przymiotnika	https://prirucka.ujc.cas.cz/?slovo=prázdna	medium
+cs	sk	20	známy	keep		cs krótka forma przymiotnika (jsou známy) w piśmie formalnym	https://prirucka.ujc.cas.cz/?slovo=známy	medium
+cs	sk	26	proste	keep		cs rozkaźnik 2 os. l.mn. od prosit (proste a bude vám dáno)	https://prirucka.ujc.cas.cz/?slovo=proste	medium
+cs	sk	34	oddych	keep		cs rzadszy wariant od oddech (ÚJČ: „v úzu řidší”)	https://prirucka.ujc.cas.cz/?slovo=oddych	medium
+cs	sk	37	robote	keep		cs wołacz od robot	https://prirucka.ujc.cas.cz/?slovo=robote	medium
+hr	sr	2	fazon	keep		Potoczne, ale używane w hr.	HJP	medium
+hr	sr	3	novembra	remove		Miesiąc po serbsku, w hr jest studenoga.	HJP	medium
+hr	sr	4	santi	keep		Celownik/miejscownik od santa (santa leda).	HJP	medium
+hr	sr	7	fabriku	remove		W standardzie hr jest tvornica, fabrika to forma potoczna/regionalna.	HJP	medium
+hr	sr	8	naučna	remove		W hr jest znanstvena.	HJP	medium
+hr	sr	10	fabrici	remove		W hr jest tvornici.	HJP	medium
+hr	sr	11	advokatu	remove		W hr jest odvjetniku.	HJP	medium
+hr	sr	13	oktobra	remove		W hr jest listopada.	HJP	medium
+hr	sr	14	pasulj	remove		W hr jest grah.	HJP	medium
+hr	sr	18	vozom	remove		Voz = pociąg to serbski, w hr jest vlak; hr voz (wóz) w narzędniku jest rzadki.	HJP	medium
+hr	sr	19	aprila	remove		W hr jest travnja.	HJP	medium
+hr	sr	20	hiljadama	remove		W hr jest tisućama.	HJP	medium
+hr	sr	21	inostranstvu	remove		W hr jest inozemstvu.	HJP	medium
+hr	sr	23	rubi	keep		Forma czasownika rubiti (obrębiać).	HJP	medium
+hr	sr	26	naučne	remove		W hr jest znanstvene.	HJP	medium
+hr	sr	27	pominjao	remove		W standardzie hr jest spominjao.	HJP	medium
+hr	sr	28	đubreta	remove		Serbskie, w hr jest smeća.	HJP	medium
+hr	sr	29	šampionat	remove		W hr jest prvenstvo, częstość własna 1.	HJP	medium
+hr	sr	30	fabrike	remove		W hr jest tvornice.	HJP	medium
+hr	sr	31	pozorište	remove		W hr jest kazalište.	HJP	medium
+hr	sr	32	sitiju	remove		Serbska transkrypcja „City”, hr zostawia oryginał.	HJP	medium
+hr	sr	33	talasa	remove		W hr jest vala.	HJP	medium
+hr	sr	34	uhapsim	remove		W hr jest uhitim.	HJP	medium
+hr	sr	36	komandire	remove		W hr jest zapovjednike.	HJP	medium
+hr	sr	37	neprijatna	remove		W hr jest neugodna.	HJP	medium
+hr	sr	38	porodične	remove		W hr jest obiteljske, porodica tylko marginalnie.	HJP	medium
+hr	sr	39	radiću	remove		Czas przyszły hr pisze się osobno (radit ću); uwaga: Radiću to też celownik nazwiska Radić.	HJP	medium
+hr	bs	1	novembra	remove		W hr jest studenoga.	HJP	medium
+hr	bs	2	oktobra	remove		W hr jest listopada.	HJP	medium
+hr	bs	3	advokatu	remove		W hr jest odvjetniku.	HJP	medium
+hr	bs	5	fabrici	remove		W hr jest tvornici.	HJP	medium
+hr	bs	6	fabriku	remove		W hr jest tvornicu.	HJP	medium
+hr	bs	7	aprila	remove		W hr jest travnja.	HJP	medium
+hr	bs	8	hiljadama	remove		W hr jest tisućama.	HJP	medium
+hr	bs	9	uhapsim	remove		W hr jest uhitim.	HJP	medium
+hr	bs	10	naučna	remove		W hr jest znanstvena.	HJP	medium
+hr	bs	11	komandanta	remove		W hr jest zapovjednika.	HJP	medium
+hr	bs	12	septembar	remove		W hr jest rujan.	HJP	medium
+hr	bs	13	vozom	remove		W hr jest vlakom.	HJP	medium
+hr	bs	14	saobraćaj	remove		W hr jest promet.	HJP	medium
+hr	bs	15	fabrike	remove		W hr jest tvornice.	HJP	medium
+hr	bs	16	inostranstvu	remove		W hr jest inozemstvu.	HJP	medium
+hr	bs	19	komandire	remove		W hr jest zapovjednike.	HJP	medium
+hr	bs	20	porodične	remove		W hr jest obiteljske.	HJP	medium
+hr	bs	21	fabrika	remove		W hr jest tvornica.	HJP	medium
+hr	bs	22	pasulj	remove		W hr jest grah.	HJP	medium
+hr	bs	23	porodicama	remove		W hr jest obiteljima.	HJP	medium
+hr	bs	24	pozorište	remove		W hr jest kazalište.	HJP	medium
+hr	bs	25	supa	remove		W hr jest juha.	HJP	medium
+hr	bs	26	supu	remove		W hr jest juhu.	HJP	medium
+hr	bs	28	advokate	remove		W hr jest odvjetnike.	HJP	medium
+hr	bs	29	porodično	remove		W hr jest obiteljsko.	HJP	medium
+hr	bs	30	talasa	remove		W hr jest vala.	HJP	medium
+hr	bs	32	radiću	remove		Czas przyszły hr pisze się osobno (radit ću); Radiću to też nazwisko.	HJP	medium
+hr	bs	33	septembra	remove		W hr jest rujna.	HJP	medium
+hr	bs	35	decembra	remove		W hr jest prosinca.	HJP	medium
+hr	bs	36	porodična	remove		W hr jest obiteljska.	HJP	medium
+hr	bs	38	oktobar	remove		W hr jest listopad.	HJP	medium
+hr	bs	39	pozajmim	remove		W hr jest posudim.	HJP	medium
+hr	bs	40	ujed	keep		Rzeczownik od ujesti, które jest w hr.	HJP	medium
+bs	hr	3	čavao	remove		W bs jest ekser, częstość własna 4.	BS	medium
+bs	hr	5	dobivanje	keep		Bs dopuszcza dobivati obok dobijati.	BS	medium
+bs	hr	6	angažirao	keep		Bs dopuszcza -irati.	BS	medium
+bs	hr	12	svibanj	remove		Chorwacka nazwa miesiąca, w bs jest maj.	BS	medium
+bs	hr	13	jamčevina	remove		W bs jest kaucija.	BS	medium
+bs	hr	14	kotača	remove		W bs jest točka.	BS	medium
+bs	hr	16	shvaćao	fix	shvatao	W bs imiesłów od shvatati to shvatao.	BS	medium
+bs	hr	17	ugoditi	keep		Wspólne.	BS	medium
+bs	hr	18	španjolsku	fix	španiju	W bs jest Španija.	BS	medium
+bs	hr	19	ovisnika	keep		Ovisnik jest w bs w powszechnym użyciu.	BS	medium
+bs	hr	20	slijedit	keep		Bezokolicznik skrócony przed ću, tak samo w bs.	BS	medium
+bs	hr	21	kontrolirao	keep		Bs dopuszcza -irati.	BS	medium
+bs	hr	22	tlaka	remove		W bs jest pritiska.	BS	medium
+bs	hr	26	posrijedi	keep		Wspólne ijekawskie.	BS	medium
+bs	hr	28	bilježnicu	remove		W bs jest sveska.	BS	medium
+bs	hr	29	glasovati	remove		W bs jest glasati.	BS	medium
+bs	hr	30	masone	keep		Wspólne (masoni).	BS	medium
+bs	hr	32	potaknuti	keep		W bs też w użyciu.	BS	medium
+bs	hr	33	požalit	keep		Bezokolicznik skrócony przed ćeš.	BS	medium
+bs	hr	36	idućem	keep		Wspólne.	BS	medium
+bs	hr	37	iskušati	keep		Wspólne.	BS	medium
+bs	hr	38	izvješću	remove		W bs jest izvještaju.	BS	medium
+bs	sr	1	santi	keep		Od santa (santa leda).	BS	medium
+bs	sr	4	maksi	keep		Maksi/imię, wspólne.	BS	medium
+bs	sr	6	kuvaru	fix	kuharu	W bs jest kuhar.	BS	medium
+bs	sr	7	švajcarske	fix	švicarske	W bs jest Švicarska.	BS	medium
+bs	sr	9	gordi	keep		Gord (dumny), forma książkowa, wspólna.	BS	medium
+bs	sr	10	koncentrišeš	fix	koncentriraš	Odmiana na -isati jest serbska, w bs koncentrirati.	BS	medium
+bs	sr	11	odgovoriću	remove		Bs pisze czas przyszły osobno (odgovorit ću).	BS	medium
+bs	sr	15	dogovorićemo	remove		Czas przyszły pisany łącznie, w bs osobno.	BS	medium
+bs	sr	20	vratićete	remove		Czas przyszły pisany łącznie, w bs osobno.	BS	medium
+bs	sr	21	usredsredi	keep		Bez jatu (sred-), poprawne ijekawsko.	BS	medium
+bs	sr	24	hali	keep		Miejscownik od hala.	BS	medium
+bs	sr	25	korišćen	fix	korišten	W bs jest korišten.	BS	medium
+bs	sr	29	tiganj	keep		Turcyzm żywy w BiH.	BS	medium
+bs	sr	30	volte	keep		Biernik l.mn. od volt, rzadkie.	BS	low
+bs	sr	33	džak	keep		Turcyzm żywy w BiH.	BS	medium
+bs	sr	35	načas	keep		Wspólne.	BS	medium
+bs	sr	36	kuki	keep		Celownik od kuka.	BS	medium
+bs	sr	37	otkrićemo	remove		Czas przyszły pisany łącznie, w bs osobno.	BS	medium
+bs	sr	38	očitavanje	keep		Wspólne.	BS	medium
+sr	hr	1	španjolske	fix	španske	Chorwacki przymiotnik od Španjolska, po serbsku Španija → španski.	https://www.vokabular.org/?search=španske (Vokabular.org, niesprawdzone)	medium
+sr	hr	2	prijetila	keep		Ijekawska forma od pretiti, normatywna w serbskim.	https://www.vokabular.org/?search=pretiti (Vokabular.org)	medium
+sr	hr	3	porijeklo	keep		Ijekawska forma od poreklo.	https://www.vokabular.org/?search=poreklo (Vokabular.org)	medium
+sr	hr	4	prijete	keep		Ijekawska forma od prete.	https://www.vokabular.org/?search=pretiti (Vokabular.org)	medium
+sr	hr	5	poštedjeti	keep		Ijekawska forma od poštedeti.	https://www.vokabular.org/?search=poštedeti (Vokabular.org)	medium
+sr	hr	6	smješka	keep		Ijekawska forma od smeška.	https://www.vokabular.org/?search=smešak (Vokabular.org)	medium
+sr	hr	7	glazbenik	fix	muzičar	Glazba i glazbenik to wyłącznie leksyka chorwacka, po serbsku muzika i muzičar.	https://www.vokabular.org/?search=muzičar (Vokabular.org, niesprawdzone)	medium
+sr	hr	8	evakuirati	fix	evakuisati	Chorwackie -irati, serbski standard ma -isati.	https://www.vokabular.org/?search=evakuisati (Vokabular.org, niesprawdzone)	medium
+sr	hr	9	oživjeti	keep		Ijekawska forma od oživeti.	https://www.vokabular.org/?search=oživeti (Vokabular.org)	medium
+sr	hr	10	zapovijedam	keep		Ijekawska forma od zapovedam, czasownik zapovedati istnieje w serbskim.	https://www.vokabular.org/?search=zapovedati (Vokabular.org)	medium
+sr	hr	11	mjeriti	keep		Ijekawska forma od meriti.	https://www.vokabular.org/?search=meriti (Vokabular.org)	medium
+sr	hr	12	otjerao	keep		Ijekawska forma od oterao.	https://www.vokabular.org/?search=oterati (Vokabular.org)	medium
+sr	hr	13	prijetnji	keep		Ijekawska forma od pretnji.	https://www.vokabular.org/?search=pretnja (Vokabular.org)	medium
+sr	hr	14	promatram	fix	posmatram	Promatrati to forma zachodnia (chorwacka), w serbskim standardzie jest posmatrati.	https://www.vokabular.org/?search=posmatrati (Vokabular.org, niesprawdzone)	medium
+sr	hr	15	streljiva	fix	municije	Streljivo to leksyka chorwacka, po serbsku municija.	https://www.vokabular.org/?search=municija (Vokabular.org, niesprawdzone)	medium
+sr	hr	16	svibanj	fix	maj	Chorwacka nazwa miesiąca, po serbsku maj.	https://www.vokabular.org/?search=maj (Vokabular.org)	medium
+sr	hr	17	željeznice	keep		Ijekawska forma od železnice.	https://www.vokabular.org/?search=železnica (Vokabular.org)	medium
+sr	hr	18	rješavati	keep		Ijekawska forma od rešavati.	https://www.vokabular.org/?search=rešavati (Vokabular.org)	medium
+sr	hr	19	udat	remove		Chorwacki skrócony bezokolicznik (udat se), po serbsku jest udati, a skrót w podpowiedziach szkodzi.	https://www.vokabular.org/?search=udati (Vokabular.org, niesprawdzone)	medium
+sr	hr	20	autocesti	fix	autoputu	Autocesta to leksyka chorwacka, po serbsku autoput.	https://www.vokabular.org/?search=autoput (Vokabular.org, niesprawdzone)	medium
+sr	hr	21	doprijeti	keep		Ijekawska forma od dopreti.	https://www.vokabular.org/?search=dopreti (Vokabular.org)	medium
+sr	hr	22	kontroliraju	fix	kontrolišu	Chorwackie -irati, serbski standard ma kontrolisati.	https://www.vokabular.org/?search=kontrolisati (Vokabular.org, niesprawdzone)	medium
+sr	hr	24	umjetničko	keep		Ijekawska forma od umetničko.	https://www.vokabular.org/?search=umetnički (Vokabular.org)	medium
+sr	hr	25	vjenčamo	keep		Ijekawska forma od venčamo.	https://www.vokabular.org/?search=venčati (Vokabular.org)	medium
+sr	hr	26	ljeti	keep		Ijekawska forma przysłówka leti („latem”).	https://www.vokabular.org/?search=leti (Vokabular.org)	medium
+sr	hr	27	narator	keep		Internacjonalizm używany też w serbskim, obok pripovedač.	https://www.vokabular.org/?search=narator (Vokabular.org)	medium
+sr	hr	29	poletjeti	keep		Ijekawska forma od poleteti.	https://www.vokabular.org/?search=poleteti (Vokabular.org)	medium
+sr	hr	30	proljeća	keep		Ijekawska forma od proleća.	https://www.vokabular.org/?search=proleće (Vokabular.org)	medium
+sr	hr	31	riješe	keep		Ijekawska forma od reše.	https://www.vokabular.org/?search=rešiti (Vokabular.org)	medium
+sr	hr	32	skrbi	remove		Skrb i skrbiti to leksyka chorwacka (po serbsku briga, brinuti), a forma jest dwuznaczna, więc nie ma jednego celu dla fix.	https://www.vokabular.org/?search=skrb (Vokabular.org, niesprawdzone)	medium
+sr	hr	33	vjeri	keep		Ijekawska forma od veri.	https://www.vokabular.org/?search=vera (Vokabular.org)	medium
+sr	hr	34	vjerni	keep		Ijekawska forma od verni.	https://www.vokabular.org/?search=veran (Vokabular.org)	medium
+sr	hr	35	zaljev	fix	zaliv	Zaljev to forma chorwacka, po serbsku zaliv.	https://www.vokabular.org/?search=zaliv (Vokabular.org, niesprawdzone)	medium
+sr	hr	36	bilježnicu	keep		Ijekawska forma od beležnicu, a beležnica jest serbska.	https://www.vokabular.org/?search=beležnica (Vokabular.org)	medium
+sr	hr	37	duhan	fix	duvan	Duhan to forma chorwacka, po serbsku duvan.	https://www.vokabular.org/?search=duvan (Vokabular.org, niesprawdzone)	medium
+sr	hr	38	podijelili	keep		Ijekawska forma od podelili.	https://www.vokabular.org/?search=podeliti (Vokabular.org)	medium
+sr	hr	39	posjeduješ	keep		Ijekawska forma od poseduješ.	https://www.vokabular.org/?search=posedovati (Vokabular.org)	medium
+sr	hr	40	svjetlom	keep		Ijekawska forma od svetlom.	https://www.vokabular.org/?search=svetlo (Vokabular.org)	medium
+sr	bs	1	nevjerovatna	keep		Ijekawska forma z serbskim -ovatan (chorwacki ma nevjerojatna).	https://www.vokabular.org/?search=neverovatan (Vokabular.org)	medium
+sr	bs	2	vidjećemo	keep		Ijekawski czas przyszły pisany łącznie, normatywny w serbskim.	https://www.vokabular.org/?search=videti (Vokabular.org)	medium
+sr	bs	3	porijeklo	keep		Ijekawska forma od poreklo.	https://www.vokabular.org/?search=poreklo (Vokabular.org)	medium
+sr	bs	4	prelijep	keep		Ijekawska forma od prelep.	https://www.vokabular.org/?search=prelep (Vokabular.org)	medium
+sr	bs	5	prijete	keep		Ijekawska forma od prete.	https://www.vokabular.org/?search=pretiti (Vokabular.org)	medium
+sr	bs	6	ljeti	keep		Ijekawska forma przysłówka leti.	https://www.vokabular.org/?search=leti (Vokabular.org)	medium
+sr	bs	7	stenjanje	keep		Wspólne słowo, poprawne w serbskim.	https://www.vokabular.org/?search=stenjanje (Vokabular.org)	medium
+sr	bs	8	sjevera	keep		Ijekawska forma od severa.	https://www.vokabular.org/?search=sever (Vokabular.org)	medium
+sr	bs	9	povrijedim	keep		Ijekawska forma od povredim.	https://www.vokabular.org/?search=povrediti (Vokabular.org)	medium
+sr	bs	10	prijetila	keep		Ijekawska forma od pretila.	https://www.vokabular.org/?search=pretiti (Vokabular.org)	medium
+sr	bs	11	vještinama	keep		Ijekawska forma od veštinama.	https://www.vokabular.org/?search=veština (Vokabular.org)	medium
+sr	bs	12	nevjerovatan	keep		Ijekawska forma z serbskim -ovatan.	https://www.vokabular.org/?search=neverovatan (Vokabular.org)	medium
+sr	bs	13	posjeduješ	keep		Ijekawska forma od poseduješ.	https://www.vokabular.org/?search=posedovati (Vokabular.org)	medium
+sr	bs	14	prijetnji	keep		Ijekawska forma od pretnji.	https://www.vokabular.org/?search=pretnja (Vokabular.org)	medium
+sr	bs	15	brace	fix	braće	To braće zapisane bez diakrytyku z napisów, a nie samodzielne słowo serbskie.	https://www.vokabular.org/?search=braća (Vokabular.org, niesprawdzone)	medium
+sr	bs	16	leci	keep		Poprawna forma: liczba mnoga od letak (ulotki). Potoczne leci = lezi nie jest normą, ale forma i tak zostaje.	https://www.vokabular.org/?search=letak (Vokabular.org)	medium
+sr	bs	17	pomjeri	keep		Ijekawska forma od pomeri.	https://www.vokabular.org/?search=pomeriti (Vokabular.org)	medium
+sr	bs	18	riješe	keep		Ijekawska forma od reše.	https://www.vokabular.org/?search=rešiti (Vokabular.org)	medium
+sr	bs	19	odjeljenje	keep		Ijekawska forma od odeljenje.	https://www.vokabular.org/?search=odeljenje (Vokabular.org)	medium
+sr	bs	20	posjetim	keep		Ijekawska forma od posetim.	https://www.vokabular.org/?search=posetiti (Vokabular.org)	medium
+sr	bs	22	zasjedu	keep		Ijekawska forma od zasedu.	https://www.vokabular.org/?search=zaseda (Vokabular.org)	medium
+sr	bs	23	provjeravati	keep		Ijekawska forma od proveravati.	https://www.vokabular.org/?search=proveravati (Vokabular.org)	medium
+sr	bs	24	svjetske	keep		Ijekawska forma od svetske.	https://www.vokabular.org/?search=svetski (Vokabular.org)	medium
+sr	bs	25	umjetničko	keep		Ijekawska forma od umetničko.	https://www.vokabular.org/?search=umetnički (Vokabular.org)	medium
+sr	bs	26	proljeća	keep		Ijekawska forma od proleća.	https://www.vokabular.org/?search=proleće (Vokabular.org)	medium
+sr	bs	27	svjetlom	keep		Ijekawska forma od svetlom.	https://www.vokabular.org/?search=svetlo (Vokabular.org)	medium
+sr	bs	28	dragocjeno	keep		Ijekawska forma od dragoceno.	https://www.vokabular.org/?search=dragocen (Vokabular.org)	medium
+sr	bs	29	izvještaji	keep		Ijekawska forma od izveštaji.	https://www.vokabular.org/?search=izveštaj (Vokabular.org)	medium
+sr	bs	30	pobjegnem	keep		Ijekawska forma od pobegnem.	https://www.vokabular.org/?search=pobeći (Vokabular.org)	medium
+sr	bs	31	poštedjeti	keep		Ijekawska forma od poštedeti.	https://www.vokabular.org/?search=poštedeti (Vokabular.org)	medium
+sr	bs	32	sjedištu	keep		Ijekawska forma od sedištu.	https://www.vokabular.org/?search=sedište (Vokabular.org)	medium
+sr	bs	33	sjeverna	keep		Ijekawska forma od severna.	https://www.vokabular.org/?search=severni (Vokabular.org)	medium
+sr	bs	34	vjeri	keep		Ijekawska forma od veri.	https://www.vokabular.org/?search=vera (Vokabular.org)	medium
+sr	bs	35	željeznice	keep		Ijekawska forma od železnice.	https://www.vokabular.org/?search=železnica (Vokabular.org)	medium
+sr	bs	36	citati	keep		Poprawna liczba mnoga od citat. Część trafień to pewnie čitati bez diakrytyku, ale forma zostaje.	https://www.vokabular.org/?search=citat (Vokabular.org)	medium
+sr	bs	37	djelovalo	keep		Ijekawska forma od delovalo.	https://www.vokabular.org/?search=delovati (Vokabular.org)	medium
+sr	bs	38	doprijeti	keep		Ijekawska forma od dopreti.	https://www.vokabular.org/?search=dopreti (Vokabular.org)	medium
+sr	bs	39	mjeriti	keep		Ijekawska forma od meriti.	https://www.vokabular.org/?search=meriti (Vokabular.org)	medium
+sr	bs	40	povrijediš	keep		Ijekawska forma od povrediš.	https://www.vokabular.org/?search=povrediti (Vokabular.org)	medium
+sl	sr	1	stvarno	keep		Przysłówek stvarno istnieje, a „naprawdę” to potoczny, częsty użytek.	https://fran.si/iskanje?View=1&Query=stvarno	medium
+sl	sr	2	toga	keep		Rzeczownik toga oraz rodzaj żeński przymiotnika tog.	https://fran.si/iskanje?View=1&Query=toga	medium
+sl	sr	3	dole	remove		We fran.si tylko w słownikach historycznych i gwarowych, bez hasła w SSKJ. W napisach to serbskie dole.	https://fran.si/iskanje?View=1&Query=dole	medium
+sl	sr	4	voli	keep		Liczba mnoga od vol (wół).	https://fran.si/iskanje?View=1&Query=vol	medium
+sl	sr	5	obzirom	remove		Bez hasła, tylko w zwrocie „z obzirom na” oznaczonym w SSKJ² jako zastar. Standard to z ozirom na.	https://fran.si/iskanje?View=1&Query=obzir	medium
+sl	sr	6	nema	keep		Rodzaj żeński przymiotnika nem (niemy).	https://fran.si/iskanje?View=1&Query=nem	medium
+sl	sr	7	bore	keep		Liczba mnoga od bora (zmarszczka) i biernik l.mn. od bor.	https://fran.si/iskanje?View=1&Query=bora	medium
+sl	sr	8	hoda	keep		Dopełniacz od hod.	https://fran.si/iskanje?View=1&Query=hod	medium
+sl	sr	9	ovoj	keep		Słoweński rzeczownik ovoj (powłoka, otulina).	https://fran.si/iskanje?View=1&Query=ovoj	medium
+sl	sr	10	onih	keep		Dopełniacz l.mn. od oni.	https://fran.si/iskanje?View=1&Query=oni	medium
+sl	sr	13	onim	keep		Celownik l.mn. od oni.	https://fran.si/iskanje?View=1&Query=oni	medium
+sl	sr	15	generale	keep		Biernik l.mn. od general.	https://fran.si/iskanje?View=1&Query=general	medium
+sl	sr	16	vodom	keep		Celownik l.mn. od vod (pluton). Forma rzadka, ale poprawna.	https://fran.si/iskanje?View=1&Query=vod	low
+sl	sr	19	dogodilo	keep		Od dogoditi se.	https://fran.si/iskanje?View=1&Query=dogoditi	medium
+sl	sr	20	pravu	keep		Celownik/miejscownik od pravo.	https://fran.si/iskanje?View=1&Query=pravo	medium
+sl	sr	21	drugima	keep		Liczba podwójna od drugi.	https://fran.si/iskanje?View=1&Query=drugi	medium
+sl	sr	23	koristiti	keep		Koristiti (być pożytecznym) jest słowem słoweńskim.	https://fran.si/iskanje?View=1&Query=koristiti	medium
+sl	sr	25	lorde	keep		Biernik l.mn. od lord.	https://fran.si/iskanje?View=1&Query=lord	medium
+sl	sr	26	narode	keep		Biernik l.mn. od narod.	https://fran.si/iskanje?View=1&Query=narod	medium
+sl	sr	28	odbij	keep		Tryb rozkazujący od odbiti.	https://fran.si/iskanje?View=1&Query=odbiti	medium
+sl	sr	29	juri	keep		Od juriti (pędzić).	https://fran.si/iskanje?View=1&Query=juriti	medium
+sl	sr	31	milja	keep		Milja (mila) jest słowem słoweńskim.	https://fran.si/iskanje?View=1&Query=milja	medium
+sl	sr	32	pravom	keep		Narzędnik od pravo (s pravom).	https://fran.si/iskanje?View=1&Query=pravo	medium
+sl	sr	33	valja	keep		Od valjati oraz dopełniacz od valj.	https://fran.si/iskanje?View=1&Query=valjati	medium
+sl	sr	34	nastavimo	keep		Od nastaviti.	https://fran.si/iskanje?View=1&Query=nastaviti	medium
+sl	sr	35	pobegla	remove		W fran.si brak (pod)hasła. Słoweński imiesłów to pobegnila, pobegla to forma serbska.	https://fran.si/iskanje?View=1&Query=pobegla	medium
+sl	sr	36	proizvode	keep		Biernik l.mn. od proizvod.	https://fran.si/iskanje?View=1&Query=proizvod	medium
+sl	sr	37	vremenom	keep		Narzędnik od vreme.	https://fran.si/iskanje?View=1&Query=vreme	medium
+sl	sr	38	planiraš	keep		Od planirati.	https://fran.si/iskanje?View=1&Query=planirati	medium
+sl	sr	39	pola	keep		Dopełniacz od pol (połowa, biegun).	https://fran.si/iskanje?View=1&Query=pol	medium
+sl	hr	1	stvarno	keep		Przysłówek stvarno istnieje.	https://fran.si/iskanje?View=1&Query=stvarno	medium
+sl	hr	2	toga	keep		Rzeczownik toga oraz rodzaj żeński przymiotnika tog.	https://fran.si/iskanje?View=1&Query=toga	medium
+sl	hr	3	obzirom	remove		Tylko w zwrocie „z obzirom na” oznaczonym w SSKJ² jako zastar. Standard to z ozirom na.	https://fran.si/iskanje?View=1&Query=obzir	medium
+sl	hr	4	voli	keep		Liczba mnoga od vol.	https://fran.si/iskanje?View=1&Query=vol	medium
+sl	hr	5	nema	keep		Rodzaj żeński przymiotnika nem.	https://fran.si/iskanje?View=1&Query=nem	medium
+sl	hr	6	hoda	keep		Dopełniacz od hod.	https://fran.si/iskanje?View=1&Query=hod	medium
+sl	hr	8	bore	keep		Liczba mnoga od bora i biernik l.mn. od bor.	https://fran.si/iskanje?View=1&Query=bora	medium
+sl	hr	9	dogodilo	keep		Od dogoditi se.	https://fran.si/iskanje?View=1&Query=dogoditi	medium
+sl	hr	10	onih	keep		Dopełniacz l.mn. od oni.	https://fran.si/iskanje?View=1&Query=oni	medium
+sl	hr	11	ovoj	keep		Słoweński rzeczownik ovoj.	https://fran.si/iskanje?View=1&Query=ovoj	medium
+sl	hr	12	koristiti	keep		Koristiti jest słowem słoweńskim.	https://fran.si/iskanje?View=1&Query=koristiti	medium
+sl	hr	14	dobit	keep		Rzeczownik dobit (zysk) oraz supinum od dobiti.	https://fran.si/iskanje?View=1&Query=dobit	medium
+sl	hr	15	onim	keep		Celownik l.mn. od oni.	https://fran.si/iskanje?View=1&Query=oni	medium
+sl	hr	16	generale	keep		Biernik l.mn. od general.	https://fran.si/iskanje?View=1&Query=general	medium
+sl	hr	18	vodom	keep		Celownik l.mn. od vod, rzadkie.	https://fran.si/iskanje?View=1&Query=vod	low
+sl	hr	19	dole	remove		Tylko historycznie i gwarowo, bez hasła w SSKJ. W napisach to sąsiednie dole.	https://fran.si/iskanje?View=1&Query=dole	medium
+sl	hr	20	drugima	keep		Liczba podwójna od drugi.	https://fran.si/iskanje?View=1&Query=drugi	medium
+sl	hr	21	pustit	keep		Słoweńskie supinum od pustiti (grem pustit).	https://fran.si/iskanje?View=1&Query=pustiti	medium
+sl	hr	23	odbij	keep		Tryb rozkazujący od odbiti.	https://fran.si/iskanje?View=1&Query=odbiti	medium
+sl	hr	24	pravu	keep		Celownik/miejscownik od pravo.	https://fran.si/iskanje?View=1&Query=pravo	medium
+sl	hr	25	spoj	keep		Słoweński rzeczownik spoj.	https://fran.si/iskanje?View=1&Query=spoj	medium
+sl	hr	26	milja	keep		Milja jest słowem słoweńskim.	https://fran.si/iskanje?View=1&Query=milja	medium
+sl	hr	27	pravom	keep		Narzędnik od pravo.	https://fran.si/iskanje?View=1&Query=pravo	medium
+sl	hr	28	proizvode	keep		Biernik l.mn. od proizvod.	https://fran.si/iskanje?View=1&Query=proizvod	medium
+sl	hr	29	valja	keep		Od valjati oraz dopełniacz od valj.	https://fran.si/iskanje?View=1&Query=valjati	medium
+sl	hr	30	lorde	keep		Biernik l.mn. od lord.	https://fran.si/iskanje?View=1&Query=lord	medium
+sl	hr	31	vremenom	keep		Narzędnik od vreme.	https://fran.si/iskanje?View=1&Query=vreme	medium
+sl	hr	32	plakati	keep		Liczba mnoga od plakat.	https://fran.si/iskanje?View=1&Query=plakat	medium
+sl	hr	33	narode	keep		Biernik l.mn. od narod.	https://fran.si/iskanje?View=1&Query=narod	medium
+sl	hr	35	oženiti	keep		Oženiti jest słowem słoweńskim.	https://fran.si/iskanje?View=1&Query=oženiti	medium
+sl	hr	36	pola	keep		Dopełniacz od pol.	https://fran.si/iskanje?View=1&Query=pol	medium
+sl	hr	37	pozvali	keep		Od pozvati.	https://fran.si/iskanje?View=1&Query=pozvati	medium
+sl	hr	38	večeri	keep		Formy od večer.	https://fran.si/iskanje?View=1&Query=večer	medium
+sl	hr	40	budi	keep		Od buditi.	https://fran.si/iskanje?View=1&Query=buditi	medium
+uk	be	2	побач	keep		Tryb rozkazujący od „побачити”, po białorusku byłoby „пабач”.	https://goroh.pp.ua/Словозміна/побач	medium
+uk	be	4	мастак	keep		Potoczne ukraińskie „майстер своєї справи”, istnieje, choć rzadkie.	https://sum.in.ua/s/mastak	medium
+uk	be	27	акурат	keep		Potoczne ukraińskie „якраз”, notowane w słownikach.	https://sum.in.ua/s/akurat	medium
+uk	ru	3	труд	keep		Ukraińskie książkowe „праця, твір” (науковий труд).	https://goroh.pp.ua/Словозміна/труд	medium
+uk	ru	4	мостик	keep		Hasło ukraińskie w goroh (mostek, zdrobnienie).	https://goroh.pp.ua/Словозміна/мостик	medium
+uk	ru	7	тьма	keep		Ukraińskie „темрява” (podniosłe) i „тьма-тьмуща”.	https://goroh.pp.ua/Словозміна/тьма	medium
+uk	ru	8	гонки	keep		Powszechne po ukraińsku obok „перегони”.	https://goroh.pp.ua/Словозміна/гонки	medium
+uk	ru	9	западе	keep		Czas przyszły od „запасти” („западе в душу”), ma inne znaczenie niż ros. „на западе”.	https://goroh.pp.ua/Словозміна/западе	medium
+uk	ru	15	суши	keep		Rozkaz od „сушити”, poprawny (sushi po ukraińsku to „суші”).	https://goroh.pp.ua/Словозміна/суши	medium
+uk	ru	17	бренди	keep		Mianownik l.mn. od „бренд” (napój to „бренді”).	https://goroh.pp.ua/Словозміна/бренди	medium
+uk	ru	20	стража	keep		Hasło ukraińskie w goroh, bez kwalifikatora.	https://goroh.pp.ua/Словозміна/стража	medium
+uk	ru	24	стражу	keep		Jak „стража”.	https://goroh.pp.ua/Словозміна/стражу	medium
+uk	ru	25	волосах	keep		„У волосах” to forma żywa w ukraińskim obok „у волоссі”.	https://goroh.pp.ua/Словозміна/волосах	medium
+uk	ru	26	держусь	keep		Krótka forma od ukr. „держатися” (держуся/держусь).	https://goroh.pp.ua/Словозміна/держусь	medium
+uk	ru	28	ордера	keep		Dopełniacz od „ордер” (dokument).	https://goroh.pp.ua/Словозміна/ордера	medium
+uk	ru	37	некрасиво	keep		„Красивий/некрасиво” to normatywne ukraińskie słowa.	https://goroh.pp.ua/Словозміна/некрасиво	medium
+uk	ru	40	включена	keep		„Включений” (zawarty, włączony do) jest normatywny.	https://goroh.pp.ua/Словозміна/включена	medium
+be	uk	1	поза	keep		Biał. „по́за” (poza ciała), akcentowane o zostaje. Wysoka częstość w uk to przyimek.	https://www.skarnik.by/search?term=поза	medium
+be	uk	4	люба	keep		Biał. przysłówek „люба” („люба глядзець”) i krótki przymiotnik.	https://www.skarnik.by/search?term=люба	medium
+be	uk	14	місіс	keep		Biał. zapożyczenie „місіс”.	https://www.skarnik.by/search?term=місіс	medium
+be	uk	15	пені	keep		Forma od biał. „пеня”.	https://www.skarnik.by/search?term=пені	medium
+be	uk	17	ранку	keep		Dopełniacz od biał. „ранак” („да ранку”).	https://www.skarnik.by/search?term=ранку	medium
+be	uk	22	дурня	keep		Dopełniacz od biał. „дурань”.	https://www.skarnik.by/search?term=дурня	medium
+be	uk	26	року	keep		Dopełniacz od biał. „рок” (los, rok w tekstach), w be rzadszy niż w uk.	https://www.skarnik.by/search?term=року	medium
+be	uk	28	дракона	keep		Akcentowane o, poprawne.	https://www.skarnik.by/search?term=дракона	medium
+be	uk	30	слову	keep		Celownik od biał. „сло́ва”.	https://www.skarnik.by/search?term=слову	medium
+be	uk	34	тату	keep		Biernik od biał. „тата” i „тату” (tatuaż).	https://www.skarnik.by/search?term=тату	medium
+be	uk	35	якою	keep		Biał. narzędnik r.ż. „якой (якою)”, oba warianty dopuszczalne.	https://www.skarnik.by/search?term=якою	medium
+be	uk	40	кругом	keep		Biał. „круго́м”, akcentowane o.	https://www.skarnik.by/search?term=кругом	medium
+be	ru	8	слову	keep		Celownik od „сло́ва”.	https://www.skarnik.by/search?term=слову	medium
+be	ru	9	пытаемся	keep		Od biał. „пытацца” (pytać), inne znaczenie niż ros. „próbujemy”.	https://www.skarnik.by/search?term=пытаемся	medium
+be	ru	10	вернем	keep		Od biał. „вярнуць” (вярну, вернеш, вернем).	https://www.skarnik.by/search?term=вернем	medium
+be	ru	14	папе	keep		Celownik od „папа”.	https://www.skarnik.by/search?term=папе	medium
+be	ru	17	красная	keep		Od biał. „красны” (piękny, książkowe), rzadkie, ale poprawne.	https://www.skarnik.by/search?term=красная	medium
+be	ru	18	кругом	keep		Akcentowane o.	https://www.skarnik.by/search?term=кругом	medium
+be	ru	21	помню	keep		Biał. „помніць” (помню, помніш). Skarnik rus→bel tego nie pokazuje, ale słowo jest białoruskie.	https://www.skarnik.by/search?term=помню	medium
+be	ru	23	трус	keep		Biał. „трус” (królik).	https://www.skarnik.by/search?term=трус	medium
+ru	uk	6	рани	keep		Rozkaz od ros. „ранить”.	https://gramota.ru/poisk?query=рани	medium
+ru	uk	10	кров	keep		Ros. książkowe „кров” (schronienie).	https://gramota.ru/poisk?query=кров	medium
+ru	uk	11	коли	keep		Rozkaz od „колоть” i potoczne „коли” (jeśli).	https://gramota.ru/poisk?query=коли	medium
+ru	uk	12	колись	keep		Rozkaz od „колоться” (pot. „przyznaj się”).	https://gramota.ru/poisk?query=колись	medium
+mk	bg	5	едва	remove	-	Forma bułgarska, mk ma „едвај”.	https://drmj.eu/search?q=едва	medium
+mk	bg	7	шанс	remove	-	W mk standardowy jest rodzaj żeński „шанса”.	https://drmj.eu/search?q=шанс	medium
+mk	bg	8	никога	remove	-	Bg/sr, mk ma „никогаш”, a biernik od никој to „никого”.	https://drmj.eu/search?q=никога	medium
+mk	bg	10	определено	keep	-	Poprawne mk („определено”: zdecydowanie, imiesłów n.).	https://drmj.eu/search?q=определено	medium
+mk	bg	13	налага	keep	-	Poprawne mk („се налага”).	https://drmj.eu/search?q=налага	medium
+mk	bg	14	система	remove	-	W mk standardowy jest rodzaj męski „систем”.	https://drmj.eu/search?q=система	medium
+mk	bg	18	очевидно	keep	-	W mk istnieje obok częstszego „очигледно”.	https://drmj.eu/search?q=очевидно	medium
+mk	bg	19	истории	keep	-	Poprawna mk liczba mnoga od „историја”.	https://drmj.eu/search?q=истории	medium
+mk	bg	20	чака	remove	-	Bułgarskie, mk ma „чека”.	https://drmj.eu/search?q=чака	medium
+mk	bg	21	паметта	keep	-	Poprawna mk forma określona od „памет” (ż.).	https://drmj.eu/search?q=паметта	medium
+mk	bg	22	гроба	keep	-	Mk forma liczebnikowa („два гроба”). Częstość zawyżona przeciekiem.	https://drmj.eu/search?q=гроба	medium
+mk	bg	24	теста	keep	-	Mk l.mn. od „тесто” albo forma liczebnikowa od „тест”.	https://drmj.eu/search?q=теста	medium
+mk	bg	25	наложи	keep	-	Poprawne mk („се наложи”).	https://drmj.eu/search?q=наложи	medium
+mk	bg	26	оправи	keep	-	Poprawne mk („оправи”: napraw).	https://drmj.eu/search?q=оправи	medium
+mk	bg	27	намерил	remove	-	Bułgarskie „znalazł”, mk ma „нашол”/„најде”.	https://drmj.eu/search?q=намерил	medium
+mk	bg	29	нужно	keep	-	Poprawne mk („нужно е”).	https://drmj.eu/search?q=нужно	medium
+mk	bg	30	печалба	keep	-	Poprawne mk („печалба”, por. „печалбар”).	https://drmj.eu/search?q=печалба	medium
+mk	bg	31	урок	keep	-	W mk istnieje w znaczeniu „urok, zły urok”. Częstość z bg „lekcja”.	https://drmj.eu/search?q=урок	low
+mk	bg	32	дразни	keep	-	Poprawne mk.	https://drmj.eu/search?q=дразни	medium
+mk	bg	34	биеш	keep	-	Mk 2 os. l.poj. od „бие” (bić).	https://drmj.eu/search?q=биеш	medium
+mk	bg	37	заведи	keep	-	Poprawny mk tryb rozkazujący od „заведе”.	https://drmj.eu/search?q=заведи	medium
+mk	bg	38	закуска	keep	-	W mk istnieje (przekąska), obok „појадок”.	https://drmj.eu/search?q=закуска	medium
+mk	bg	40	мерси	keep	-	Potoczne, używane w mk.	https://drmj.eu/search?q=мерси	medium
+mk	sr	6	тога	keep	-	W mk istnieje „тога” (toga). Częstość z sr „tego”.	https://drmj.eu/search?q=тога	low
+mk	sr	8	ради	keep	-	Poprawny mk przyimek („ради тоа”).	https://drmj.eu/search?q=ради	medium
+mk	sr	9	десило	keep	-	Mk „се десило” (od „се деси”) jest poprawne.	https://drmj.eu/search?q=десило	medium
+mk	sr	13	воде	remove	-	Serbska forma przypadkowa, w mk brak.	https://drmj.eu/search?q=воде	medium
+mk	sr	14	више	remove	-	Serbskie „więcej”, mk ma „повеќе”.	https://drmj.eu/search?q=више	medium
+mk	sr	15	дешава	remove	-	Serbizm, mk ma „се случува”.	https://drmj.eu/search?q=дешава	medium
+mk	sr	16	авиона	keep	-	Mk forma liczebnikowa („два авиона”).	https://drmj.eu/search?q=авиона	medium
+mk	sr	17	јеби	keep	-	Wulgarny tryb rozkazujący, poprawny także w mk (lista wulgaryzmów osobno).	https://drmj.eu/search?q=јеби	medium
+mk	sr	18	везе	keep	-	W mk „везе” = haftuje. Częstość z sr „nema veze”.	https://drmj.eu/search?q=везе	low
+mk	sr	21	секунд	remove	-	Mk ma rodzaj żeński „секунда”.	https://drmj.eu/search?q=секунд	medium
+mk	sr	22	дати	remove	-	Serbski bezokolicznik, w mk brak.	https://drmj.eu/search?q=дати	medium
+mk	sr	25	пусти	keep	-	Mk l.mn. przymiotnika „пуст”. Rozkaźnik w mk to „пушти”.	https://drmj.eu/search?q=пусти	medium
+mk	sr	27	разлог	keep	-	Istnieje w mk obok „причина”.	https://drmj.eu/search?q=разлог	medium
+mk	sr	30	минут	remove	-	Mk ma rodzaj żeński „минута”.	https://drmj.eu/search?q=минут	medium
+mk	sr	31	будите	keep	-	Mk 2 os. l.mn. od „буди” (budzić).	https://drmj.eu/search?q=будите	medium
+mk	sr	32	система	remove	-	W mk standardowy jest rodzaj męski „систем”.	https://drmj.eu/search?q=система	medium
+mk	sr	35	вештица	remove	-	Serbskie, mk ma „вештерка”.	https://drmj.eu/search?q=вештица	medium
+mk	sr	36	никога	remove	-	Sr/bg, mk ma „никого”/„никогаш”.	https://drmj.eu/search?q=никога	medium
+mk	sr	40	пише	keep	-	Poprawne mk („што пише”).	https://drmj.eu/search?q=пише	medium
+mk	mk-spelling	2	миља	fix	милја	Норма: „милја” przez лј.	https://drmj.eu/search?q=милја	medium
+mk	mk-spelling	4	миљи	fix	милји	L.mn. od „милја”.	https://drmj.eu/search?q=милји	medium
+mk	mk-spelling	6	пољак	fix	полјак	Норма: „Полјак” przez лј (w liście małą literą).	https://drmj.eu/search?q=полјак	medium
+mk	mk-spelling	8	шољи	fix	шолји	L.mn. od „шолја” przez лј.	https://drmj.eu/search?q=шолји	medium
+bg	ru	3	способ	keep	-	Poprawne bg.	https://rechnik.chitanka.info/w/способ	medium
+bg	ru	4	неправда	keep	-	Bg „niesprawiedliwość”.	https://rechnik.chitanka.info/w/неправда	medium
+bg	ru	5	своему	keep	-	W słowniku bg jako przysłówek „своему̀”, sprawdzone. Rzadkie.	https://rechnik.chitanka.info/w/своему	medium
+bg	ru	13	узнал	keep	-	Bg imiesłów na -л od „узная”.	https://rechnik.chitanka.info/w/узнал	medium
+bg	ru	15	ближе	keep	-	Bg 3 os. od „ближа”, sprawdzone. Częstość z ru „bliżej”.	https://rechnik.chitanka.info/w/ближе	medium
+bg	ru	16	угодно	keep	-	Bg („както ви е угодно”).	https://rechnik.chitanka.info/w/угодно	medium
+bg	ru	18	пусти	keep	-	Bg l.mn. przymiotnika „пуст”.	https://rechnik.chitanka.info/w/пусти	medium
+bg	ru	20	провели	keep	-	Bg imiesłów l.mn. od „проведа”.	https://rechnik.chitanka.info/w/провели	medium
+bg	ru	23	постой	keep	-	Bg rozkaźnik od „постоя”.	https://rechnik.chitanka.info/w/постой	medium
+bg	ru	25	секрет	keep	-	Poprawne bg.	https://rechnik.chitanka.info/w/секрет	medium
+bg	ru	27	бокал	keep	-	Bg „dzban, puchar”.	https://rechnik.chitanka.info/w/бокал	medium
+bg	ru	31	отдайте	keep	-	Bg rozkaźnik od „отдам”.	https://rechnik.chitanka.info/w/отдайте	medium
+bg	ru	32	отдала	keep	-	Bg imiesłów od „отдам”.	https://rechnik.chitanka.info/w/отдала	medium
+bg	ru	36	поверил	keep	-	Bg imiesłów od „поверя” (powierzyć).	https://rechnik.chitanka.info/w/поверил	medium
+bg	ru	37	доставили	keep	-	Bg imiesłów l.mn. od „доставя”.	https://rechnik.chitanka.info/w/доставили	medium
+bg	ru	39	положили	keep	-	Bg imiesłów l.mn. od „положа”.	https://rechnik.chitanka.info/w/положили	medium
+bg	ru	40	устроил	keep	-	Bg imiesłów od „устроя”.	https://rechnik.chitanka.info/w/устроил	medium
+bg	mk	3	доволно	keep	-	Bg n. od „доволен” (w mk znaczy „dosyć”).	https://rechnik.chitanka.info/w/доволно	medium
+bg	mk	4	сета	keep	-	Bg forma od „сет”, sprawdzone. Marginalna, częstość z przecieku.	https://rechnik.chitanka.info/w/сета	medium
+bg	mk	5	стави	keep	-	Bg l.mn. od „става” (staw).	https://rechnik.chitanka.info/w/стави	medium
+bg	mk	7	изгледаш	keep	-	Bg od „изгледам” (obejrzeć).	https://rechnik.chitanka.info/w/изгледаш	medium
+bg	mk	9	приказна	keep	-	Bg przymiotnik ż. „baśniowa”.	https://rechnik.chitanka.info/w/приказна	medium
+bg	mk	11	биле	keep	-	Bg rzecz. nij. „bilet” (słownik ma też „били” jako błąd), sprawdzone. Marginalne, częstość z mk „były”.	https://rechnik.chitanka.info/w/биле	low
+bg	mk	12	изгледам	keep	-	Bg „obejrzeć”.	https://rechnik.chitanka.info/w/изгледам	medium
+bg	mk	13	светлото	keep	-	Bg forma określona.	https://rechnik.chitanka.info/w/светлото	medium
+bg	mk	14	фино	keep	-	Poprawne bg.	https://rechnik.chitanka.info/w/фино	medium
+bg	mk	15	изгледа	keep	-	Bg aoryst od „изгледам” albo forma od „изглед”.	https://rechnik.chitanka.info/w/изгледа	medium
+bg	mk	16	мора	keep	-	Bg forma od „мор” i hasło „мора” (jednostka prozodyczna), sprawdzone. Częstość z mk „musi”.	https://rechnik.chitanka.info/w/мора	low
+bg	mk	17	како	keep	-	Bg wołacz od „кака”, sprawdzone. Częstość z mk „jak”.	https://rechnik.chitanka.info/w/како	low
+bg	mk	21	добив	keep	-	Bg „plon, wydobycie”.	https://rechnik.chitanka.info/w/добив	medium
+bg	mk	25	повредиш	keep	-	Poprawne bg.	https://rechnik.chitanka.info/w/повредиш	medium
+bg	mk	27	мачка	keep	-	Bg 3 os. od „мачкам”.	https://rechnik.chitanka.info/w/мачка	medium
+bg	mk	28	сака	keep	-	Bg l.mn. od „сако” i forma od „сак”, sprawdzone. Częstość z mk „chce”.	https://rechnik.chitanka.info/w/сака	medium
+bg	mk	29	доби	keep	-	Bg aoryst od „добия”.	https://rechnik.chitanka.info/w/доби	medium
+bg	mk	30	извлечеш	keep	-	Poprawne bg.	https://rechnik.chitanka.info/w/извлечеш	medium
+bg	mk	32	намести	keep	-	Poprawne bg.	https://rechnik.chitanka.info/w/намести	medium
+bg	mk	35	тренинг	keep	-	Funkcjonuje w bg.	https://rechnik.chitanka.info/w/тренинг	medium
+bg	mk	39	бран	keep	-	Bg „bój” (książkowe, „на бран”).	https://rechnik.chitanka.info/w/бран	medium

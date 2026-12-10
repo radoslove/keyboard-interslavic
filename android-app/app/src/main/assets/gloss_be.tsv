@@ -205,7 +205,6 @@
 фтор ftor	fluor
 край kraj	koniec
 сера sera	siarka
-сера sera	srać
 там tam	tam
 там tam	tam
 марганец marganec	mangan
@@ -233,6 +232,7 @@
 туалет tualet	toaleta
 кукуруза kukuruza	Zea L
 сыр	ser
+фрукт frukt	typ
 за za	za
 бур	Bur
 воля volâ	wola
@@ -528,7 +528,6 @@
 суткі sutkì	doba
 лета leta	lato
 сямнаццаць sâmnaccacʹ	siedemnaście
-васемнаццаць vasemnaccacʹ	zob. васямна́ццаць
 дзевятнаццаць dzevâtnaccacʹ	dziewiętnaście
 дваццаць dvaccacʹ	dwadzieścia
 сорак sorak	czterdzieści
@@ -544,7 +543,6 @@
 чацвер čacver	czwartek
 чацвярговы čacvârgovy	czwartkowy
 пятніца pâtnìca	piątek
-сям'я sâm'â	zob. сям’я
 гадзіннік gadzìnnìk	zegar
 неба neba	niebo
 фільфак fìlʹfak	wydział filologiczny
@@ -566,7 +564,6 @@
 вельмі velʹmì	bardzo
 нядзеля nâdzelâ	niedziela
 толькі tolʹkì	tylko
-гэты gèty	гэты - ten
 кніга knìga	książka
 сталіца stalìca	stolica
 мінскі mìnskì	miński
@@ -649,7 +646,6 @@
 свабодны svabodny	wolny
 эвалюцыяніраваць èvalûcyânìravacʹ	ewoluować
 паступовы pastupovy	stopniowy
-развіцца razvìcca	развівацца
 пума puma	Puma concolor
 ёга ёga	joga
 любіць lûbìcʹ	kochać
@@ -733,7 +729,6 @@
 вадабоязь vadaboâzʹ	wścieklizna
 сямейны sâmejny	rodzinny
 дамоў damoŭ	do domu
-дамоў damoŭ	dom
 вадалаз vadalaz	nurek
 воданепранікальны vodanepranìkalʹny	wodoszczelny
 вадаспад vadaspad	wodospad
@@ -752,7 +747,6 @@
 стары stary	stary
 стары stary	stary
 малады malady	młody
-малады malady	маладыя → państwo młodzi
 цяпер câper	teraz
 цікавы cìkavy	ciekawy
 фільм fìlʹm	film
@@ -1048,7 +1042,6 @@
 трансляцыя translâcyâ	transmisja
 пачацца pačacca	zacząć się
 бываць byvacʹ	bywać
-бываць byvacʹ	бывай
 здаровы zdarovy	zdrowy
 здаровы zdarovy	cześć
 спёка spёka	upał
@@ -1108,11 +1101,9 @@
 нашэсце našèsce	najazd
 алея aleâ	aleja
 амерыканскі amerykanskì	amerykański
-г. g.	год → rok
 кіеўскі kìeŭskì	kijowski
 дзевятнаццаты dzevâtnaccaty	dziewiętnasty
 каля kalâ	około
-ст. st.	стагоддзе → wiek
 індзейскі ìndzejskì	indiański
 багаты bagaty	bogaty
 пляжны plâžny	plażowy
@@ -1124,7 +1115,6 @@
 альпійскі alʹpìjskì	alpejski
 зімні zìmnì	zimowy
 водны vodny	wodny
-км km	кіламетр → km
 нямецкі nâmeckì	niemiecki
 марскі marskì	morski
 тунэль tunèlʹ	tunel
@@ -1136,8 +1126,6 @@
 князь knâzʹ	książę
 беспрацоўе bespracoŭe	bezrobocie
 імяніны ìmânìny	imieniny
-адзначаць adznačacʹ	адзначыць
-праходзіць prahodzìcʹ	прайсці
 сцяна scâna	ściana
 сусед sused	sąsiad
 суседства susedstva	sąsiedztwo
@@ -1153,13 +1141,11 @@
 абавязак abavâzak	obowiązek
 айчына ajčyna	ojczyzna
 айчынны ajčynny	ojczyźniany
-заатакаваць zaatakavacʹ	атакаваць
 грамадзянскі gramadzânskì	obywatelski
 вопратка vopratka	ubranie
 пытанне pytanne	pytanie
 умець umecʹ	umieć
 рабіць rabìcʹ	robić
-зрабіць zrabìcʹ	рабіць
 калідор kalìdor	korytarz
 паветраны pavetrany	powietrzny
 чарнаморскі čarnamorskì	czarnomorski
@@ -1171,7 +1157,6 @@
 сумаваць sumavacʹ	tęsknić
 дачка dačka	córka
 раман raman	powieść
-напісаць napìsacʹ	пісаць
 ехаць ehacʹ	jechać
 ісландскі ìslandskì	islandzki
 італьянскі ìtalʹânskì	włoski
@@ -1183,30 +1168,17 @@
 іншы ìnšy	inny
 пазбягаць pazbâgacʹ	unikać
 збегчы zbegčy	pobiec
-пазбегнуць pazbegnucʹ	пазбягаць
-сцячы scâčy	цячы
-збягаць zbâgacʹ	збегчы
-з'явіцца z'âvìcca	з'яўляцца
-паяўляцца paâŭlâcca	паявіцца
 гарышча garyšča	strych
 штодзённы štodzёnny	codzienny
 урок urok	lekcja
-задаць zadacʹ	задаваць
-даваць davacʹ	даць
 паводзіны pavodzìny	zachowanie
 англійскі anglìjskì	angielski
-выехаць vyehacʹ	ехаць
 зашпіліць zašpìlìcʹ	zapiąć
-зашпіляць zašpìlâcʹ	зашпіліць
 пояс poâs	pas
-папрасіць paprasìcʹ	прасіць
 праблема prablema	problem
 паявіцца paâvìcca	pojawić się
-глянуць glânucʹ	глядзець
 пакупка pakupka	zakup
-паглядзець paglâdzecʹ	глядзець
 знянацку znânacku	znienacka
-паказвацца pakazvacca	паказацца
 просты prosty	prosty
 наіўны naìŭny	naiwny
 некультурны nekulʹturny	niekulturalny
@@ -1217,25 +1189,19 @@
 японец âponec	Japończyk
 албанец albanec	Albańczyk
 швед šved	Szwed
-прачытаць pračytacʹ	чытаць
 чытанка čytanka	czytanka
 чытальня čytalʹnâ	czytelnia
 чытальны čytalʹny	przeznaczony do czytania
 чытач čytač	czytelnik
-купляць kuplâcʹ	купіць
-прадаваць pradavacʹ	прадаць
 артыкул artykul	artykuł
-праводзіць pravodzìcʹ	правесці
 разам razam	razem
 пісаць pìsacʹ	pisać
-браць bracʹ	узяць
 купіць kupìcʹ	kupić
 прыпынак prypynak	przystanek
 падказаць padkazacʹ	podpowiedzieć
 падказваць padkazvacʹ	podpowiadać
 адказ adkaz	odpowiedź
 адказаць adkazacʹ	odpowiedzieć
-адказваць adkazvacʹ	адказаць
 пісьмо pìsʹmo	list
 левы levy	lewy
 левы levy	lewicowiec
@@ -1243,10 +1209,8 @@
 тоўсты toŭsty	gruby
 кожны kožny	każdy
 перайсці perajscì	przejść
-пераходзіць perahodzìcʹ	перайсці
 ноччу nočču	w nocy
 начаваць načavacʹ	nocować
-пераначаваць peranačavacʹ	начаваць
 адкрыты adkryty	otwarty
 шчыры ščyry	szczery
 нізкі nìzkì	niski
@@ -1256,8 +1220,6 @@
 аўстрыйскі aŭstryjskì	austriacki
 аўстралійскі aŭstralìjskì	australijski
 балгарскі balgarskì	bułgarski
-навучыцца navučycca	вучыцца
-запісаць zapìsacʹ	пісаць
 балканскі balkanskì	bałkański
 балтыйскі baltyjskì	bałtycki
 балівійскі balìvìjskì	boliwijski
@@ -1281,25 +1243,19 @@
 здароўе zdaroŭe	zdrowie
 ляжаць lâžacʹ	leżeć
 прывесці pryvescì	przyprowadzić
-прыводзіць pryvodzìcʹ	прывесці
 захапленне zahaplenne	zachwyt
 аўтар aŭtar	autor
 слова slova	słowo
 узначаліць uznačalìcʹ	stanąć na czele
-узначальваць uznačalʹvacʹ	узначаліць
 касцёл kascёl	kościół
 царква carkva	cerkiew
 каталіцкі katalìckì	katolicki
-здзівіць zdzìvìcʹ	дзівіць
 дзівіць dzìvìcʹ	dziwić
-здзіўляць zdzìŭlâcʹ	дзівіць
-задзівіць zadzìvìcʹ	дзівіць
 дацкі dackì	duński
 йеменскі jemenskì	jemeński
 анекдот anekdot	anegdota
 балкон balkon	balkon
 македонскі makedonskì	macedoński
-спадабацца spadabacca	падабацца
 падабацца padabacca	podobać się
 мангольскі mangolʹskì	mongolski
 акупіраваць akupìravacʹ	okupować
@@ -1310,52 +1266,32 @@
 краб krab	krab
 ванна vanna	wanna
 курорт kurort	kurort
-ачысціць ačyscìcʹ	ачышчаць
 расці rascì	rosnąć
-вырасці vyrascì	расці
 саванна savanna	sawanna
-праў praŭ	prawy
 атрымаць atrymacʹ	otrzymać
-атрымліваць atrymlìvacʹ	атрымаць
-паздаравець pazdaravecʹ	здаравець
-захварэць zahvarècʹ	хварэць
 радасць radascʹ	radość
-адчуваць adčuvacʹ	адчуць
 атрымацца atrymacca	udać się
-атрымлівацца atrymlìvacca	атрымацца
-атрымоўвацца atrymoŭvacca	атрымацца
 трымаць trymacʹ	trzymać
 трымаць trymacʹ	trzymać się
-патрымаць patrymacʹ	трымаць
-павялічвацца pavâlìčvacca	павялічыцца
 канец kanec	koniec
 круглы krugly	okrągły
 абсалютны absalûtny	absolutny
 фальсіфікаваць falʹsìfìkavacʹ	fałszować
 тур tur	runda
-ахаваць ahavacʹ	ахоўваць
 забяспечыць zabâspečycʹ	zapewnić
-забяспечваць zabâspečvacʹ	забяспечыць
 прадукт pradukt	produkt
-адбывацца adbyvacca	адбыцца
 наліць nalìcʹ	nalać
 ліць lìcʹ	lać
-наліваць nalìvacʹ	наліць
 задача zadača	zadanie
 гандляваць gandlâvacʹ	handlować
 ездзіць ezdzìcʹ	jeździć
 раней ranej	wcześniej
 потым potym	potem
-паслухаць pasluhacʹ	слухаць
 слухаць sluhacʹ	słuchać
 пейзаж pejzaž	pejzaż
-выслухаць vysluhacʹ	слухаць
-праслухаць prasluhacʹ	слухаць
 хлусня hlusnâ	kłamstwo
 золата zolata	złoto
 залаціць zalacìcʹ	pozłacać
-вызалаціць vyzalacìcʹ	залаціць
-пазалаціць pazalacìcʹ	залаціць
 перагаворы peragavory	negocjacje
 прыбытак prybytak	zysk
 даваенны davaenny	przedwojenny
@@ -1380,7 +1316,6 @@
 кабан kaban	wieprz
 ракета raketa	rakieta
 шукаць šukacʹ	szukać
-адшукаць adšukacʹ	шукаць
 знайсці znajscì	znaleźć
 працаваць pracavacʹ	pracować
 працаўнік pracaŭnìk	pracownik
@@ -1407,13 +1342,9 @@
 валюта valûta	waluta
 працавацца pracavacca	pracować
 выпрацаваць vypracavacʹ	wypracować
-выпрацоўваць vypracoŭvacʹ	выпрацаваць
 запрацаваць zapracavacʹ	zarobić
-запрацоўваць zapracoŭvacʹ	запрацаваць
-працаўладкаваць pracaŭladkavacʹ	працаўладкоўваць
 працаўладкоўваць pracaŭladkoŭvacʹ	zatrudniać
 працаўладкавацца pracaŭladkavacca	zatrudnić się
-працаўладкоўвацца pracaŭladkoŭvacca	працаўладкавацца
 працаўладкаваны pracaŭladkavany	zatrudniony
 мармелад marmelad	marmolada
 бланк blank	blankiet
@@ -1633,7 +1564,6 @@
 берклій berklìj	berkel
 ар ar	ar
 літр lìtr	litr
-інж. ìnž.	інженер → inż
 арахіс arahìs	orzech ziemny
 пажар pažar	pożar
 албанка albanka	Albanka
@@ -2154,7 +2084,6 @@
 няважны nâvažny	nieważny
 рэспубліканскі rèspublìkanskì	republikański
 рэспубліканец rèspublìkanec	republikanin
-людзі lûdzì	człowiek
 гартаваць hartavać gartavacʹ	hartować
 гартаваць hartavać gartavacʹ	hartować się
 прадукцыя pradukcyâ	produkcja
@@ -2618,7 +2547,6 @@
 украінізацыя ukraìnìzacyâ	ukrainizacja
 украінізм ukraìnìzm	ukrainizm
 літвін lìtvìn	Litwin
-ліцвін lìcvìn	zob. літвін
 літовец lìtovec	Litwin
 эстонскі èstonskì	estoński
 нарвежац narvežac	Norweg
@@ -9182,7 +9110,6 @@
 буржуйскі buržujskì	burżujski
 двайнік dvajnìk	sobowtór
 прэса prèsa	prasa
-в. v.	век → wiek
 казанскі kazanskì	kazański
 ханойскі hanojskì	hanojski
 беспарадкавы besparadkavy	nieporządny
@@ -13028,7 +12955,6 @@
 уплыў uplyŭ	wpływ
 ўрад ŭrad	rząd
 ўсходні ŭshodnì	wschodni
-ўніз ŭnìz	zob. уніз
 уніз unìz	na dół
 ўчора ŭčora	wczoraj
 клікаць klìkacʹ	wzywać
@@ -14547,7 +14473,6 @@
 апісаць apìsacʹ	opisać
 апісваць apìsvacʹ	opisywać
 ілжывы ìlžyvy	łgarski
-лжывы lžyvy	zob. ілжывы
 цітушка cìtuška	tituszka
 біць bìcʹ	bić
 біць bìcʹ	bić się
@@ -15205,7 +15130,6 @@
 тэхнакратызм tèhnakratyzm	technokratyzm
 алеандр aleandr	Nerium
 алеандравы aleandravy	oleandrowy
-перамір'е peramìr'e	zob. перамір’е
 заключыць zaklûčycʹ	zawrzeć
 дагавор dagavor	umowa
 гандлёвы gandlёvy	handlowy
@@ -16826,14 +16750,12 @@
 баксіт baksìt	boksyt
 баксітавы baksìtavy	boksytowy
 тыгра tygra	tygrys
-тыгра tygra	tygrys
 вясенні vâsennì	wiosenny
 волат volat	gigant
 жарало žaralo	źródło
 гаршчок garščok	garnek
 бросня brosnâ	grzyb
 дзякую dzâkuû	dziękuję
-дзякую dzâkuû	dziękować
 суніца sunìca	poziomka
 загад zagad	rozkaz
 гурт gurt	grupa
@@ -18066,14 +17988,6 @@
 расчоска rasčoska	grzebień
 рыхтаваць ryhtavacʹ	przygotowywać
 калыханка kalyhanka	kołysanka
-пяцьдзесят pâcʹdzesât	zob. пяцьдзяся́т
-пяцідзесяты pâcìdzesâty	zob. пяцідзяся́ты
-шасцідзесяты šascìdzesâty	zob. шасцідзяся́ты
-сямідзесяты sâmìdzesâty	zob. сямідзяся́ты
-шэсцьдзесят šèscʹdzesât	zob. шэсцьдзяся́т
-семнаццаць semnaccacʹ	zob. сямна́ццаць
-семнаццаты semnaccaty	zob. сямна́ццаты
-васемнаццаты vasemnaccaty	zob. васямна́ццаты
 гуманістычны gumanìstyčny	humanistyczny
 драфа drafa	Otis tarda
 даражэць daražècʹ	drożeć
@@ -18607,7 +18521,6 @@
 вільнюс vìlʹnûs	Wilno
 боснія bosnìâ	Bośnia
 лілонгве lìlongve	Lilongwe
-м'янма m'ânma	zob. М’янма
 ганг gang	Ganges
 днестр dnestr	Dniestr
 одра odra	Odra
@@ -18718,7 +18631,6 @@
 фінікія fìnìkìâ	Fenicja
 бяскіды bâskìdy	Beskidy
 каталонія katalonìâ	Katalonia
-летува letuva	zob. Літва
 вугоршчына vugorščyna	Węgry
 пітсбург pìtsburg	Pittsburgh
 каліфорнія kalìfornìâ	Kalifornia

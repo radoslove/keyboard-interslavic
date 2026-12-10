@@ -89,6 +89,7 @@ def inverse(table):
 TO_CYR = {lang: inverse(t) for lang, t in CYR_TABLES.items()}
 TO_CYR["mk"] = inverse(MK_TABLE)
 CYRILLIC = set(TO_CYR)
+TO_CYR_INV = {lang: {v: k for k, v in t.items()} for lang, t in TO_CYR.items()}
 
 
 def load(lang):
@@ -181,8 +182,21 @@ def main():
 
     if args.check:
         bad = 0
+        # A known leak a reviewer has already removed or fixed is gone from
+        # the list, so the filter can no longer see it. It counts only if the
+        # overlay names it AND the verdict is in effect - never just "absent".
+        from apply_verdicts import VERDICTS, read_verdicts, in_effect
+        verdicts = read_verdicts(VERDICTS)
         for a, b, key in KNOWN_LEAKS:
             hit = any(r[1] == key for r in found[(a, b)])
+            if not hit:
+                stored = "".join(TO_CYR_INV[a][c] for c in key) if a in TO_CYR_INV else key
+                vs = [v for v in verdicts if v["lang"] == a and v["form"] == stored
+                      and v["verdict"] in ("remove", "fix")]
+                text = (DICT / f"main_{a}.combined").read_text(encoding="utf-8")
+                if vs and not in_effect(text, vs):
+                    print(f"DONE {a}<-{b} {key} (verdict {vs[0]['verdict']} in effect)")
+                    continue
             print(f"{'OK  ' if hit else 'MISS'} {a}<-{b} {key}")
             bad += not hit
         # Negative control the other way: a gate that flags everything also

@@ -15,3 +15,20 @@ a tab, the gloss); Polish kept to the 15 000 entries whose forms the Polish
 keyboard list ranks highest, English to 20 000. The gloss files are a derivative
 of Wiktionary and are distributed under **CC BY-SA 4.0**, not MIT; the app names
 the source under the gloss.
+
+## Second voice for leak verdicts (`tools/wikt_sieve.py`)
+
+English-Wiktionary extracts per language, used to confirm reviewer verdicts on
+cross-standard leaks (Serbo-Croatian regional labels Croatia / Serbia / Bosnia,
+Ekavian / Ijekavian; presence in Slovak/Czech and Macedonian/Bulgarian):
+
+    for L in Serbo-Croatian Slovak Czech Macedonian Bulgarian; do N=${L//-/}
+      curl -sSLfo dictionary/sources_wikt/en-$N.jsonl.gz \
+        https://kaikki.org/dictionary/$L/kaikki.org-dictionary-$N.jsonl.gz; done
+    python -X utf8 tools/wikt_sieve.py dictionary/sources_wikt dictionary/verdicts_pending.tsv out.tsv --selftest
+    python -X utf8 tools/wikt_sieve.py dictionary/sources_wikt dictionary/verdicts_pending.tsv out.tsv
+
+`verdicts_pending.tsv` = reviewer verdicts of medium/low confidence that are NOT in
+`verdicts.tsv`. A pending verdict enters `verdicts.tsv` only when the sieve says ZA
+(Wiktionary ties the form to the neighbour only). An unlabelled entry is NOT a
+contradiction, just no confirmation. Downloaded 2026-12-10; CC BY-SA 4.0.

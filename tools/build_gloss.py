@@ -42,6 +42,8 @@ KEEP_ALL = {"być", "byt", "biti", "byť", "быть", "бути", "быць", "
 EN_MAX_ENTRIES = 20000
 # A gloss saying the headword is an abbreviation's expansion or a name.
 NAMEISH = re.compile(r"→|^(imię|od imion|od imienia|nazwisko)")
+# A gloss that is no Polish word: Cyrillic letters or a `zob.` pointer (261210).
+NOT_POLISH = re.compile(r"[\u0400-\u04ff]|^zob\b")
 
 
 # Plain errors in the source, fixed here until the per-language review keeps
@@ -50,6 +52,40 @@ FIXES = {
     ("krzak", "uk"): "кущ",   # Wiktionary had the Polish word in Cyrillic letters, "Кшак"
     ("teraz", "nb"): "nå",    # Wiktionary had "nu" (Danish, old Riksmål), not bokmål
 }
+
+
+# Russian, Ukrainian and Belarusian Wiktionary entries mark the stress
+# (`ста́вити`, `ко́мната`); nobody types it, so a key or a gloss with it is never
+# matched and shows the mark to the reader (261210). Only the combining acute
+# and grave go: `й`, `ё`, `ў`, `ї` are letters of their own and stay.
+STRESSED = {"ru", "uk", "be"}
+STRESS = re.compile("[́̀]")
+
+
+def unstress(lang, w):
+    return STRESS.sub("", w) if lang in STRESSED else w
+
+
+def one_sense(translations, langs):
+    """The translations of ONE sense of a Polish entry: the sense that has the
+    most keyboard languages, the earlier one on a tie. Taking the first
+    translation of every language separately mixed the senses: `wystawa` gave
+    `shop window` beside `Ausstellung` (261118, `slawista` sample)."""
+    by_sense = {}
+    order = []
+    for t in translations:
+        tl, tw = t.get("lang_code"), t.get("word", "")
+        if tl not in langs or not tw or len(tw) > 30:
+            continue
+        s = t.get("sense_index") or ""
+        if s not in by_sense:
+            by_sense[s] = {}
+            order.append(s)
+        by_sense[s].setdefault(tl, unstress(tl, tw.split(",")[0].strip()))
+    if not by_sense:
+        return "", {}
+    best = max(order, key=lambda s: (len(by_sense[s]), -order.index(s)))
+    return best, by_sense[best]
 
 
 GRAMMAR = re.compile(r"\b(lp|lm|forma|czasownika|przymiotnika|rzeczownika|zaimka|czas przeszły|"
@@ -93,6 +129,7 @@ def main():
     form_lemma = {}                   # (lang, head, gloss) of a form -> its lemma
     names = {l: set() for l in LANGS}        # (head, gloss) kept out of the X -> Polish table
     capital = {l: set() for l in LANGS}      # (head, gloss) of capitalised headwords
+    ambiguous, plain = set(), set()          # indices into `trans`: several senses or one
     with gzip.open(SRC, "rt", encoding="utf-8") as f:
         for line in f:
             d = json.loads(line)
@@ -112,10 +149,16 @@ def main():
                 gls = [gl for s in d.get("senses", []) for gl in s.get("glosses", [])]
                 for gl in sorted(gls, key=lambda x: ":" in re.sub(r"\([^)]*\)", "", x)):
                     g = clean(gl)
+                    # Not a Polish word: a pointer (`zob. М’янма`) or the source
+                    # language's own lemma (`перелякати`), `slawista` 261210.
+                    if g and NOT_POLISH.search(g):
+                        g = ""
                     if g:
                         break
                 if not g:
                     continue
+                keys = [unstress(lc, k) for k in keys]
+                g = unstress(lc, g)   # `od вони́`, `заціка́вити`: the gloss names a source word
                 gloss[lc].append((keys if lc == "de" else [k.lower() for k in keys], g))
                 # A name or abbreviation, lowercased, posed as a word: "IS"
                 # (information system) and "Is" (Isaiah) answered English
@@ -131,14 +174,14 @@ def main():
                 if lc != "de" and word[:1].isupper():
                     capital[lc].add((word.lower(), g))
             elif lc == "pl":
-                tr = {}
-                for t in d.get("translations", []):
-                    tl, tw = t.get("lang_code"), t.get("word", "")
-                    if tl in gloss and tl not in tr and tw and len(tw) <= 30:
-                        tr[tl] = tw.split(",")[0].strip()
+                _, tr = one_sense(d.get("translations", []), gloss)
                 for (pw, tl), fixed in FIXES.items():
                     if word.lower() == pw and tl in tr:
                         tr[tl] = fixed
+                # Filling a missing language from the other direction (below)
+                # cannot tell which sense it fills; it is safe only for an
+                # entry with one sense or no translation table at all.
+                (ambiguous if len(d.get("senses", [])) > 1 and tr else plain).add(len(trans))
                 trans.append(([k.lower() for k in keys], tr))
                 # A Polish FORM page (`mam`: "1. os. lp od: mieć", `mną`: "... zaimka
                 # osobowego ja") names the lemmas the form belongs to.
@@ -219,9 +262,11 @@ def main():
             if " " not in g and (keys[0], g) not in from_form[l]:
                 rev[l].setdefault(g.lower(), keys[0])
     filled = []
-    for keys, tr in trans:
+    for i, (keys, tr) in enumerate(trans):
         tr = dict(tr)
         for l in LANGS:
+            if i in ambiguous:
+                break
             if l not in tr and keys and keys[0] in rev[l]:
                 tr[l] = rev[l][keys[0]]
         if tr:

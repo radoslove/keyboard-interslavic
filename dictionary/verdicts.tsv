@@ -15,3 +15,346 @@
 # who      reviewer (agent name or owner)
 # date     RRMMDD
 lang	form	verdict	target	reason	source	who	date
+sk	bych	remove		czeski tryb przypuszczający, sk: by som (JULS zablokowany dla automatu, forma oczywiście czeska)	https://slovnik.juls.savba.sk/?w=bych	slawista	261210
+sk	není	remove		czeskie, sk: nie je (JULS zablokowany dla automatu, forma oczywiście czeska)	https://slovnik.juls.savba.sk/?w=není	slawista	261210
+sk	jede	remove		czeskie, sk: ide (JULS zablokowany dla automatu, forma oczywiście czeska)	https://slovnik.juls.savba.sk/?w=jede	slawista	261210
+sk	hraješ	remove		czeskie, sk: hráš (JULS zablokowany dla automatu, forma oczywiście czeska)	https://slovnik.juls.savba.sk/?w=hraješ	slawista	261210
+sk	chápu	remove		czeskie, sk: chápem (JULS zablokowany dla automatu, forma oczywiście czeska)	https://slovnik.juls.savba.sk/?w=chápu	slawista	261210
+sk	napíšu	remove		czeskie, sk: napíšem (JULS zablokowany dla automatu, forma oczywiście czeska)	https://slovnik.juls.savba.sk/?w=napíšu	slawista	261210
+sk	volný	remove		czeska pisownia, sk: voľný (JULS zablokowany dla automatu, forma oczywiście czeska)	https://slovnik.juls.savba.sk/?w=volný	slawista	261210
+sk	centru	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=centru	slawista	261210
+sk	šanci	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=šanci	slawista	261210
+sk	násilí	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=násilí	slawista	261210
+sk	vzbudil	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=vzbudil	slawista	261210
+sk	horké	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=horké	slawista	261210
+sk	vybavení	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=vybavení	slawista	261210
+sk	bolestí	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=bolestí	slawista	261210
+sk	pohodlí	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=pohodlí	slawista	261210
+sk	možná	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=možná	slawista	261210
+sk	zelenou	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=zelenou	slawista	261210
+cs	mala	remove		bez kreski nie jest formą cs (ÚJČ: malá, malý, málo)	https://prirucka.ujc.cas.cz/?slovo=mala	slawista	261210
+cs	choďte	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=choďte	slawista	261210
+cs	jednej	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=jednej	slawista	261210
+cs	otcovi	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=otcovi	slawista	261210
+cs	misie	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=misie	slawista	261210
+cs	spravila	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=spravila	slawista	261210
+cs	spravili	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=spravili	slawista	261210
+cs	chorý	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=chorý	slawista	261210
+cs	choď	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=choď	slawista	261210
+cs	vojnu	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=vojnu	slawista	261210
+cs	dohodnuté	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=dohodnuté	slawista	261210
+cs	stoličky	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=stoličky	slawista	261210
+cs	úlohy	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=úlohy	slawista	261210
+cs	choré	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=choré	slawista	261210
+cs	misii	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=misii	slawista	261210
+cs	rusi	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=rusi	slawista	261210
+cs	možno	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=možno	slawista	261210
+cs	odrazu	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=odrazu	slawista	261210
+cs	klame	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=klame	slawista	261210
+cs	ušla	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=ušla	slawista	261210
+cs	babka	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=babka	slawista	261210
+cs	správu	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=správu	slawista	261210
+cs	vykonali	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=vykonali	slawista	261210
+cs	mnohých	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=mnohých	slawista	261210
+cs	škaredé	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=škaredé	slawista	261210
+cs	kdeže	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=kdeže	slawista	261210
+cs	spravíme	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=spravíme	slawista	261210
+cs	škaredá	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=škaredá	slawista	261210
+cs	dohodnutí	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=dohodnutí	slawista	261210
+cs	kopa	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=kopa	slawista	261210
+hr	smeli	fix	smjeli	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	belom	fix	bijelom	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	smela	fix	smjela	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	uspemo	fix	uspijemo	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	beže	fix	bježe	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	uspeš	fix	uspiješ	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	belu	fix	bijelu	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	poreklo	fix	porijeklo	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	svest	fix	svijest	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	uspem	fix	uspijem	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	šema	fix	shema	w hr pisze się shema	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	odbrani	fix	obrani	w hr obrana	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+bs	pogrešiti	fix	pogriješiti	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+bs	izlečiti	fix	izliječiti	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+bs	saosećam	fix	saosjećam	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+bs	izleči	fix	izliječi	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+bs	zenice	fix	zjenice	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+bs	poštedeti	fix	poštedjeti	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+bs	sledio	fix	slijedio	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+bs	slediti	fix	slijediti	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+sl	nitko	remove		brak w SSKJ i Pravopisie, sl: nihče	https://fran.si/iskanje?View=1&Query=nitko	slawista	261210
+sl	više	remove		brak w SSKJ² i Pravopisie, sl: več/višje	https://fran.si/iskanje?View=1&Query=više	slawista	261210
+sl	verovati	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=verovati	slawista	261210
+sl	kreni	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=kreniti	slawista	261210
+sl	verujemo	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=verovati	slawista	261210
+sl	obzira	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=obzir	slawista	261210
+sl	tačka	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=tačka	slawista	261210
+sl	iznad	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=iznad	slawista	261210
+sl	krenemo	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=kreniti	slawista	261210
+sl	advokata	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=advokat	slawista	261210
+sl	verujete	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=verovati	slawista	261210
+sl	verujem	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=verovati	slawista	261210
+uk	četvertḃ	remove		rosyjskie, uk: чверть	https://goroh.pp.ua/Словозміна/четверть	slawista	261210
+uk	utočnytḃ	remove		rosyjskie -ть, uk: уточнити	https://goroh.pp.ua/Словозміна/уточнить	slawista	261210
+uk	predstavytḃsq	remove		rosyjskie -ться, uk: представитися	https://goroh.pp.ua/Словозміна/представиться	slawista	261210
+uk	pokolenyj	remove		rosyjski dopełniacz, uk: поколінь	https://goroh.pp.ua/Словозміна/поколений	slawista	261210
+be	komu	remove		rosyjskie/ukraińskie, be: каму	https://www.skarnik.by/search?term=кому	slawista	261210
+be	cina	remove		ukraińskie, be: цана	https://www.skarnik.by/search?term=ціна	slawista	261210
+be	dast	remove		rosyjskie, be: дасць	https://www.skarnik.by/search?term=даст	slawista	261210
+ru	voni	remove		ukraiński zaimek, ru: они	https://gramota.ru/poisk?query=вони	slawista	261210
+ru	bude	remove		ukraiński czas przyszły, ru: будет	https://gramota.ru/poisk?query=буде	slawista	261210
+ru	vona	remove		ukraiński zaimek, ru: она	https://gramota.ru/poisk?query=вона	slawista	261210
+uk	žurnalistam	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/журналістам	slawista	261210
+uk	časam	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/часам	slawista	261210
+uk	knqzq	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/князя	slawista	261210
+uk	z'qva	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/з'ява	slawista	261210
+uk	druhi	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/другі	slawista	261210
+uk	plato	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/плато	slawista	261210
+uk	wkolax	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/школах	slawista	261210
+uk	linij	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/ліній	slawista	261210
+uk	udalosq	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/удалося	slawista	261210
+uk	žanr	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/жанр	slawista	261210
+uk	stali	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/сталі	slawista	261210
+uk	kulḃturu	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/культуру	slawista	261210
+uk	wmat	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/шмат	slawista	261210
+uk	pravax	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/правах	slawista	261210
+uk	herba	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/герба	slawista	261210
+uk	zdavalasq	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/здавалася	slawista	261210
+uk	medali	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/медалі	slawista	261210
+uk	finalu	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/фіналу	slawista	261210
+uk	druku	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/друку	slawista	261210
+uk	konkursu	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/конкурсу	slawista	261210
+uk	sklalasq	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/склалася	slawista	261210
+uk	versij	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/версій	slawista	261210
+uk	naftu	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/нафту	slawista	261210
+uk	kampaniü	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/кампанію	slawista	261210
+uk	milḃqrda	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/мільярда	slawista	261210
+uk	nezaležna	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/незалежна	slawista	261210
+uk	tura	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/тура	slawista	261210
+uk	verxnix	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/верхніх	slawista	261210
+uk	hrafa	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/графа	slawista	261210
+uk	hrafiku	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/графіку	slawista	261210
+uk	ranhu	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/рангу	slawista	261210
+uk	žorstka	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/жорстка	slawista	261210
+uk	palka	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/палка	slawista	261210
+uk	členam	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/членам	slawista	261210
+uk	knqzḃ	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/князь	slawista	261210
+uk	fihur	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/фігур	slawista	261210
+uk	kardynal	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/кардинал	slawista	261210
+uk	časax	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/часах	slawista	261210
+uk	počystytḃ	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/почистить	slawista	261210
+uk	povtoryte	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/повторите	slawista	261210
+uk	prystupytḃ	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/приступить	slawista	261210
+uk	ukusyla	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/укусила	slawista	261210
+uk	umyrala	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/умирала	slawista	261210
+uk	noham	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/ногам	slawista	261210
+be	sluhaj	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=слухай	slawista	261210
+be	pane	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=пане	slawista	261210
+be	urok	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=урок	slawista	261210
+be	sluhaü	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=слухаю	slawista	261210
+be	furgon	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=фургон	slawista	261210
+be	dawaj	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=давай	slawista	261210
+be	štuka	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=штука	slawista	261210
+be	znajdu	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=знайду	slawista	261210
+be	zaraza	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=зараза	slawista	261210
+be	šans	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=шанс	slawista	261210
+be	kulü	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=кулю	slawista	261210
+be	plač	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=плач	slawista	261210
+be	seksu	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=сексу	slawista	261210
+be	šukaü	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=шукаю	slawista	261210
+be	majka	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=майка	slawista	261210
+be	seks	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=секс	slawista	261210
+be	čort	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=чорт	slawista	261210
+be	aktor	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=актор	slawista	261210
+be	zabudu	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=забуду	slawista	261210
+be	pani	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=пані	slawista	261210
+be	witaü	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=вітаю	slawista	261210
+be	spalxni	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=спальні	slawista	261210
+be	zagadka	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=загадка	slawista	261210
+be	mušu	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=мушу	slawista	261210
+be	wiski	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=віскі	slawista	261210
+be	durni	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=дурні	slawista	261210
+be	wyjdu	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=выйду	slawista	261210
+be	kuča	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=куча	slawista	261210
+be	ručka	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=ручка	slawista	261210
+be	stanem	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=станем	slawista	261210
+be	guby	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=губы	slawista	261210
+be	upala	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=упала	slawista	261210
+be	grant	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=грант	slawista	261210
+be	trusy	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=трусы	slawista	261210
+be	madam	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=мадам	slawista	261210
+be	marselx	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=марсель	slawista	261210
+be	krysa	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=крыса	slawista	261210
+be	bywaü	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=бываю	slawista	261210
+be	mesta	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=места	slawista	261210
+be	dumaj	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=думай	slawista	261210
+be	lüka	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=люка	slawista	261210
+be	poker	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=покер	slawista	261210
+be	tort	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=торт	slawista	261210
+be	bomba	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=бомба	slawista	261210
+be	bara	keep		poprawna forma białoruska	https://www.skarnik.by/search?term=бара	slawista	261210
+ru	suhij	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=сучий	slawista	261210
+ru	diva	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=дива	slawista	261210
+ru	doki	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=доки	slawista	261210
+ru	zabrav	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=забрав	slawista	261210
+ru	pana	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=пана	slawista	261210
+ru	kordon	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=кордон	slawista	261210
+ru	pitaü	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=питаю	slawista	261210
+ru	soboü	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=собою	slawista	261210
+ru	svqto	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=свято	slawista	261210
+ru	postaviv	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=поставив	slawista	261210
+ru	praktihno	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=практично	slawista	261210
+ru	roste	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=росте	slawista	261210
+ru	pomru	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=помру	slawista	261210
+ru	osobi	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=особи	slawista	261210
+ru	podumav	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=подумав	slawista	261210
+ru	xramu	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=храму	slawista	261210
+ru	nevelika	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=невелика	slawista	261210
+ru	lixo	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=лихо	slawista	261210
+ru	prohitav	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=прочитав	slawista	261210
+ru	udaru	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=удару	slawista	261210
+ru	pekla	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=пекла	slawista	261210
+ru	vpala	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=впала	slawista	261210
+ru	zaplativ	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=заплатив	slawista	261210
+ru	vzqv	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=взяв	slawista	261210
+ru	perstenḃ	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=перстень	slawista	261210
+ru	zaprosila	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=запросила	slawista	261210
+ru	magazinu	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=магазину	slawista	261210
+ru	selo	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=село	slawista	261210
+ru	nova	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=нова	slawista	261210
+ru	pomer	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=помер	slawista	261210
+ru	zamku	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=замку	slawista	261210
+ru	navrqd	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=навряд	slawista	261210
+ru	peklo	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=пекло	slawista	261210
+mk	predi	remove		bułgarskie, mk: пред (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=преди	slawista	261210
+mk	tezi	remove		bułgarskie, mk: овие (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=тези	slawista	261210
+mk	tova	remove		bułgarskie, mk: ова (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=това	slawista	261210
+mk	kato	remove		bułgarskie, mk: како (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=като	slawista	261210
+mk	napravim	remove		bg/sr, mk: направиме (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=направим	slawista	261210
+mk	edin	remove		bułgarskie, mk: еден (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=един	slawista	261210
+mk	veče	remove		bułgarskie, mk: веќе (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=вече	slawista	261210
+mk	života	remove		sr/bg, mk: животот (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=живота	slawista	261210
+mk	poveče	remove		bułgarskie, mk: повеќе (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=повече	slawista	261210
+mk	prez	remove		bułgarskie, mk: преку (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=през	slawista	261210
+mk	nali	remove		bułgarskie, mk: нели (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=нали	slawista	261210
+mk	umirat	remove		bułgarskie, mk: умираат (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=умират	slawista	261210
+mk	mogu	remove		serbskie, mk: можам (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=могу	slawista	261210
+mk	biti	remove		serbski bezokolicznik (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=бити	slawista	261210
+mk	moje	remove		serbskie, mk: мое (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=моје	slawista	261210
+mk	odavde	remove		serbskie, mk: оттука (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=одавде	slawista	261210
+mk	koji	remove		serbskie, mk: кој (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=који	slawista	261210
+mk	godine	remove		serbskie, mk: години (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=године	slawista	261210
+mk	mislim	remove		serbskie, mk: мислам (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=мислим	slawista	261210
+mk	neko	remove		serbskie, mk: некој (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=неко	slawista	261210
+mk	svetu	remove		serbski przypadek (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=свету	slawista	261210
+mk	molim	remove		serbskie, mk: молам (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=молим	slawista	261210
+mk	zapravo	remove		serbskie, mk: всушност (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=заправо	slawista	261210
+mk	kraja	remove		serbskie, mk: крајот (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=краја	slawista	261210
+mk	koje	remove		serbskie, mk: кое (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=које	slawista	261210
+mk	univerzuma	remove		serbskie, mk: универзумот (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=универзума	slawista	261210
+mk	ǉubavi	remove		serbskie, mk: љубов (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=љубави	slawista	261210
+mk	prekinite	remove		serbskie, mk: прекинете (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=прекините	slawista	261210
+mk	pesma	remove		serbskie, mk: песна (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=песма	slawista	261210
+mk	iǉadi	fix	iljadi	Правопис mk: лј, nie љ (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=илјади	slawista	261210
+mk	voǉata	fix	voljata	Правопис mk: лј, nie љ (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=волјата	slawista	261210
+mk	voǉa	fix	volja	Правопис mk: лј, nie љ (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=волја	slawista	261210
+mk	nevoǉa	fix	nevolja	Правопис mk: лј, nie љ (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=неволја	slawista	261210
+mk	nevoǉi	fix	nevolji	Правопис mk: лј, nie љ (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=неволји	slawista	261210
+bg	togo	remove		w bg tylko nazwa państwa Того	https://rechnik.chitanka.info/w/того	slawista	261210
+bg	raza	remove		brak w słowniku bg, forma rosyjska	https://rechnik.chitanka.info/w/раза	slawista	261210
+bg	časow	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/часов	slawista	261210
+bg	prawda	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/правда	slawista	261210
+bg	ponqtiq	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/понятия	slawista	261210
+bg	wečerinka	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/вечеринка	slawista	261210
+bg	načala	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/начала	slawista	261210
+bg	zadanie	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/задание	slawista	261210
+bg	zdanie	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/здание	slawista	261210
+bg	komu	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/кому	slawista	261210
+bg	pohiŝenie	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/похищение	slawista	261210
+bg	fotografii	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/фотографии	slawista	261210
+bg	weličestwa	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/величества	slawista	261210
+bg	zanqtie	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/занятие	slawista	261210
+bg	lift	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/лифт	slawista	261210
+bg	vurnal	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/журнал	slawista	261210
+bg	testow	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/тестов	slawista	261210
+bg	vila	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/жила	slawista	261210
+bg	wzloma	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/взлома	slawista	261210
+bg	nazwanie	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/название	slawista	261210
+bg	lifta	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/лифта	slawista	261210
+bg	momci	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/момци	slawista	261210
+bg	brate	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/брате	slawista	261210
+bg	naredba	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/наредба	slawista	261210
+bg	dogoworeno	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/договорено	slawista	261210
+bg	zadowolstwo	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/задоволство	slawista	261210
+bg	lewa	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/лева	slawista	261210
+bg	nedostiga	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/недостига	slawista	261210
+bg	časowi	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/часови	slawista	261210
+bg	zadowolen	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/задоволен	slawista	261210
+bg	budala	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/будала	slawista	261210
+bg	mraz	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/мраз	slawista	261210
+bg	nozete	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/нозете	slawista	261210
+bg	tatkowcite	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/татковците	slawista	261210
+bg	wenčawkata	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/венчавката	slawista	261210
+bg	metri	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/метри	slawista	261210
+bg	pobegne	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/побегне	slawista	261210
+bg	gradinka	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/градинка	slawista	261210
+bg	mora	demote	26	forma poprawna, częstość podniesiona przez tekst w sąsiednim standardzie (mk мора 'musi' f=167; bg мора 'zmora' rzadkie); f = dolny decyl listy (decyzja ownera 261210)	cross_leak.py kolejka 261210	owner+slawista	261210
+bg	kako	demote	26	forma poprawna, częstość podniesiona przez tekst w sąsiednim standardzie (mk како f=190; bg 'kak' w normie, како rzadkie/regionalne); f = dolny decyl listy (decyzja ownera 261210)	cross_leak.py kolejka 261210	owner+slawista	261210
+bg	saka	demote	26	forma poprawna, częstość podniesiona przez tekst w sąsiednim standardzie (mk сака 'chce' f=160; bg сака rzadkie); f = dolny decyl listy (decyzja ownera 261210)	cross_leak.py kolejka 261210	owner+slawista	261210
+mk	toga	demote	26	forma poprawna, częstość podniesiona przez tekst w sąsiednim standardzie (sr тога f=160; mk тога 'toga' rzadkie); f = dolny decyl listy (decyzja ownera 261210)	cross_leak.py kolejka 261210	owner+slawista	261210
+mk	veze	demote	26	forma poprawna, częstość podniesiona przez tekst w sąsiednim standardzie (sr везе f=142; mk везе 'haftuje' rzadkie); f = dolny decyl listy (decyzja ownera 261210)	cross_leak.py kolejka 261210	owner+slawista	261210
+sk	hlavní	demote	26	forma poprawna, częstość podniesiona przez tekst w sąsiednim standardzie (cs hlavní f=133; sk hlavní tylko l.mn. męskoosobowa); f = dolny decyl listy (decyzja ownera 261210)	cross_leak.py kolejka 261210	owner+slawista	261210
+sk	dnešní	demote	26	forma poprawna, częstość podniesiona przez tekst w sąsiednim standardzie (cs dnešní f=128; sk dnešní tylko l.mn. męskoosobowa); f = dolny decyl listy (decyzja ownera 261210)	cross_leak.py kolejka 261210	owner+slawista	261210
+sk	tedy	remove		czeska forma, sk: teda | Wikisłownik: brak w sk, jest w cs	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	mise	remove		czeska forma, sk: misia | Wikisłownik: brak w sk, jest w cs	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	vypadala	remove		czeskie „wyglądała”, sk: vyzerala | Wikisłownik: brak w sk, jest w cs	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	ručník	remove		czeska forma, sk: uterák | Wikisłownik: brak w sk, jest w cs	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	fabriku	remove		W standardzie hr jest tvornica, fabrika to forma potoczna/regionalna. | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	naučna	remove		W hr jest znanstvena. | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	fabrici	remove		W hr jest tvornici. | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	pasulj	remove		W hr jest grah. | Wikisłownik: geo=Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	inostranstvu	remove		W hr jest inozemstvu. | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	naučne	remove		W hr jest znanstvene. | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	fabrike	remove		W hr jest tvornice. | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	pozorište	remove		W hr jest kazalište. | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	uhapsim	remove		W hr jest uhitim. | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	neprijatna	remove		W hr jest neugodna. | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	septembar	remove		W hr jest rujan. | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	fabrika	remove		W hr jest tvornica. | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	septembra	remove		W hr jest rujna. | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+bs	čavao	remove		W bs jest ekser, częstość własna 4. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+bs	svibanj	remove		Chorwacka nazwa miesiąca, w bs jest maj. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+bs	jamčevina	remove		W bs jest kaucija. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+bs	kotača	remove		W bs jest točka. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+bs	španjolsku	fix	španiju	W bs jest Španija. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+bs	tlaka	remove		W bs jest pritiska. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+bs	glasovati	remove		W bs jest glasati. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	španjolske	fix	španske	Chorwacki przymiotnik od Španjolska, po serbsku Španija → španski. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	promatram	fix	posmatram	Promatrati to forma zachodnia (chorwacka), w serbskim standardzie jest posmatrati. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	streljiva	fix	municije	Streljivo to leksyka chorwacka, po serbsku municija. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	svibanj	fix	maj	Chorwacka nazwa miesiąca, po serbsku maj. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	autocesti	fix	autoputu	Autocesta to leksyka chorwacka, po serbsku autoput. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	skrbi	remove		Skrb i skrbiti to leksyka chorwacka (po serbsku briga, brinuti), a forma jest dwuznaczna, więc nie ma jednego celu dla fix. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	zaljev	fix	zaliv	Zaljev to forma chorwacka, po serbsku zaliv. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	duhan	fix	duvan	Duhan to forma chorwacka, po serbsku duvan. | Wikisłownik: geo=Bosnia/Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	edva	remove		Forma bułgarska, mk ma „едвај”. | Wikisłownik: brak w mk, jest w bg	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	nikoga	remove		Bg/sr, mk ma „никогаш”, a biernik od никој to „никого”. | Wikisłownik: brak w mk, jest w bg	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	čaka	remove		Bułgarskie, mk ma „чека”. | Wikisłownik: brak w mk, jest w bg	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	vode	remove		Serbska forma przypadkowa, w mk brak. | Wikisłownik: brak w mk, jest w sr	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	dešava	remove		Serbizm, mk ma „се случува”. | Wikisłownik: brak w mk, jest w sr	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	sekund	remove		Mk ma rodzaj żeński „секунда”. | Wikisłownik: brak w mk, jest w sr	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	minut	remove		Mk ma rodzaj żeński „минута”. | Wikisłownik: brak w mk, jest w sr	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+uk	kartočku	keep		forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
+uk	dyna	keep		forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
+uk	doklad	keep		forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
+uk	zakroü	keep		forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
+uk	pyŵy	demote	26	forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
+uk	dokazaly	keep		forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
+uk	qrko	keep		forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
+uk	zaxvata	keep		forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
+uk	prykazano	demote	26	forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
+uk	kazalasḃ	demote	26	forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
+uk	naznačeno	keep		forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
+uk	prykazaly	demote	26	forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
+uk	naxodyte	demote	26	forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
+uk	tory	demote	26	forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210

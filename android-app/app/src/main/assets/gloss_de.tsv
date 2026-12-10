@@ -171,8 +171,6 @@ AG	Amtsgericht → sąd rejonowy
 u.	und
 wo	gdzie
 wo	gdzie
-wor-	zob. wo
-wor	zob. wo
 USA	Vereinigte Staaten von Amerika → USA
 den	ten
 den	ten
@@ -278,7 +276,6 @@ das	które
 Nummer	numer
 Armageddon	Armagedon
 Elbe	Łaba
-jeden	zob. jeder
 Bahnhof	dworzec
 Bahn	kolej
 DB	Deutsche Bahn → Kolej Niemiecka
@@ -421,7 +418,6 @@ a.d.	an der → nad
 Wien	Wiedeń
 Autobahn	autostrada
 Schmetterling	motyl
-dasein	zob. da sein
 befinden	rozstrzygać
 So	Sonntag → niedziela
 Jon	imię męskie
@@ -583,7 +579,6 @@ Feministin	feministka
 feministisch	feministyczny
 Krähe	wrona
 Familie	rodzina
-sei	zob. sein
 hat	mieć
 Ungarn	Węgry
 finden	znajdować
@@ -1302,7 +1297,6 @@ abgemagert	chudnąć
 abgeordnet	oddelegowany
 abgeordnet	delegować
 Abgesandte	wysłanniczka
-Abgesandte	zob. Abgesandter
 abgestorben	obumierać
 abgestoßen	odrzucać
 Botanik	botanika
@@ -2115,7 +2109,6 @@ Elter	rodzic
 Eltern	rodzice
 Eltern	rodzic
 nach	do
-nach	zob. nach
 Flugzeug	samolot
 reisen	podróżować
 Saubohne	bób
@@ -2442,7 +2435,6 @@ entschäfren	rozbrajać
 Entscheid	decyzja
 Entwicklungsabteilung	dział rozwojowo-badawczy
 Breite	szerokość
-Brennessel	zob. Brennnessel
 Bremsbelag	okładzina hamulcowa
 brennbar	palny
 Brezel	obwarzanek
@@ -2599,8 +2591,6 @@ Gedächtnis	pamięć
 stad	spokojny
 integer	nieskazitelny
 Geschwindigkeit	prędkość
-Fluß	zob. Fluss
-Rußland	zob. Russland
 fit	w dobrej formie
 drei	trzy
 zensieren	cenzurować
@@ -2613,7 +2603,6 @@ Zapfen	czop
 zahm	oswojony
 zähmen	oswajać
 Diminutiv	zdrobnienie
-Abfluß	zob. Abfluss
 Abflussrohr	rura odpływowa
 abführen	odprowadzać
 Medizin	medycyna
@@ -2710,7 +2699,6 @@ abgleiten	ześlizgiwać
 abgrenzen	odgraniczać
 Abgrenzung	odgraniczenie
 Abgrund	przepaść
-Abguß	zob. Abguss
 Abhandlung	rozprawa
 abhelfen	zaradzić
 Abhilfe	rada
@@ -2723,7 +2711,6 @@ abkassieren	kasować
 Abklatsch	kopia
 edel	szlachetny
 ergänzen	dopełniać
-helle	zob. hell
 helle	bystry
 lento	lento
 lax	luźny
@@ -2831,8 +2818,6 @@ abschreckend	odstraszać
 abschrubben	szorować
 außer	oprócz
 außer	chyba że
-ausser	zob. außer
-ausser	zob. außer
 außerhalb	…określający miejsce → poza
 außerhalb	poza
 beiderseits	po obu stronach
@@ -2869,7 +2854,6 @@ gegenüber	naprzeciw
 Briefträger	listonosz
 Zusteller	doręczyciel
 abschüssig	stromy
-Abschußrampe	zob. Abschussrampe
 Absender	nadawca
 absichern	zabezpieczać
 absonderlich	osobliwy
@@ -2967,7 +2951,6 @@ nisten	gnieździć się
 niesen	kichać
 nötig	potrzebny
 nötig	koniecznie
-Nuß	zob. Nuss
 normalisieren	normalizować
 numerieren	numerować
 Konserve	konserwa
@@ -3257,7 +3240,7 @@ Norm	norma
 notariell	notarialny
 Nostalgie	nostalgia
 Oberförster	nadleśniczy
-Obergeschoß	zob. Obergeschoss
+Obergeschoß	piętro
 Ohrfeige	uderzenie w policzek
 Orkan	huragan
 Ödem	obrzęk
@@ -3327,7 +3310,6 @@ Hockey	hokej
 Hubraum	pojemność skokowa
 hüsteln	pokasływać
 Hopfen	Humulus
-daß	zob. dass
 dass	że
 gestanden	doświadczony
 gestanden	stać
@@ -3347,8 +3329,6 @@ stark	silnie
 Begierde	żądza
 Begrüßung	powitanie
 behördlich	urzędowy
-Paßbild	zob. Passbild
-Paßamt	zob. Passamt
 rüde	ordynarny
 Schotte	Szkot
 Schnur	sznur
@@ -3398,7 +3378,6 @@ halten	trzymać się
 regieren	rządzić
 verrückt	szalony
 Verrückte	wariatka
-Verrückte	zob. Verrückter
 Frisur	fryzura
 Erschöpfung	wyczerpanie
 Erlebnis	przeżycie
@@ -3500,7 +3479,6 @@ Tropf	kroplówka
 klasse	super
 Klasse	klasa
 Philosophie	filozofia
-Bewußtsein	zob. Bewusstsein
 Prolog	prolog
 Epilog	epilog
 Gemeinde	gmina
@@ -3644,13 +3622,11 @@ teilnehmen	uczestniczyć
 König	król
 Freizeit	czas wolny
 Jugendliche	młodociana
-Jugendliche	zob. Jugendlicher
 zeigen	pokazywać
 Dietrich	imię męskie
 Dietrich	wytrych
 arbeitslos	bezrobotny
 Arbeitslose	bezrobotna
-Arbeitslose	zob. Arbeitsloser
 Arbeitslosengeld	zasiłek dla bezrobotnych
 Sohn	syn
 Friedrich	Fryderyk
@@ -3752,7 +3728,6 @@ dick	grubo
 sexy	seksowny
 such	od suchen
 Biss	ugryzienie
-Biß	zob. Biss
 Gebiss	uzębienie
 Kartoffelpuffer	placek ziemniaczany
 Wärmeübertrager	wymiennik ciepła
@@ -3793,7 +3768,6 @@ Teil	część
 Eifersucht	zazdrość
 Nachteil	wada
 Vorteil	zaleta
-gerne	zob. gern
 Bahnwärter	dróżnik
 Anführungszeichen	cudzysłów
 Teilchen	cząstka
@@ -3986,7 +3960,6 @@ Seenotrettungskreuzer	statek służby ratownictwa morskiego
 Selbsterhaltungstrieb	instynkt samozachowawczy
 Selbstverstümmelung	samookaleczenie
 Sicherheitsbeauftragte	doradca ds. bezpieczeństwa
-Sicherheitsbeauftragte	zob. Sicherheitsbeauftragter
 Siemens-Martin-Ofen	piec martenowski
 Sittlichkeitsverbrechen	przestępstwo seksualne
 Sommerschlussverkauf	letnia wyprzedaż posezonowa
@@ -5192,7 +5165,6 @@ Versorgungsanlage	urządzenia dostarczające energię
 Str.	Straße → ul
 Güterstand	stan majątkowy
 Nr.	Nummer → numer
-Känguruh	zob. Känguru
 impertinent	impertynencki
 Rucksack	plecak
 Herkunft	przyjście
@@ -5203,7 +5175,6 @@ Kuckuck	kukułka
 Pandeismus	pandeizm
 Alter	wiek
 Alter	stary
-Alter	zob. Alte
 Alter	stary
 spielen	grać
 heißen	nazywać się
@@ -5268,8 +5239,6 @@ Grützbeutel	kaszak
 Viertelstunde	kwadrans
 largo	largo
 leicht	lekki
-Ablaßhahn	zob. Ablasshahn
-Ablaß	zob. Ablass
 Abguss	odlew
 verbinden	łączyć
 belgisch	belgijski
@@ -5345,7 +5314,6 @@ Schneiderin	krawcowa
 Ordner	segregator
 karg	jałowy
 karg	jałowo
-Imbiß	zob. Imbiss
 andichten	przypisywać
 Pilot	pilot
 Polizist	policjant
@@ -5366,7 +5334,6 @@ Politiker	polityk
 düngen	nawozić
 entsorgen	usuwać
 Zwischenablage	schowek
-Scheisse	zob. Scheiße
 Fotograf	fotograf
 Schauspielerin	aktorka
 Buchhalter	księgowy
@@ -5712,10 +5679,8 @@ dortig	tamtejszy
 Meister	mistrz
 Taube	gołąb
 Taube	głucha
-Taube	zob. Tauber
 üben	ćwiczyć
 Behinderte	niepełnosprawna
-Behinderte	zob. Behinderter
 Behindertensport	sport niepełnosprawnych
 staubsaugen	odkurzać / odkurzyć
 Staubsauger	odkurzacz
@@ -5913,7 +5878,6 @@ Orang-Utan	orangutan
 überleben	przeżyć
 überleben	przeżywać się
 Alte	stara
-Alte	zob. Alter
 Interesse	zainteresowanie
 Eis	lód
 fiel	spadać
@@ -6352,18 +6316,11 @@ Islam	islam
 Agnes	imię żeńskie
 Antichrist	Antychryst
 paranoid	paranoiczny
-Walnuß	zob. Walnuss
-Nußbaum	zob. Nussbaum
-Erdnuß	zob. Erdnuss
-Haselnuß	zob. Haselnuss
-Kokosnuß	zob. Kokosnuss
-Nußknacker	zob. Nussknacker
 Radler	rowerzysta
 Radler	radler
 Blindgänger	niewybuch
 Chisinau	Kiszyniów
 Beauftragte	pełnomocniczka
-Beauftragte	zob. Beauftragter
 Taiga	tajga
 Moor	bagno
 objektiv	obiektywny
@@ -6422,7 +6379,6 @@ Anschluss	łączenie
 Marco	imię męskie
 Mario	imię męskie
 Blasius	imię męskie
-Schuß	zob. Schuss
 lediglich	jedynie
 persönlich	prywatny
 persönlich	prywatnie
@@ -6512,7 +6468,6 @@ Emmi	Emilia
 Kwidzyn	Kwidzyn
 Finte	finta
 heischen	usilnie prosić
-gross	zob. groß
 verbrauchen	zużywać
 abundant	obfity
 Sachsen	Saksonia
@@ -6645,7 +6600,6 @@ Martha	imię żeńskie Marta
 Herz	serce
 Fahrstuhl	winda
 Beschuldigte	oskarżona
-Beschuldigte	zob. Beschuldigter
 Verbrecher	przestępca
 wiegen	kołysać
 wiegen	ważyć
@@ -6662,7 +6616,6 @@ außergewöhnlich	nadzwyczaj
 abschließen	zamykać na klucz
 Tomatensuppe	zupa pomidorowa
 beschränkt	ograniczony
-Abflußrohr	zob. Abflussrohr
 Aragonien	Aragonia
 Brasilien	Brazylia
 Britannien	Brytania
@@ -7133,8 +7086,6 @@ Wellenreiterin	surferka
 Surferin	surferka
 RNS	Ribonukleinsäure → RNA
 sofort	natychmiast
-manche	zob. manch
-manche	zob. manch
 Bettlaken	prześcieradło
 Laken	prześcieradło
 Betttuch	prześcieradło
@@ -8552,7 +8503,6 @@ verfassungswidrig	niekonstytucyjny
 verfassungsmäßig	konstytucyjny
 Nachhinein	patrzenie wstecz
 Benachteiligte	poszkodowana
-Benachteiligte	zob. Benachteiligter
 Emir	emir
 Stör	jesiotr
 Bürgermeister	burmistrz
@@ -8667,9 +8617,7 @@ Acholie	acholia
 Achondroplasie	achondroplazja
 Achterbahn	kolejka górska
 Achtjährige	ośmiolatka
-Achtjährige	zob. Achtjähriger
 Achtjähriger	ośmiolatek
-Achtjähriger	zob. Achtjährige
 Achttausender	ośmiotysięcznik
 Achäne	niełupka
 Acker	rola
@@ -8756,9 +8704,7 @@ Agrarwissenschaft	agronomia
 Agronomie	agronomia
 Ahn	przodek
 Aidskranke	chora na AIDS
-Aidskranke	zob. Aidskranker
 Aidskranker	chory na AIDS
-Aidskranker	zob. Aidskranke
 Aidstest	test na AIDS
 Aidsvirus	wirus AIDS
 Aikido	aikido
@@ -8840,7 +8786,6 @@ Alleinherrscher	samowładca
 Allergen	alergen
 Allergie	alergia
 Alliierter	aliant
-Alliierter	zob. Alliierte
 Alliteration	aliteracja
 Allmende	teren komunalny
 Allokation	alokacja
@@ -8944,7 +8889,6 @@ Anerkennung	akceptacja
 Anfall	atak
 Angebot	oferta
 Angeklagter	oskarżony
-Angeklagter	zob. Angeklagte
 Angel	wędka
 Anglistik	anglistyka
 Anglizismus	anglicyzm
@@ -9093,7 +9037,6 @@ Araukarie	araukaria
 Arbeitsklima	atmosfera pracy
 Arbeitskraft	siła robocza
 Arbeitsloser	bezrobotny
-Arbeitsloser	zob. Arbeitslose
 Arbeitslosigkeit	bezrobocie
 Arbeitsplatz	miejsce pracy
 Arbeitszimmer	gabinet do pracy
@@ -9627,7 +9570,6 @@ Kranich	żuraw
 Seeschwalbe	rybitwa
 Schwalbe	jaskółka
 linker	lewy
-linker	zob. link
 Fluss-Seeschwalbe	Sterna hirundo
 Kiebitz	czajka
 Libyerin	Libijka
@@ -9775,9 +9717,7 @@ Besatzungsmacht	okupant
 Beschluss	postanowienie
 Beschuss	ostrzał
 Beschäftigte	zatrudniona
-Beschäftigte	zob. Beschäftigter
 Beschäftigter	zatrudniony
-Beschäftigter	zob. Beschäftigte
 Besenginster	żarnowiec miotlasty
 Besinnung	przytomność
 Besitzer	posiadacz
@@ -10137,7 +10077,6 @@ Detonation	detonacja
 Deutsche	niemiecki
 Deutsche	Niemka
 Deutscher	Niemiec
-Deutscher	zob. Deutsche
 Dextrose	dekstroza
 Dhaulagiri	Dhaulagiri
 Di	Dienstag → wtorek
@@ -10237,9 +10176,7 @@ Drei	trójka
 Dreizehenmöwe	Rissa tridactyla
 Dreschflegel	cep
 Drogenabhängiger	narkoman
-Drogenabhängiger	zob. Drogenabhängige
 Drogensüchtiger	narkoman
-Drogensüchtiger	zob. Drogensüchtige
 Droschke	dorożka
 fließend	płynący
 fließend	płynnie
@@ -10284,9 +10221,7 @@ reißen	drzeć
 Landstrich	obszar
 berichten	meldować
 Tote	zmarła
-Tote	zob. Toter
 Verletzte	ranna
-Verletzte	zob. Verletzter
 Erdrutsch	osuwisko
 verschütten	rozsypywać
 mehrere	wielu
@@ -10667,7 +10602,6 @@ Freihafen	porto-franco
 Freilichtbühne	teatr letni
 Freistoß	rzut wolny
 Fremder	obcy
-Fremder	zob. Fremde
 Fremdsprache	język obcy
 Fremdwort	wyraz obcy
 Frequenz	frekwencja
@@ -10764,7 +10698,6 @@ Geisel	zakładnik
 Geisterbahn	tunel strachu
 Geisterstunde	godzina duchów
 Geistlicher	duchowny
-Geistlicher	zob. Geistliche
 Geißel	bicz
 Geldbeutel	sakiewka
 Geldbörse	sakiewka
@@ -10798,7 +10731,6 @@ herabsinken	upadać
 versteinern	skamienieć
 Miene	mina
 Anwesende	obecna
-Anwesende	zob. Anwesender
 spüren	czuć
 erleben	przeżywać
 besondere	szczególny
@@ -10886,7 +10818,6 @@ restlich	pozostały
 vollstrecken	wykonywać
 dennoch	jednak
 Unschuldige	niewinna
-Unschuldige	zob. Unschuldiger
 unschuldig	niewinny
 Unschuld	niewinność
 schuldlos	niewinny
@@ -11573,7 +11504,6 @@ Keton	keton
 Keulen-Bärlapp	widłak goździsty
 Keyboard	keyboard
 Kibbuz	kibuc
-Kiemen	zob. Kieme ż
 Kieselstein	krzemień
 Kiew	Kijów
 Kilkenny	Kilkenny
@@ -11729,7 +11659,6 @@ Krankenpflege	pielęgniarstwo
 Krankenpfleger	pielęgniarz
 Krankenwagen	karetka pogotowia
 Kranker	chory
-Kranker	zob. Kranke
 Krankheitserreger	zarazek chorobotwórczy
 Kranz	wieniec
 Krawatte	krawat
@@ -11899,7 +11828,6 @@ Limousine	limuzyna
 Lineal	linijka
 Linguistik	lingwistyka
 Linke	lewa ręka
-Linke	zob. Linker
 Linkshänderin	leworęczna
 Lippe	warga
 Lippenlaut	głoska wargowa
@@ -12329,7 +12257,6 @@ Wisconsin	Wisconsin
 Ephraim	imię męskie
 OSI-Modell	model OSI
 Obdachloser	bezdomny
-Obdachloser	zob. Obdachlose
 Oberschlesien	Górny Śląsk
 Obersorbisch	górnołużycki
 Oberösterreich	Górna Austria
@@ -13329,7 +13256,6 @@ Tau	lina
 Tauber	gołąb
 Tauber	Tauber
 Tauber	głuchy
-Tauber	zob. Taube
 Taufbecken	chrzcielnica
 Taufstein	chrzcielnica
 Tausendgüldenkraut	Centaurium
@@ -13432,7 +13358,6 @@ Totenkopf	trupia czaszka
 Totenschädel	trupia czaszka
 Totentrompete	lejkowiec dęty
 Toter	zmarły
-Toter	zob. Tote
 Tracht	strój ludowy
 Tradition	tradycja
 Tragschrauber	wiatrakowiec
@@ -13622,9 +13547,7 @@ Verteuerung	drożenie
 Vertrauensfrage	wotum zaufania
 Verve	werwa
 Verwandte	krewna
-Verwandte	zob. Verwandter
 Verwandter	krewny
-Verwandter	zob. Verwandte
 Verwandtschaft	pokrewieństwo
 Vestalin	westalka
 Vettel	babsztyl
@@ -13713,7 +13636,6 @@ Weisheitszahn	ząb mądrości
 Weizen	Triticum
 Weißbuch	biała księga
 Weißer	biały
-Weißer	zob. Weiße
 Weißkopfruderente	sterniczka
 Weißrussin	Białorusinka
 Weißrussisch	białoruski
@@ -14394,19 +14316,13 @@ achtundneunzigjährig	dziewięćdziesięcioośmioletni
 neunundneunzigjährig	dziewięćdziesięciodziewięcioletni
 hundertjährig	stuletni
 Einjähriger	jednolatek
-Einjähriger	zob. Einjährige
 Zweijähriger	dwulatek
-Zweijähriger	zob. Zweijährige
 Dreijähriger	trzylatek
-Dreijähriger	zob. Dreijährige
 Vierjähriger	czterolatek
 Fünfjähriger	pięciolatek
 Sechsjähriger	sześciolatek
-Sechsjähriger	zob. Sechsjährige
 Siebenjähriger	siedmiolatek
-Siebenjähriger	zob. Siebenjährige
 Neunjähriger	dziewięciolatek
-Neunjähriger	zob. Neunjährige
 Zehnjähriger	dziesięciolatek
 Elfjähriger	jedenastolatek
 Zwölfjähriger	dwunastolatek
@@ -14428,7 +14344,6 @@ Siebenundzwanzigjähriger	dwudziestosiedmiolatek
 Achtundzwanzigjähriger	dwudziestoośmiolatek
 Neunundzwanzigjähriger	dwudziestodziewięciolatek
 Dreißigjähriger	trzydziestolatek
-Dreißigjähriger	zob. Dreißigjährige
 Einunddreißigjähriger	trzydziestojednolatek
 Zweiunddreißigjähriger	trzydziestodwulatek
 Dreiunddreißigjähriger	trzydziestotrzylatek
@@ -14499,62 +14414,34 @@ Siebenundneunzigjähriger	dziewięćdziesięciosiedmiolatek
 Achtundneunzigjähriger	dziewięćdziesięcioośmiolatek
 Neunundneunzigjähriger	dziewięćdziesięciodziewięciolatek
 Hundertjähriger	stulatek
-Hundertjähriger	zob. Hundertjährige
 Einjährige	jednolatka
-Einjährige	zob. Einjähriger
 Zweijährige	dwulatka
-Zweijährige	zob. Zweijähriger
 Dreijährige	trzylatka
-Dreijährige	zob. Dreijähriger
 Vierjährige	czterolatka
-Vierjährige	zob. Vierjähriger
 Fünfjährige	pięciolatka
 Sechsjährige	sześciolatka
-Sechsjährige	zob. Sechsjähriger
 Siebenjährige	siedmiolatka
-Siebenjährige	zob. Siebenjähriger
 Neunjährige	dziewięciolatka
-Neunjährige	zob. Neunjähriger
 Zehnjährige	dziesięciolatka
-Zehnjährige	zob. Zehnjähriger
 Elfjährige	jedenastolatka
-Elfjährige	zob. Elfjähriger
 Zwölfjährige	dwunastolatka
-Zwölfjährige	zob. Zwölfjähriger
 Dreizehnjährige	trzynastolatka
-Dreizehnjährige	zob. Dreizehnjähriger
 Vierzehnjährige	czternastolatka
-Vierzehnjährige	zob. Vierzehnjähriger
 Fünfzehnjährige	piętnastolatka
-Fünfzehnjährige	zob. Fünfzehnjähriger
 Sechzehnjährige	szesnastolatka
-Sechzehnjährige	zob. Sechzehnjähriger
 Siebzehnjährige	siedemnastolatka
-Siebzehnjährige	zob. Siebzehnjähriger
 Achtzehnjährige	osiemnastolatka
-Achtzehnjährige	zob. Achtzehnjähriger
 Neunzehnjährige	dziewiętnastolatka
-Neunzehnjährige	zob. Neunzehnjähriger
 Zwanzigjährige	dwudziestolatka
-Zwanzigjährige	zob. Zwanzigjähriger
 Einundzwanzigjährige	dwudziestojednolatka
-Einundzwanzigjährige	zob. Einundzwanzigjähriger
 Zweiundzwanzigjährige	dwudziestodwulatka
-Zweiundzwanzigjährige	zob. Zweiundzwanzigjähriger
 Dreiundzwanzigjährige	dwudziestotrzylatka
-Dreiundzwanzigjährige	zob. Dreiundzwanzigjähriger
 Vierundzwanzigjährige	dwudziestoczterolatka
-Vierundzwanzigjährige	zob. Vierundzwanzigjähriger
 Fünfundzwanzigjährige	dwudziestopięciolatka
-Fünfundzwanzigjährige	zob. Fünfundzwanzigjähriger
 Sechsundzwanzigjährige	dwudziestosześciolatka
-Sechsundzwanzigjährige	zob. Sechsundzwanzigjähriger
 Siebenundzwanzigjährige	dwudziestosiedmiolatka
-Siebenundzwanzigjährige	zob. Siebenundzwanzigjähriger
 Achtundzwanzigjährige	dwudziestoośmiolatka
-Achtundzwanzigjährige	zob. Achtundzwanzigjähriger
 Neunundzwanzigjährige	dwudziestodziewięciolatka
-Neunundzwanzigjährige	zob. Neunundzwanzigjähriger
 Dreißigjährige	trzydziestolatka
 Einunddreißigjährige	trzydziestojednolatka
 Zweiunddreißigjährige	trzydziestodwulatka
@@ -14566,24 +14453,15 @@ Siebenunddreißigjährige	trzydziestosiedmiolatka
 Achtunddreißigjährige	trzydziestoośmiolatka
 Neununddreißigjährige	trzydziestodziewięciolatka
 Vierzigjährige	czterdziestolatka
-Vierzigjährige	zob. Vierzigjähriger
 Einundvierzigjährige	czterdziestojednolatka
-Einundvierzigjährige	zob. Einundvierzigjähriger
 Zweiundvierzigjährige	czterdziestodwulatka
-Zweiundvierzigjährige	zob. Zweiundvierzigjähriger
 Dreiundvierzigjährige	czterdziestotrzylatka
-Dreiundvierzigjährige	zob. Dreiundvierzigjähriger
 Vierundvierzigjährige	czterdziestoczterolatka
-Vierundvierzigjährige	zob. Vierundvierzigjähriger
 Fünfundvierzigjährige	czterdziestopięciolatka
-Fünfundvierzigjährige	zob. Fünfundvierzigjähriger
 Sechsundvierzigjährige	czterdziestosześciolatka
-Sechsundvierzigjährige	zob. Sechsundvierzigjähriger
 Siebenundvierzigjährige	czterdziestosiedmiolatka
-Siebenundvierzigjährige	zob. Siebenundvierzigjähriger
 Achtundvierzigjährige	czterdziestoośmiolatka
 Neunundvierzigjährige	czterdziestodziewięciolatka
-Neunundvierzigjährige	zob. Neunundvierzigjähriger
 Fünfzigjährige	pięćdziesięciolatka
 Einundfünfzigjährige	pięćdziesięciojednolatka
 Zweiundfünfzigjährige	pięćdziesięciodwulatka
@@ -14595,25 +14473,15 @@ Siebenundfünfzigjährige	pięćdziesięciosiedmiolatka
 Achtundfünfzigjährige	pięćdziesięcioośmiolatka
 Neunundfünfzigjährige	pięćdziesięciodziewięciolatka
 Sechzigjährige	sześćdziesięciolatka
-Sechzigjährige	zob. Sechzigjähriger
 Einundsechzigjährige	sześćdziesięciojednolatka
-Einundsechzigjährige	zob. Einundsechzigjähriger
 Zweiundsechzigjährige	sześćdziesięciodwulatka
-Zweiundsechzigjährige	zob. Zweiundsechzigjähriger
 Dreiundsechzigjährige	sześćdziesięciotrzylatka
-Dreiundsechzigjährige	zob. Dreiundsechzigjähriger
 Vierundsechzigjährige	sześćdziesięcioczterolatka
-Vierundsechzigjährige	zob. Vierundsechzigjähriger
 Fünfundsechzigjährige	sześćdziesięciopięciolatka
-Fünfundsechzigjährige	zob. Fünfundsechzigjähriger
 Sechsundsechzigjährige	sześćdziesięciosześciolatka
-Sechsundsechzigjährige	zob. Sechsundsechzigjähriger
 Siebenundsechzigjährige	sześćdziesięciosiedmiolatka
-Siebenundsechzigjährige	zob. Siebenundsechzigjähriger
 Achtundsechzigjährige	sześćdziesięcioośmiolatka
-Achtundsechzigjährige	zob. Achtundsechzigjähriger
 Neunundsechzigjährige	sześćdziesięciodziewięciolatka
-Neunundsechzigjährige	zob. Neunundsechzigjähriger
 Siebzigjährige	siedemdziesięciolatka
 Einundsiebzigjährige	siedemdziesięciojednolatka
 Zweiundsiebzigjährige	siedemdziesięciodwulatka
@@ -14625,47 +14493,26 @@ Siebenundsiebzigjährige	siedemdziesięciosiedmiolatka
 Achtundsiebzigjährige	siedemdziesięcioośmiolatka
 Neunundsiebzigjährige	siedemdziesięciodziewięciolatka
 Achtzigjährige	osiemdziesięciolatka
-Achtzigjährige	zob. Achtzigjähriger
 Einundachtzigjährige	osiemdziesięciojednolatka
-Einundachtzigjährige	zob. Einundachtzigjähriger
 Zweiundachtzigjährige	osiemdziesięciodwulatka
-Zweiundachtzigjährige	zob. Zweiundachtzigjähriger
 Dreiundachtzigjährige	osiemdziesięciotrzylatka
-Dreiundachtzigjährige	zob. Dreiundachtzigjähriger
 Vierundachtzigjährige	osiemdziesięcioczterolatka
-Vierundachtzigjährige	zob. Vierundachtzigjähriger
 Fünfundachtzigjährige	osiemdziesięciopięciolatka
-Fünfundachtzigjährige	zob. Fünfundachtzigjähriger
 Sechsundachtzigjährige	osiemdziesięciosześciolatka
-Sechsundachtzigjährige	zob. Sechsundachtzigjähriger
 Siebenundachtzigjährige	osiemdziesięciosiedmiolatka
-Siebenundachtzigjährige	zob. Siebenundachtzigjähriger
 Achtundachtzigjährige	osiemdziesięcioośmiolatka
-Achtundachtzigjährige	zob. Achtundachtzigjähriger
 Neunundachtzigjährige	osiemdziesięciodziewięciolatka
-Neunundachtzigjährige	zob. Neunundachtzigjähriger
 Neunzigjährige	dziewięćdziesięciolatka
-Neunzigjährige	zob. Neunzigjähriger
 Einundneunzigjährige	dziewięćdziesięciojednolatka
-Einundneunzigjährige	zob. Einundneunzigjähriger
 Zweiundneunzigjährige	dziewięćdziesięciodwulatka
-Zweiundneunzigjährige	zob. Zweiundneunzigjähriger
 Dreiundneunzigjährige	dziewięćdziesięciotrzylatka
-Dreiundneunzigjährige	zob. Dreiundneunzigjähriger
 Vierundneunzigjährige	dziewięćdziesięcioczterolatka
-Vierundneunzigjährige	zob. Vierundneunzigjähriger
 Fünfundneunzigjährige	dziewięćdziesięciopięciolatka
-Fünfundneunzigjährige	zob. Fünfundneunzigjähriger
 Sechsundneunzigjährige	dziewięćdziesięciosześciolatka
-Sechsundneunzigjährige	zob. Sechsundneunzigjähriger
 Siebenundneunzigjährige	dziewięćdziesięciosiedmiolatka
-Siebenundneunzigjährige	zob. Siebenundneunzigjähriger
 Achtundneunzigjährige	dziewięćdziesięcioośmiolatka
-Achtundneunzigjährige	zob. Achtundneunzigjähriger
 Neunundneunzigjährige	dziewięćdziesięciodziewięciolatka
-Neunundneunzigjährige	zob. Neunundneunzigjähriger
 Hundertjährige	stulatka
-Hundertjährige	zob. Hundertjähriger
 überreden	namawiać
 Gesundheitsversorgung	opieka medyczna
 Personennahverkehr	lokalny transport pasażerski
@@ -15513,7 +15360,6 @@ immerhin	jak by nie było
 Demonstration	demonstracja
 betonen	podkreślać
 Delphine	Delphinidae
-Delphine	zob. Delfin
 Delphine	imię żeńskie
 Enos	imię męskie
 Extremadura	Estremadura
@@ -15938,7 +15784,6 @@ dunkelgelb	ciemnożółty
 dunkelgelb	ciemnożółty
 Sack	wór
 Belagerung	oblężenie
-Delphin	zob. Delfin
 Sammlerin	kolekcjonerka
 Waldhorn	waltornia
 Dorn	cierń
@@ -16193,7 +16038,6 @@ Auswahl	wybór
 Befreiung	uwalnianie
 Beifall	oklaski
 Bekannte	znajoma
-Bekannte	zob. Bekannter
 Berater	doradca
 Beschäftigung	zatrudnienie
 Biochemie	biochemia
@@ -16405,7 +16249,6 @@ Aberglauben	zabobon
 Abzeichen	odznaka
 Agenda	agenda
 Angehörige	krewna
-Angehörige	zob. Angehöriger
 Angelhaken	haczyk wędkarski
 Angestellter	pracownik
 Angestellter	pracownica
@@ -16447,7 +16290,6 @@ Erdmännchen	Suricata suricatta
 Ernting	sierpień
 Ernährung	odżywianie
 Erwachsener	dorosły
-Erwachsener	zob. Erwachsene
 Erweiterung	powiększanie
 Espe	Populus tremula
 Etage	piętro
@@ -16825,7 +16667,6 @@ Geschwür	wrzód
 Gewölbe	sklepienie
 Gläubiger	wierzyciel
 Gläubiger	wierny
-Gläubiger	zob. Gläubige
 Grafschaft	hrabstwo
 Granit	granit
 Grauen	zgroza
@@ -17002,7 +16843,6 @@ Dortmund	Dortmund
 Solingen	Solingen
 altmodisch	staromodny
 begründen	uzasadniać
-beissen	zob. beißen
 besorgen	załatwiać
 durchsichtig	przezroczysty
 durchsichtig	przejrzyście
@@ -17155,7 +16995,6 @@ verziehen	wybaczać
 Nasenbluten	krwawienie z nosa
 Nichtraucher	niepalący
 Obdachlose	bezdomna
-Obdachlose	zob. Obdachloser
 Pfosten	słupek
 Piktogramm	piktogram
 Plattdeutsch	dolnoniemiecki
@@ -17474,7 +17313,6 @@ Begonie	Begonia
 Behauptung	twierdzenie
 Beilage	dodatek
 Bekannter	znajomy
-Bekannter	zob. Bekannte
 Belag	obłożenie
 Benachrichtigung	zawiadomienie
 Benennung	nazwanie
@@ -17573,7 +17411,6 @@ Erdbeerbaum	Arbutus
 Erdboden	ziemia
 Erregung	wzbudzenie
 Erwachsene	dorosła
-Erwachsene	zob. Erwachsener
 Essenz	esencja
 Fahrgast	pasażer
 Farnkraut	paprotnik
@@ -17953,7 +17790,6 @@ Determinante	derminanta
 Diakon	diakon
 Dicke	grubość
 Dicke	gruba
-Dicke	zob. Dicker
 Diener	sługa
 Dienstmädchen	służąca
 Dieter	imię męskie
@@ -18022,7 +17858,6 @@ Front	front
 Frühgeburt	wcześniactwo
 Funktionalität	funkcjonalność
 Fusion	fuzja
-Fuss	zob. Fuß
 Fußballer	piłkarz
 Fußweg	droga dla pieszych
 Förster	leśniczy
@@ -18328,7 +18163,6 @@ Schlacke	żużel
 Schlagzeug	perkusja
 Schleier	woalka
 Schleim	śluz
-Schloß	zob. Schloss
 Schläger	rakieta
 Schmuggler	przemytnik
 Schnitzel	sznycel
@@ -18375,7 +18209,6 @@ einzelsträngig	jednoniciowy
 Steine	kamień
 Steine	Ścinawka
 Stempel	stempel
-Stengel	zob. Stängel
 Stigma	stygmat
 Stipendium	stypendium
 Stress	stres
@@ -18651,7 +18484,6 @@ Austriazismus	austriacyzm
 heucheln	udawać
 heuchlerisch	obłudny
 heulen	wyć
-häßlich	zob. hässlich
 impfen	szczepić
 implementieren	implementier|en
 improvisieren	improwizować
@@ -18799,7 +18631,6 @@ weshalb	z jakiego powodu?
 weshalb	z jakiego powodu
 weswegen	z jakiego powodu?
 weswegen	z jakiego powodu
-wieviel	zob. wie viel
 windig	wietrzny
 wirr	poplątany
 wohlhabend	majętny
@@ -18821,9 +18652,7 @@ Abc-Buch	elementarz
 Abenteuerlust	żądza przygód
 Abfälle	odpad
 Abgeordnete	posłanka
-Abgeordnete	zob. Abgeordneter
 Abgeordneter	poseł
-Abgeordneter	zob. Abgeordnete
 Abholzung	wyrąb
 Abiogenese	abiogeneza
 Abirrung	zejście z drogi
@@ -18833,14 +18662,12 @@ Abs.	Absender → nadawca
 Abscheulichkeit	obrzydliwość
 Abschlag	obniżka ceny
 Abstufung	zakwalifikowanie o stopień niżej
-Abszeß	zob. Abszess
 Abyssus	otchłań
 Abänderungsantrag	wniosek o zrobienie poprawek
 Acetylsalicylsäure	kwas acetylosalicylowy
 Achteck	ośmiokąt
 Achter	ósemka
 Achter	ósmy
-Achter	zob. Achte
 Achtsamkeit	uwaga
 ähm	no
 somalisch	somalijski
@@ -19272,7 +19099,6 @@ Abschrift	odpis
 Abtritt	ustąpienie
 Ackerland	ziemia uprawna
 Allgemeinbildung	wiedza ogólna
-Amboß	zob. Amboss
 Angeberei	pozerstwo
 Anordnung	zarządzenie
 Anspannung	napięcie
@@ -19499,7 +19325,6 @@ Fundament	fundament
 Fundamentalismus	fundamentalizm
 Furche	bruzda
 Furz	pierdnięcie
-Fussball	zob. Fußball
 Fußabdruck	odcisk stopy
 Fußknöchel	kostka
 Fälle	wypadek
@@ -19521,7 +19346,6 @@ Geisteswissenschaft	nauki humanistyczne i społeczne
 Gelassenheit	spokój
 Gelatine	żelatyna
 Geliebte	kochanka
-Geliebte	zob. Geliebter
 Gemüsesuppe	zupa jarzynowa
 Generalprobe	próba generalna
 Generalsekretär	sekretarz generalny
@@ -19533,7 +19357,7 @@ Georgierin	Gruzinka
 Gesamtschule	zespół szkół ponadpodstawowych
 Geschirrspüler	zmywarka
 Geschlechtswort	rodzajnik
-Geschoß	zob. Geschoss
+Geschoß	piętro
 Geschöpf	stworzenie
 Geschütz	działo
 Gesetzgeber	prawodawca
@@ -19617,7 +19441,6 @@ Höflichkeit	uprzejmość
 Hüne	olbrzym
 Idealist	idealista
 Ihr	Pana
-Ihr	zob. Sie
 Ihrer	Pana
 Ihrer	Pani
 Image	image
@@ -19637,7 +19460,6 @@ Insektizid	insektycyd
 Inselstaat	państwo wyspiarskie
 Insulaner	wyspiarz
 Intellektuelle	intelektualistka
-Intellektuelle	zob. Intellektueller
 Intelligenzquotient	iloraz inteligencji
 Interaktion	interakcja
 Internat	internat
@@ -19875,7 +19697,6 @@ Freiheitsstrafe	kara pozbawienia wolności
 Freilassung	uwolnienie
 Fremde	obczyzna
 Fremde	nieznajoma
-Fremde	zob. Fremder
 Friseurin	fryzjerka
 Frondienst	pańszczyzna
 Fäden	nić
@@ -19894,7 +19715,6 @@ Hasen	Leporidae
 Hasen	zając
 Hauptstädte	stolica
 Heilige	święta
-Heilige	zob. Heiliger
 Hochzeitsreise	podróż poślubna
 Höhlen	żłobienie
 Höhlen	jama
@@ -20016,7 +19836,6 @@ Kur	kuracja
 Kurie	kuria
 Kutscher	kuczer
 Kuvert	koperta
-Kuß	zob. Kuss
 Kämpfe	walka
 Kästen	skrzynka
 Köchin	kucharka
@@ -20238,7 +20057,7 @@ Referenz	referencja
 Regentropfen	kropla deszczu
 Regenwasser	deszczówka
 Reiche	bogata
-Reiche	zob. Reicher
+Reiche	Rzesza
 Reinigung	czyszczenie
 Reklamation	reklamacja
 Rekrut	rekrut
@@ -20377,7 +20196,6 @@ Tauben	Columbidae
 Tausendstel	tysięczna
 Tees	Tees
 Teilchenbeschleuniger	akcelerator cząstek
-Telephon	zob. Telefon
 Terrorist	terrorysta
 Testosteron	testosteron
 Tiefdruckgebiet	obszar niżowy
@@ -20423,7 +20241,6 @@ Vergiftung	zatrucie
 Verhältniswort	przyimek
 Verkleidung	przebranie
 Verlobte	narzeczona
-Verlobte	zob. Verlobter
 Vermächtnis	dziedzictwo
 Verschluss	zamknięcie
 Verstärker	wzmacniacz
@@ -20457,7 +20274,6 @@ Weinbeere	winogrono
 Weingeist	spirytus
 Weinstube	winiarnia
 Weiße	biała
-Weiße	zob. Weißer
 Weißstorch	Ciconia ciconia
 Weltreise	podróż dookoła świata
 Werner	imię męskie Werner
@@ -20744,7 +20560,6 @@ hinein	do wewnątrz
 hinlegen	położyć
 hängend	wieszać
 hölzern	drewniany
-ihre	zob. ihr
 inspizieren	przeprowadzać inspekcję
 jaulen	skomleć
 jedes	każde
@@ -20808,7 +20623,6 @@ Ameisen	Formicidae
 Ameisen	mrówka
 Amtszeit	okres pełnienia urzędu
 Angehöriger	krewny
-Angehöriger	zob. Angehörige
 Antibiotika	antybiotyk
 Aufteilung	podział
 Nadia	imię żeńskie
@@ -20828,7 +20642,6 @@ Betreff	temat
 Blitzlicht	flesz
 Borsäure	kwas borowy
 Boxer	bokser
-Buchs	zob. Buch
 Bundesstaat	federacja
 Bürsten	szczotkowanie
 Bürsten	szczotka
@@ -20919,9 +20732,7 @@ Garderobe	garderoba
 Gasmaske	maska przeciwgazowa
 Gebilde	twór
 Gefangene	więźniarka
-Gefangene	zob. Gefangener
 Gefangener	więzień
-Gefangener	zob. Gefangene
 Gehege	wybieg dla zwierząt
 Gehälter	zawartość
 Gelbsucht	żółtaczka
@@ -20962,7 +20773,6 @@ Hühnerstall	kurnik
 Innenstadt	śródmieście
 Inspiration	inspiracja
 Jugendlicher	młodociany
-Jugendlicher	zob. Jugendliche
 Kanten	piętka
 Kanten	stawianie kantem
 Kanten	kant
@@ -21344,7 +21154,6 @@ punktieren	punktować
 quatschen	paplać
 quietschen	piszczeć
 ramponieren	niszczyć
-rauh	zob. rau
 rebellieren	buntować się
 recherchieren	poszukiwać
 rechtschaffen	prawy
@@ -21421,7 +21230,6 @@ triefen	ociekać
 tropfen	kropić
 trübe	mętny
 trüben	mącić
-trüben	zob. trübe
 tunesisch	tunezyjski
 tätig	czynny
 töricht	niemądry
@@ -21621,7 +21429,6 @@ Kohlendioxid	dwutlenek węgla
 Kompanie	kompania
 Kopula	kopulacja
 Kranke	chora
-Kranke	zob. Kranker
 Kult	kult
 Kundschaft	klientela
 Lazarett	lazaret
@@ -21826,7 +21633,6 @@ Adaption	adaptacja
 Adlerauge	sokole oko
 Adlerhorst	orle gniazdo
 Adlige	szlachcianka
-Adlige	zob. Adliger
 Afrika-Eurasien	Afroeurazja
 Aggressor	agresor
 Agnat	agnat
@@ -21914,7 +21720,6 @@ Hundert	sto
 Angriffsfläche	pole ataku
 stier	tępy
 Freiwillige	wolontariuszka
-Freiwillige	zob. Freiwilliger
 usuell	uzualny
 nähren	żywić
 futtern	wcinać
@@ -22017,14 +21822,12 @@ wärmen	grzać
 überwältigen	pokonywać
 -en	ć
 Aalbeere	czarna porzeczka
-Abschluß	zob. Abschluss
 Adenin	adenina
 Agens	agent
 Akteur	aktor
 Alkoholvergiftung	zatrucie alkoholem
 Allgemeinwissen	wiedza ogólna
 Alliierte	aliantka
-Alliierte	zob. Alliierter
 Alp	zmora
 Alp	pastwisko górskie
 Altbau	stare budownictwo
@@ -22071,7 +21874,6 @@ Schotter	żwir
 dringlich	nagły
 zerstörerisch	niszczycielski
 Gewährleistung	gwarancja
-Naß	zob. Nass
 Aluminiumfolie	folia aluminiowa
 Amin	amina
 Amphitheater	amfiteatr
@@ -22079,7 +21881,6 @@ Andrang	tłok
 Androide	android
 Anfragen	zapytanie
 Anfragen	zapytanie ofertowe
-Anfälle	zob. Anfall
 Anführerin	przywódczyni
 Angelschnur	żyłka wędkarska
 Angleichung	wyrównywanie
@@ -22088,7 +21889,6 @@ Anhängsel	przywieszka
 Anhäufung	nagromadzenie
 Anilingus	anilingus
 Ankerplatz	kotwicowisko
-Anlaß	zob. Anlass
 Anrede	tytuł
 Ansage	zapowiedź
 Anschaffung	nabytek
@@ -22365,7 +22165,7 @@ Zombie	zombie
 parasitär	pasożytniczy
 parasitär	pasożytniczo
 Arme	biedna
-Arme	zob. Armer
+Arme	ramię
 verjagen	przepędzać
 Autohändler	dealer samochodowy
 Autoindustrie	przemysł samochodowy
@@ -22394,7 +22194,6 @@ Baukunst	sztuka budowlana
 Baustil	styl architektoniczny
 Beamer	projektor komputerowy
 Beauftragter	pełnomocnik
-Beauftragter	zob. Beauftragte
 Bedenkzeit	czas do namysłu
 Beduine	Beduin
 Beeinflussung	wpływ
@@ -22475,7 +22274,6 @@ bewirten	ugaszczać
 bezüglich	odnośnie
 bezüglich	odnośny
 blauen	stawać się niebieskim
-blauen	zob. blau
 derjenige	tenże
 eigenartig	szczególny
 flussaufwärts	w górę rzeki
@@ -22539,13 +22337,11 @@ misstrauisch	podejrzliwy
 misstrauisch	podejrzliwie
 mithin	zatem
 nachschlagen	poszukiwać
-naß	zob. nass
 niedergeschlagen	załamany
 niedergeschlagen	powalić
 potenziell	potencjalny
 schweigsam	milczący
 schönen	oczyszczać
-schönen	zob. schön
 spaßig	zabawny
 starren	wpatrywać się
 staunen	dziwić się
@@ -22596,7 +22392,6 @@ Brummen	mamrotanie
 hinausschieben	wysuwać
 Hauptschlagader	tętnica główna
 Verdächtiger	podejrzany
-Verdächtiger	zob. Verdächtige
 Geistlichkeit	duchowieństwo
 anwendbar	odpowiedni
 scheffeln	gromadzić
@@ -22657,7 +22452,6 @@ espressivo	espressivo
 Seltenheit	rzadkość
 beschlagnahmen	zajmować
 Geheimhaltung	trzymanie wtajemnicy
-Muskatnuß	zob. Muskatnuss
 Scharfschütze	strzelec wyborowy
 flächenmäßig	pod względem powierzchni
 Elma	imię żeńskie
@@ -23170,7 +22964,6 @@ nachweisen	dowodzić
 nochmals	jeszcze raz
 närrisch	dziwaczny
 nötigen	zmuszać
-nötigen	zob. nötig
 oszillieren	oscylować
 parlieren	gawędzić
 pinkeln	sikać
@@ -23278,7 +23071,6 @@ Eignung	przydatność
 Einberufung	powołanie
 Eindrücke	wrażenie
 Einfamilienhaus	dom jednorodzinny
-Einfluß	zob. Einfluss
 Einklang	współbrzmienie
 Einkristall	monokryształ
 Einkäufe	zakup
@@ -23378,7 +23170,6 @@ Falz	falc
 Familienmitglied	członek rodziny
 Farad	farad
 Fauteuil	fotel
-Faß	zob. Fass
 Federhalter	obsadka
 Federn	pióro
 Federn	sprężynowanie
@@ -23579,12 +23370,10 @@ Gelbfieber	żółta febra
 Geldbuße	grzywna
 Geldmenge	podaż pieniądza
 Geliebter	kochanek
-Geliebter	zob. Geliebte
 Gelöbnis	przysięga
 Gemeinheit	podłość
 Gemeinsprache	język ogólny
 Gemetzel	rzeź
-Gemse	zob. Gämse
 Gemüsebeet	grządka warzywna
 Bestätigungsvermerk	opinia
 Fischfresser	rybożerca
@@ -23625,7 +23414,6 @@ Fällen	ścinanie
 Färbung	farbowanie
 Füllfeder	pióro do pisania
 Fünftel	piąta część
-Füsse	zob. Fuß
 Gag	gag
 Galizisch	galisyjski
 Galosche	kalosz
@@ -23654,7 +23442,6 @@ Gerümpel	zbieranina rupieci
 Geschlechtskrankheit	choroba weneryczna
 Geschwader	skrzydło
 Geschworene	przysięgła
-Geschworene	zob. Geschworener
 Geschäftsjahr	rok obrotowy
 Gesellschafter	wspólnik
 Gesellschaftsspiel	gra towarzyska
@@ -23869,7 +23656,6 @@ Heiden	poganin
 Heiden	wsch. gryka
 Heiler	uzdrowiciel
 Heiliger	święty
-Heiliger	zob. Heilige
 Heilkraut	zioło lecznicze
 Heimspiel	mecz u siebie
 Hellene	Hellen
@@ -23938,15 +23724,12 @@ Erbschaftssteuererklärung	spadkowe oświadczenie podatkowe
 Erbschaftssteuergesetz	ustawa o podatku spadkowym
 Nachlassverbindlichkeit	zobowiązanie spadkowe
 Empfangsbevollmächtigter	pełnomocnik dla doręczeń
-Empfangsbevollmächtigter	zob. Empfangsbevollmächtigte
 Artikelwort	przedimek
 Verbeugung	pokłon
 Verknüpfung	połączenie
 Verurteilung	skazywanie
 Vorsitzende	prezes
-Vorsitzende	zob. Vorsitzender
 Vorsitzender	prezes
-Vorsitzender	zob. Vorsitzende
 Vorstellungskraft	wyobraźnia
 Wahlkreis	okręg wyborczy
 Wartung	utrzymanie i konserwacja
@@ -24018,7 +23801,6 @@ Inspektion	inspekcja
 Installation	instalacja
 Instanz	instancja
 Irre	wariatka
-Irre	zob. Irrer
 Irre	wariactwo
 Joker	joker
 Journal	dziennik
@@ -24037,7 +23819,6 @@ Kopfgeld	premia za schwytanie przestępcy
 Korona	korona słoneczna
 Korps	korpus
 Krimineller	kryminalista
-Krimineller	zob. Kriminelle
 Körperschaft	korporacja
 Ladegerät	ładowarka
 Lasche	nakładka
@@ -24162,7 +23943,7 @@ Rendite	zysk
 Reservat	rezerwat
 Ressort	resort
 Rotbuche	Fagus sylvatica
-Roß	zob. Ross
+Roß	plaster pszczeli
 Rufnummer	numer telefonu
 Rutsch	obsunięcie
 Rutschen	ślizganie
@@ -24196,12 +23977,10 @@ Schutzblech	blacha ochronna
 Schutzstaffel	oddział szturmowy
 Schwarzarbeit	praca na czarno
 Schwarze	czarna
-Schwarze	zob. Schwarzer
 Schwere	ciężkość
 Schärpe	szarfa
 Schöne	piękno
 Schöne	piękna
-Schöne	zob. Schöner
 Schöpfkelle	chochla
 Sehen	widzenie
 Sehnen	ścięgno
@@ -24267,7 +24046,6 @@ Wichser	masturbator
 antun	czynić
 Süße	słodycz
 Süße	słodka
-Süße	zob. Süßer
 westslawisch	zachodniosłowiański
 Unterbegriff	hiponim
 blassrosa	bladoróżowy
@@ -24419,7 +24197,6 @@ Fertigung	produkcja
 Frisör	fryzjer
 Füllhalter	obsadka pióra
 Füllung	wypełnienie
-Genuß	zob. Genuss
 Geschäftsstelle	filia
 Honigbiene	Apis mellifera
 Hölzer	drewno
@@ -24460,10 +24237,8 @@ Ochsen	Ochsen
 Okkupation	okupacja
 Pfleger	opiekun
 Plädoyer	mowa
-Prozeß	zob. Prozess
 Quantum	kwantum
 Residenz	rezydencja
-Rolladen	zob. Rollladen
 Rubel	rubel
 Schmirgelpapier	papier ścierny
 Schwindsucht	suchoty
@@ -24590,7 +24365,6 @@ bescheuert	głupi
 besteuern	opodatkowywać
 betten	kłaść
 bewilligen	zezwalać
-bewußt	zob. bewusst
 bezaubernd	czarujący
 bezaubernd	oczarowywać
 blöde	głupkowaty
@@ -24689,7 +24463,6 @@ harnen	oddawać mocz
 hecken	rozmnażać się
 hehr	wzniosły
 heimisch	rodzimy
-heiss	zob. heiß
 herausstellen	wystawiać
 hieven	dźwignąć
 hinterlegen	deponować
@@ -25087,7 +24860,6 @@ Photographie	fotografia
 Rabatte	rabata
 Reduktion	redukcja
 Reisende	podróżna
-Reisende	zob. Reisender
 Schließung	zamknięcie
 Stadtmauer	mury miejskie
 Tierschutz	ochrona zwierząt
@@ -25139,7 +24911,6 @@ Aerophilatelie	aerofilatelistyka
 Boom	boom
 Öhr	oczko
 Überflutung	zalewanie
-Überfluß	zob. Überfluss
 ächzen	jęczeć
 überblicken	ogarniać
 überlegt	przemyślany
@@ -25272,7 +25043,6 @@ Basilienkraut	bazylia
 Baske	Bask
 Baumaterial	materiał budowlany
 Baummarder	Martes martes
-Baß	zob. Bass
 Bebauung	zabudowa
 Beefsteak	befsztyk
 Befürchtung	obawa
@@ -25328,7 +25098,6 @@ Obstsalat	sałatka owocowa
 Pulsader	tętnica
 Reduzierung	redukcja
 Reisender	podróżny
-Reisender	zob. Reisende
 Rückblick	spojrzenie wstecz
 Selbständigkeit	samodzielność
 Sexspielzeug	zabawka erotyczna
@@ -25401,7 +25170,6 @@ Eigenvektor	wektor własny
 Einbildungskraft	wyobraźnia
 Einer	ostatnia cyfra liczby
 Eingeborene	tubylczyni
-Eingeborene	zob. Eingeborener
 Einschlag	uderzenie
 Einstieg	wejście
 Eiskasten	lodówka
@@ -25451,7 +25219,6 @@ Darmflora	flora bakteryjna jelit
 Darstellerin	odtwórczyni
 Datensatz	zdanie
 Delegierte	delegatka
-Delegierte	zob. Delegierter
 Dendrochronologie	dendrochronologia
 Dermatitis	zapalenie skóry
 Despotismus	despotyzm
@@ -25565,7 +25332,6 @@ Grappa	grappa
 Gratulant	gratulant
 Greifen	chwytanie
 Große	wielka
-Große	zob. Großer
 Grundbesitz	posiadłość ziemska
 Grüßen	pozdrawianie
 Gästebuch	księga gości
@@ -25631,9 +25397,7 @@ Homologie	homologia
 Homomorphismus	homomorfizm
 Homophonie	homofonia
 Homosexuelle	homoseksualistka
-Homosexuelle	zob. Homosexueller
 Homosexueller	homoseksualista
-Homosexueller	zob. Homosexuelle
 Honigmelone	melon miodowy
 Honigmond	miodowy miesiąc
 Horror	zgroza
@@ -25695,7 +25459,6 @@ Ratschlag	rada
 Reaktanz	reaktancja
 Regler	regulator
 Rentnerin	emerytka
-Riß	zob. Riss
 Rogen	ikra
 Romanik	romanizm
 Ruderboot	łódź wiosłowa
@@ -25780,7 +25543,6 @@ Inquisitor	inkwizytor
 Insektenkunde	owadoznawstwo
 Inserent	ogłoszeniodawca
 Intellektueller	intelektualista
-Intellektueller	zob. Intellektuelle
 Intension	intensja
 Interrupt	przerwanie
 Introjektion	introjekcja
@@ -25861,7 +25623,6 @@ Apfelschorle	szprycer jabłkowy
 Arsenal	arsenał
 Aufstrich	masa do smarowania
 Augenschein	pozór
-Ausschuß	zob. Ausschuss
 Ausstieg	wysiadanie
 Außenbordmotor	silnik zaburtowy
 Barke	łódź
@@ -25902,7 +25663,7 @@ Eidotter	żółtko
 Eilzug	pociąg przyspieszony
 Einblick	wgląd
 Einweihung	otwarcie
-Erdgeschoß	zob. Erdgeschoss
+Erdgeschoß	parter
 Erhaltung	utrzymanie
 Erscheinungsbild	wizerunek
 Esstisch	stół jadalny
@@ -26030,7 +25791,6 @@ Keuschheit	czystość
 Kidnapper	kidnaper
 Kiepe	duży kosz wiklinowy
 Vertrauter	zaufany
-Vertrauter	zob. Vertraute
 Seelenklempner	psycholog
 überbetrieblich	ponadzakładowy
 gesichert	zabezpieczony
@@ -26219,7 +25979,6 @@ Dateiname	nazwa pliku
 Direktion	dyrekcja
 Doppeldecker	dwupłat
 Drehbücher	scenariusz
-Edelweiss	zob. Edelweiß
 Ehren	honorowanie
 Ehren	honor
 Einmarsch	wkroczenie
@@ -26250,7 +26009,6 @@ Kornfeld	łan zboża
 Kreuzweg	droga krzyżowa
 Krickente	Anas crecca
 Kriegsgefangener	jeniec wojenny
-Kriegsgefangener	zob. Kriegsgefangene
 Kriminalpolizei	policja kryminalna
 Krimtatarisch	krymskotatarski
 Kristallographie	krystalografia
@@ -26282,9 +26040,7 @@ Körpergeruch	zapach ciała
 voranschreitend	posuwać się naprzód
 voranschreitend	postępujący
 Zugezogene	nowa mieszkanka
-Zugezogene	zob. Zugezogener
 Zugezogener	nowy mieszkaniec
-Zugezogener	zob. Zugezogene
 Spezifik	specyfika
 Allergologie	alergologia
 Bewerbungsverfahren	ubieganie się
@@ -26413,7 +26169,6 @@ Luzern	Lucerna
 verworren	poplątany
 versteuern	opodatkowywać
 Letzte	ostatnia
-Letzte	zob. Letzter
 Libido	libido
 Lichtquelle	źródło światła
 Lieben	kochanie
@@ -26509,9 +26264,7 @@ Verhinderung	zapobieganie
 Vorgabe	wytyczna
 ggf.	gegebenenfalls → w razie potrzeby
 Auszubildender	praktykant
-Auszubildender	zob. Auszubildende
 Auszubildende	praktykantka
-Auszubildende	zob. Auszubildender
 Kumpan	kompan
 Gesundheitsbehörde	urząd zdrowia
 Azubi	praktykant
@@ -26714,7 +26467,6 @@ Fertilität	płodność
 Windung	zakole
 aufständisch	powstańczy
 Aufständische	powstaniec
-Aufständische	zob. Aufständischer
 Capecitabin	kapecytabina
 Amateurliga	liga amatorska
 unbeschränkt	nieograniczony
@@ -27065,13 +26817,9 @@ Schönheitskönigin	miss piękności
 Thailänderin	Tajka
 Theologin	teolog
 Verletzter	ranny
-Verletzter	zob. Verletzte
 Behinderter	niepełnosprawny
-Behinderter	zob. Behinderte
 Vorgesetzter	przełożony
-Vorgesetzter	zob. Vorgesetzte
 Vorgesetzte	przełożona
-Vorgesetzte	zob. Vorgesetzter
 Propst	prepozyt
 Propädeutik	propedeutyka
 Prosodie	prozodia
@@ -27095,7 +26843,6 @@ Radau	Radau
 Radiator	radiator
 Radien	promień
 Radikale	radykał
-Radikale	zob. Radikaler
 Ramsch	tandeta
 Rappe	kary
 Rassel	grzechotka
@@ -27329,7 +27076,6 @@ Schlamperei	zła robota
 Schlaufe	pętla
 Schleifpapier	papier ścierny
 Schleudern	wirowanie
-Schluß	zob. Schluss
 Schläfchen	drzemka
 Schläuche	wąż
 Schlüsse	koniec
@@ -27371,7 +27117,6 @@ Schwachstelle	słaba strona
 Schwangere	ciężarna
 Schwangerschaftstest	test ciążowy
 Schwarzer	czarny
-Schwarzer	zob. Schwarze
 Schwarzhandel	nielegalny handel
 Schweinehund	drań
 Schweinerei	świństwo
@@ -27383,7 +27128,6 @@ Schwerwasserreaktor	reaktor ciężkowodny
 Schwinge	skrzydło
 Schwippschwager	szwagier
 Schwule	lesbijka
-Schwule	zob. Schwuler
 Schwämme	gąbka
 Schwämme	Porifera
 Schwärme	rój
@@ -27557,10 +27301,8 @@ Spleen	dziwactwo
 Spore	spora
 Sprachlehre	gramatyka
 Sprachschule	szkoła językowa
-Sprößling	zob. Sprössling
 Spund	czop
 Staatsangehörige	obywatelka kraju
-Staatsangehörige	zob. Staatsangehöriger
 Staatsanwälte	prokurator
 Staatsexamen	egzamin państwowy
 Staatspräsident	prezydent państwa
@@ -27608,7 +27350,6 @@ Konditionalsatz	zdanie warunkowe
 Bedingungssatz	zdanie warunkowe
 exprimieren	wyciskać
 Sachverständige	rzeczoznawca
-Sachverständige	zob. Sachverständiger
 ausdrucken	wydrukować
 gewissermaßen	w pewnym sensie
 hyalin	szklisty
@@ -27774,8 +27515,6 @@ Stoßstange	zderzak
 Strafraum	pole karne
 Strafrecht	prawo karne
 Strapaze	wysiłek
-Strasse	zob. Straße
-Strauss	zob. Strauß
 Strecken	odcinek drogi
 Strecken	wyciąganie
 Streichholzschachtel	pudełko zapałek
@@ -28172,7 +27911,6 @@ Fristen	biedowanie
 Funker	operator radiowy
 Furnier	fornir
 Gelehrte	uczona
-Gelehrte	zob. Gelehrter
 Gepäckstück	bagaż
 Gerichtsmedizin	medycyna sądowa
 Glycerin	gliceryna
@@ -28357,7 +28095,6 @@ Zentralasien	Azja Centralna
 Zentren	centrum
 Zielgruppe	grupa docelowa
 Zierrat	ozdoba
-Zierat	zob. Zierrat
 Zinken	cynk
 Zivilschutz	ochrona cywilna
 Zufälle	przypadek
@@ -28676,8 +28413,6 @@ Gehorsamkeit	posłuszeństwo
 Genius	geniusz
 Giftstoff	substancja toksyczna
 Gläubige	wierna
-Gläubige	zob. Gläubiger
-Grossvater	zob. Großvater
 Gründling	Gobio gobio
 Gänserich	gąsior
 Hafenstädte	miasto portowe
@@ -28870,7 +28605,6 @@ ergebnislos	bezowocny
 erregt	podniecony
 erregt	wzbudzać
 explizieren	eksplikować
-fliessen	zob. fließen
 flunkern	fantazjować
 gebeugt	zginać
 beifällig	przychylny
@@ -29151,7 +28885,6 @@ Weisel	matka u pszczół miodnych lub mrówek
 Drohnenmütterchen	trutówka
 weisellos	bezmateczny
 Fron	pańszczyzna
-Greuel	zob. Gräuel
 Kurpfuscher	znachor
 Kurpfuscherei	znachorstwo
 kurpfuschen	zajmować się znachorstwem
@@ -29464,7 +29197,6 @@ Animation	animacja
 ergonomisch	ergonomiczny
 Abbrüche	przerwanie
 Abdeckplane	plandeka
-Abriß	zob. Abriss
 Absetzung	dymisja
 Abstellgleis	tor postojowy
 Abstellraum	pomieszczenie gospodarcze
@@ -29562,7 +29294,6 @@ Münzstätte	mennica
 Petronilla	imię żeńskie
 fortpflanzen	rozmnażać
 Überlebende	ocalała
-Überlebende	zob. Überlebender
 hantieren	majstrować
 klirren	brzękać
 pedantisch	pedantyczny
@@ -30062,7 +29793,6 @@ diebisch	złodziejski
 diebisch	skrycie
 Kehlkopfentzündung	zapalenie krtani
 Halbwüchsiger	podrostek
-Halbwüchsiger	zob. Halbwüchsige
 Öllampe	lampka oliwna
 Arbeitsgruppe	grupa robocza
 Baugruppe	podzespół
@@ -30398,7 +30128,6 @@ Admiralität	admiralicja
 Mütter	matka
 stürmen	wiać
 Stumme	niema
-Stumme	zob. Stummer
 verstummen	umilknąć
 Überdruck	nadciśnienie
 Bischöfin	biskup
@@ -30430,7 +30159,6 @@ Antragstellung	złożenie wniosku
 Erbsensuppe	zupa grochowa
 Akkordeonspieler	akordeonista
 Freiwilliger	ochotnik
-Freiwilliger	zob. Freiwillige
 Cybernaut	cybernauta
 Akkordeonistin	akordeonistka
 Halbedelstein	kamień półszlachetny
@@ -30600,7 +30328,6 @@ F-Loch	otwór rezonansowy
 Simsalabim	sim salabim
 Durchschnittsalter	przeciętny / średni wiek
 Erziehungsberechtigter	sprawujący władzę rodzicielską
-Erziehungsberechtigter	zob. Erziehungsberechtigte
 C-Loch	otwór rezonansowy
 Baschan	Baszan
 erbieten	zaofiarować
@@ -30889,7 +30616,6 @@ Ministrant	ministrant
 Messdiener	ministrant
 Messediener	ministrant
 Beschuldigter	oskarżony
-Beschuldigter	zob. Beschuldigte
 geckenhaft	gogusiowaty
 Chorhemd	komża
 Soutane	sutanna
@@ -30979,9 +30705,7 @@ fündig	bogaty
 schwerhörig	niedosłyszący
 Generalleutnant	generał porucznik
 Gefreiter	gefrajter
-Gefreiter	zob. Gefreite
 Kriminelle	kryminalistka
-Kriminelle	zob. Krimineller
 Feuersbrunst	pożoga
 Perserkatze	kot perski
 Gliedmaße	kończyna
@@ -31377,7 +31101,6 @@ Blütezeit	kwitnienie
 Schüchternheit	nieśmiałość
 Verrücktheit	szaleństwo
 Verrückter	szaleniec
-Verrückter	zob. Verrückte
 Blickfeld	pole widzenia
 Wappenschild	tarcza herbowa
 Homöostase	homeostaza
@@ -31520,7 +31243,6 @@ Antje	imię żeńskie
 maschinell	maszynowy
 Amphetamin	amfetamina
 Unschuldiger	bezrobotny
-Unschuldiger	zob. Unschuldige
 laboratorisch	laboratoryjny
 laboratorisch	laboratoryjnie
 betrüblicherweise	niestety
@@ -31535,7 +31257,6 @@ Innenraum	wnętrze
 erfreulicherweise	szczęśliwie
 Festspiel	przedstawienie okolicznościowe
 Gelehrter	uczony
-Gelehrter	zob. Gelehrte
 Gemütszustand	stan umysłu
 Tatbestand	stan faktyczny
 Geschäftsbedingung	zasada zawierania umowy
@@ -31577,7 +31298,6 @@ Brandy	brandy
 Isabell	imię żeńskie
 Lennard	imię męskie
 Weiser	mędrzec
-Weiser	zob. Weise
 Weiser	wskazówka
 Jannik	imię męskie
 Uropa	pradziadziuś
@@ -32706,7 +32426,6 @@ Gusseisen	żeliwo
 Kochkunst	sztuka kulinarna
 Kampfkunst	sztuka walki
 Gutes	dobre
-Gutes	zob. Gut
 Mopp	mop
 Neusilber	nowe srebro
 unstrittig	bezsprzeczny
@@ -32961,7 +32680,6 @@ Abtreibungstourismus	turystyka aborcyjna
 Cortison	kortyzon
 winseln	skomleć
 Adliger	szlachcic
-Adliger	zob. Adlige
 Chipsatz	chipset
 Mose	imię męskie Mojżesz
 Anabolikum	anabolik
@@ -33080,7 +32798,6 @@ beherrscht	opanować
 bergab	w dół góry
 beschrieben	opisywać
 bettlägerig	obłożnie chory
-bißchen	zob. bisschen
 Töff	motor
 empfohlen	polecać
 gebracht	przynosić
@@ -33460,7 +33177,6 @@ umso	tym
 verballhornen	wprowadzać błędną poprawkę
 verwunderlich	zadziwiający
 voller	pełen
-voller	zob. voll
 zurückführen	prowadzić z powrotem
 Adoptivsohn	syn adoptowany
 Ankleideraum	ubieralnia
@@ -33561,7 +33277,6 @@ Beschiss	kant
 Bestimmungswort	określnik
 Machtwort	stanowcze słowo
 Beteiligte	uczestniczka
-Beteiligte	zob. Beteiligter
 Cyborg	cyborg
 wucherisch	lichwiarski
 Kinosaal	sala kinowa
@@ -33651,7 +33366,6 @@ händeringend	załamujący ręce
 händeringend	załamując ręce
 anheuern	okrętować
 Delegierter	delegat
-Delegierter	zob. Delegierte
 Filmemacher	filmowiec
 Gutachter	rzeczoznawca
 Heiraten	żenienie się
@@ -33702,7 +33416,6 @@ Anleihen	pożyczka
 Aspartam	aspartam
 Pyromanin	piromanka
 Erste	pierwsza
-Erste	zob. Erster
 Schilde	tarcza
 Schilde	Schilde
 Schilde	Schilde
@@ -33715,7 +33428,6 @@ würde	stać się
 Brillenetui	futerał na okulary
 Baht	bat
 Achte	ósma
-Achte	zob. Achter
 Bromid	bromek
 Disaccharid	disacharyd
 Paarungszeit	okres godowy
@@ -33889,7 +33601,6 @@ Einband	oprawa
 Hardcovereinband	twarda oprawa książki
 Einfallsreichtum	pomysłowość
 Eingeweihte	wtajemniczona
-Eingeweihte	zob. Eingeweihter
 Einlass	wstęp
 Einsatzgebiet	obszar działania
 Siebenbürgen	Siedmiogród
@@ -33975,7 +33686,6 @@ Verkehrsflugzeug	samolot transportu publicznego
 Völkerbund	Liga Narodów
 ankurbeln	rozkręcać korbą
 Gleichstellungsbeauftragter	pełnomocnik do spraw równouprawnienia
-Gleichstellungsbeauftragter	zob. Gleichstellungsbeauftragte
 anprobieren	przymierzać
 anstreben	dążyć
 baldig	rychły
@@ -34079,7 +33789,6 @@ Zeichentrickfilm	film rysunkowy
 Handlanger	niewykwalifikowany pomocnik
 Match	mecz
 Minderjähriger	małoletni
-Minderjähriger	zob. Minderjährige
 Pädophilie	pedofilia
 Radsport	kolarstwo
 Larnaka	Larnaka
@@ -34100,7 +33809,6 @@ verschuldet	zadłużony
 Prudnik	miasto Prudnik
 Lichenometrie	lichenometria
 Befragter	respondent
-Befragter	zob. Befragte
 Netzkultur	cyberkultura
 einfahren	wjeżdżać
 kritteln	uprawiać krytykanctwo
@@ -34132,7 +33840,6 @@ Versagerin	nieudacznica
 Demographie	demografia
 Gründerin	założycielka
 Geistliche	duchowna
-Geistliche	zob. Geistlicher
 Gutmensch	idealista
 völkisch	narodowościowy
 proleratisch	proletariacki
@@ -34220,7 +33927,6 @@ Körperhaltung	postawa
 Rundung	zaokrąglenie
 Hafergrütze	kasza owsiana
 Verstorbene	zmarła
-Verstorbene	zob. Verstorbener
 abweisend	odmowny
 abweisend	odrzucać
 beklemmend	przygnębiający
@@ -34349,7 +34055,6 @@ Essenkehrer	wsch. kominiarz
 Fänger	łapacz
 Fürbitte	wstawiennictwo
 Füssen	Füssen
-Füssen	zob. Fuß
 Gaffel	gafel
 Gaffelschoner	szkuner gaflowy
 Ganter	gąsior
@@ -34425,7 +34130,6 @@ Yeshiva	jesziwa
 Trappistenkäse	ser trapistów
 Gartengrasmücke	Sylvia borin
 Gesandte	wysłanniczka
-Gesandte	zob. Gesandter
 Geschwafel	gadanina
 Junia	imię żeńskie
 Geschäftsleute	ludzie interesu
@@ -34796,9 +34500,7 @@ Kurkuma	kurkuma
 Lieblingsgericht	ulubione danie
 Verwaltungsgericht	sąd administracyjny
 Alleinerziehende	samotna matka
-Alleinerziehende	zob. Alleinerziehender
 Alleinerziehender	samotny ojciec
-Alleinerziehender	zob. Alleinerziehende
 lebenslang	przez całe życie
 lebenslang	przez całe życie
 alleinerziehend	samotnie wychowujący dzieci
@@ -35644,11 +35346,9 @@ Oke	imię męskie
 Onno	imię męskie
 Jorin	imię męskie
 Jesko	imię męskie
-Grossmutter	zob. Großmutter
 Grünen	zielenienie
 Grünen	zielony
 Grüner	zielony
-Grüner	zob. Grüne
 Griesel	ziarnisty śnieg
 Schneegriesel	śnieg ziarnisty
 Schneeschauer	opad przelotny śniegu
@@ -35867,7 +35567,6 @@ Karpfenteich	staw z karpiami
 Kaschemme	knajpa
 Katheder	katedra
 Kehrreim	refren
-Ketschup	zob. Ketchup
 Khartum	Chartum
 Kiefernwald	bór sosnowy
 Kitzel	drapanie
@@ -36128,7 +35827,6 @@ gutaussehend	przystojny
 Klematis	Clematis
 Klematis	powojnik
 Querstraße	przecznica
-Querstrasse	zob. Querstraße
 Anliegerstraße	droga osiedlowa
 Granola	granola
 Knuspermüsli	granola
@@ -36148,7 +35846,6 @@ Selbstverwaltungsorgan	organ samorządowy
 Schöffensiegel	pieczęć ławnicza
 Brandmarkung	piętnowanie
 Bevollmächtigter	pełnomocnik
-Bevollmächtigter	zob. Bevollmächtigte
 Stadtschreiber	pisarz miejski
 Schöffenschreiber	pisarz ławy
 Pfarrei	parafia
@@ -36175,7 +35872,6 @@ Piccoloflöte	flet piccolo
 Längsflöte	flet prosty
 Pikkoloflöte	flet piccolo
 Schuldige	winna
-Schuldige	zob. Schuldiger
 Ratsmitglied	członek rady
 quirlen	mieszać
 verquirlen	zmieszać
@@ -36771,7 +36467,6 @@ Gutenachtgeschichte	bajka na dobranoc
 licito	słusznie
 Unterhändler	negocjator
 Gesandter	poseł
-Gesandter	zob. Gesandte
 Unterhändlerin	negocjatorka
 Heptarchie	heptarchia
 Modenaer	Modeńczyk
@@ -37482,7 +37177,6 @@ Gaunerei	oszustwo
 Hellseherei	jasnowidztwo
 Prahlerei	przechwałka
 Gefreite	gefrajter
-Gefreite	zob. Gefreiter
 Gegenwert	równowartość
 Gottesfurcht	bogobojność
 Graus	zgroza
@@ -37648,7 +37342,6 @@ Silvesterabend	wieczór sylwestrowy
 Bankangestellte	urzędniczka bankowa
 Bankangestellte	urzędnik bankowy
 Bankangestellter	urzędnik bankowy
-Bankangestellter	zob. Bankangestellte
 Geheimzahl	kod PIN
 Illativ	illativus
 Kolonisation	kolonizacja
@@ -37720,7 +37413,6 @@ schmafu	nikczemnie
 Bummelzug	ciuchcia
 Funkspruch	radiogram
 Gute	dobra
-Gute	zob. Guter
 Lesebuch	czytanka
 zurück-	z powrotem + czasownik
 Letten	glina
@@ -37963,7 +37655,6 @@ Anbeter	wielbiciel
 Anbeterin	wielbicielka
 Aschaffenburg	Aschaffenburg
 Armer	biedny
-Armer	zob. Arme
 Aufdeckung	wykrycie
 Augenkrankheit	choroba oczu
 Augenzwinkern	mrugnięcie okiem
@@ -37992,7 +37683,6 @@ Klappen	klapa
 Touristin	turystka
 Karzinogenese	kancerogeneza
 Böse	zła
-Böse	zob. Böser
 Komparatistik	komparatystyka
 Anzeiger	wskaźnik
 Kringel	kształt kółka
@@ -38355,7 +38045,6 @@ Gewandtheit	zręczność
 Jetzt	teraźniejszość
 Kanonier	kanonier
 Torschussvorlage	w piłce nożnej podanie
-Torschußvorlage	zob. Torschussvorlage
 Kanzleramt	urząd kanclerski
 Ankerkreuz	krzyż kotwicowy
 Karzinom	rak
@@ -38730,7 +38419,6 @@ Smiley	smiley
 Emoji	emoji
 Youtuber	medial. youtuber
 Kryptohomosexueller	kryptohomoseksualista
-Kryptohomosexueller	zob. Kryptohomosexuelle
 Calzone	calzone
 EuGH	Europäischer Gerichtshof
 Gentilname	nazwisko rodowe
@@ -38908,9 +38596,7 @@ Landesbank	bank kraju związkowego
 Kantonalbank	bank kantonalny
 VN	Vereinte Nationen → ONZ
 Invalider	inwalida
-Invalider	zob. Invalide
 Invalide	inwalidka
-Invalide	zob. Invalider
 Invalidin	inwalidka
 Kornkammer	spichlerz
 Mogadischu	Mogadiszu
@@ -39402,7 +39088,6 @@ Grundwasserübernutzung	nadmierna eksploatacja wody podziemnej
 Regenüberschuss	nadwyżka opadu
 Erwartungswert	wartość oczekiwana
 Raufrost	nalot lodowy
-Rauhfrost	zob. Raufrost
 Oberflächenspannung	napięcie powierzchniowe
 nässen	moczyć
 vernässen	podmakać
@@ -39571,7 +39256,6 @@ Pegelstand	poziom wody
 Pumpwasserstand	poziom wody przy pompowaniu
 Hochwasserwahrscheinlichkeit	prawdopodobieństwo wystąpienia wezbrania
 Genesener	ozdrowieniec
-Genesener	zob. Genesene
 Dichteströmung	prąd gęstościowy
 Gesellschaftstanz	taniec towarzyski
 Fallgeschwindigkeit	prędkość opadania
@@ -39676,7 +39360,6 @@ Permeabilität	przepuszczalność
 Durchlässigkeit	przepuszczalność
 Wasserumleitung	przerzut wody
 Englischsprachiger	anglofon
-Englischsprachiger	zob. Englischsprachige
 Proptech	proptech
 Aussickerung	przesiąkanie
 Bildverbesserung	przetwarzanie obrazu
@@ -39749,7 +39432,6 @@ Biokraftstoff	biopaliwo
 Lorbeerkranz	wieniec laurowy
 Vernichtungslager	obóz zagłady
 Sonderziehungsrecht	specjalne prawa ciągnienia
-ausgegeben	zob. ausgeben
 Umweltprämie	premia środowiskowa
 Gaszähler	gazomierz
 Micha	imię męskie
@@ -40255,7 +39937,6 @@ Winterdienst	zimowe utrzymanie dróg
 Jasager	potakiwacz
 Neinsager	krytykant
 Berufsjugendlicher	przerośnięty nastolatek
-Berufsjugendlicher	zob. Berufsjugendliche
 Belt	bełt
 Bergland	obszar górski
 Bodden	płytka zatoka morska
@@ -40618,13 +40299,10 @@ Fächerblume	Scaevola
 Kirchenmusik	muzyka kościelna
 Geschlechtsidentität	tożsamość płciowa
 Heterosexueller	heteroseksualista
-Heterosexueller	zob. Heterosexuelle
 Transgender	osoba transpłciowa
 Transgender	transpłciowość
 Transsexuelle	osoba transpłciowa
-Transsexuelle	zob. Transsexueller
 Transsexueller	osoba transpłciowa
-Transsexueller	zob. Transsexuelle
 transsexuell	transseksualny
 pansexuell	panseksualny
 Gender	gender
@@ -41051,7 +40729,6 @@ Kriecherei	lizusostwo
 Kriegsende	koniec wojny
 Kriegsführung	prowadzenie działań wojennych
 Kriegsgefangene	jeniec wojenny
-Kriegsgefangene	zob. Kriegsgefangener
 Krustentier	skorupiak
 lichtdurchlässig	przepuszczający światło
 limnisch	słodkowodny
@@ -41161,7 +40838,6 @@ Schwesterchen	siostrzyczka
 Schweißdrüse	gruczoł potowy
 Fensterglas	szkło okienne
 Familienangehörige	członkini rodziny
-Familienangehörige	zob. Familienangehöriger
 Firlefanz	fidrygans
 Fruchtsalat	sałatka owocowa
 Straffreiheit	bezkarność
@@ -41228,7 +40904,6 @@ Schriftzug	charakter pisma
 Schnapsidee	wariacki pomysł
 Schöngeist	pięknoduch
 Schuldiger	winny
-Schuldiger	zob. Schuldige
 Schonzeit	okres ochronny
 schwarzäugig	czarnooki
 selbstherrlich	despotyczny
@@ -41260,7 +40935,6 @@ Leibarzt	lekarz przyboczny
 Sauerstoffmaske	maska tlenowa
 Schlehe	tarnina
 Überlebender	ocalały
-Überlebender	zob. Überlebende
 Verwaltungsrecht	prawo administracyjne
 Windröschen	zawilec
 Polemiker	polemista
@@ -41431,7 +41105,6 @@ Liane	liana
 Wasserhaushalt	bilans wodny
 Abrieb	ścieranie
 Blinde	niewidoma
-Blinde	zob. Blinder
 Geäst	gałęzie
 Hybris	arogancja
 Klüngel	klika
@@ -41455,9 +41128,7 @@ Handrührgerät	mikser ręczny
 schundig	bezwartościowy
 Konvertitin	konwertytka
 Erhängter	powieszony
-Erhängter	zob. Erhängte
 Erhängte	powieszona
-Erhängte	zob. Erhängter
 überhängen	przewieszać
 überhängen	nawieszać
 überhängen	obwieszać
@@ -41528,7 +41199,6 @@ Nehmer	biorca
 Entkräftung	osłabienie
 Frühzeit	wczesny okres
 Gefallene	poległa
-Gefallene	zob. Gefallener
 unterbreiten	podkładać pod spód
 unterbreiten	składać
 Unflätigkeit	plugawość
@@ -41688,9 +41358,7 @@ dahinfallen	upadać
 Transsexualität	transseksualizm
 Wolframit	wolframit
 Verfemte	wygnana
-Verfemte	zob. Verfemter
 Verfemter	wygnany
-Verfemter	zob. Verfemte
 Verfemung	wygnanie
 Schulterpasse	karczek
 Goller	szeroki kołnierz
@@ -42700,7 +42368,6 @@ Preiserhöhung	podwyżka cen
 Ungenauigkeit	niedokładność
 Verstädterung	urbanizacja
 Bundestagsabgeordnete	posłanka do Bundestagu
-Bundestagsabgeordnete	zob. Bundestagsabgeordneter
 Reichsbürger	Obywatel Rzeszy
 abergläubig	przesądny
 brünstig	będący w okresie rui
@@ -42931,7 +42598,6 @@ Bobmardino	bobmardino
 ä	ä
 kokainsüchtig	uzależniony od kokainy
 dysphotisch	dysfotyczny
-Neisse	zob. Neiße
 Magen-Darm-Trakt	przewód pokarmowy
 Mundtrockenheit	suchość w jamie ustnej
 Unterhaut	tkanka podskórna
@@ -42953,7 +42619,6 @@ Flugabwehr	obrona przeciwlotnicza
 Gegenoffensive	kontrofensywa
 Kampfjet	odrzutowiec bojowy
 Verdächtige	podejrzana
-Verdächtige	zob. Verdächtiger
 Einsatzkraft	personel operacyjny
 Eisenstange	żelazny pręt
 Volksfreund	przyjaciel ludu
@@ -42962,9 +42627,7 @@ Gewaltausbruch	wybuch przemocy
 Polizeisprecher	rzecznik policji
 Pfefferspray	gaz pieprzowy
 Dritter	trzeci
-Dritter	zob. Dritte
 Dritte	trzecia
-Dritte	zob. Dritter
 Migrationshintergrund	tło migracyjne
 Freitagmorgen	piątkowy poranek
 Kraftanstrengung	wysiłek
@@ -43089,7 +42752,6 @@ Marktlogik	logika rynku
 Solarpaneel	panel słoneczny
 Glukosesirup	syrop glukozowy
 Kreisvorsitzender	przewodniczący okręgu
-Kreisvorsitzender	zob. Kreisvorsitzende
 Glasfaser	włókno szklane
 WEA	Windenergieanlage → instalacja wiatrowa
 Hausschwangere	samotna ciężarna
@@ -43113,7 +42775,6 @@ GI	glykämischer Index → indeks glikemiczny
 GI	żołnierz amerykański
 Tragant	Astragalus
 Zweite	druga
-Zweite	zob. Zweiter
 Augenklappe	przepaska na oko
 Viszeralchirurgie	chirurgia wisceralna
 Ableismus	ableizm
@@ -43218,7 +42879,6 @@ Rückrufaktion	akcja masowego wycofania
 Insulinresistenz	insulinooporność
 Mandarinenbaum	Citrus reticulata Blanco
 Beamte	urzędniczka
-Beamte	zob. Beamter
 bspw.	beispielsweise → przykładowo
 Burschenschaft	burszostwo
 Landsmannschaft	ziomkostwo
@@ -43330,7 +42990,6 @@ Novemberaufstand	powstanie listopadowe
 ehem.	ehemalig → daw
 Umspannwerk	stacja elektroenergetyczna
 Abgesandter	wysłannik
-Abgesandter	zob. Abgesandte
 siebenunddreißigster	trzydziesty siódmy
 achtunddreißigster	trzydziesty ósmy
 Dattelpalme	Phoenix L
@@ -43351,7 +43010,6 @@ Jingle	dżingiel
 Junta	junta
 Goldhochzeit	złote gody
 Beste	najlepsza
-Beste	zob. Bester
 Völkergruppe	grupa etniczna
 Aramäerin	Aramejka
 Hottentottin	Hotentotka
@@ -43386,7 +43044,6 @@ Huthi	Huti
 Gewissenserforschung	rachunek sumienia
 Gefängnisinsasse	przebywający w więzieniu
 Verurteilter	skazany
-Verurteilter	zob. Verurteilte
 Fürstbistum	księstwo biskupie
 Hochstift	księstwo arcybiskupie
 begehbar	dostępny
@@ -43399,7 +43056,6 @@ Hüten	strzeżenie
 Hüten	kapelusz
 Isolationismus	izolacjonizm
 Kleine	mała
-Kleine	zob. Kleiner
 koagulieren	koagulować
 rezensieren	recenzować
 benutzerfreundlich	przyjazny dla użytkownika
@@ -43548,9 +43204,7 @@ wegschmeißen	wyrzucać
 Story	opowiadanie
 indigen	tubylczy
 Einheimischer	tubylec
-Einheimischer	zob. Einheimische
 Einheimische	tubylczyni
-Einheimische	zob. Einheimischer
 Subjektsprädikativ	orzecznik podmiotu
 prädikativ	orzecznikowy
 Objektsprädikativ	orzecznik dopełnienia
@@ -43636,7 +43290,6 @@ achtundsechzigster	sześćdziesiąty ósmy
 neunundsechzigster	sześćdziesiąty dziewiąty
 Verfahrensbeistand	kurator
 Erziehungsberechtigte	sprawująca władzę rodzicielską
-Erziehungsberechtigte	zob. Erziehungsberechtigter
 Pflegefamilie	rodzina zastępcza
 Inobhutnahme	przejęcie opieki
 Familiengericht	sąd rodzinny
@@ -43919,7 +43572,6 @@ formieren	formować
 frottieren	froterować
 gieren	łaknąć
 Liebste	najkochańsza
-Liebste	zob. Liebster
 harpunieren	harpunować
 kaschieren	maskować
 koalieren	tworzyć koalicję
@@ -44280,7 +43932,6 @@ entmannen	pozbawiać męskości
 Feilen	piłowanie
 Feilen	pilnik
 Feuern	opalanie
-Feuern	zob. Feuer
 Fluggast	pasażer samolotu
 Glasscherbe	stłuczka szklana
 Fönwolke	chmura soczewkowata
@@ -44372,7 +44023,6 @@ Schneiderei	krawiectwo
 Nähstube	szwalnia
 Heftnaht	fastryga
 Heften	spinanie
-Heften	zob. Heft
 Auswechslung	wymiana
 Brandgut	materiał palny
 Flachglasmechaniker	mechanik obróbki szkła płaskiego
@@ -45288,7 +44938,6 @@ Stadtwachmeister	wachmistrz miejski
 durchgebraten	dobrze wysmażony
 Widerristhöhe	wysokość w kłębie
 Stadtverordneter	radny miejski
-Stadtverordneter	zob. Stadtverordnete
 Schützenältester	starszy bractwa kurkowego
 Stadtverordnetenvorsteher	przewodniczący zgromadzenia miejskiego
 Unfallmedizin	medycyna urazowa

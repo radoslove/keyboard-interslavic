@@ -769,7 +769,6 @@ beautiful	piękny
 doctor	lekarz
 doctor	fałszować
 eat	jeść
-eat	zob. eats
 late	późny
 late	późno
 late	późna zmiana
@@ -1472,7 +1471,6 @@ worse	gorsze
 ya	ty
 ya	twój
 ya	tak
-ya	nazwa litery cyrylicy Я
 attack	atak
 attack	atakować
 birthday	urodziny
@@ -2056,7 +2054,6 @@ bother	niech to szlag!
 choose	wybierać
 crap	gówno
 crap	kurwa
-de	nazwa litery cyrylicy Д / д
 de	do
 de	the
 de	sylaba używana w muzyce jako wypełniacz
@@ -4638,7 +4635,6 @@ atmosphere	atmosfera
 backup	wsparcie
 backup	zapasowy
 batman	ordynans
-behalf	zob. on behalf of
 belly	brzuch
 belly	wybrzuszać się
 benefit	korzyść
@@ -17059,7 +17055,7 @@ fortified	wzmacniać
 fortified	ufortyfikowany
 fortitude	męstwo
 frightfully	strasznie
-fro	zob. to and fro
+fro	z powrotem
 frock	sukienka
 fruitful	owocny
 garnet	granat
@@ -17562,7 +17558,6 @@ leviathan	lewiatan
 lewd	sprośny
 libel	zniesławiać
 libel	zniesławienie
-lieu	zob. in lieu of
 liftoff	start
 limelight	światło wapienne
 longitude	długość geograficzna
@@ -19729,6 +19724,14 @@ deviate	dewiant
 deviation	zboczenie
 dicey	ryzykowny
 diffuse	rozproszony
+diffuse	rozpraszać
+digit	cyfra
+diligently	pilnie
+discrete	oddzielony
+dishonorable	haniebny
+disown	wypierać się
+dissent	mieć inne zdanie
+dissent	różnica zdań
 doping	smar
 durst	śmieć
 embers	żar
@@ -20625,8 +20628,6 @@ ob	Ob
 kiwi	Nowozelandczyk
 kiwi	nowozelandzki
 nix	Nix
-cockney	zob. cockney
-cockney	zob. cockney
 cynic	cynik
 cynic	cynik
 cynic	cynicki

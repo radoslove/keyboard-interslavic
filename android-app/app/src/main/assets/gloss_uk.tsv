@@ -329,7 +329,6 @@
 експеримент	eksperyment
 жертва	ofiara
 жила	żyła
-жила	żyć
 журнал	magazyn
 забава	zabawa
 завод	zakład
@@ -383,9 +382,7 @@
 глава	głowa
 глава	przewodniczący
 дорога	droga
-дорога	ż od дороги́й
 астрономія	astronomia
-од	co від
 зоря zorâ	gwiazda
 зірка zìrka	gwiazda
 планета	planeta
@@ -440,7 +437,7 @@
 що	co
 що	że
 добре	dobrze
-аґрус ag̀rus	agrest
+аґрус agrus	agrest
 алгоритм	algorytm
 алкоголь	alkohol
 малина	Rubus L. malina
@@ -906,7 +903,6 @@
 зебу	zebu
 бежевий beževij	beżowy
 ангар	hangar
-зарплата	заробі́тна пла́та → wypłata
 увесь	cały
 кричати kričati	krzyczeć
 ходити hoditi	chodzić
@@ -942,7 +938,6 @@
 кроль	kraul
 вія vìâ	rzęsa
 змія zmìâ	wąż
-змія zmìâ	zob. змій
 світло svìtlo	światło
 світло svìtlo	jasno
 необхідний neobhìdnij	konieczny
@@ -954,7 +949,6 @@
 молодь molodʹ	młodzież
 старий starij	stary
 мить mitʹ	moment
-мить mitʹ	krótki od мити
 водій vodìj	kierowca
 далекий dalekij	daleki
 близький blizʹkij	bliski
@@ -1129,7 +1123,6 @@
 вечеря	kolacja
 зубочистка	wykałaczka
 алея	aleja
-ст.	сторі́нка → s
 сержант	sierżant
 взвод	pluton
 полк	pułk
@@ -1304,7 +1297,6 @@
 табуретка	taboret
 циркуль	cyrkiel
 кулак	pięść
-виш	ви́ща шко́ла → szkoła wyższa
 фу	fu!
 чи	czy
 її	jej
@@ -1323,7 +1315,6 @@
 лікарка lìkarka	lekarka
 вагітність vagìtnìstʹ	ciąża
 вагітна vagìtna	ciężarna
-вагітна vagìtna	ciężarny
 українка ukraїnka	Ukrainka
 вік	wiek
 перукар perukar	fryzjer
@@ -1639,7 +1630,6 @@
 мотив	motyw
 бистрина	bystrzyca
 брати	brać
-брати	brat
 целофан	celofan
 діагенез dìagenez	diageneza
 сибарит	sybaryta
@@ -2129,7 +2119,6 @@
 атака	atak
 атакувати atakuvati	atakować
 атакуючий atakuûčij	atakujący
-атакуючий atakuûčij	atakować
 авіаносець avìanosecʹ	lotniskowiec
 атеїзм ateїzm	ateizm
 атеїст ateїst	ateista
@@ -2168,7 +2157,6 @@
 абат	opat
 телець telecʹ	cielec
 така	taka
-така	zob. такий
 анестезіолог anestezìolog	anestezjolog
 дно	dno
 алергологія alergologìâ	alergologia
@@ -2240,15 +2228,12 @@
 семеро	siedmioro
 шестикратний šestikratnij	sześciokrotny
 декаграм	dekagram
-див. div.	дивися → zob
-вул. vul.	вулиця → ulica
 східнокарибський shìdnokaribsʹkij	wschodniokaraibski
 п'ятнадцять p'âtnadcâtʹ	piętnaście
 п'ятнадцятий p'âtnadcâtij	piętnasty
 восьмеро vosʹmero	ośmioro
 семикратний semikratnij	siedmiokrotny
 кілограм kìlogram	kilogram
-га	гектар → ha
 шістнадцять šìstnadcâtʹ	szesnaście
 шістнадцятий šìstnadcâtij	szesnasty
 дев'ятеро dev'âtero	dziewięcioro
@@ -2264,21 +2249,17 @@
 вісімнадцятий vìsìmnadcâtij	osiemnasty
 десятикратний desâtikratnij	dziesięciokrotny
 кільканадцять kìlʹkanadcâtʹ	kilkanaście
-д-р	доктор → dr
 дев'ятнадцять dev'âtnadcâtʹ	dziewiętnaście
 дев'ятнадцятий dev'âtnadcâtij	dziewiętnasty
 стократний stokratnij	stukrotny
-год. god.	година → godz
 абітурієнт abìturìênt	abiturient
 абітурієнтка abìturìêntka	abiturientka
 накфа nakfa	nakfa
 двадцять dvadcâtʹ	dwadzieścia
 двадцятий dvadcâtij	dwudziesty
-інж.	інженер → inż
 аеробіка aerobìka	aerobik
 пула pula	pula
 тисячний tisâčnij	tysięczny
-напр.	наприклад → np
 наприклад	na przykład
 бир	birr
 п'ятнадцятка p'âtnadcâtka	piętnastka
@@ -2291,7 +2272,6 @@
 сороковий sorokovij	czterdziesty
 десятка	dziesiątka
 тисячократний tisâčokratnij	tysiąckrotny
-т.з. t.z.	так званий → tzw
 айстра ajstra	Aster L
 арніка arnìka	Arnica L
 п'ятдесят p'âtdesât	pięćdziesiąt
@@ -2477,7 +2457,7 @@
 англоманка	anglomanka
 атлантичний atlantičnij	atlantycki
 абажурчик	abażurek
-аґрусовий ag̀rusovij	agrestowy
+аґрусовий agrusovij	agrestowy
 алгоритмічний algoritmìčnij	algorytmiczny
 англофіл anglofìl	anglofil
 англофільство anglofìlʹstvo	anglofilstwo
@@ -2517,7 +2497,7 @@
 ациклічний aciklìčnij	acykliczny
 ароматотерапія aromatoterapìâ	aromaterapia
 апетитик apetitik	apetycik
-аґрусівка ag̀rusìvka	agrestówka
+аґрусівка agrusìvka	agrestówka
 афористично	aforystycznie
 аферистка	aferzystka
 автобіографічний avtobìografìčnij	autobiograficzny
@@ -2629,7 +2609,7 @@
 ампутаційний amputacìjnij	amputacyjny
 альпіністський alʹpìnìstsʹkij	alpinistyczny
 аксіоматичний aksìomatičnij	aksjomatyczny
-аванґардний avang̀ardnij	awangardowy
+аванґардний avangardnij	awangardowy
 саботаж	sabotaż
 сальдо	saldo
 бутафор	rekwizytor
@@ -3599,7 +3579,6 @@
 бібліотека bìblìoteka	biblioteka
 безногий	beznogi
 безрукий	bezręki
-ним	od він
 ша	sza!
 хакас	Chakas
 сура	sura
@@ -4306,11 +4285,10 @@
 комунізм komunìzm	komunizm
 горіти gorìti	palić się
 окуляри okulâri	okulary
-окуляри okulâri	okular
 інженер ìnžener	inżynier
 імунологія ìmunologìâ	immunologia
 цілісність cìlìsnìstʹ	integralność
-ґедзь g̀edzʹ	giez
+ґедзь gedzʹ	giez
 їдальня їdalʹnâ	jadalnia
 єпископ êpiskop	biskup
 єдність êdnìstʹ	jedność
@@ -4968,7 +4946,7 @@
 рада	rada
 шлях	droga
 галузь galuzʹ	gałąź
-ґудзик g̀udzik	guzik
+ґудзик gudzik	guzik
 абстрактність abstraktnìstʹ	abstrakcyjność
 бізнес	biznes
 агітаційний agìtacìjnij	agitacyjny
@@ -5372,7 +5350,7 @@
 резервуар	cysterna
 пропан	propan
 гектометр	hektometr
-шьоґун šʹog̀un	szogun
+шьоґун šʹogun	szogun
 кока	koka
 каркас	szkielet
 клерикалізм klerikalìzm	klerykalizm
@@ -5481,7 +5459,6 @@
 необхідність neobhìdnìstʹ	konieczność
 дубняк	dąbrowa
 змій zmìj	wąż
-змій zmìj	zob. змія
 геноцидний genocidnij	ludobójczy
 бондар	bednarz
 пустельник pustelʹnik	pustelnik
@@ -5530,7 +5507,7 @@
 монтаж	montaż
 монстр	monstrum
 магнетизм	magnetyzm
-ґава g̀ava	wrona
+ґава gava	wrona
 інститут ìnstitut	instytut
 японський âponsʹkij	japoński
 шпак	szpak
@@ -5666,7 +5643,7 @@
 існування ìsnuvannâ	istnienie
 ітербій ìterbìj	iterb
 їдиш їdiš	jidysz
-ґанок g̀anok	ganek
+ґанок ganok	ganek
 батяр batâr	batiar
 бджоляр bdžolâr	pszczelarz
 безліч	mnóstwo
@@ -5973,7 +5950,6 @@
 цеглина ceglina	cegła
 звір zvìr	zwierz
 батьки batʹki	rodzice
-батьки batʹki	ojciec
 борг borg	dług
 всесвіт vsesvìt	wszechświat
 значення značennâ	znaczenie
@@ -6562,10 +6538,8 @@
 андоррський andorrsʹkij	andorski
 багамський bagamsʹkij	bahamski
 минуле minule	przeszłość
-минуле minule	miniony
 конституційний konstitucìjnij	konstytucyjny
 дарований darovanij	darowany
-дарований darovanij	darować
 даховий dahovij	dachowy
 піддашшя pìddaššâ	poddasze
 дверний dvernij	drzwiowy
@@ -6644,7 +6618,6 @@
 глобальний globalʹnij	globalny
 галактичний galaktičnij	galaktyczny
 газований gazovanij	gazowany
-газований gazovanij	gazować
 радіоприймач radìoprijmač	radioodbiornik
 рапорт	raport
 суничний suničnij	poziomkowy
@@ -6865,7 +6838,6 @@
 вбивця vbivcâ	zabójca
 вбивця vbivcâ	zabójczyni
 єгиптолог êgiptolog	egiptolog
-млн mln	мільйон → milion
 єменець êmenecʹ	Jemeńczyk
 всередині vseredinì	wewnątrz
 всередині vseredinì	wewnątrz
@@ -6881,7 +6853,6 @@
 занудний zanudnij	nudny
 змінний zmìnnij	zmienny
 знаний znanij	znany
-знаний znanij	znać
 славетний slavetnij	sławetny
 абстрактно	abstrakcyjnie
 агресивно agresivno	agresywnie
@@ -7121,7 +7092,7 @@
 еліптичний elìptičnij	eliptyczny
 гарбузовий garbuzovij	dyniowy
 гарно garno	ładnie
-ґданський g̀dansʹkij	gdański
+ґданський gdansʹkij	gdański
 лайно	łajno
 гітарний gìtarnij	gitarowy
 електрогітара elektrogìtara	gitara elektryczna
@@ -7158,7 +7129,7 @@
 спільнота spìlʹnota	wspólnota
 тесля teslâ	cieśla
 уживати uživati	używać
-ґонт g̀ont	gont
+ґонт gont	gont
 юність ûnìstʹ	młodość
 хоробрість horobrìstʹ	męstwo
 ховати hovati	chować
@@ -7489,7 +7460,7 @@
 слина slina	ślina
 плювати plûvati	pluć
 ріпак rìpak	rzepak
-ґвалтувати g̀valtuvati	gwałcić
+ґвалтувати gvaltuvati	gwałcić
 змушувати zmušuvati	zmuszać
 мотивація motivacìâ	motywacja
 сонях sonâh	słonecznik
@@ -8476,11 +8447,9 @@
 ефектний efektnij	efektowny
 таємничий taêmničij	tajemniczy
 пряма prâma	prosta
-пряма prâma	prosty
 таїна taїna	tajemnica
 манера manera	maniera
 знищений zniŝenij	zniszczony
-знищений zniŝenij	zniszczyć
 тяжкий	ciężki
 розважливість rozvažlivìstʹ	rozwaga
 приємний priêmnij	przyjemny
@@ -8494,7 +8463,6 @@
 поразка porazka	porażka
 враження vražennâ	wrażenie
 сидячий sidâčij	siedzący
-сидячий sidâčij	siedzieć
 страйкування strajkuvannâ	strajkowanie
 емоціональність emocìonalʹnìstʹ	emocjonalność
 емоційний emocìjnij	emocjonalny
@@ -9102,8 +9070,8 @@
 ясноокий âsnookij	jasnooki
 яструбиний âstrubinij	jastrzębi
 яхтовий âhtovij	jachtowy
-ґвалтовний g̀valtovnij	gwałtowny
-ґонтовий g̀ontovij	gontowy
+ґвалтовний gvaltovnij	gwałtowny
+ґонтовий gontovij	gontowy
 галас galas	hałas
 купець kupecʹ	kupiec
 роздавати rozdavati	rozdawać
@@ -9148,7 +9116,6 @@
 догідний dogìdnij	dogodny
 додатний dodatnij	dodatni
 дозволений dozvolenij	dozwolony
-дозволений dozvolenij	pozwolić
 дозвуковий dozvukovij	poddźwiękowy
 дозиметричний dozimetričnij	dozymetryczny
 доковий dokovij	dokowy
@@ -9548,7 +9515,6 @@
 рикошетний rikošetnij	rykoszetowy
 римарський rimarsʹkij	rymarski
 римований rimovanij	rymowany
-римований rimovanij	rymować
 ринковий rinkovij	rynkowy
 рискований riskovanij	ryzykowny
 рисовий risovij	ryżowy
@@ -10862,7 +10828,7 @@
 гомозиготність gomozigotnìstʹ	homozygotyczność
 горизонтальність gorizontalʹnìstʹ	horyzontalność
 гористість goristìstʹ	górzystość
-ґречність g̀rečnìstʹ	grzeczność
+ґречність grečnìstʹ	grzeczność
 гріховність grìhovnìstʹ	grzeszność
 далекоглядність dalekoglâdnìstʹ	dalekowzroczność
 даремність daremnìstʹ	daremność
@@ -10944,7 +10910,7 @@
 звичайність zvičajnìstʹ	zwyczajność
 звучність zvučnìstʹ	dźwięczność
 згідність zgìdnìstʹ	zgodność
-зґрабність zg̀rabnìstʹ	zgrabność
+зґрабність zgrabnìstʹ	zgrabność
 здивованість zdivovanìstʹ	zdziwienie
 зернистість zernistìstʹ	ziarnistość
 зичливість zičlivìstʹ	życzliwość
@@ -15045,7 +15011,6 @@
 молодожон molodožon	nowożeniec
 молодожони molodožoni	nowożeńcy
 молода moloda	panna młoda
-молода moloda	młody
 молодшати molodšati	młodnieć
 карткувати kartkuvati	kartkować
 карткування kartkuvannâ	kartkowanie
@@ -16745,7 +16710,6 @@
 сліпець slìpecʹ	ślepiec
 головач	grzyb z rzędu Calvatia
 сліпа slìpa	ślepa
-сліпа slìpa	ślepy
 нотифікація notifìkacìâ	notyfikacja
 нотифікувати notifìkuvati	notyfikować
 ноу-хау nou-hau	know-how
@@ -16937,7 +16901,6 @@
 нерентабельно nerentabelʹno	nierentownie
 нерентабельність nerentabelʹnìstʹ	nierentowność
 німа nìma	niema
-німа nìma	niemy
 нескладно neskladno	nieskładnie
 нескладний neskladnij	nieskładny
 нескромно	nieskromnie
@@ -17054,7 +17017,6 @@
 багнетний bagnetnij	bagnetowy
 багатофазний bagatofaznij	wielofazowy
 бажаючий bažaûčij	chętny
-бажаючий bažaûčij	pragnąć
 бадмінтон	badminton
 бадмінтоніст badmìntonìst	badmintonista
 бадмінтоністка badmìntonìstka	badmintonistka
@@ -17136,7 +17098,6 @@
 м'якун m'âkun	mięczak
 земноводний zemnovodnij	ziemnowodny
 земноводні zemnovodnì	płazy
-земноводні zemnovodnì	ziemnowodny
 рептилія reptilìâ	gad
 плазун plazun	gad
 сонячно sonâčno	słonecznie
@@ -18043,7 +18004,6 @@
 мазут	mazut
 мазутовий mazutovij	mazutowy
 майбутнє majbutnê	przyszłość
-майбутнє majbutnê	przyszły
 майбутність majbutnìstʹ	przyszłość
 майбуття majbuttâ	przyszłość
 майбуть majbutʹ	przyszłość
@@ -18114,7 +18074,6 @@
 мурувати muruvati	murować
 мурування muruvannâ	murowanie
 мурований murovanij	murowany
-мурований murovanij	murować
 мурманський murmansʹkij	murmański
 мурза murza	mirza
 мурин murin	Murzyn
@@ -18202,7 +18161,6 @@
 монтувальниця montuvalʹnicâ	monterka
 монтування montuvannâ	montowanie
 монтажна montažna	montażownia
-монтажна montažna	montażowy
 монтувати montuvati	montować
 монофтонгічний monoftongìčnij	monoftongiczny
 монофтонгізація monoftongìzacìâ	monoftongizacja
@@ -18256,7 +18214,6 @@
 оленина	jelenina
 оленячий olenâčij	jeleni
 оленя olenâ	jelonek
-оленя olenâ	Cervus
 олениця olenicâ	łania
 побудувати pobuduvati	zbudować
 олівчик olìvčik	ołóweczek
@@ -18278,7 +18235,6 @@
 окріп okrìp	wrzątek
 гардеробний garderobnij	garderobiany
 гардеробна garderobna	szatnia
-гардеробна garderobna	garderobiany
 гардеробник garderobnik	szatniarz
 гардеробниця garderobnicâ	szatniarka
 флорентійка florentìjka	florentynka
@@ -18687,7 +18643,6 @@
 привілейований privìlejovanij	uprzywilejowany
 привілейований privìlejovanij	uprzywilejowany
 привілейована privìlejovana	uprzywilejowana
-привілейована privìlejovana	uprzywilejowany
 прямокутник prâmokutnik	prostokąt
 простодушно	prostodusznie
 пропонування proponuvannâ	proponowanie
@@ -18942,8 +18897,8 @@
 гума	guma
 гумовий gumovij	gumowy
 гуманно	humanitarnie
-ґречний g̀rečnij	grzeczny
-ґречно g̀rečno	grzecznie
+ґречний grečnij	grzeczny
+ґречно grečno	grzecznie
 гірокомпас gìrokompas	żyrokompas
 гіробус gìrobus	żyrobus
 гіповітаміноз gìpovìtamìnoz	hipowitaminoza
@@ -19192,7 +19147,6 @@
 дистилювати distilûvati	destylować
 дистилювання distilûvannâ	destylowanie
 дистильований distilʹovanij	destylowany
-дистильований distilʹovanij	destylować
 дистрибуція distribucìâ	dystrybucja
 дистрофія distrofìâ	dystrofia
 дисидент	dysydent
@@ -19270,7 +19224,6 @@
 дозрівати dozrìvati	dojrzewać
 дозрівання dozrìvannâ	dojrzewanie
 дозрілий dozrìlij	dojrzały
-дозрілий dozrìlij	dojrzeć
 дотепник dotepnik	dowcipniś
 доходний dohodnij	dochodowy
 доходність dohodnìstʹ	dochodowość
@@ -20006,7 +19959,6 @@
 протегування proteguvannâ	protegowanie
 протегувати proteguvati	protegować
 протегований protegovanij	protegowany
-протегований protegovanij	protegować
 професіональний profesìonalʹnij	profesjonalny
 професійний profesìjnij	profesjonalny
 професіоналізація profesìonalìzacìâ	profesjonalizacja
@@ -20063,7 +20015,6 @@
 орнітологічний ornìtologìčnij	ornitologiczny
 електроліт elektrolìt	elektrolit
 безробітна bezrobìtna	bezrobotna
-безробітна bezrobìtna	bezrobotny
 прасування prasuvannâ	prasowanie
 представниця predstavnicâ	przedstawicielka
 представництво predstavnictvo	przedstawicielstwo
@@ -20099,7 +20050,7 @@
 повністю povnìstû	w pełni
 отже otže	więc
 отже otže	więc
-санґга sang̀ga	sangha
+санґга sangga	sangha
 магізм magìzm	magia
 м'ятка m'âtka	miętka
 лжесвідок lžesvìdok	krzywoprzysięzca
@@ -20276,7 +20227,6 @@
 хроноскоп hronoskop	chronoskop
 хроноскопічний hronoskopìčnij	chronoskopowy
 хвора hvora	chora
-хвора hvora	chory
 організувати organìzuvati	zorganizować
 організувати organìzuvati	organizować
 організовувати organìzovuvati	organizować
@@ -20435,7 +20385,6 @@
 приїжджий priїždžij	przyjezdny
 приїжджий priїždžij	przyjezdny
 приїжджа priїždža	przyjezdna
-приїжджа priїždža	przyjezdny
 прихильниця prihilʹnicâ	zwolenniczka
 прихильно prihilʹno	przychylnie
 привезти privezti	przywieźć
@@ -20695,7 +20644,6 @@
 родилка rodilka	porodówka
 родителька roditelʹka	rodzicielka
 родителі roditelì	rodzice
-родителі roditelì	rodzic
 роди rodi	poród
 родини rodini	poród
 родиво rodivo	poród
@@ -21349,7 +21297,6 @@
 занурятися zanurâtisâ	zanurzać się
 зануритися zanuritisâ	zanurzyć się
 відданий vìddanij	oddany
-відданий vìddanij	oddać
 бельетаж belʹetaž	piano nobile
 амонійний amonìjnij	amonowy
 амонієвий amonìêvij	amonowy
@@ -21714,7 +21661,6 @@
 піший pìšij	pieszy
 піший pìšij	pieszy
 піша pìša	piesza
-піша pìša	pieszy
 пішак pìšak	pionek
 піхотою pìhotoû	pieszo
 піхота pìhota	piechota
@@ -21779,7 +21725,6 @@
 проїжджий proїždžij	przejezdny
 проїжджий proїždžij	przejezdny
 проїжджа proїždža	przejezdna
-проїжджа proїždža	przejezdny
 проїжджати proїždžati	przejeżdżać
 проїздити proїzditi	przejeżdżać
 проїхати proїhati	przejechać
@@ -22028,7 +21973,6 @@
 подорожній podorožnìj	podróżny
 подорожній podorožnìj	podróżny
 подорожня podorožnâ	podróżna
-подорожня podorožnâ	podróżny
 подорожування podorožuvannâ	podróżowanie
 пожежище požežiŝe	pogorzelisko
 пожежня požežnâ	remiza
@@ -22065,7 +22009,6 @@
 померти pomerti	umrzeć
 померлий pomerlij	umarły
 померлий pomerlij	umarły
-померлий pomerlij	umrzeć
 помилковий pomilkovij	pomyłkowy
 помилково pomilkovo	pomyłkowo
 порадити poraditi	poradzić
@@ -22080,7 +22023,6 @@
 розпестити rozpestiti	rozpieścić
 розпещувати rozpeŝuvati	rozpieszczać
 розпещений rozpeŝenij	rozpieszczony
-розпещений rozpeŝenij	rozpieścić
 псалтир psaltir	psałterz
 після pìslâ	potem
 після pìslâ	po
@@ -22247,12 +22189,10 @@
 раптово raptovo	raptownie
 раптовість raptovìstʹ	raptowność
 махіст mahìst	machista
-є ê	бути
 низка nizka	coś nanizane na sznurek
 поєднання poêdnannâ	połączenie
 руйнування rujnuvannâ	rujnowanie
 зрусифікувати zrusifìkuvati	zrusyfikować
-найбільш najbìlʹš	najwięcej
 фараонівський faraonìvsʹkij	faraoński
 ревізіоніст revìzìonìst	rewizjonista
 ревізіоністка revìzìonìstka	rewizjonistka
@@ -22306,7 +22246,6 @@
 русистка rusistka	rusycystka
 русистський rusistsʹkij	rusycystyczny
 руська rusʹka	Rosjanka
-руська rusʹka	rosyjski
 рівень rìvenʹ	poziom
 розчин rozčin	roztwór
 спіритизм spìritizm	spirytyzm
@@ -22872,7 +22811,6 @@
 слизь	śluz
 слизовий slizovij	śluzowy
 слизова slizova	śluzówka
-слизова slizova	śluzowy
 рукавиця rukavicâ	rękawica
 рукавичник rukavičnik	rękawicznik
 євангелістка êvangelìstka	ewangeliczka
@@ -23120,7 +23058,6 @@
 неповнолітній nepovnolìtnìj	niepełnoletni
 неповнолітній nepovnolìtnìj	niepełnoletni
 неповнолітня nepovnolìtnâ	niepełnoletnia
-неповнолітня nepovnolìtnâ	niepełnoletni
 чотирилітній čotirilìtnìj	czteroletni
 чотирирічний čotirirìčnij	czteroletni
 чотириметровий čotirimetrovij	czterometrowy
@@ -23537,7 +23474,6 @@
 безсилий bezsilij	bezsilny
 безсильний bezsilʹnij	bezsilny
 безспірний bezspìrnij	bezsporny
-напівкваліфікований napìvkvalìfìkovanij	о niepełnych kwalifikacjach
 табасаранський tabasaransʹkij	tabasarański
 табатирка tabatirka	tabakiera
 таволга tavolga	Spiraea
@@ -23755,7 +23691,6 @@
 туберкульозник tuberkulʹoznik	lekarz leczący gruźlicę
 туберкульозниця tuberkulʹoznicâ	gruźliczka
 туберкульозна tuberkulʹozna	gruźliczka
-туберкульозна tuberkulʹozna	gruźliczy
 туземець tuzemecʹ	tuziemiec
 туземка	tuziemka
 туземний tuzemnij	tuziemczy
@@ -23957,7 +23892,6 @@
 кладення kladennâ	kładzenie
 відштовхуючий vìdštovhuûčij	odpychający
 українська ukraїnsʹka	ukraiński
-українська ukraїnsʹka	ukraiński
 співпрацювати spìvpracûvati	współpracować
 сарделька	serdelek
 сюжет	fabuła
@@ -24108,9 +24042,9 @@
 порнократія pornokratìâ	pornokracja
 конкордат	konkordat
 авангардний avangardnij	awangardowy
-аванґардист avang̀ardist	awangardzista
-аванґард avang̀ard	awangarda
-аванґардизм avang̀ardizm	awangardyzm
+аванґардист avangardist	awangardzista
+аванґард avangard	awangarda
+аванґардизм avangardizm	awangardyzm
 нокаут	nokaut
 нацистка	nazistka
 боке	bokeh
@@ -24386,7 +24320,6 @@
 заявити zaâviti	ogłosić
 плата	opłata
 абонований abonovanij	abonowany
-абонований abonovanij	абонувати
 орден	zakon
 скрипух skripuh	Lactarius torminosus
 мохначка mohnačka	Lactarius torminosus
@@ -24426,7 +24359,6 @@
 заніміти zanìmìti	oniemieć
 лютувати lûtuvati	srożyć się
 марець marecʹ	marzec
-взутий vzutij	взути → wzuty
 кусати kusati	kąsać
 здійснюватися zdìjsnûvatisâ	urzeczywistniać się
 поділ podìl	podział
@@ -24742,7 +24674,7 @@
 пониження ponižennâ	obniżenie
 знижка znižka	zniżka
 гобіт gobìt	hobbit
-ґрунтознавство g̀runtoznavstvo	gleboznawstwo
+ґрунтознавство gruntoznavstvo	gleboznawstwo
 бджолярство bdžolârstvo	pszczelarstwo
 рослинництво roslinnictvo	ogrodnictwo
 луківництво lukìvnictvo	łąkownictwo
@@ -24868,7 +24800,6 @@
 дівча dìvča	dziewczę
 шпорник špornik	Delphinium L
 більбергія bìlʹbergìâ	Billbergia Thunb
-а. a.	акцептований → przyjęty
 зміївський zmìїvsʹkij	zmijiwski
 абаб abab	wolny marynarz w Turcji
 абаксіальний abaksìalʹnij	skierowany od osi
@@ -25103,7 +25034,7 @@
 яківка âkìvka	Betonica officinalis L
 абортарій abortarìj	specjalistyczna placówka medyczna
 валківський valkìvsʹkij	wałkiwski
-абгандлюнґ abgandlûng̀	w XVII wieku oznaczenie aktu w dramacie
+абгандлюнґ abgandlûng	w XVII wieku oznaczenie aktu w dramacie
 кліщинець klìŝinecʹ	Arum L
 сенполія senpolìâ	Saintpaulia H.Wendl
 абампер abamper	biop
@@ -25359,9 +25290,6 @@
 навесні navesnì	wiosną
 дівер dìver	brat męża
 аб'юрація ab'ûracìâ	abiuracja
-абх.	абха́зький → abchaski
-абстр. abstr.	абстра́ктне сло́во → wyraz abstrakcyjny
-абс. abs.	абсолю́тний → absolutny
 темно-блакитний temno-blakitnij	ciemnobłękitny
 знаття znattâ	znanie
 лілійник lìlìjnik	Hemerocallis L
@@ -25418,7 +25346,6 @@
 вжос vžos	Calluna vulgaris Hull
 осінник osìnnik	Calluna vulgaris Hull
 темно-бежевий temno-beževij	ciemnobeżowy
-аблактований ablaktovanij	od аблактува́ти
 ромен romen	Leucanthemum Mill
 рипсаліс ripsalìs	Rhipsalis Gaertn
 вовчак vovčak	Ononis arvensis L
@@ -25455,7 +25382,6 @@
 волочиський voločisʹkij	wołoczyski
 абстинентка abstinentka	abstynentka
 зуби zubi	uzębienie
-зуби zubi	ząb
 воєнний voênnij	wojenny
 абрикоси abrikosi	jaja
 юдей	Judejczyk
@@ -25678,7 +25604,6 @@
 щодо ŝodo	co do
 вживання vživannâ	używanie
 небоже nebože	niebożę
-небожа neboža	lub do не́бі́ж lub небо́га
 гліцинія glìcinìâ	Wisteria Nutt
 калган kalgan	Potentilla erecta Raeusch
 сосонка sosonka	Equisetum arvense L
@@ -25781,7 +25706,7 @@
 ярник ârnik	Arnica montana L
 візерунок vìzerunok	wzór
 коливання kolivannâ	kołysanie
-ґрунт g̀runt	grunt
+ґрунт grunt	grunt
 відчутний vìdčutnij	odczuwalny
 богоростка bogorostka	Astragalus dasyanthus Pall
 волосник volosnik	Astragalus dasyanthus Pall
@@ -25917,9 +25842,9 @@
 лимонник limonnik	Schisandra Michx
 медуниця medunicâ	Leonurus cardiaca L
 хвастина hvastina	Leonurus cardiaca L
-анілінґус anìlìng̀us	anilingus
+анілінґус anìlìngus	anilingus
 анейрос anejros	nietrzymanie moczu
-андеґраунд andeg̀raund	pełen zestaw usług seksualnych
+андеґраунд andegraund	pełen zestaw usług seksualnych
 синьо-зелений sinʹo-zelenij	niebiesko-zielony
 сендвіч sendvìč	sandwich
 краєвид kraêvid	widok
@@ -26490,7 +26415,6 @@
 чорноягідник čornoâgìdnik	Rhamnus cathartica L
 князівство knâzìvstvo	księstwo
 козирок kozirok	daszek
-колгосп kolgosp	колективне господарство → kołchoz
 ханство	chanat
 колоти koloti	kłuć
 колія kolìâ	koleina
@@ -26728,7 +26652,7 @@
 чесний česnij	sumienny
 юшка ûška	zupa
 абрім abrìm	olbrzym
-ґатунок g̀atunok	gatunek
+ґатунок gatunok	gatunek
 авчик avčik	mały kajak
 авралити avraliti	hałasować
 триптофан triptofan	tryptofan
@@ -26762,39 +26686,24 @@
 вишити višiti	wyszyć
 вказівний vkazìvnij	wskazujący
 плов	płow
-року roku	rok
-нього nʹogo	i od він
-свою svoû	ż od свій
 козаків kozakìv	kozacki
-всі vsì	i od весь
-років rokìv	rok
 підпорядкування pìdporâdkuvannâ	podporządkowanie
 зняти znâti	zdjąć
-їм їm	od вони́
-мені menì	i od я
 став stav	staw
 іменувати ìmenuvati	nazywać
 стало stalo	stale
 колгоспниця kolgospnicâ	kołchoźnica
-світі svìtì	świat
 досить dositʹ	dosyć
 царя carâ	dziecko cara
-царя carâ	car
-мого mogo	mój
 поширення poširennâ	poszerzenie
 тощо toŝo	i tym podobne
-стор. stor.	сторі́нка → s
-ред. red.	реда́ктор → redaktor
 пароварка	parowar
-т. t.	том → t
-рр. rr.	ро́ки́ → lata
 галюциногенний galûcinogennij	halucynogenny
 скірміон skìrmìon	skyrmion
 поселяти poselâti	osiedlać
 трилер triler	thriller
 бігцем bìgcem	biegiem
 кросівка krosìvka	trampek
-проф. prof.	профе́сор → prof
 оден oden	jeden
 оден oden	jeden
 сарбурма	pierekaczewnik
@@ -26850,10 +26759,9 @@
 ретенція retencìâ	retencja
 петехія petehìâ	wybroczyna
 розпач rozpač	rozpacz
-дзиґа dzig̀a	bąk
+дзиґа dziga	bąk
 рушниця rušnicâ	strzelba
 бензопила	pilarka łańcuchowa
-яку âku	jaki
 звичайно zvičajno	zwykle
 звичайно zvičajno	oczywiście
 по-селянськи po-selânsʹki	po wiejsku
@@ -26865,7 +26773,7 @@
 напилок napilok	pilnik
 випивати vipivati	wypijać
 пригода prigoda	przygoda
-ґей g̀ej	gej
+ґей gej	gej
 терпкий terpkij	cierpki
 чорносотенець čornosotenecʹ	czarnoseciniec
 гаразд garazd	zgoda
@@ -26902,7 +26810,6 @@
 ампер-виток	amperozwój
 рівночасно rìvnočasno	równocześnie
 князів knâzìv	książęcy
-князів knâzìv	książę
 хадж	hadżdż
 йодид	jodek
 рок-опера rok-opera	rock-opera
@@ -26919,7 +26826,6 @@
 оживчий oživčij	ożywczy
 міні-маркет mìnì-market	niewielki sklep
 щі ŝì	kapuśniak
-австрал.	австралі́йський → austral
 очаківський očakìvsʹkij	oczakowski
 оцтовокислий octovokislij	właściwy kwasowi octowemu
 рідний rìdnij	rodzony
@@ -26927,7 +26833,6 @@
 ощадно oŝadno	oszczędnie
 ощада oŝada	oszczędność
 вітряний vìtrânij	wiatrowy
-укр. ukr.	украї́нський → ukr
 несподівано nespodìvano	niespodziewanie
 рампа rampa	rampa
 реквізитний rekvìzitnij	rekwizytowy
@@ -26936,7 +26841,6 @@
 мозгойобка mozgojobka	natręt
 одразу odrazu	od razu
 світом svìtom	o świcie
-світом svìtom	świat
 тренуватися trenuvatisâ	trenować siebie samego
 підопічний pìdopìčnij	podopieczny
 підопічний pìdopìčnij	podopieczny
@@ -26944,7 +26848,6 @@
 водевіліст vodevìlìst	wodewilista
 писклятко pisklâtko	pisklątko
 днями dnâmi	na dniach
-днями dnâmi	dzień
 низькопідлоговий nizʹkopìdlogovij	niskopodłogowy
 мандрівничий mandrìvničij	podróżniczy
 марафонка marafonka	maratonka
@@ -26952,8 +26855,6 @@
 крос kros	bieg przełajowy
 популярний populârnij	popularny
 пояснювати poâsnûvati	objaśniać
-кв	кіловольт → kV
-квт	кілова́т → kW
 бронювання bronûvannâ	rezerwacja
 концесія koncesìâ	koncesja
 навчатися navčatisâ	uczyć się
@@ -26987,7 +26888,7 @@
 кетопрофен ketoprofen	ketoprofen
 лате late	latte
 багатодітний bagatodìtnij	wielodzietny
-мамалиґа mamalig̀a	mamałyga
+мамалиґа mamaliga	mamałyga
 лизати	lizać
 мряка mrâka	gęsta dżdża
 платник platnik	płatnik
@@ -26996,11 +26897,11 @@
 достатній dostatnìj	dostateczny
 богослужіння bogoslužìnnâ	nabożeństwo
 кілок kìlok	kołek
-ґвара g̀vara	gwara
+ґвара gvara	gwara
 лесбійка lesbìjka	lesbijka
-ґавеня g̀avenâ	wronię
+ґавеня gavenâ	wronię
 каченя kačenâ	kaczę
-ґніт g̀nìt	knot
+ґніт gnìt	knot
 осетер oseter	jesiotr
 нетерплячий neterplâčij	niecierpliwy
 бісексуальний bìseksualʹnij	biseksualny
@@ -27031,7 +26932,6 @@
 сметанка smetanka	śmietanka
 сажотрус sažotrus	kominiarz
 засмучений zasmučenij	smutny
-засмучений zasmučenij	засмути́ти
 качатина kačatina	mięso kacze
 лохина lohina	łochynia
 пандемія pandemìâ	pandemia
@@ -27040,7 +26940,6 @@
 веломобіль velomobìlʹ	welomobil
 вудка vudka	wędka
 вудкар vudkar	wędkarz
-кавунище kavuniŝe	кавун
 ядерка âderka	broń nuklearna
 дрес-код dres-kod	dress code
 першість peršìstʹ	pierwszeństwo
@@ -27069,14 +26968,12 @@
 добриво dobrivo	nawóz
 тремпель	gw. wieszak na ubranie
 зацікавлений zacìkavlenij	zaciekawiony
-зацікавлений zacìkavlenij	заціка́вити
 скат	płaszczka
 клинопис	pismo klinowe
 покійник pokìjnik	nieboszczyk
 психосоматичний psihosomatičnij	psychosomatyczny
 підніжка pìdnìžka	schodki wejściowe w wagonie
 втома vtoma	zmęczenie
-одержав oderžav	оде́ржати
 страшенно strašenno	strasznie
 музика-любитель muzika-lûbitelʹ	muzyk bez muzycznego wykształcenia
 голодомор golodomor	sztuczna klęska głodu
@@ -27106,7 +27003,6 @@
 нейрохірургія nejrohìrurgìâ	neurochirurgia
 переддень pereddenʹ	wigilia
 ягниця âgnicâ	młoda owieczka
-ягничка âgnička	ягниця
 овечка ovečka	owca
 щебетати ŝebetati	szczebiotać
 полова polova	plewa
@@ -27206,7 +27102,6 @@
 вутя vutâ	kaczę
 колісний kolìsnij	dotyczący kół dla pojazdów
 коліща kolìŝa	małe koło
-коліщатко kolìŝatko	коліща
 нокаутувати nokautuvati	znokautować
 спортбаза sportbaza	baza sportowa
 коїтися koїtisâ	dziać się
@@ -27224,7 +27119,6 @@
 нітратний nìtratnij	azotanowy
 кібербезпека kìberbezpeka	cyberbezpieczeństwo
 ведмежа vedmeža	niedźwiedzię
-ведмежа vedmeža	niedźwiedzi
 грінка grìnka	grzanka
 лях lâh	Polak
 грайливий grajlivij	swawolny
@@ -27234,7 +27128,6 @@
 младенець mladenecʹ	niemowlę
 вподобайка vpodobajka	lajk
 верблюжа verblûža	wielbłądzię
-верблюжа verblûža	wielbłądzi
 рухатися ruhatisâ	ruszać się
 вомбат vombat	wombat
 родич rodič	krewny
@@ -27268,13 +27161,11 @@
 тапіока tapìoka	tapioka
 громіздкий gromìzdkij	masywny
 обійми obìjmi	objęcia
-обійми obìjmi	objąć
 солодощі solodoŝì	słodycze
 ласощі lasoŝì	łakocie
 центризм centrizm	centryzm
 завчасно zavčasno	zawczasu
 переляканий perelâkanij	zlękniony
-переляканий perelâkanij	переляка́ти
 екотуризм ekoturizm	ekoturystyka
 лихословити lihosloviti	używać obraźliwych
 вкупі vkupì	w kupie
@@ -27288,7 +27179,6 @@
 несмак nesmak	niesmak
 прісний prìsnij	słodki
 писок pisok	twarz
-горобчик gorobčik	горобець
 жіноцтво žìnoctvo	kobiety
 городина gorodina	warzywa
 майданити majdaniti	protestować przeciw czynów władzi
@@ -27299,7 +27189,6 @@
 московка moskovka	żona Rosjanina
 розпродаж rozprodaž	wyprzedaż
 доня donâ	córunia
-оченя očenâ	око
 цікавинка cìkavinka	ciekawostka
 ешелонувати ešelonuvati	eszelonować
 шарлатанити šarlataniti	szarlatanić
@@ -27317,7 +27206,7 @@
 звитяга zvitâga	zwycięstwo w walce
 тин	płot
 тиння tinnâ	płoty
-зиґзаґ zig̀zag̀	zygzak
+зиґзаґ zigzag	zygzak
 жабеня žabenâ	młode żaby
 скакалка skakalka	skakanka
 непрозорий neprozorij	nieprzezroczysty
@@ -27418,13 +27307,10 @@
 джезва džezva	dżezwa
 пошесть pošestʹ	zaraza
 колгоспний kolgospnij	kolchoźny
-кавуся kavusâ	кава
 кабальєро kabalʹêro	caballero
-щучка ŝučka	щука
 манатки manatki	manatki
 божевільний boževìlʹnij	chory psychicznie
 божевільний boževìlʹnij	szaleniec
-радгосп radgosp	радянське господарство → sowchoz
 чумацький čumacʹkij	czumacki
 ангідрид angìdrid	bezwodnik
 кіннота kìnnota	konnica
@@ -27452,7 +27338,6 @@
 злодійка zlodìjka	złodziejka
 скирта skirta	stóg
 стіг stìg	stóg
-комбікорм kombìkorm	комбінований корм → pasza kombinowana
 кочовик kočovik	koczownik
 осавул osavul	esauł
 кашне kašne	ciepły szalik
@@ -27484,7 +27369,6 @@
 бориспільський borispìlʹsʹkij	boryspolski
 годинничок godinničok	zegareczek
 оксидант oksidant	utleniacz
-джмелик džmelik	джміль
 куріпка kurìpka	kuropatwa
 біоенерготерапевт bìoenergoterapevt	bioenergoterapeuta
 біоенерготерапія bìoenergoterapìâ	bioenergoterapia
@@ -27502,8 +27386,6 @@
 дизель-поїзд dizelʹ-poїzd	pociąg spalinowy
 кухарчук kuharčuk	kuchcik
 рахівниця rahìvnicâ	liczydło
-овечечка ovečečka	овечка
-скрипочка skripočka	скрипка
 солунський solunsʹkij	sołuński
 духмяний duhmânij	aromatyczny
 ригати rigati	rzygać
@@ -27551,7 +27433,6 @@
 повсть povstʹ	filc
 пломбір plombìr	plombir
 грабування grabuvannâ	rabowanie
-матір matìr	matka
 матір matìr	matka
 поріг porìg	próg
 благоволити blagovoliti	błogosławić
@@ -27902,7 +27783,7 @@
 київ kiїv	Kijów
 париж	Paryż
 косово	Kosowo
-ґданськ g̀dansʹk	Gdańsk
+ґданськ gdansʹk	Gdańsk
 сонце sonce	Słońce
 урал	Ural
 барселона	Barcelona
@@ -28169,7 +28050,7 @@
 тора	Tora
 замостя zamostâ	Zamość
 бретань	Bretania
-ґодзілла g̀odzìlla	Godzilla
+ґодзілла godzìlla	Godzilla
 ніцца nìcca	Nicea
 христос	Chrystus
 віченца vìčenca	Vicenza
@@ -28587,11 +28468,11 @@
 лазар lazar	Łazarz
 мойсей	Mojżesz
 каліш	Kalisz
-бжеґ bžeg̀	Brzeg
+бжеґ bžeg	Brzeg
 ванкувер	Vancouver
 бахчисарай	Bakczysaraj
 ягеллончик	Jagiellończyk
-яґайлович âg̀ajlovič	Jagiellończyk
+яґайлович âgajlovič	Jagiellończyk
 родопи	Rodopy
 новокузнецьк novokuznecʹk	Nowokuźnieck
 суздаль	Suzdal
@@ -28600,7 +28481,7 @@
 тобольськ tobolʹsʹk	Tobolsk
 семигород semigorod	Siedmiogród
 скіфія	Scytia
-септуаґінта septuag̀ìnta	Septuaginta
+септуаґінта septuagìnta	Septuaginta
 бірмінгем	Birmingham
 кирена	Cyrena
 прудник	Prudnik
@@ -28674,11 +28555,10 @@
 варух	Baruch
 візна vìzna	Wizna
 кінг-конг	King Kong
-кінґ-конґ kìng̀-kong̀	King Kong
+кінґ-конґ kìng-kong	King Kong
 таргувек	Targówek
 мокотув	Mokotów
 поберово poberovo	Pobierowo
-в	вольт → V
 каєнна kaênna	Kajenna
 ашура	Aszura
 ебісу ebìsu	Ebisu
@@ -28780,7 +28660,7 @@
 авіньйон avìnʹjon	Awinion
 волочиськ voločisʹk	Wołoczyska
 ааре aare	Aare
-аарґау aarg̀au	Argowia
+аарґау aargau	Argowia
 абіко abìko	Abiko
 абіла abìla	Ávila
 аббасиди abbasidi	Abbasydzi
@@ -28794,102 +28674,18 @@
 євросоюз êvrosoûz	Unia Europejska
 брахма brahma	Brahma
 вседержитель vsederžitelʹ	Bóg
-адамович adamovič	męskie imię odojcowskie od imienia Ада́м
 хургада hurgada	Hurghada
 лос-анджелес	Los Angeles
-амосович amosovič	męskie imię odojcowskie od imienia Амо́с
 хонсю honsû	Honsiu
 хоккайдо hokkajdo	Hokkaido
 триполі tripolì	Trypolis
-армаґандон armag̀andon	Armagedon
-армаґедон armag̀edon	Armagedon
+армаґандон armagandon	Armagedon
+армаґедон armagedon	Armagedon
 софокл sofokl	Sofokles
-афонович afonovič	męskie imię odojcowskie od imienia Афо́н
-боянович boânovič	męskie imię odojcowskie od imienia Боя́н
-власович vlasovič	męskie imię odojcowskie od imienia Влас
-уласович ulasovič	męskie imię odojcowskie od imienia Ула́с
-власівна vlasìvna	żeńskie imię odojcowskie od imienia Влас
-глібович glìbovič	męskie imię odojcowskie od imienia Гліб
-глібівна glìbìvna	żeńskie imię odojcowskie od imienia Гліб
-ернстович ernstovič	męskie imię odojcowskie od imienia Ернст
-єгорович êgorovič	męskie imię odojcowskie od imienia Єго́р
-ярошевич âroševič	męskie imię odojcowskie od imienia Я́рош
-зотович zotovič	męskie imię odojcowskie od imienia Зот
-іванович ìvanovič	męskie imię odojcowskie od imienia Іва́н
-гнатович gnatovič	męskie imię odojcowskie od imienia Гнат
-ігорович ìgorovič	męskie imię odojcowskie od imienia І́гор
-зотівна zotìvna	żeńskie imię odojcowskie od imienia Зот
-гнатівна gnatìvna	żeńskie imię odojcowskie od imienia Гнат
-ізотович ìzotovič	męskie imię odojcowskie od imienia Ізо́т
-ілліч ìllìč	męskie imię odojcowskie od imienia Ілля́
-іовович ìovovič	męskie imię odojcowskie od imienia Іо́в
-йовович jovovič	męskie imię odojcowskie od imienia Йов
-іонович ìonovič	męskie imię odojcowskie od imienia Іо́на
-йонович jonovič	męskie imię odojcowskie od imienia Йо́на
-іпатович ìpatovič	męskie imię odojcowskie od imienia Іпа́т
-іовівна ìovìvna	żeńskie imię odojcowskie od imienia Іо́в
-йовівна jovìvna	żeńskie imię odojcowskie od imienia Йов
-ісавович ìsavovič	męskie imię odojcowskie od imienia Іса́в
-ісайович ìsajovič	męskie imię odojcowskie od imienia Іса́й
-ісакович ìsakovič	męskie imię odojcowskie od imienia Іса́к
-осипович osipovič	męskie imię odojcowskie od imienia О́сип
-карлович karlovič	męskie imię odojcowskie od imienia Карл
-кирович kirovič	męskie imię odojcowskie od imienia Кир
-кімович kìmovič	męskie imię odojcowskie od imienia Кім
-климович klimovič	męskie imię odojcowskie od imienia Клим
-карлівна karlìvna	żeńskie imię odojcowskie od imienia Карл
-кирівна kirìvna	żeńskie imię odojcowskie od imienia Кир
-кімівна kìmìvna	żeńskie imię odojcowskie od imienia Кім
-климівна klimìvna	żeńskie imię odojcowskie od imienia Клим
-костьович kostʹovič	męskie imię odojcowskie od imienia Кость
-лаврович lavrovič	męskie imię odojcowskie od imienia Лавр
-львович lʹvovič	męskie imię odojcowskie od imienia Лев
-леонович leonovič	męskie imię odojcowskie od imienia Лео́н
-лаврівна lavrìvna	żeńskie imię odojcowskie od imienia Лавр
-львівна lʹvìvna	żeńskie imię odojcowskie od imienia Лев
-лукич lukič	męskie imię odojcowskie od imienia Лука́
-маврович mavrovič	męskie imię odojcowskie od imienia Мавр
-маврівна mavrìvna	żeńskie imię odojcowskie od imienia Мавр
-минович minovič	męskie imię odojcowskie od imienia Ми́на
-наумович naumovič	męskie imię odojcowskie od imienia Нау́м
-нилович nilovič	męskie imię odojcowskie od imienia Нил
-нилівна nilìvna	żeńskie imię odojcowskie od imienia Нил
-огійович ogìjovič	męskie imię odojcowskie od imienia Огі́й
-олегович olegovič	męskie imię odojcowskie od imienia Оле́г
-лесьович lesʹovič	męskie imię odojcowskie od imienia Лесь
-лесівна lesìvna	żeńskie imię odojcowskie od imienia Лесь
 омелянівна omelânìvna	rzeka na Ukrainie
-стахович stahovič	męskie imię odojcowskie od imienia Стах
-стахівна stahìvna	żeńskie imię odojcowskie od imienia Стах
-провович provovič	męskie imię odojcowskie od imienia Пров
-провівна provìvna	żeńskie imię odojcowskie od imienia Пров
-савич savič	męskie imię odojcowskie od imienia Са́ва
-савович savovič	męskie imię odojcowskie od imienia Са́ва
 жданівка ždanìvka	Żdaniwka
 селидове selidove	Sełydowe
 чоп čop	Czop
-силович silovič	męskie imię odojcowskie od imienia Си́ла
-титович titovič	męskie imię odojcowskie od imienia Тит
-титівна titìvna	żeńskie imię odojcowskie od imienia Тит
-улянович ulânovič	męskie imię odojcowskie od imienia Уля́н
-фірсович fìrsovič	męskie imię odojcowskie od imienia Фірс
-флорович florovič	męskie imię odojcowskie od imienia Флор
-фокович fokovič	męskie imię odojcowskie od imienia Фо́ка
-фірсівна fìrsìvna	żeńskie imię odojcowskie od imienia Фірс
-флорівна florìvna	żeńskie imię odojcowskie od imienia Флор
-фролович frolovič	męskie imię odojcowskie od imienia Фрол
-хомич homič	męskie imię odojcowskie od imienia Хома́
-фомич fomič	męskie imię odojcowskie od imienia Фома́
-фролівна frolìvna	żeńskie imię odojcowskie od imienia Фрол
-юзефович ûzefovič	męskie imię odojcowskie od imienia Ю́зеф
-юлійович ûlìjovič	męskie imię odojcowskie od imienia Ю́лій
-юрійович ûrìjovič	męskie imię odojcowskie od imienia Ю́рій
-юхимович ûhimovič	męskie imię odojcowskie od imienia Юхи́м
-якимович âkimovič	męskie imię odojcowskie od imienia Яки́м
-якович âkovič	męskie imię odojcowskie od imienia Я́ків
-якубович âkubovič	męskie imię odojcowskie od imienia Я́куб
-янович ânovič	męskie imię odojcowskie od imienia Ян
-янівна ânìvna	żeńskie imię odojcowskie od imienia Ян
 волинь volinʹ	Wołyń
 том tom	Tom
 аян aân	miasto w Rosji
@@ -28934,7 +28730,7 @@
 еол eol	Eol
 луцьк lucʹk	Łuck
 бендери benderi	Bendery
-ґаґаузія g̀ag̀auzìâ	Gagauzja
+ґаґаузія gagauzìâ	Gagauzja
 гагаузія	Gagauzja
 анансі	Anansi
 святовит	Świętowit
