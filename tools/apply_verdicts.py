@@ -55,10 +55,15 @@ def apply(text, verdicts):
     by_form = {v["form"]: v for v in verdicts}
     out, changes, seen = [], [], set()
     for line in text.splitlines():
-        if not line.startswith("word="):
+        # AOSP lists (de, en, isv, nb) indent every entry with a space; the
+        # indent is kept as it was. Matching only `word=` at column 0 skipped
+        # those lists silently and --check passed on them (261210, nb).
+        body = line.lstrip(" ")
+        pad = line[:len(line) - len(body)]
+        if not body.startswith("word="):
             out.append(line)
             continue
-        form, rest = line[5:].split(",f=", 1)
+        form, rest = body[5:].split(",f=", 1)
         freq, _, tail = rest.partition(",")
         v = by_form.get(form)
         if v is None or v["verdict"] == "keep":
@@ -80,15 +85,16 @@ def apply(text, verdicts):
             if form in seen:
                 continue
         seen.add(form)
-        out.append(f"word={form},f={freq}" + (f",{tail}" if tail else ""))
+        out.append(f"{pad}word={form},f={freq}" + (f",{tail}" if tail else ""))
     return "\n".join(out) + "\n", changes
 
 
 def in_effect(text, verdicts):
     forms = {}
     for line in text.splitlines():
-        if line.startswith("word="):
-            f, rest = line[5:].split(",f=", 1)
+        body = line.lstrip(" ")
+        if body.startswith("word="):
+            f, rest = body[5:].split(",f=", 1)
             forms.setdefault(f, rest.partition(",")[0])
     bad = []
     for v in verdicts:
@@ -144,6 +150,18 @@ def selftest():
         text = (d / "main_xx.combined").read_text(encoding="utf-8")
         ok &= text == ("dictionary=main:xx,locale=xx,version=1\n"
                        "word=alfa,f=200\nword=gamma,f=10\nword=delta2,f=50\n")
+        # The same verdicts on an indented (AOSP) list must work too.
+        (d / "main_yy.combined").write_text(
+            "dictionary=main:yy,locale=yy,version=1\n"
+            " word=alfa,f=200\n word=beta,f=150\n word=gamma,f=100\n word=delta,f=50\n",
+            encoding="utf-8")
+        vy = [dict(v, lang="yy") for v in vs]
+        ok &= run(d, None, vy, write=False, check=True) == 1           # indented: not in effect yet
+        run(d, None, vy, write=True, check=False)
+        ok &= run(d, None, vy, write=False, check=True) == 0
+        ok &= (d / "main_yy.combined").read_text(encoding="utf-8") == (
+            "dictionary=main:yy,locale=yy,version=1\n"
+            " word=alfa,f=200\n word=gamma,f=10\n word=delta2,f=50\n")
     print("selftest:", "PASS" if ok else "FAIL")
     return 0 if ok else 1
 

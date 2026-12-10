@@ -17,6 +17,10 @@ its own overlay ([`dictionary/gloss_verdicts.tsv`](../dictionary/gloss_verdicts.
 and the queue of unconfirmed verdicts (`dictionary/verdicts_pending.tsv`) are under **CC BY-SA 4.0**,
 like the lists they change.
 
+Norwegian verdicts rest on Bokmålsordboka/Nynorskordboka, Universitetet i Bergen og Språkrådet,
+ordbøkene.no, CC-BY 4.0 (looked up through its open API, ord.uib.no); the overlay records the form,
+the finding and a link, never the dictionary text.
+
 | Asset | Language | Made from | License of the list |
 |---|---|---|---|
 | `main_be.combined` | Belarusian | [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/en/download) `bel_wikipedia_2021_300K` + `bel_news_2020_100K` + hunspell be_BY as a lookup only (`tools/build_cyrillic_wordlist.py be`; sources and licences: [`dictionary/sources_be/README.md`](../dictionary/sources_be/README.md)) | CC BY 4.0 |

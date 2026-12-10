@@ -546,3 +546,82 @@ hr	uhapsila	keep		HJP: forma potoczna albo bez kwalifikatora (razg.), rodzima; r
 hr	zavisnost	keep		HJP: forma potoczna albo bez kwalifikatora (bez kwalifikatora), rodzima; reguła ownera 261210: potoczne zostają	https://hjp.znanje.hr/index.php?show=search POST word=zavisnost	hjp	261210
 hr	jezgro	keep		HJP: forma potoczna albo bez kwalifikatora (bez kwalifikatora), rodzima; reguła ownera 261210: potoczne zostają	https://hjp.znanje.hr/index.php?show=search POST word=jezgro	hjp	261210
 hr	platu	keep		HJP: forma potoczna albo bez kwalifikatora (bez kwalifikatora), rodzima; reguła ownera 261210: potoczne zostają	https://hjp.znanje.hr/index.php?show=search POST word=platu	hjp	261210
+nb	mig	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: rozkaźnik od mige	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	efter	remove		forma sąsiedniego standardu, w normie: etter (już w liście, f=198)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	sagde	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: forma od sage (piłować); w normie „sa” od si	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	lidt	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: imiesłów od lide; „litt” w normie dla „trochę”	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	siger	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: czas teraźniejszy od sige (sączyć się); w normie „sier”	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	sig	keep		zaimek zwrotny bokmålu, częstość uczciwa	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	have	remove		forma sąsiedniego standardu, w normie: ha (już w liście)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	mod	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: wariant przymiotnika mo (zmęczony); „przeciw” w normie: mot	https://ordbokene.no/bm/mod	norsk-tutor	261210
+nb	anden	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: forma określona od and/ande (kaczka); „drugi” w normie: annen	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	giver	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: rzeczownik giver (darczyńca); „daje” w normie: gir	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	mit	remove		forma sąsiedniego standardu, w normie: mitt (już w liście, f=192)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	ven	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: przymiotnik literacki ven (piękny); „przyjaciel” w normie: venn	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	penge	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: rzadki rzeczownik w lp.; „pieniądze” w normie: penger	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	bange	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: przymiotnik przestarzały (bange anelser); w normie zwykle „redd”	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	lad	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: przymiotnik lad (leniwy) / rzeczownik lad; „pozwól” w normie: la	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	end	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: rozkaźnik od ende; „niż” w normie: enn	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	dreng	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: rzeczownik dreng (parobek, archaizujący); „chłopiec” w normie: gutt	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	dage	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: czasownik dage (świtać); „dni” w normie: dager	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	pas	remove		forma sąsiedniego standardu, w normie: pass (już w liście, f=158)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	slip	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: rzeczownik slip (pochylnia stoczniowa); „puść” w normie: slipp	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	hende	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: czasownik hende (zdarzyć się, literacki); „ją” w normie: henne	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	slut	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: hasło rzadkie; „koniec” w normie: slutt	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	mere	demote	26	forma bokmålu, częstość podniesiona przez tekst duński/szwedzki; w normie: mer	Bokmålsordboka API (ord.uib.no), CC BY 4.0	owner+norsk-tutor	261210
+nb	bog	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: rzeczownik bog (łopatka zwierzęcia, dziób statku); „książka” w normie: bok	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	giv	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: rzeczownik giv (zapał, ny giv); „daj” w normie: gi	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	ønskede	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: forma przymiotnikowa imiesłowu (de ønskede); czas przeszły w normie: ønsket	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	vandt	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: forma od vinde; „wygrał” w normie: vant	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	sagen	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: forma określona od sag (piła); „sprawa” w normie: saken	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	anderledes	remove		forma sąsiedniego standardu, w normie: annerledes (już w liście, f=151)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	hoved	remove		forma sąsiedniego standardu, w normie: hode (już w liście); hoved- tylko w złożeniach	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	værelse	keep		zwykły rzeczownik bokmålu	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	hospitalet	keep		zwykła forma od hospital	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	mad	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: hasło rzadkie; „jedzenie” w normie: mat	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	hurtigere	keep		zwykły stopień wyższy od hurtig	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	giftes	keep		zwykła forma bierna od gifte (vi skal giftes)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	sag	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: rzeczownik sag (piła); „sprawa” w normie: sak	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	goddag	keep		zwykłe słowo bokmålu	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	vinder	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: liczba mnoga od vind (wiatr); „zwycięzca” w normie: vinner	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	vred	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: przymiotnik literacki vred / rzeczownik vred (klamka); w napisach rzadki	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	sluk	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: rzeczownik sluk / rozkaźnik od sluke (połykać); „wyłącz” w normie: slukk	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	lovede	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: forma przymiotnikowa (det lovede land); czas przeszły w normie: lovet	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	bed	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: rzeczownik bed (grządka); „proś” w normie: be	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	vor	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: forma archaiczna (Fader vor); „nasz” w normie: vår	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	jag	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rzeczownik jag (pośpiech, pogoń); „ja” w normie: jeg	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	hon	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: wariant rzeczownika hun (zrzyna tartaczna); „ona” w normie: hun	https://ordbokene.no/bm/hon	norsk-tutor	261210
+nb	vad	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rzeczownik vad (bród); „co” w normie: hva	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	till	remove		forma sąsiedniego standardu, w normie: til (już w liście, f=232)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	bara	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: forma od bar (bar, bary); „tylko” w normie: bare	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	såg	remove		forma sąsiedniego standardu, w normie: så (czas przeszły od se, już w liście)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	hela	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: forma przeszła od hele (goić); „cały” w normie: hele	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	hem	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rozkaźnik od hemme (hamować); „dom/do domu” w normie: hjem	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	mår	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rzeczownik mår (kuna); „czuje się” w normie: har det	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	inga	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: forma od ingen; „żadne” w normie zwykle: ingen	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	borde	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: czasownik borde (abordażować); „powinien” w normie: burde	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	ihop	remove		forma sąsiedniego standardu, w normie: sammen (już w liście)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	finns	remove		forma sąsiedniego standardu, w normie: finnes	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	polisen	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: forma określona od polise (polisa); „policja” w normie: politiet	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	komma	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rzeczownik komma (przecinek); „przyjść” w normie: komme	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	sedan	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rzeczownik sedan (typ nadwozia); „potem” w normie: siden/så	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	fara	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: forma od far; „niebezpieczeństwo” w normie: fare	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	mina	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: forma określona od mine (mina); „moje” w normie: mine	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	just	keep		rodzimy przysłówek (just nå, ikke just)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	owner+norsk-tutor	261210
+nb	skit	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rozkaźnik od skite; „gówno” w napisach norweskich zwykle: dritt	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	vill	demote	26	forma bokmålu, częstość podniesiona przez tekst duński/szwedzki; w normie: vil	Bokmålsordboka API (ord.uib.no), CC BY 4.0	owner+norsk-tutor	261210
+nb	tyst	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rzadki wariant; „cicho” w normie zwykle: stille	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	visa	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: forma od visum / vise (piosenka); „pokazać” w normie: vise	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	son	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rozkaźnik od sone (odbywać karę); „syn” w normie: sønn	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	skada	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: dopuszczalny czas przeszły na -a od skade; „szkoda” w normie: skade	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	gammal	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rzadki wariant; w normie zwykle: gammel	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	gamla	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: potoczne „gamla” (matka, stara); „stara/starzy” w normie: gamle	https://ordbokene.no/bm/gamla	norsk-tutor	261210
+nb	låt	keep		rodzimy rzeczownik låt (piosenka), częsty	Bokmålsordboka API (ord.uib.no), CC BY 4.0	owner+norsk-tutor	261210
+nb	åker	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rzeczownik åker (pole); „jedzie” w normie: kjører/drar	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	galen	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rzadki wariant; „szalony” w normie zwykle: gal	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	order	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: forma od orde; „rozkaz” w normie: ordre	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	hand	demote	26	forma bokmålu, częstość podniesiona przez tekst duński/szwedzki; w normie: hånd	https://ordbokene.no/bm/hand	owner+norsk-tutor	261210
+nb	kunde	keep		zwykły rzeczownik kunde (klient), częsty	Bokmålsordboka API (ord.uib.no), CC BY 4.0	owner+norsk-tutor	261210
+nb	fan	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: zapożyczenie fan (kibic); przekleństwo w normie: faen	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	vita	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rzeczownik vita (życiorys); „białe” w normie: hvite	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
+nb	skott	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rzeczownik skott (gródź); „strzał” w normie: skudd	Bokmålsordboka API (ord.uib.no), CC BY 4.0	norsk-tutor	261210
