@@ -19,7 +19,27 @@ import java.io.InputStreamReader
  */
 object Dictionary {
 
-    private class Entry(val word: String, val freq: Int, val vulgar: Boolean = false)
+    /** [v]: whether the word is swearing, worked out the first time the word
+     *  is about to be shown (0 not yet, 1 clean, 2 swearing). Checking all
+     *  548 000 Polish forms against the swearing patterns at load took most of
+     *  the 7-9 s before the first glide could be read (measured 261210 on the
+     *  a26 and the Tab A9); only the words that reach the bar or the decoder's
+     *  shortlist are ever checked now. Words the user added start as clean. */
+    private class Entry(val word: String, val freq: Int, @JvmField var v: Byte = 0)
+
+    /** Swearing patterns per language, kept for [hidden]. */
+    private val vulgarRes = java.util.concurrent.ConcurrentHashMap<String, Regex>()
+    private val NO_SWEARING = Regex("(?!)")
+
+    /** True when [e] is swearing and swearing is switched off. */
+    private fun hidden(e: Entry): Boolean {
+        if (vulgarOn) return false
+        if (e.v == 0.toByte()) {
+            val re = vulgarRes[current] ?: NO_SWEARING
+            e.v = if (re.containsMatchIn(e.word.lowercase())) 2 else 1
+        }
+        return e.v == 2.toByte()
+    }
 
     /** Swearing offered and glided (see [Vulgar]); off by default. */
     @Volatile var vulgarOn = false
@@ -82,9 +102,14 @@ object Dictionary {
 
     private fun load(context: Context, lang: String) {
         var arr: Array<Entry>? = null
+        // Phase timings in the log (tag `dict-load`), measured 261210 after the
+        // owner's "first glide takes ages" on the a26 and the Tab A9.
+        val t0 = android.os.SystemClock.elapsedRealtime()
+        var tRead = 0L; var tSort = 0L; var tUser = 0L
         try {
             val list = ArrayList<Entry>(if (lang == Lang.PL) 410_000 else 250_000)
             val vulgar = Vulgar.regex(context, lang)
+            vulgarRes[lang] = vulgar ?: NO_SWEARING
             context.assets.open(asset(lang)).use { stream ->
                 BufferedReader(InputStreamReader(stream, Charsets.UTF_8)).use { br ->
                     var line = br.readLine()
@@ -95,22 +120,29 @@ object Dictionary {
                             if (fi > 5) {
                                 val w = s.substring(5, fi)
                                 val f = s.substring(fi + 3).toIntOrNull() ?: 0
-                                if (w.isNotEmpty()) list.add(Entry(w, f, vulgar?.containsMatchIn(w.lowercase()) == true))
+                                if (w.isNotEmpty()) list.add(Entry(w, f))
                             }
                         }
                         line = br.readLine()
                     }
                 }
             }
+            tRead = android.os.SystemClock.elapsedRealtime()
             list.sortBy { it.word }
+            tSort = android.os.SystemClock.elapsedRealtime()
             val known = HashSet<String>(list.size * 2)
             for (e in list) known.add(e.word)
             for (w in UserWords.all(context, lang)) {
-                if (known.add(w)) list.add(Entry(w, USER_FREQ))
+                if (known.add(w)) list.add(Entry(w, USER_FREQ, 1))
             }
             list.sortBy { it.word }
             arr = list.toTypedArray()
+            tUser = android.os.SystemClock.elapsedRealtime()
             startIndexFor(arr)   // here, off the UI thread, not on the first glide
+            val tEnd = android.os.SystemClock.elapsedRealtime()
+            android.util.Log.i("dict-load", "$lang ${arr.size} words: read ${tRead - t0} ms, " +
+                "sort ${tSort - tRead} ms, user words+sort ${tUser - tSort} ms, " +
+                "start index ${tEnd - tUser} ms, total ${tEnd - t0} ms")
         } catch (_: Throwable) {
             // A missing/broken asset just means no predictions — never crash typing.
         }
@@ -167,7 +199,7 @@ object Dictionary {
                 if (!e.word.startsWith(start)) break
                 i++
                 budget--
-                if (e.vulgar && !vulgarOn) continue
+                if (hidden(e)) continue
                 val exact = form == 0 && foldedStartsWith(e.word, typed)
                 if (!exact && !(german && umlautBlindStartsWith(e.word, typed))) continue
                 if (!exact && topWords.contains(e.word)) continue
@@ -640,7 +672,8 @@ object Dictionary {
 
     /** Unit tests: a list without assets, Context, user words or the swearing
      *  filter, made the active one. */
-    internal fun useForTest(lang: String, words: List<Pair<String, Int>>) {
+    internal fun useForTest(lang: String, words: List<Pair<String, Int>>, swearing: Regex? = null) {
+        vulgarRes[lang] = swearing ?: NO_SWEARING
         val arr = words.filter { it.first.isNotEmpty() }.sortedBy { it.first }
             .map { Entry(it.first, it.second) }.toTypedArray()
         synchronized(this) { current = lang; loaded[lang] = arr; entries = arr; ready = true }
@@ -720,7 +753,6 @@ object Dictionary {
             val e = arr[ix]
             val w = e.word
             if (w.length < 2 || w.length > maxLen) continue
-            if (e.vulgar && !vulgarOn) continue
             // Both gates admit EITHER route of a Cyrillic digraph word: the
             // glide may have started on `љ` or on `l`. Still allocation free -
             // these two lines run over every entry on every decode.
@@ -731,6 +763,7 @@ object Dictionary {
             // letter, so a word ending elsewhere cannot be what was drawn.
             val ep = endPen(w)
             if (ep == Double.NEGATIVE_INFINITY) continue
+            if (hidden(e)) continue   // after the cheap gates: few words get here
             val folded = foldWord(w)
             var geo = coarse(folded)
             if (digraphKeys) {
@@ -905,7 +938,7 @@ object Dictionary {
         val i = lowerBound(arr, word)
         val out = arrayOfNulls<Entry>(arr.size + 1)
         System.arraycopy(arr, 0, out, 0, i)
-        out[i] = Entry(word, USER_FREQ)
+        out[i] = Entry(word, USER_FREQ, 1)
         System.arraycopy(arr, i, out, i + 1, arr.size - i)
         @Suppress("UNCHECKED_CAST")
         entries = out as Array<Entry>

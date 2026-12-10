@@ -66,8 +66,12 @@ object GestureLog {
         Thread(r, "gesture-log").apply { isDaemon = true }
     }
 
+    /** A test build (`.debug`) records from the first start, so every new
+     *  device of the owner's has a log without a trip to the settings (owner
+     *  261209/261210); the released keyboard stays off until switched on. */
     fun fileOn(context: Context): Boolean =
-        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getBoolean(KEY_FILE, false)
+        context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+            .getBoolean(KEY_FILE, context.packageName.endsWith(".debug"))
 
     fun setFileOn(context: Context, on: Boolean) {
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE).edit().putBoolean(KEY_FILE, on).apply()

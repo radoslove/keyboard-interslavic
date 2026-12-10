@@ -269,6 +269,15 @@ class KeyboardView(
         return b.length == 2 && (b[1] == '\'' || b[1] == '\u2019') && b[0].isLetter()
     }
 
+    /** Whether the next word is owed a space, from the text before the caret
+     *  ([Spacing], owner 261209): none at the field or line start, none after
+     *  an opening bracket or quote. A field that will not say what stands
+     *  before the caret falls back to the owed space of the last word. */
+    private fun owesSpace(ic: InputConnection): Boolean {
+        val before = ic.getTextBeforeCursor(2, 0) ?: return pendingSpace
+        return Spacing.leadSpace(before)
+    }
+
     /** A character of a word: a letter, and in Ukrainian also the apostrophe
      *  inside one (`\u043F'\u044F\u0442\u044C`, `\u0441\u0456\u043C'\u044F`), or completions, `\uFF0B` and backspace by
      *  word would break the word in two at it (iOS 0.6.6). */
@@ -1801,8 +1810,7 @@ class KeyboardView(
         // 261129). The journal stays, so ↶ still takes it back.
         val ic = (if (raw) service.currentInputConnection?.let { Journal(it) } else conn) ?: return
         if (pendingSpace) {
-            ic.commitText(" ", 1)
-            afterSelfEdit(1)
+            if (owesSpace(ic)) { ic.commitText(" ", 1); afterSelfEdit(1) }
             pendingSpace = false
         }
         swipeJustCommitted = false
@@ -2498,8 +2506,7 @@ class KeyboardView(
         if (glag && latin != null && c0.isLetter()) {
             var lead = 0
             if (pendingSpace) {
-                val prev = ic.getTextBeforeCursor(1, 0)?.toString().orEmpty()
-                if (prev.isNotEmpty() && !prev[0].isWhitespace()) { ic.commitText(" ", 1); lead = 1 }
+                if (owesSpace(ic)) { ic.commitText(" ", 1); lead = 1 }
                 pendingSpace = false
             }
             afterSelfEdit(lead + glagType(ic, latin))
@@ -2518,8 +2525,7 @@ class KeyboardView(
                 c0 == ' ' -> { ic.commitText(" ", 1); inserted = 1 + finished; pendingSpace = false }   // user's own space, no double
                 c0 in ATTACH_PUNCT -> { ic.commitText(s, 1); pendingSpace = true }  // glue punct, stay armed
                 else -> {
-                    val prev = ic.getTextBeforeCursor(1, 0)?.toString().orEmpty()
-                    if (prev.isNotEmpty() && !prev[0].isWhitespace() && !elidedBefore(ic)) {
+                    if (owesSpace(ic) && !elidedBefore(ic)) {
                         ic.commitText(" $s", 1); inserted = s.length + 1 + finished
                     } else {
                         ic.commitText(s, 1)    // guard: never a leading/double space
@@ -3575,9 +3581,7 @@ class KeyboardView(
             (ic.getTextAfterCursor(48, 0)?.toString().orEmpty()).takeWhile { it.isLetter() }.length
         else 0
         if (replacing) ic.deleteSurroundingText(currentWord.length, tail)
-        val prev = ic.getTextBeforeCursor(1, 0)?.toString().orEmpty()
-        val lead = if (!replacing && !elidedBefore(ic) && (pendingSpace ||
-                (prev.isNotEmpty() && !prev[0].isWhitespace()))) " " else ""
+        val lead = if (!replacing && !elidedBefore(ic) && owesSpace(ic)) " " else ""
         glagWord = null
         val shownWord = outWord(word)
         val out = if (smartSpace) "$lead$shownWord" else "$lead$shownWord "
@@ -4358,11 +4362,10 @@ class KeyboardView(
         val best = caseSwipe(words[0], swipeShift, swipeCaps)
         // Smart space: a glide is a fresh word, so put the space BEFORE it (unless
         // at field start or already after a space), and none after it.
-        val prev = ic.getTextBeforeCursor(1, 0)?.toString().orEmpty()
         // Thai writes its words without a space between them (iOS `spacedWords`).
         val spaced = Layout.spacedWords(Lang.current(context))
         val lead = if (!spaced || elidedBefore(ic)) ""
-            else if (pendingSpace || (prev.isNotEmpty() && !prev[0].isWhitespace())) " " else ""
+            else if (owesSpace(ic)) " " else ""
         glagWord = null
         val shownBest = outWord(best)
         val written = if (smartSpace || !spaced) "$lead$shownBest" else "$lead$shownBest "
@@ -4521,8 +4524,7 @@ class KeyboardView(
         // Honour the shift that produced the ORIGINAL word, not the (already
         // spent) shift state now.
         val out = caseSwipe(word, shift || lastSwipeCapitalized, capsLocked || lastSwipeLocked)
-        val prev = ic.getTextBeforeCursor(1, 0)?.toString().orEmpty()
-        val lead = if (lastSwipeWord.isEmpty() && prev.isNotEmpty() && !prev[0].isWhitespace()) " " else ""
+        val lead = if (lastSwipeWord.isEmpty() && owesSpace(ic)) " " else ""
         glagWord = null
         val shownOut = outWord(out)
         val written = if (smartSpace) "$lead$shownOut" else "$lead$shownOut "
