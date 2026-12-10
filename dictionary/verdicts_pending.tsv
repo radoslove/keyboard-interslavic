@@ -534,3 +534,4 @@ nb	sv		ner	keep		forma potoczna, rodzima (wymowa ned jako ner), poza normą; „
 nb	sv		ska	keep		forma potoczna, rodzima (skrót od skal), poza normą; częsta w pisaniu nieformalnym	https://ordbokene.no/bm/ska	medium
 nb	sv		tvungen	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: przymiotnik tvungen istnieje; częstość podnosi szwedzkie „zmuszony”	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
 nb	sv		aning	keep		rodzimy rzeczownik (ingen aning)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
+bs	sr	r4-6	zapamtiću	remove		forma sąsiedniego standardu, w normie: zapamtit ću		medium

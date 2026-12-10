@@ -22832,7 +22832,7 @@ word=srednjim,f=44
 word=uzgoj,f=44
 word=isjeći,f=44
 word=zarez,f=44
-word=hrišćanin,f=44
+word=hrišćanin,f=26
 word=obraćaju,f=44
 word=pobila,f=44
 word=tužiću,f=44
@@ -24901,7 +24901,7 @@ word=vazdušnu,f=37
 word=kamenog,f=37
 word=iselio,f=37
 word=primjedbe,f=37
-word=korišćen,f=37
+word=korišćen,f=26
 word=kondiciji,f=37
 word=predavanjima,f=37
 word=haljinama,f=37
@@ -26277,7 +26277,7 @@ word=uslijed,f=33
 word=doznala,f=33
 word=grizi,f=33
 word=uklonjena,f=33
-word=vajat,f=33
+word=vajat,f=26
 word=ljagu,f=33
 word=nadoknadimo,f=33
 word=isporuci,f=33
@@ -28619,7 +28619,6 @@ word=agoniju,f=26
 word=recital,f=26
 word=konačnog,f=26
 word=prenosio,f=26
-word=uspehu,f=26
 word=pomjerati,f=26
 word=ab,f=26
 word=poručnikom,f=26

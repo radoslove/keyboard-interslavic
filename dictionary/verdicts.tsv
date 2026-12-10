@@ -650,3 +650,192 @@ nb	ordna	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki:
 nb	passa	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: dopuszczalny czas przeszły na -a od passe | prasa norweska: 0.0 na milion słów	Leipzig Corpora Collection nob_newscrawl_2019_100K (CC BY 4.0) + Bokmålsordboka (ordbøkene.no, CC-BY 4.0)	norsk-tutor+korpus	261210
 nb	ert	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rzeczownik ert (groch); „wasz” w normie: deres | prasa norweska: 0.6 na milion słów	Leipzig Corpora Collection nob_newscrawl_2019_100K (CC BY 4.0) + Bokmålsordboka (ordbøkene.no, CC-BY 4.0)	norsk-tutor+korpus	261210
 nb	klara	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: dopuszczalny czas przeszły na -a od klare | prasa norweska: 1.1 na milion słów	Leipzig Corpora Collection nob_newscrawl_2019_100K (CC BY 4.0) + Bokmålsordboka (ordbøkene.no, CC-BY 4.0)	norsk-tutor+korpus	261210
+hr	santi	keep		forma w normie: santa leda (loc), też imię	https://hjp.znanje.hr/index.php?show=search POST word=santi	slawista	261211
+hr	rubi	keep		HJP rúbiti: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=rubi	slawista+hjp	261211
+hr	pominjao	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; brak w HJP; w normie: spominjao | częstość już w dolnym decylu (f=26), bez zmiany	https://hjp.znanje.hr/index.php?show=search POST word=pominjao	slawista+hjp	261211
+hr	dešavanja	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; brak w HJP; w normie: događanja | częstość już w dolnym decylu (f=15), bez zmiany	https://hjp.znanje.hr/index.php?show=search POST word=dešavanja	slawista+hjp	261211
+hr	radiću	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; HJP: tylko nazwisko Rádić i ràdīč; czas przyszły w normie: radit ću	https://hjp.znanje.hr/index.php?show=search POST word=radiću	slawista+hjp	261211
+hr	retka	keep		HJP rédak: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=retka	hjp	261211
+hr	tečnosti	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: tekućine | częstość już w dolnym decylu (f=26), bez zmiany	https://hjp.znanje.hr/index.php?show=search POST word=tečnosti	slawista	261211
+hr	karter	keep		HJP kàrter: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=karter	hjp	261211
+hr	obožavalac	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; HJP obožàvalac: v. obožavatelj; w normie: obožavatelj	https://hjp.znanje.hr/index.php?show=search POST word=obožavalac	slawista+hjp	261211
+hr	smete	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: smijete	https://hjp.znanje.hr/index.php?show=search POST word=smete	slawista	261211
+hr	košmare	keep		HJP kȍšmār: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=košmare	hjp	261211
+hr	tečnost	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: tekućina	https://hjp.znanje.hr/index.php?show=search POST word=tečnost	slawista	261211
+hr	naučni	keep		HJP nàučnī razg.: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=naučni	hjp	261211
+hr	prihvata	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; HJP: tylko rzeczownik prìhvat; czasownik w normie: prihvaća	https://hjp.znanje.hr/index.php?show=search POST word=prihvata	slawista+hjp	261211
+hr	besa	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: bijesa	https://hjp.znanje.hr/index.php?show=search POST word=besa	slawista	261211
+hr	porodicama	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; HJP pòrodica: srp., razg.; w normie: obiteljima	https://hjp.znanje.hr/index.php?show=search POST word=porodicama	slawista+hjp	261211
+hr	priuštim	keep		HJP priùštiti razg.: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=priuštim	slawista+hjp	261211
+hr	kajle	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; HJP kȃjla: reg., žarg.	https://hjp.znanje.hr/index.php?show=search POST word=kajle	slawista+hjp	261211
+hr	kamila	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: deva	https://hjp.znanje.hr/index.php?show=search POST word=kamila	slawista	261211
+hr	krst	keep		HJP kȑst razg.: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=krst	hjp	261211
+hr	odolim	keep		forma w normie: odoljeti, odolim poprawne	https://hjp.znanje.hr/index.php?show=search POST word=odolim	slawista	261211
+hr	reku	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; HJP: forma od rȅći; „rzeka” w normie: rijeku	https://hjp.znanje.hr/index.php?show=search POST word=reku	slawista+hjp	261211
+hr	smeo	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; HJP: forma od smȅsti; „mógł” w normie: smio	https://hjp.znanje.hr/index.php?show=search POST word=smeo	slawista+hjp	261211
+hr	sveže	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; HJP: forma od svézati; „świeże” w normie: svježe	https://hjp.znanje.hr/index.php?show=search POST word=sveže	slawista+hjp	261211
+hr	vini	keep		HJP vínuti se: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=vini	slawista+hjp	261211
+hr	časova	keep		HJP čȁs: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=časova	hjp	261211
+hr	badnje	keep		HJP bȁdnjī: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=badnje	hjp	261211
+hr	insistira	keep		HJP insistírati: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=insistira	hjp	261211
+hr	komandir	keep		HJP komàndīr: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=komandir	hjp	261211
+hr	maju	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: svibnju | częstość już w dolnym decylu (f=22), bez zmiany	https://hjp.znanje.hr/index.php?show=search POST word=maju	slawista	261211
+hr	otpozadi	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; brak w HJP; w normie: odostraga | częstość już w dolnym decylu (f=26), bez zmiany	https://hjp.znanje.hr/index.php?show=search POST word=otpozadi	slawista+hjp	261211
+hr	pominjem	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; brak w HJP; w normie: spominjem	https://hjp.znanje.hr/index.php?show=search POST word=pominjem	slawista+hjp	261211
+hr	pozajmila	keep		HJP pozàjmiti: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=pozajmila	hjp	261211
+hr	pretio	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; HJP prètio = otyły; „groził” w normie: prijetio	https://hjp.znanje.hr/index.php?show=search POST word=pretio	slawista+hjp	261211
+hr	prečasni	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; brak w HJP | częstość już w dolnym decylu (f=17), bez zmiany	https://hjp.znanje.hr/index.php?show=search POST word=prečasni	slawista+hjp	261211
+hr	sekretara	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: tajnika | częstość już w dolnym decylu (f=18), bez zmiany	https://hjp.znanje.hr/index.php?show=search POST word=sekretara	slawista	261211
+hr	dobiću	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; HJP: forma od dȍbīt; czas przyszły w normie: dobit ću	https://hjp.znanje.hr/index.php?show=search POST word=dobiću	slawista+hjp	261211
+hr	bosanski	keep		forma w normie: przymiotnik, nazwa języka	https://hjp.znanje.hr/index.php?show=search POST word=bosanski	slawista	261211
+hr	paša	keep		forma w normie: paša = pastwisko i tytuł	https://hjp.znanje.hr/index.php?show=search POST word=paša	slawista	261211
+hr	ujed	keep		HJP újed: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=ujed	slawista+hjp	261211
+hr	novembar	keep		HJP nòvēmbar: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=novembar	hjp	261211
+hr	oficiru	keep		HJP ofìcīr: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=oficiru	hjp	261211
+hr	magnetno	keep		HJP màgnetnī: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=magnetno	hjp	261211
+hr	stenjanje	keep		forma w normie: rodzime, poprawne	https://hjp.znanje.hr/index.php?show=search POST word=stenjanje	slawista	261211
+hr	teze	keep		forma w normie: liczba mnoga od teza	https://hjp.znanje.hr/index.php?show=search POST word=teze	slawista	261211
+hr	cisti	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: čisti	https://hjp.znanje.hr/index.php?show=search POST word=cisti	slawista	261211
+hr	sultana	keep		HJP sùltān: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=sultana	slawista+hjp	261211
+hr	štaba	keep		HJP štȃb razg.: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=štaba	slawista+hjp	261211
+hr	komandante	keep		HJP komàndant: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=komandante	hjp	261211
+hr	plata	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; HJP plȁta = półmisek; „pensja” w normie: plaća	https://hjp.znanje.hr/index.php?show=search POST word=plata	slawista+hjp	261211
+hr	procenata	keep		HJP pròcent: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=procenata	hjp	261211
+hr	šolju	fix	šalicu	forma sąsiedniego standardu, HJP: brak hasła šolja (wynik: sȏl); w normie: šalicu	https://hjp.znanje.hr/index.php?show=search POST word=šolju	slawista+hjp	261211
+hr	juli	keep		HJP jẉli razg.: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=juli	hjp	261211
+hr	muva	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; HJP: forma od mȕvati se; „mucha” w normie: muha	https://hjp.znanje.hr/index.php?show=search POST word=muva	slawista+hjp	261211
+hr	muzičke	keep		HJP mùzičkī: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=muzičke	hjp	261211
+hr	pređu	keep		HJP prȅđa: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=pređu	hjp	261211
+hr	sumi	keep		forma w normie: suma (loc), homograf	https://hjp.znanje.hr/index.php?show=search POST word=sumi	slawista	261211
+hr	brace	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: braće	https://hjp.znanje.hr/index.php?show=search POST word=brace	slawista	261211
+hr	flaša	keep		HJP flȁša razg.: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=flaša	hjp	261211
+bs	santi	keep		forma w normie: santa leda (loc), też imię	https://en.wiktionary.org/wiki/santi	slawista	261211
+bs	džema	keep		forma w normie: džem, poprawne	https://en.wiktionary.org/wiki/džema	slawista	261211
+bs	sačekali	keep		forma w normie: sačekati normalne w bs	https://en.wiktionary.org/wiki/sačekali	slawista	261211
+bs	maksi	keep		forma w normie: wyraz międzynarodowy, imię	https://en.wiktionary.org/wiki/maksi	slawista	261211
+bs	kuvaru	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: kuharu | częstość już w dolnym decylu (f=10), bez zmiany	https://en.wiktionary.org/wiki/kuvaru	slawista	261211
+bs	švajcarske	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: švicarske | częstość już w dolnym decylu (f=5), bez zmiany	https://en.wiktionary.org/wiki/švajcarske	slawista	261211
+bs	vajat	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://en.wiktionary.org/wiki/vajat	slawista	261211
+bs	gordi	keep		forma w normie: gord = dumny, poprawne	https://en.wiktionary.org/wiki/gordi	slawista	261211
+bs	koncentrišeš	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: koncentriraš | częstość już w dolnym decylu (f=4), bez zmiany	https://en.wiktionary.org/wiki/koncentrišeš	slawista	261211
+bs	potrudim	keep		forma w normie: wspólne, poprawne	https://en.wiktionary.org/wiki/potrudim	slawista	261211
+bs	preduzeli	keep		forma w normie: preduzeti normalne w bs	https://en.wiktionary.org/wiki/preduzeli	slawista	261211
+bs	preduzmeš	keep		forma w normie: preduzeti normalne w bs	https://en.wiktionary.org/wiki/preduzmeš	slawista	261211
+bs	usredsredi	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: usredsrijedi | częstość już w dolnym decylu (f=26), bez zmiany	https://en.wiktionary.org/wiki/usredsredi	slawista	261211
+bs	oproštajno	keep		forma w normie: poprawne	https://en.wiktionary.org/wiki/oproštajno	slawista	261211
+bs	hali	keep		forma w normie: hala (loc), homograf	https://en.wiktionary.org/wiki/hali	slawista	261211
+bs	korišćen	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: korišten	https://en.wiktionary.org/wiki/korišćen	slawista	261211
+bs	nesrećni	keep		forma w normie: srećan/sretan oba w bs	https://en.wiktionary.org/wiki/nesrećni	slawista	261211
+bs	tiganj	keep		forma w normie: powszechne w BiH	https://en.wiktionary.org/wiki/tiganj	slawista	261211
+bs	volte	keep		forma w normie: volt/volta, homograf	https://en.wiktionary.org/wiki/volte	slawista	261211
+bs	ćutao	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: šutio | częstość już w dolnym decylu (f=23), bez zmiany	https://en.wiktionary.org/wiki/ćutao	slawista	261211
+bs	ćutati	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: šutjeti | częstość już w dolnym decylu (f=24), bez zmiany	https://en.wiktionary.org/wiki/ćutati	slawista	261211
+bs	džak	keep		forma w normie: rodzime, poprawne	https://en.wiktionary.org/wiki/džak	slawista	261211
+bs	kori	keep		forma w normie: kora (loc), koriti	https://en.wiktionary.org/wiki/kori	slawista	261211
+bs	načas	keep		forma w normie: poprawne	https://en.wiktionary.org/wiki/načas	slawista	261211
+bs	kuki	keep		forma w normie: prawdopodobnie imię, homograf	https://en.wiktionary.org/wiki/kuki	slawista	261211
+bs	očitavanje	keep		forma w normie: poprawne	https://en.wiktionary.org/wiki/očitavanje	slawista	261211
+bs	preduzmemo	keep		forma w normie: preduzeti normalne w bs	https://en.wiktionary.org/wiki/preduzmemo	slawista	261211
+bs	proglašeni	keep		forma w normie: poprawne	https://en.wiktionary.org/wiki/proglašeni	slawista	261211
+bs	hrišćanin	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: kršćanin	https://en.wiktionary.org/wiki/hrišćanin	slawista	261211
+bs	izdržimo	keep		forma w normie: poprawne	https://en.wiktionary.org/wiki/izdržimo	slawista	261211
+bs	odvojiš	keep		forma w normie: poprawne	https://en.wiktionary.org/wiki/odvojiš	slawista	261211
+bs	pečurke	keep		forma w normie: powszechne w BiH	https://en.wiktionary.org/wiki/pečurke	slawista	261211
+mk	radi	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: ради (заради, поради)	https://drmj.eu/search?q=ради	slawista	261211
+mk	desilo	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: (се) десило | częstość już w dolnym decylu (f=26), bez zmiany	https://drmj.eu/search?q=десило	slawista	261211
+mk	više	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: више (виш); przysłówek: повеќе	https://drmj.eu/search?q=више	slawista	261211
+mk	aviona	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: авиона | częstość już w dolnym decylu (f=8), bez zmiany	https://drmj.eu/search?q=авиона	slawista	261211
+mk	jebi	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: јеби | częstość już w dolnym decylu (f=26), bez zmiany	https://drmj.eu/search?q=јеби	slawista	261211
+mk	dati	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: дати	https://drmj.eu/search?q=дати	slawista	261211
+mk	pusti	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: пусти	https://drmj.eu/search?q=пусти	slawista	261211
+mk	razlog	keep		forma w normie: zwykłe słowo w normie	https://drmj.eu/search?q=разлог	slawista	261211
+mk	budite	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: будите	https://drmj.eu/search?q=будите	slawista	261211
+mk	sistema	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: система | częstość już w dolnym decylu (f=19), bez zmiany	https://drmj.eu/search?q=система	slawista	261211
+mk	piše	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: пише	https://drmj.eu/search?q=пише	slawista	261211
+mk	blato	keep		forma w normie: zwykłe słowo w normie	https://drmj.eu/search?q=блато	slawista	261211
+mk	vojnika	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: војника	https://drmj.eu/search?q=војника	slawista	261211
+mk	nosila	keep		forma w normie: rzeczownik i forma czasownika	https://drmj.eu/search?q=носила	slawista	261211
+mk	brata	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: брата	https://drmj.eu/search?q=брата	slawista	261211
+mk	medeni	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: медени | częstość już w dolnym decylu (f=17), bez zmiany	https://drmj.eu/search?q=медени	slawista	261211
+mk	braka	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: брака	https://drmj.eu/search?q=брака	slawista	261211
+mk	viši	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: виши | częstość już w dolnym decylu (f=25), bez zmiany	https://drmj.eu/search?q=виши	slawista	261211
+mk	zamolila	keep		forma w normie: zwykła forma w normie	https://drmj.eu/search?q=замолила	slawista	261211
+mk	testa	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: теста | częstość już w dolnym decylu (f=14), bez zmiany	https://drmj.eu/search?q=теста	slawista	261211
+mk	dovde	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: довде | częstość już w dolnym decylu (f=26), bez zmiany	https://drmj.eu/search?q=довде	slawista	261211
+mk	komšiluk	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: комшилук | częstość już w dolnym decylu (f=8), bez zmiany	https://drmj.eu/search?q=комшилук	slawista	261211
+mk	neugodno	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: неугодно | częstość już w dolnym decylu (f=26), bez zmiany	https://drmj.eu/search?q=неугодно	slawista	261211
+mk	izdala	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: издала | częstość już w dolnym decylu (f=18), bez zmiany	https://drmj.eu/search?q=издала	slawista	261211
+mk	rata	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: рата	https://drmj.eu/search?q=рата	slawista	261211
+mk	jebiga	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: јебига | częstość już w dolnym decylu (f=26), bez zmiany	https://drmj.eu/search?q=јебига	slawista	261211
+mk	groba	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: гроба | częstość już w dolnym decylu (f=12), bez zmiany	https://drmj.eu/search?q=гроба	slawista	261211
+mk	popusti	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: попусти | częstość już w dolnym decylu (f=5), bez zmiany	https://drmj.eu/search?q=попусти	slawista	261211
+mk	radosti	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: радости | częstość już w dolnym decylu (f=19), bez zmiany	https://drmj.eu/search?q=радости	slawista	261211
+mk	opredeleno	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: определено | częstość już w dolnym decylu (f=21), bez zmiany	https://drmj.eu/search?q=определено	slawista	261211
+mk	nalaga	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: налага | częstość już w dolnym decylu (f=13), bez zmiany	https://drmj.eu/search?q=налага	slawista	261211
+mk	očevidno	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: очевидно	https://drmj.eu/search?q=очевидно	slawista	261211
+mk	istorii	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: истории | częstość już w dolnym decylu (f=17), bez zmiany	https://drmj.eu/search?q=истории	slawista	261211
+mk	pametta	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: паметта | częstość już w dolnym decylu (f=15), bez zmiany	https://drmj.eu/search?q=паметта	slawista	261211
+mk	naloži	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: наложи	https://drmj.eu/search?q=наложи	slawista	261211
+mk	opravi	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: оправи	https://drmj.eu/search?q=оправи	slawista	261211
+mk	nužno	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: нужно	https://drmj.eu/search?q=нужно	slawista	261211
+mk	pečalba	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: печалба | częstość już w dolnym decylu (f=10), bez zmiany	https://drmj.eu/search?q=печалба	slawista	261211
+mk	urok	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: урок | częstość już w dolnym decylu (f=23), bez zmiany	https://drmj.eu/search?q=урок	slawista	261211
+mk	drazni	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: дразни | częstość już w dolnym decylu (f=12), bez zmiany	https://drmj.eu/search?q=дразни	slawista	261211
+mk	praktika	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: практика | częstość już w dolnym decylu (f=24), bez zmiany	https://drmj.eu/search?q=практика	slawista	261211
+mk	bieš	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: биеш | częstość już w dolnym decylu (f=26), bez zmiany	https://drmj.eu/search?q=биеш	slawista	261211
+mk	zavedi	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: заведи | częstość już w dolnym decylu (f=21), bez zmiany	https://drmj.eu/search?q=заведи	slawista	261211
+mk	zakuska	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: закуска	https://drmj.eu/search?q=закуска	slawista	261211
+mk	krak	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: крак	https://drmj.eu/search?q=крак	slawista	261211
+mk	mersi	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: мерси	https://drmj.eu/search?q=мерси	slawista	261211
+mk	zalagam	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: (се) залагам | częstość już w dolnym decylu (f=15), bez zmiany	https://drmj.eu/search?q=залагам	slawista	261211
+mk	toku	keep		forma w normie: „току-што”, „току така”	https://drmj.eu/search?q=току	slawista	261211
+mk	novinite	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: новините	https://drmj.eu/search?q=новините	slawista	261211
+mk	ofis	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: офис	https://drmj.eu/search?q=офис	slawista	261211
+mk	učenite	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: учените | częstość już w dolnym decylu (f=18), bez zmiany	https://drmj.eu/search?q=учените	slawista	261211
+mk	govorete	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: говорете | częstość już w dolnym decylu (f=26), bez zmiany	https://drmj.eu/search?q=говорете	slawista	261211
+mk	novina	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: новина	https://drmj.eu/search?q=новина	slawista	261211
+mk	patroni	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: патрони | częstość już w dolnym decylu (f=8), bez zmiany	https://drmj.eu/search?q=патрони	slawista	261211
+mk	legloto	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: леглото	https://drmj.eu/search?q=леглото	slawista	261211
+mk	lekarstvo	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: лекарство	https://drmj.eu/search?q=лекарство	slawista	261211
+mk	poemi	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: поеми | częstość już w dolnym decylu (f=24), bez zmiany	https://drmj.eu/search?q=поеми	slawista	261211
+mk	prostranstvoto	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: пространството | częstość już w dolnym decylu (f=15), bez zmiany	https://drmj.eu/search?q=пространството	slawista	261211
+sk	perfektní	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=perfektní	slawista	261211
+sk	obchodní	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard | częstość już w dolnym decylu (f=25), bez zmiany	https://slovnik.juls.savba.sk/?w=obchodní	slawista	261211
+sk	sluší	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard | częstość już w dolnym decylu (f=26), bez zmiany	https://slovnik.juls.savba.sk/?w=sluší	slawista	261211
+sk	arogantní	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard | częstość już w dolnym decylu (f=11), bez zmiany	https://slovnik.juls.savba.sk/?w=arogantní	slawista	261211
+sk	základní	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=základní	slawista	261211
+sk	anonymní	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard | częstość już w dolnym decylu (f=16), bez zmiany	https://slovnik.juls.savba.sk/?w=anonymní	slawista	261211
+sk	pozoru	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard | częstość już w dolnym decylu (f=11), bez zmiany	https://slovnik.juls.savba.sk/?w=pozoru	slawista	261211
+sk	inteligentní	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard | częstość już w dolnym decylu (f=26), bez zmiany	https://slovnik.juls.savba.sk/?w=inteligentní	slawista	261211
+sk	naivní	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard | częstość już w dolnym decylu (f=26), bez zmiany	https://slovnik.juls.savba.sk/?w=naivní	slawista	261211
+sk	bene	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=bene	slawista	261211
+sk	povýšení	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard | częstość już w dolnym decylu (f=26), bez zmiany	https://slovnik.juls.savba.sk/?w=povýšení	slawista	261211
+sk	zemí	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=zemí	slawista	261211
+sk	hergot	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=hergot	slawista	261211
+sk	nutný	keep		forma w normie: forma w normie	https://slovnik.juls.savba.sk/?w=nutný	slawista	261211
+sk	pusy	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=pusy	slawista	261211
+sk	hnutí	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=hnutí	slawista	261211
+sk	horká	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard | częstość już w dolnym decylu (f=26), bez zmiany	https://slovnik.juls.savba.sk/?w=horká	slawista	261211
+sk	ministerstvu	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard | częstość już w dolnym decylu (f=12), bez zmiany	https://slovnik.juls.savba.sk/?w=ministerstvu	slawista	261211
+sk	naprosto	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=naprosto	slawista	261211
+sk	nosu	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=nosu	slawista	261211
+sk	rybí	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard | częstość już w dolnym decylu (f=26), bez zmiany	https://slovnik.juls.savba.sk/?w=rybí	slawista	261211
+sk	maléru	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard | częstość już w dolnym decylu (f=26), bez zmiany	https://slovnik.juls.savba.sk/?w=maléru	slawista	261211
+sk	poslední	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=poslední	slawista	261211
+sk	živou	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard | częstość już w dolnym decylu (f=26), bez zmiany	https://slovnik.juls.savba.sk/?w=živou	slawista	261211
+sk	nevlastní	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=nevlastní	slawista	261211
+sk	prstu	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=prstu	slawista	261211
+sk	strýčka	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=strýčka	slawista	261211
+sk	pití	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=pití	slawista	261211
+sk	dokonalou	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard | częstość już w dolnym decylu (f=16), bez zmiany	https://slovnik.juls.savba.sk/?w=dokonalou	slawista	261211
+sk	masa	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=masa	slawista	261211
+sk	maxi	keep		forma w normie: wyraz międzynarodowy	https://slovnik.juls.savba.sk/?w=maxi	slawista	261211
+sk	bonbóny	keep		forma istnieje w normie, częstość podbita przez sąsiedni standard | częstość już w dolnym decylu (f=20), bez zmiany	https://slovnik.juls.savba.sk/?w=bonbóny	slawista	261211
+sk	nemoc	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=nemoc	slawista	261211
+sk	sperma	keep		forma w normie: wyraz międzynarodowy	https://slovnik.juls.savba.sk/?w=sperma	slawista	261211
+sk	vedou	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=vedou	slawista	261211
+bs	uspehu	fix	uspjehu	forma sąsiedniego standardu, w normie: uspjehu	https://en.wiktionary.org/wiki/uspehu	slawista	261211
+mk	tatu	remove		forma sąsiedniego standardu, w normie: тато | Wikisłownik: brak w mk, jest w sr	https://en.wiktionary.org/wiki/тату	slawista+wikt	261211
+sk	nezvládnu	fix	nezvládnem	forma sąsiedniego standardu, w normie: nezvládnem	https://en.wiktionary.org/wiki/nezvládnu	slawista	261211
+sk	paní	fix	pani	forma sąsiedniego standardu, w normie: pani	https://en.wiktionary.org/wiki/paní	slawista	261211
+sk	budu	remove		forma sąsiedniego standardu, w normie: budem, budú	https://en.wiktionary.org/wiki/budu	slawista	261211

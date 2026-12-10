@@ -20885,7 +20885,7 @@ word=navivam,f=60
 word=odložam,f=60
 word=tempoto,f=60
 word=sedan,f=60
-word=više,f=60
+word=više,f=26
 word=lama,f=60
 word=povtorite,f=60
 word=ǉuben,f=60
@@ -25204,7 +25204,7 @@ word=zastrelate,f=50
 word=lebarki,f=50
 word=bugarite,f=50
 word=psevdonim,f=50
-word=rata,f=50
+word=rata,f=26
 word=generalnata,f=50
 word=potrošeno,f=50
 word=ǆulius,f=50
@@ -25946,7 +25946,7 @@ word=izneveruvaše,f=48
 word=obrazovan,f=48
 word=zaspan,f=48
 word=falsifikuvani,f=48
-word=brata,f=48
+word=brata,f=26
 word=iskupi,f=48
 word=jakob,f=48
 word=patris,f=48
@@ -26079,7 +26079,7 @@ word=večeraat,f=48
 word=non,f=48
 word=prekršile,f=48
 word=dinosaurusi,f=48
-word=legloto,f=48
+word=legloto,f=26
 word=oživuvaǌe,f=48
 word=genitalii,f=48
 word=prefrlaš,f=48
@@ -27478,7 +27478,7 @@ word=sandi,f=45
 word=navredliv,f=45
 word=atos,f=45
 word=gadeǌe,f=45
-word=piše,f=45
+word=piše,f=26
 word=sobarkata,f=45
 word=operirame,f=45
 word=neizvesnost,f=45
@@ -27593,7 +27593,7 @@ word=aberi,f=45
 word=prestolnina,f=45
 word=izvlekuvame,f=45
 word=kolosek,f=45
-word=pusti,f=45
+word=pusti,f=26
 word=ps,f=45
 word=kidnapiraš,f=45
 word=kes,f=45
@@ -28677,7 +28677,7 @@ word=masta,f=43
 word=najpoznat,f=43
 word=čadorot,f=43
 word=močame,f=43
-word=nužno,f=43
+word=nužno,f=26
 word=posrednikot,f=43
 word=prioritetna,f=43
 word=rastrojstvo,f=43
@@ -28774,7 +28774,7 @@ word=naplaḱaat,f=43
 word=šporetot,f=43
 word=sobirajḱi,f=43
 word=dopadneše,f=43
-word=mersi,f=43
+word=mersi,f=26
 word=energično,f=43
 word=venčaa,f=43
 word=dešifriram,f=43
@@ -30454,7 +30454,7 @@ word=pretežok,f=39
 word=pokrovitel,f=39
 word=regrutiran,f=39
 word=programira,f=39
-word=dati,f=39
+word=dati,f=26
 word=vrištat,f=39
 word=moma,f=39
 word=zmiski,f=39
@@ -31158,7 +31158,7 @@ word=keln,f=37
 word=služejḱi,f=37
 word=mineral,f=37
 word=bučna,f=37
-word=novina,f=37
+word=novina,f=26
 word=gipsot,f=36
 word=obložuvaǌeto,f=36
 word=markeri,f=36
@@ -31847,7 +31847,7 @@ word=crvenilo,f=35
 word=superiorni,f=35
 word=nadoaǵaat,f=35
 word=zbunuvaš,f=35
-word=budite,f=35
+word=budite,f=26
 word=birokratija,f=35
 word=prepušteni,f=35
 word=grobnicite,f=35
@@ -32435,7 +32435,7 @@ word=skršenica,f=33
 word=uporište,f=33
 word=vitalno,f=33
 word=nosevi,f=33
-word=novinite,f=33
+word=novinite,f=26
 word=padneše,f=33
 word=ajland,f=33
 word=minale,f=33
@@ -32575,7 +32575,7 @@ word=političkiot,f=33
 word=simultano,f=33
 word=produktite,f=33
 word=svedočel,f=33
-word=radi,f=33
+word=radi,f=26
 word=legnala,f=33
 word=ograbivme,f=33
 word=lurdes,f=33
@@ -32594,7 +32594,7 @@ word=razgledavme,f=33
 word=stremat,f=33
 word=neodgovorni,f=33
 word=rakopisi,f=33
-word=opravi,f=33
+word=opravi,f=26
 word=dijagnostika,f=33
 word=vlezni,f=33
 word=doznavaat,f=33
@@ -32714,7 +32714,7 @@ word=mint,f=33
 word=nemoralno,f=33
 word=ultrazvukot,f=33
 word=odmet,f=33
-word=očevidno,f=33
+word=očevidno,f=26
 word=bingoto,f=33
 word=izmislila,f=33
 word=aplauzi,f=33
@@ -33020,7 +33020,7 @@ word=rodime,f=32
 word=meduzi,f=32
 word=ciganot,f=32
 word=naprolet,f=32
-word=ofis,f=32
+word=ofis,f=26
 word=mehdi,f=32
 word=kandidatura,f=32
 word=superiornost,f=32
@@ -33104,7 +33104,7 @@ word=upotrebija,f=32
 word=predlagame,f=32
 word=izolira,f=32
 word=tekovna,f=32
-word=zakuska,f=32
+word=zakuska,f=26
 word=izvrteni,f=32
 word=vežbale,f=32
 word=žrtvuvaa,f=32
@@ -33648,7 +33648,7 @@ word=metabolizmot,f=30
 word=gubevme,f=30
 word=razvivam,f=30
 word=volšebnite,f=30
-word=braka,f=30
+word=braka,f=26
 word=tendencii,f=30
 word=talon,f=30
 word=viknala,f=30
@@ -33671,7 +33671,7 @@ word=sudiraat,f=30
 word=proživea,f=30
 word=ago,f=30
 word=piedestal,f=30
-word=krak,f=30
+word=krak,f=26
 word=večerite,f=30
 word=očajnite,f=30
 word=potrošuvači,f=30
@@ -33910,7 +33910,7 @@ word=pečeǌeto,f=29
 word=ispitaat,f=29
 word=kompozicija,f=29
 word=pupki,f=29
-word=naloži,f=29
+word=naloži,f=26
 word=neam,f=29
 word=moteli,f=29
 word=imenden,f=29
@@ -34056,7 +34056,7 @@ word=gojo,f=29
 word=individualci,f=29
 word=izdignat,f=29
 word=odgovorile,f=29
-word=vojnika,f=29
+word=vojnika,f=26
 word=izvedov,f=29
 word=palava,f=29
 word=sebičnost,f=29
@@ -34605,7 +34605,7 @@ word=sudovi,f=27
 word=artefaktite,f=27
 word=godišnica,f=27
 word=naciite,f=27
-word=lekarstvo,f=27
+word=lekarstvo,f=26
 word=komfort,f=27
 word=naminete,f=27
 word=iznajmite,f=27
@@ -38150,7 +38150,6 @@ word=roši,f=25
 word=lajons,f=25
 word=jačinata,f=25
 word=zagrozat,f=25
-word=tatu,f=25
 word=tavi,f=25
 word=irskiot,f=25
 word=mineralite,f=25

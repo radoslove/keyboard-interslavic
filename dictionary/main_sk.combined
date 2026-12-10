@@ -7018,7 +7018,6 @@ word=tón,f=98
 word=teplotu,f=98
 word=jeseň,f=98
 word=kráľovstva,f=98
-word=budu,f=98
 word=zavreté,f=98
 word=sedenie,f=98
 word=nevydržím,f=98
@@ -13095,7 +13094,7 @@ word=prechádzky,f=79
 word=odlieta,f=79
 word=svalov,f=79
 word=tieňov,f=79
-word=poslední,f=79
+word=poslední,f=26
 word=búdky,f=79
 word=rozvodu,f=79
 word=východisko,f=79
@@ -13179,7 +13178,6 @@ word=fajku,f=79
 word=uzavrite,f=79
 word=spálené,f=79
 word=parfém,f=79
-word=paní,f=79
 word=union,f=79
 word=trinásť,f=79
 word=naučíte,f=79
@@ -18001,7 +17999,7 @@ word=nepomyslela,f=65
 word=hovorca,f=65
 word=zatknutia,f=65
 word=hlavička,f=65
-word=naprosto,f=65
+word=naprosto,f=26
 word=spôsobe,f=65
 word=umyjem,f=65
 word=holt,f=65
@@ -19089,7 +19087,7 @@ word=station,f=63
 word=skriňa,f=63
 word=mzdu,f=63
 word=ultrazvuk,f=63
-word=pití,f=63
+word=pití,f=26
 word=nekonečna,f=63
 word=premeny,f=63
 word=narušený,f=63
@@ -23872,7 +23870,7 @@ word=provokovať,f=52
 word=zrnko,f=52
 word=liečenia,f=52
 word=kráčame,f=52
-word=nemoc,f=52
+word=nemoc,f=26
 word=psisko,f=52
 word=aut,f=52
 word=lezieš,f=52
@@ -26562,7 +26560,7 @@ word=filmovať,f=46
 word=hradby,f=46
 word=náraze,f=46
 word=vynechajte,f=46
-word=masa,f=46
+word=masa,f=26
 word=vhodnejšie,f=46
 word=nestresuj,f=46
 word=karavanu,f=46
@@ -26606,7 +26604,7 @@ word=neberiete,f=46
 word=voliči,f=46
 word=obnovu,f=46
 word=netere,f=46
-word=bene,f=46
+word=bene,f=26
 word=ateista,f=46
 word=vyprevadím,f=46
 word=bicykla,f=46
@@ -27478,7 +27476,7 @@ word=rozlúčke,f=44
 word=trtko,f=44
 word=benzínom,f=44
 word=špičke,f=44
-word=vedou,f=44
+word=vedou,f=26
 word=roztlieskavačky,f=44
 word=archeológ,f=44
 word=pyramída,f=44
@@ -29167,7 +29165,7 @@ word=kresťanská,f=40
 word=necelé,f=40
 word=chyžná,f=40
 word=meat,f=40
-word=zemí,f=40
+word=zemí,f=26
 word=sprostredkovateľ,f=40
 word=basta,f=40
 word=štúdii,f=40
@@ -29607,7 +29605,7 @@ word=zlyháš,f=39
 word=udržiavali,f=39
 word=necítiť,f=39
 word=lovcami,f=39
-word=nevlastní,f=39
+word=nevlastní,f=26
 word=klávesy,f=39
 word=nanuk,f=39
 word=bezchybné,f=39
@@ -30781,7 +30779,7 @@ word=zdravotnom,f=36
 word=citlivú,f=36
 word=sójové,f=36
 word=ponúknu,f=36
-word=pusy,f=36
+word=pusy,f=26
 word=pud,f=36
 word=zásadne,f=36
 word=donútiš,f=36
@@ -30989,7 +30987,6 @@ word=priveľká,f=35
 word=neprosila,f=35
 word=preukazu,f=35
 word=používaná,f=35
-word=nezvládnu,f=35
 word=zneužíva,f=35
 word=vletel,f=35
 word=nefajčil,f=35
@@ -31250,7 +31247,7 @@ word=leone,f=34
 word=pletie,f=34
 word=snažiaci,f=34
 word=rovnosť,f=34
-word=nosu,f=34
+word=nosu,f=26
 word=všemocný,f=34
 word=autentické,f=34
 word=požehnané,f=34
@@ -32595,7 +32592,7 @@ word=odpúšťaš,f=31
 word=zisťuje,f=31
 word=divadlom,f=31
 word=smieš,f=31
-word=základní,f=31
+word=základní,f=26
 word=veterné,f=31
 word=povstal,f=31
 word=laserový,f=31
@@ -32787,7 +32784,7 @@ word=zubnej,f=31
 word=umelého,f=31
 word=úd,f=31
 word=oprávňuje,f=31
-word=hnutí,f=31
+word=hnutí,f=26
 word=schéma,f=31
 word=šibnuté,f=31
 word=nosorožca,f=31
@@ -32869,7 +32866,7 @@ word=lovkyňa,f=30
 word=neskočil,f=30
 word=dosvedčí,f=30
 word=porušovanie,f=30
-word=perfektní,f=30
+word=perfektní,f=26
 word=protivníci,f=30
 word=reťazovú,f=30
 word=veniec,f=30
@@ -32882,7 +32879,7 @@ word=operačného,f=30
 word=liečim,f=30
 word=katedrála,f=30
 word=zakryté,f=30
-word=prstu,f=30
+word=prstu,f=26
 word=vytvoríš,f=30
 word=chaosom,f=30
 word=márniš,f=30
@@ -33266,7 +33263,7 @@ word=skúmam,f=29
 word=novomanželia,f=29
 word=káblov,f=29
 word=neposielajte,f=29
-word=hergot,f=29
+word=hergot,f=26
 word=diplomatickú,f=29
 word=barbarské,f=29
 word=vyrástlo,f=29
@@ -33394,7 +33391,7 @@ word=pravidelných,f=29
 word=advokátskej,f=29
 word=špeciality,f=29
 word=nariadila,f=29
-word=strýčka,f=29
+word=strýčka,f=26
 word=opýtate,f=29
 word=naviesť,f=29
 word=hojnosti,f=29
