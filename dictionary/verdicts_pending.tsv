@@ -523,39 +523,14 @@ sk	cs	112	budu	remove		forma sąsiedniego standardu, w normie: budem		high
 sk	cs	118	víru	remove		forma sąsiedniego standardu, w normie: vieru		medium
 sk	cs	121	nevypadá	remove		forma sąsiedniego standardu, w normie: nevyzerá		high
 sk	cs	146	nechápu	remove		forma sąsiedniego standardu, w normie: nechápem		high
-nb	da		blev	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: dopuszczalny konserwatywny czas przeszły od bli/blive; w normie zwykle „ble”	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	da		fik	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: rzeczownik fik (policzek, por. ørefik); „dostał” w normie: fikk	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
 nb	da		sådan	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: forma formalna; w mowie i napisach norweskich zwykle „sånn/slik”	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	da		vide	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: liczba mnoga od vid (szeroki); „wiedzieć” w normie: vite	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	da		lort	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: potoczny rzeczownik lort; w napisach norweskich zwykle „dritt/drit”	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
 nb	da		gange	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: czasownik gange (mnożyć) / rzeczownik gange (chód); „razy” w normie: ganger	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
 nb	da		fandens	keep		rodzime przekleństwo, potoczne (fandens oldemor)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	da		lade	keep		zwykły czasownik lade (ładować) i rzeczownik lade (stodoła)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
 nb	da		prøvet	keep		dopuszczalna forma od prøve (prøvd/prøvet)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	da		hov	keep		wykrzyknik i rzeczownik hov (kopyto), oba rodzime	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	da		lave	keep		liczba mnoga od lav (niski), częsta (lave priser)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	da		flyver	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: rzeczownik flyver (lotnik, przestarzały); „leci” w normie: flyr	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
 nb	da		floden	keep		forma określona od flod, rodzima	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
 nb	da		fanden	keep		rodzime przekleństwo, potoczne	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	da		bag	demote	26	forma bokmålu, częstość podniesiona przez tekst duński: zapożyczenie bag (torba); „za” w normie: bak	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
 nb	da		ballade	keep		rodzime: ballada oraz potoczne „lage ballade”	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	da		ihjel	remove		forma sąsiedniego standardu, w normie: i hjel (dwa wyrazy, „hjel” już w liście)	https://ordbokene.no/bm/ihjel	medium
-nb	sv		att	remove		forma sąsiedniego standardu, w normie: at; att w bokmålu tylko rzadki przysłówek (= tilbake), w podpowiedziach koliduje z at	https://ordbokene.no/bm/att	medium
 nb	sv		ner	keep		forma potoczna, rodzima (wymowa ned jako ner), poza normą; „ned” już w liście z f=190; f=56 nie jest zawyżone	https://ordbokene.no/bm/ner	unsure
 nb	sv		ska	keep		forma potoczna, rodzima (skrót od skal), poza normą; częsta w pisaniu nieformalnym	https://ordbokene.no/bm/ska	medium
-nb	sv		prata	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: dopuszczalny czas przeszły na -a od prate; częstość podnosi szwedzki bezokolicznik	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	sv		vid	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: przymiotnik vid (szeroki); „przy” w normie: ved	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	sv		kvinna	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: dopuszczalna forma określona żeńska (kvinna); częstość podnosi szwedzka forma nieokreślona	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	sv		stoppa	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: dopuszczalny czas przeszły na -a od stoppe	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	sv		historia	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: dopuszczalna forma określona żeńska od historie	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	sv		bakom	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: przyimek bakom istnieje, w normie zwykle: bak	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	sv		skaffa	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: dopuszczalny czas przeszły na -a od skaffe	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	sv		gifta	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: dopuszczalny czas przeszły na -a od gifte	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	sv		flytta	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: dopuszczalny czas przeszły na -a od flytte	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	sv		hoppa	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: dopuszczalny czas przeszły na -a od hoppe	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
 nb	sv		tvungen	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: przymiotnik tvungen istnieje; częstość podnosi szwedzkie „zmuszony”	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	sv		ordna	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: dopuszczalny czas przeszły na -a od ordne	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	sv		passa	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: dopuszczalny czas przeszły na -a od passe	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	sv		ert	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: rzeczownik ert (groch); „wasz” w normie: deres	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
-nb	sv		klara	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: dopuszczalny czas przeszły na -a od klare	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
 nb	sv		aning	keep		rodzimy rzeczownik (ingen aning)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium

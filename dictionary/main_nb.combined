@@ -4968,7 +4968,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=konger,f=107
  word=slott,f=107
  word=utseendet,f=107
- word=ihjel,f=107
  word=kopier,f=107
  word=avbryter,f=107
  word=skjul,f=107
@@ -7575,7 +7574,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=hellet,f=97
  word=diagnose,f=97
  word=kvikt,f=97
- word=bag,f=97
+ word=bag,f=26
  word=benekte,f=97
  word=biskopen,f=97
  word=shilling,f=97
@@ -9610,7 +9609,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=nisse,f=91
  word=torpedo,f=91
  word=helte,f=91
- word=att,f=91
  word=etterforskere,f=91
  word=justere,f=91
  word=strider,f=91
@@ -10155,7 +10153,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=middelalderen,f=89
  word=videoer,f=89
  word=ninja,f=89
- word=klara,f=89
+ word=klara,f=26
  word=lidenskapen,f=89
  word=tappert,f=89
  word=forråder,f=89
@@ -11418,7 +11416,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=dragene,f=86
  word=eldgammel,f=86
  word=baronesse,f=86
- word=ert,f=86
+ word=ert,f=26
  word=afrikansk,f=86
  word=preken,f=86
  word=dråpen,f=86
@@ -17103,7 +17101,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=ranere,f=74
  word=programmerer,f=74
  word=skuffene,f=74
- word=blev,f=74
+ word=blev,f=26
  word=redigere,f=74
  word=heksekunst,f=74
  word=matforgiftning,f=74
@@ -17210,7 +17208,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=maksimalt,f=74
  word=formerer,f=74
  word=bittet,f=74
- word=vid,f=74
+ word=vid,f=26
  word=komponenten,f=74
  word=kraftfull,f=74
  word=flik,f=74
@@ -17963,7 +17961,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=romferge,f=73
  word=sart,f=73
  word=støttegruppe,f=73
- word=bakom,f=73
+ word=bakom,f=26
  word=fargerik,f=73
  word=provoserte,f=73
  word=sabla,f=73
@@ -18087,7 +18085,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=trøstet,f=73
  word=herskere,f=73
  word=førstestyrmann,f=73
- word=prata,f=73
+ word=prata,f=26
  word=oversettelsen,f=73
  word=ladningen,f=73
  word=sultanen,f=73
@@ -18534,7 +18532,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=epoke,f=72
  word=hjernens,f=72
  word=klistret,f=72
- word=vide,f=72
+ word=vide,f=26
  word=provoserer,f=72
  word=hedensk,f=72
  word=frynsegoder,f=72
@@ -18791,7 +18789,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=skjules,f=72
  word=utviser,f=72
  word=variant,f=72
- word=flytta,f=72
+ word=flytta,f=26
  word=strategier,f=72
  word=renselse,f=72
  word=rumpene,f=72
@@ -21168,7 +21166,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=engels,f=68
  word=gulinger,f=68
  word=sammenlikne,f=68
- word=lort,f=68
+ word=lort,f=26
  word=nasking,f=68
  word=reservasjonen,f=68
  word=femstjerners,f=68
@@ -21442,7 +21440,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=føkka,f=68
  word=ønsketenkning,f=68
  word=veiskille,f=68
- word=gifta,f=68
+ word=gifta,f=26
  word=huber,f=68
  word=krøll,f=68
  word=instans,f=68
@@ -22216,7 +22214,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=lyddemper,f=67
  word=parterte,f=67
  word=vennskaps,f=67
- word=fik,f=67
+ word=fik,f=26
  word=ferskvann,f=67
  word=skrapt,f=67
  word=fjæren,f=67
@@ -22741,7 +22739,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=elementet,f=66
  word=brukerne,f=66
  word=selvstendige,f=66
- word=hoppa,f=66
+ word=hoppa,f=26
  word=vanntårnet,f=66
  word=grunnløse,f=66
  word=frikjenne,f=66
@@ -25840,7 +25838,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=mime,f=62
  word=heksens,f=62
  word=stengene,f=62
- word=kvinna,f=62
+ word=kvinna,f=26
  word=gasspedalen,f=62
  word=tildele,f=62
  word=ektemake,f=62
@@ -25968,7 +25966,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=meningsmålinger,f=62
  word=yndlingsretten,f=62
  word=nome,f=62
- word=stoppa,f=62
+ word=stoppa,f=26
  word=guvernører,f=62
  word=endestasjonen,f=62
  word=oppklarte,f=62
@@ -26541,7 +26539,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=gulla,f=61
  word=sfære,f=61
  word=fanatiske,f=61
- word=flyver,f=61
+ word=flyver,f=26
  word=salvie,f=61
  word=monumenter,f=61
  word=ørska,f=61
@@ -27905,7 +27903,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=alkoholproblemer,f=60
  word=kontinuitet,f=60
  word=konspirert,f=60
- word=ordna,f=60
+ word=ordna,f=26
  word=enkeltrom,f=60
  word=eiendommelig,f=60
  word=pir,f=60
@@ -32647,7 +32645,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=avbestill,f=55
  word=lisensiert,f=55
  word=heterofile,f=55
- word=historia,f=55
+ word=historia,f=26
  word=stiftemaskin,f=55
  word=frynsegodene,f=55
  word=forlovelsesfesten,f=55
@@ -33533,7 +33531,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=dengte,f=53
  word=gardenia,f=53
  word=genuint,f=53
- word=skaffa,f=53
+ word=skaffa,f=26
  word=megl,f=53
  word=bankkontoene,f=53
  word=rundjule,f=53
@@ -33866,7 +33864,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=gerilja,f=53
  word=bussholdeplass,f=53
  word=kuling,f=53
- word=passa,f=53
+ word=passa,f=26
  word=forretningslivet,f=53
  word=milene,f=53
  word=stillstand,f=53

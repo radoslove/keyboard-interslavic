@@ -20,6 +20,8 @@ like the lists they change.
 Norwegian verdicts rest on Bokmålsordboka/Nynorskordboka, Universitetet i Bergen og Språkrådet,
 ordbøkene.no, CC-BY 4.0 (looked up through its open API, ord.uib.no); the overlay records the form,
 the finding and a link, never the dictionary text.
+Frequencies of disputed Norwegian forms were cross-checked in news text: Leipzig Corpora Collection,
+`nob_newscrawl_2019_100K`, CC BY 4.0 (https://wortschatz.uni-leipzig.de/en/download).
 
 | Asset | Language | Made from | License of the list |
 |---|---|---|---|
