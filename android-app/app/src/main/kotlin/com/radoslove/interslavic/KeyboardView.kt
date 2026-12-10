@@ -1255,8 +1255,11 @@ class KeyboardView(
         val last = rows.lastIndex
         rows.forEachIndexed { index, row ->
             val rv = makeRow()
-            // Thai: rows of 12 / 12 / 11 / 10 keep one key width (iOS `rowUnits` 12).
-            val pad = if (lang == Lang.TH) (12 - row.length - (if (index == last) 2 else 0)) / 2f
+            // Thai: no empty cells. The 11-key row fills the width like the
+            // 12-key rows (iOS: `latinLetterRows` is the Thai grid itself, so its
+            // pad is 0); the last row is 1 + 10 + 1 = 12 through [Layout.row3Side].
+            // Owner 261210: the half-key indent "from nowhere" looked broken.
+            val pad = if (lang == Lang.TH) 0f
                 else (full[index].length - row.length) / 2f
             // The comma has a key of its own again, between shift and the first
             // letter (iOS, owner 261202). Shift 1, comma 0.8, backspace 1.2 where
@@ -2399,11 +2402,21 @@ class KeyboardView(
         tv.text = text
         tv.typeface = face          // bundled Noto Glagolitic in Glagolitic (GlagFont)
         tv.gravity = Gravity.CENTER
-        tv.setTextSize(TypedValue.COMPLEX_UNIT_SP, 20f)
+        // Owner 261210: med and min looked as fat as max, because the label
+        // grew with the SYSTEM font (1.5 on a26) whatever the key size. Only
+        // max follows the system font now; med and min have their own, smaller
+        // label in dp, which the system font does not touch.
+        val pct = sizePct()
+        val (labelUnit, labelMax) = when {
+            pct >= 100 -> TypedValue.COMPLEX_UNIT_SP to 20
+            pct >= SIZES[1] -> TypedValue.COMPLEX_UNIT_DIP to 20
+            else -> TypedValue.COMPLEX_UNIT_DIP to 17
+        }
+        tv.setTextSize(labelUnit, labelMax.toFloat())
         // One line, shrinking to fit: a wide label never wraps onto a second line.
         tv.maxLines = 1
         if (android.os.Build.VERSION.SDK_INT >= 26) {
-            tv.setAutoSizeTextTypeUniformWithConfiguration(10, 20, 1, TypedValue.COMPLEX_UNIT_SP)
+            tv.setAutoSizeTextTypeUniformWithConfiguration(8, labelMax, 1, labelUnit)
         } else {
             tv.ellipsize = android.text.TextUtils.TruncateAt.END
         }
@@ -4879,9 +4892,11 @@ class KeyboardView(
      *  keyboards are lower). Every row and the emoji/settings panels follow it. */
     private val keyH: Int get() = dp(52) * sizePct() / 100
     private val SIZE_KEY: String get() = "kb_size"   // getters: these are read while the view is built in init, before property initialisers below run (see APP_ITEM)
-    private val SIZES: List<Int> get() = listOf(100, 90, 80)
+    // Owner 261210: min must be small for real - 70 % (about 0.8 of Samsung's
+    // row on a26), med 85 % just under Samsung's, max as before.
+    private val SIZES: List<Int> get() = listOf(100, 85, 70)
     /** Owner 261129: words, not per cent. */
-    private val SIZE_NAMES: Map<Int, String> get() = mapOf(100 to "max", 90 to "med", 80 to "min")
+    private val SIZE_NAMES: Map<Int, String> get() = mapOf(100 to "max", 85 to "med", 70 to "min")
     /** Held on the emoji key (owner 261129): a grid of four groups, one per
      *  row, the text ones nearest the thumb - glad to sad, then hearts and
      *  signs, then the picture faces and the hands and hearts people reach for
@@ -4893,6 +4908,13 @@ class KeyboardView(
         listOf(":)", ":D", "xD", ";)", ":P", ":*", ":O", ":/"),
     )
 
+    /** A fresh install starts at med (owner 261210); a size picked earlier stays. */
     private fun sizePct(): Int =
-        context.getSharedPreferences("isv_collector", Context.MODE_PRIVATE).getInt(SIZE_KEY, 100)
+        when (val s = context.getSharedPreferences("isv_collector", Context.MODE_PRIVATE).getInt(SIZE_KEY, SIZES[1])) {
+            // Stored before 261210 as 90 / 80: the same rung, new height.
+            90 -> SIZES[1]
+            80 -> SIZES[2]
+            in SIZES -> s
+            else -> SIZES[1]
+        }
 }

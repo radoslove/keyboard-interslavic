@@ -65,18 +65,47 @@ class ImeService : InputMethodService() {
             // lift the keys above it, the keyboard's background fills the strip.
             if (android.os.Build.VERSION.SDK_INT >= 35) {
                 val base = kv.paddingBottom
-                fun lift(v: View, insets: android.view.WindowInsets) {
+                fun lift(v: View, insets: android.view.WindowInsets, from: String) {
                     val nav = insets.getInsets(android.view.WindowInsets.Type.navigationBars())
-                    if (v.paddingBottom != base + nav.bottom)
+                    if (v.paddingBottom != base + nav.bottom) {
+                        GestureLog.event("nav_lift", Lang.current(this), Script.chosen(this).name.lowercase(),
+                            "$from pad=${v.paddingBottom}->${base + nav.bottom} h=${v.height}")
                         v.setPadding(v.paddingLeft, v.paddingTop, v.paddingRight, base + nav.bottom)
+                        // Insets arriving with a window relayout (a font-size
+                        // change, 261210) are applied after the window's
+                        // height was already fixed for that pass: the padding
+                        // then ate the bottom row instead of growing the
+                        // window. A fresh layout pass, outside the current
+                        // one, measures again and resizes the window.
+                        v.post { v.requestLayout() }
+                    }
                 }
-                kv.setOnApplyWindowInsetsListener { v, insets -> lift(v, insets); insets }
+                kv.setOnApplyWindowInsetsListener { v, insets -> lift(v, insets, "apply"); insets }
+                // After every layout, check against the window's live insets:
+                // a view built while the insets were stale (nav = 0) keeps a
+                // short window until something asks again.
+                // And when the padding is right but the window was sized
+                // before it (the rows run into the padding, i.e. under the
+                // navigation bar): ask for a fresh pass, a few times at most.
+                var regrow = 0
+                kv.addOnLayoutChangeListener { v, _, _, _, _, _, _, _, _ ->
+                    v.rootWindowInsets?.let { lift(v, it, "layout") }
+                    val vg = v as android.view.ViewGroup
+                    val last = (vg.childCount - 1 downTo 0).map { vg.getChildAt(it) }
+                        .firstOrNull { it.visibility != View.GONE }
+                    if (last != null && last.bottom > v.height - v.paddingBottom && regrow < 3) {
+                        regrow++
+                        GestureLog.event("nav_regrow", Lang.current(this), Script.chosen(this).name.lowercase(),
+                            "rows=${last.bottom} h=${v.height} pad=${v.paddingBottom}")
+                        v.post { v.requestLayout() }
+                    } else if (last != null && last.bottom <= v.height - v.paddingBottom) regrow = 0
+                }
                 // A view swapped in later (language or script switch) gets no
                 // fresh insets from the system - the window's did not change -
                 // so it reads the current ones when it is attached.
                 kv.addOnAttachStateChangeListener(object : View.OnAttachStateChangeListener {
                     override fun onViewAttachedToWindow(v: View) {
-                        v.rootWindowInsets?.let { lift(v, it) }
+                        v.rootWindowInsets?.let { lift(v, it, "attach") }
                         v.requestApplyInsets()
                     }
                     override fun onViewDetachedFromWindow(v: View) {}

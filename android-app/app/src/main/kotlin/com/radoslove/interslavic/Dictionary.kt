@@ -107,41 +107,49 @@ object Dictionary {
         val t0 = android.os.SystemClock.elapsedRealtime()
         var tRead = 0L; var tSort = 0L; var tUser = 0L
         try {
-            val list = ArrayList<Entry>(if (lang == Lang.PL) 410_000 else 250_000)
             val vulgar = Vulgar.regex(context, lang)
             vulgarRes[lang] = vulgar ?: NO_SWEARING
-            context.assets.open(asset(lang)).use { stream ->
-                BufferedReader(InputStreamReader(stream, Charsets.UTF_8)).use { br ->
-                    var line = br.readLine()
-                    while (line != null) {
-                        val s = line.trim()
-                        if (s.startsWith("word=")) {
-                            val fi = s.indexOf(",f=")
-                            if (fi > 5) {
-                                val w = s.substring(5, fi)
-                                val f = s.substring(fi + 3).toIntOrNull() ?: 0
-                                if (w.isNotEmpty()) list.add(Entry(w, f))
+            // The word list sorted by word, from the binary copy written after
+            // the first read (one per install), else parsed from the asset.
+            val cache = cacheFile(context, lang)
+            var base = cache?.let { readCache(it) }
+            val fromCache = base != null
+            if (base == null) {
+                val list = ArrayList<Entry>(if (lang == Lang.PL) 560_000 else 250_000)
+                context.assets.open(asset(lang)).use { stream ->
+                    BufferedReader(InputStreamReader(stream, Charsets.UTF_8), 1 shl 16).use { br ->
+                        var line = br.readLine()
+                        while (line != null) {
+                            val s = line.trim()
+                            if (s.startsWith("word=")) {
+                                val fi = s.indexOf(",f=")
+                                if (fi > 5) {
+                                    val w = s.substring(5, fi)
+                                    val f = s.substring(fi + 3).toIntOrNull() ?: 0
+                                    if (w.isNotEmpty()) list.add(Entry(w, f))
+                                }
                             }
+                            line = br.readLine()
                         }
-                        line = br.readLine()
                     }
                 }
-            }
-            tRead = android.os.SystemClock.elapsedRealtime()
-            list.sortBy { it.word }
+                tRead = android.os.SystemClock.elapsedRealtime()
+                list.sortBy { it.word }
+                base = list.toTypedArray()
+                if (cache != null) writeCache(cache, base)
+            } else tRead = android.os.SystemClock.elapsedRealtime()
             tSort = android.os.SystemClock.elapsedRealtime()
-            val known = HashSet<String>(list.size * 2)
-            for (e in list) known.add(e.word)
-            for (w in UserWords.all(context, lang)) {
-                if (known.add(w)) list.add(Entry(w, USER_FREQ, 1))
-            }
-            list.sortBy { it.word }
-            arr = list.toTypedArray()
+            // The user's own words: a handful, merged in without sorting the
+            // whole list again (it is already in order).
+            val extra = UserWords.all(context, lang).filter { w ->
+                w.isNotEmpty() && lowerBound(base, w).let { i -> i >= base.size || base[i].word != w }
+            }.distinct().sorted()
+            arr = if (extra.isEmpty()) base else mergeSorted(base, extra)
             tUser = android.os.SystemClock.elapsedRealtime()
             startIndexFor(arr)   // here, off the UI thread, not on the first glide
             val tEnd = android.os.SystemClock.elapsedRealtime()
-            android.util.Log.i("dict-load", "$lang ${arr.size} words: read ${tRead - t0} ms, " +
-                "sort ${tSort - tRead} ms, user words+sort ${tUser - tSort} ms, " +
+            android.util.Log.i("dict-load", "$lang ${arr.size} words (${if (fromCache) "cache" else "asset"}): " +
+                "read ${tRead - t0} ms, sort ${tSort - tRead} ms, user words ${tUser - tSort} ms, " +
                 "start index ${tEnd - tUser} ms, total ${tEnd - t0} ms")
         } catch (_: Throwable) {
             // A missing/broken asset just means no predictions — never crash typing.
@@ -626,7 +634,7 @@ object Dictionary {
         val lang = current
         if (have != null && have.digraphs == digraphKeys && have.ja == jaKey && have.own == ownKeys &&
             have.lang == lang) return have
-        val tmp = HashMap<Char, ArrayList<Int>>()
+        val tmp = HashMap<Char, IntArrayList>()
         val pairs = HashMap<Int, IntArrayList>()
         val firsts = CharArray(3)
         val lasts = CharArray(4)
@@ -637,12 +645,12 @@ object Dictionary {
             var nf = 0
             val a = foldFirst(w)
             firsts[nf++] = a
-            tmp.getOrPut(a) { ArrayList() }.add(i)
+            tmp.getOrPut(a) { IntArrayList() }.add(i)
             val b = foldBase(w.first())
-            if (b != a) { firsts[nf++] = b; tmp.getOrPut(b) { ArrayList() }.add(i) }
+            if (b != a) { firsts[nf++] = b; tmp.getOrPut(b) { IntArrayList() }.add(i) }
             if (umlauts) {
                 val u = plainUmlaut(a)
-                if (u != a && u != b) { firsts[nf++] = u; tmp.getOrPut(u) { ArrayList() }.add(i) }
+                if (u != a && u != b) { firsts[nf++] = u; tmp.getOrPut(u) { IntArrayList() }.add(i) }
             }
             // Every key the end gate (decodeSwipeGeo.endPen) may accept.
             var nl = 0
@@ -661,7 +669,7 @@ object Dictionary {
                 if (!dup) pairs.getOrPut(pairOf(firsts[fi], lasts[li])) { IntArrayList() }.add(i)
             }
         }
-        val built = StartIndex(arr, digraphKeys, jaKey, ownKeys, lang, tmp.mapValues { it.value.toIntArray() },
+        val built = StartIndex(arr, digraphKeys, jaKey, ownKeys, lang, tmp.mapValues { it.value.toArray() },
             pairs.mapValues { it.value.toArray() })
         startIndexes[arr] = built
         return built
@@ -981,6 +989,73 @@ object Dictionary {
     }
 
     /** First index whose word is >= prefix (binary search). */
+    /** [base] and [extra] are both sorted; user words get [USER_FREQ] and count as clean. */
+    private fun mergeSorted(base: Array<Entry>, extra: List<String>): Array<Entry> {
+        val out = arrayOfNulls<Entry>(base.size + extra.size)
+        var i = 0; var j = 0; var k = 0
+        while (i < base.size || j < extra.size) {
+            out[k++] = if (j >= extra.size || (i < base.size && base[i].word < extra[j])) base[i++]
+                else Entry(extra[j++], USER_FREQ, 1)
+        }
+        @Suppress("UNCHECKED_CAST")
+        return out as Array<Entry>
+    }
+
+    /*
+     * Binary copy of a sorted word list (261210). Parsing the text asset and
+     * sorting it took 2.5-4 s for Polish on the a26 and the Tab A9 every time
+     * the keyboard process started. The copy is written once per install (the
+     * name carries the install time, so an update never reads an old list) and
+     * holds: magic, count, the length of the word block, the words in UTF-8
+     * joined by '\n', then one int frequency per word.
+     */
+    private const val CACHE_MAGIC = 0x49534431   // "ISD1"
+
+    private fun cacheFile(context: Context, lang: String): java.io.File? = try {
+        val pm = context.packageManager
+        val stamp = pm.getPackageInfo(context.packageName, 0).lastUpdateTime
+        val dir = java.io.File(context.cacheDir, "dict").apply { mkdirs() }
+        // Older copies of this language (a previous install) go away.
+        dir.listFiles()?.forEach { if (it.name.startsWith("$lang-") && it.name != "$lang-$stamp.bin") it.delete() }
+        java.io.File(dir, "$lang-$stamp.bin")
+    } catch (_: Throwable) { null }
+
+    private fun readCache(f: java.io.File): Array<Entry>? = try {
+        if (!f.isFile) null else java.io.DataInputStream(java.io.BufferedInputStream(f.inputStream(), 1 shl 16)).use { d ->
+            if (d.readInt() != CACHE_MAGIC) return null
+            val n = d.readInt()
+            val bytes = ByteArray(d.readInt()); d.readFully(bytes)
+            val freqBytes = ByteArray(n * 4); d.readFully(freqBytes)
+            val freqs = java.nio.ByteBuffer.wrap(freqBytes).asIntBuffer()
+            val text = String(bytes, Charsets.UTF_8)
+            val out = arrayOfNulls<Entry>(n)
+            var from = 0
+            for (i in 0 until n) {
+                val to = text.indexOf('\n', from).let { if (it < 0) text.length else it }
+                out[i] = Entry(text.substring(from, to), freqs.get(i))
+                from = to + 1
+            }
+            @Suppress("UNCHECKED_CAST")
+            out as Array<Entry>
+        }
+    } catch (_: Throwable) { null }
+
+    private fun writeCache(f: java.io.File, arr: Array<Entry>) {
+        try {
+            val sb = StringBuilder(arr.size * 10)
+            for ((i, e) in arr.withIndex()) { if (i > 0) sb.append('\n'); sb.append(e.word) }
+            val bytes = sb.toString().toByteArray(Charsets.UTF_8)
+            val freqs = java.nio.ByteBuffer.allocate(arr.size * 4)
+            for (e in arr) freqs.putInt(e.freq)
+            val tmp = java.io.File(f.path + ".tmp")
+            java.io.DataOutputStream(java.io.BufferedOutputStream(tmp.outputStream(), 1 shl 16)).use { d ->
+                d.writeInt(CACHE_MAGIC); d.writeInt(arr.size); d.writeInt(bytes.size)
+                d.write(bytes); d.write(freqs.array())
+            }
+            tmp.renameTo(f)
+        } catch (_: Throwable) { }
+    }
+
     private fun lowerBound(arr: Array<Entry>, prefix: String): Int {
         var lo = 0
         var hi = arr.size
