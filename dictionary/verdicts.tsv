@@ -1,3 +1,4 @@
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), like the word lists it changes.
 # Reviewer verdicts on keyboard wordlists - an OVERLAY on dictionary/main_<lang>.combined,
 # applied by tools/apply_verdicts.py after any wordlist build. The source lists are not edited
 # by hand; this file is the record of every change, with who decided it and on what source.

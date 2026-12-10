@@ -10,6 +10,13 @@ from the Polish Wiktionary, CC BY-SA 4.0 - see
 [`dictionary/sources_wikt/README.md`](../dictionary/sources_wikt/README.md). No gloss or
 translation from the Interslavic dictionary is bundled.
 
+The wordlists of the Slavic languages pass through a reviewed **overlay**
+([`dictionary/verdicts.tsv`](../dictionary/verdicts.tsv), applied by `tools/apply_verdicts.py`):
+forms kept, corrected, moved lower or dropped, each with its source and reviewer. The gloss has
+its own overlay ([`dictionary/gloss_verdicts.tsv`](../dictionary/gloss_verdicts.tsv)). Both overlays
+and the queue of unconfirmed verdicts (`dictionary/verdicts_pending.tsv`) are under **CC BY-SA 4.0**,
+like the lists they change.
+
 | Asset | Language | Made from | License of the list |
 |---|---|---|---|
 | `main_be.combined` | Belarusian | [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/en/download) `bel_wikipedia_2021_300K` + `bel_news_2020_100K` + hunspell be_BY as a lookup only (`tools/build_cyrillic_wordlist.py be`; sources and licences: [`dictionary/sources_be/README.md`](../dictionary/sources_be/README.md)) | CC BY 4.0 |

@@ -1,3 +1,4 @@
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), like the word lists it changes.
 # Reviewer verdicts on single translations in the Polish gloss table - an OVERLAY
 # applied by tools/build_gloss.py while it builds assets/gloss_pl.tsv. The source
 # (Polish Wiktionary dump) is not edited; this file records every change.

@@ -1,3 +1,4 @@
+# License: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), like the word lists it changes.
 # Reviewer OPINIONS (model reviewers, medium/low confidence) waiting for a second source.
 # A URL in `source` is where the reviewer pointed, not a statement of that dictionary.
 # Nothing here changes a word list; a verdict moves to verdicts.tsv only when a second source agrees.
