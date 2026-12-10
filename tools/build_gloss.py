@@ -272,15 +272,16 @@ def main():
     # An entry with no table of its own is not filled from the other direction
     # when another entry with the same headword has one: the filled line came
     # first and gave `za` en `the` beside the preposition's `behind` (261210).
-    # Nor an entry whose headword other entries share (`za` adverb "zbyt" beside
-    # the preposition): the other direction knows the word, not the entry.
+    # (An entry whose headword other entries share was also kept out, 261210;
+    # owner 261210 took that back: it cost 8 % of the translations, `tom` bg/cs
+    # among them, and the abbreviation shadows go by their own filter.)
     tabled = {keys[0] for keys, tr in trans if tr}
     heads = {}
     for keys, _ in trans:
         if keys:
             heads[keys[0]] = heads.get(keys[0], 0) + 1
     for i, (keys, tr) in enumerate(trans):
-        if keys and ((not tr and keys[0] in tabled) or heads[keys[0]] > 1):
+        if keys and not tr and keys[0] in tabled:
             ambiguous.add(i)
     trans = drop_shared(trans, True)
     # A form whose own page says whose form it is goes to that entry only:

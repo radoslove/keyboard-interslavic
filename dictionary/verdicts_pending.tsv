@@ -1,3 +1,6 @@
+# Reviewer OPINIONS (model reviewers, medium/low confidence) waiting for a second source.
+# A URL in `source` is where the reviewer pointed, not a statement of that dictionary.
+# Nothing here changes a word list; a verdict moves to verdicts.tsv only when a second source agrees.
 lang	neighbour	rank	word	verdict	target	reason	source	conf
 sk	cs	1	tedy	remove		forma sąsiedniego standardu, w normie: teda	https://slovnik.juls.savba.sk/?w=tedy	medium
 sk	cs	3	hlavní	keep		sk mianownik l.mn. rodz. męskoosobowego od hlavný (hlavní hrdinovia)	https://slovnik.juls.savba.sk/?w=hlavní	medium

@@ -32,3 +32,9 @@ Ekavian / Ijekavian; presence in Slovak/Czech and Macedonian/Bulgarian):
 `verdicts.tsv`. A pending verdict enters `verdicts.tsv` only when the sieve says ZA
 (Wiktionary ties the form to the neighbour only). An unlabelled entry is NOT a
 contradiction, just no confirmation. Downloaded 2026-12-10; CC BY-SA 4.0.
+
+## Modifications
+
+The gloss files are **modified** from the Wiktionary extract: one sense per entry, stress
+marks removed for ru/uk/be, and single reviewed corrections listed in
+`dictionary/gloss_verdicts.tsv` (applied by `tools/build_gloss.py`). They stay under CC BY-SA 4.0.

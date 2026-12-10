@@ -310,18 +310,18 @@ sk	mise	remove		forma sąsiedniego standardu, w normie: misia | Wikisłownik: br
 sk	vypadala	remove		forma sąsiedniego standardu, w normie: vyzerala | Wikisłownik: brak w sk, jest w cs	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 sk	ručník	remove		forma sąsiedniego standardu, w normie: uterák | Wikisłownik: brak w sk, jest w cs	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 hr	fabriku	remove		forma sąsiedniego standardu | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	naučna	remove		forma sąsiedniego standardu, w normie: znanstvena | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	naučna	keep		forma w normie hr: HJP: razg. (potoczne), nie srp.; przywrócona wbrew Wikisłownikowi (decyzja 261210)	https://hjp.znanje.hr/ (szukaj: naučna)	owner+hjp	261210
 hr	fabrici	remove		forma sąsiedniego standardu, w normie: tvornici | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 hr	pasulj	remove		forma sąsiedniego standardu, w normie: grah | Wikisłownik: geo=Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 hr	inostranstvu	remove		forma sąsiedniego standardu, w normie: inozemstvu | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	naučne	remove		forma sąsiedniego standardu, w normie: znanstvene | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	naučne	keep		forma w normie hr: HJP: razg. (potoczne), nie srp.; przywrócona wbrew Wikisłownikowi (decyzja 261210)	https://hjp.znanje.hr/ (szukaj: naučne)	owner+hjp	261210
 hr	fabrike	remove		forma sąsiedniego standardu, w normie: tvornice | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 hr	pozorište	remove		forma sąsiedniego standardu, w normie: kazalište | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	uhapsim	remove		forma sąsiedniego standardu, w normie: uhitim | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	neprijatna	remove		forma sąsiedniego standardu, w normie: neugodna | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	septembar	remove		forma sąsiedniego standardu, w normie: rujan | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	uhapsim	keep		forma w normie hr: HJP: razg. (potoczne), nie srp.; przywrócona wbrew Wikisłownikowi (decyzja 261210)	https://hjp.znanje.hr/ (szukaj: uhapsim)	owner+hjp	261210
+hr	neprijatna	keep		forma w normie hr: HJP: razg. (potoczne), nie srp.; przywrócona wbrew Wikisłownikowi (decyzja 261210)	https://hjp.znanje.hr/ (szukaj: neprijatna)	owner+hjp	261210
+hr	septembar	keep		forma w normie hr: HJP bez kwalifikatora; przywrócona wbrew Wikisłownikowi (decyzja 261210)	https://hjp.znanje.hr/ (szukaj: septembar)	owner+hjp	261210
 hr	fabrika	remove		forma sąsiedniego standardu, w normie: tvornica | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	septembra	remove		forma sąsiedniego standardu, w normie: rujna | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	septembra	keep		forma w normie hr: HJP bez kwalifikatora (hasło septembar); przywrócona wbrew Wikisłownikowi (decyzja 261210)	https://hjp.znanje.hr/ (szukaj: septembra)	owner+hjp	261210
 bs	čavao	remove		forma sąsiedniego standardu, w normie: ekser | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 bs	svibanj	remove		forma sąsiedniego standardu, w normie: maj | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 bs	jamčevina	remove		forma sąsiedniego standardu, w normie: kaucija | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
@@ -418,3 +418,44 @@ sk	maminku	remove		forma sąsiedniego standardu, w normie: mamičku	slawista + e
 sk	vypadal	remove		forma sąsiedniego standardu, w normie: vyzeral	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
 sk	doporučil	fix	odporučil	forma sąsiedniego standardu, w normie: odporučil	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
 sk	jasnou	fix	jasnú	forma sąsiedniego standardu, w normie: jasnú	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
+sl	stvarno	keep		Fran: hasło, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=stvarno	slawista+fran	261210
+sl	toga	keep		Fran: hasło, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=toga	slawista+fran	261210
+sl	dole	remove		forma sąsiedniego standardu, w normie: dol | Fran: brak hasła w SSKJ² i Pravopisie (tylko nazwa miejscowa Dole); eSSKJ16: dole, sodobna ustreznica dol	https://fran.si/iskanje?View=1&Query=dole	slawista+fran	261210
+sl	voli	keep		Fran: forma odmiany hasła vol, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=vol	slawista+fran	261210
+sl	obzirom	remove		forma sąsiedniego standardu, w normie: z ozirom na | Fran: brak hasła w SSKJ² i Pravopisie	https://fran.si/iskanje?View=1&Query=obzirom	slawista+fran	261210
+sl	nema	keep		Fran: forma odmiany hasła nem, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=nem	slawista+fran	261210
+sl	hoda	keep		Fran: forma odmiany hasła hod, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=hod	slawista+fran	261210
+sl	ovoj	keep		Fran: hasło, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=ovoj	slawista+fran	261210
+sl	onih	keep		Fran: forma odmiany hasła oni, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=oni	slawista+fran	261210
+sl	onim	keep		Fran: forma odmiany hasła oni, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=oni	slawista+fran	261210
+sl	generale	keep		Fran: forma odmiany hasła general, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=general	slawista+fran	261210
+sl	vodom	keep		Fran: forma odmiany hasła vod, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=vod	slawista+fran	261210
+sl	dogodilo	keep		Fran: forma odmiany hasła dogoditi, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=dogoditi	slawista+fran	261210
+sl	pravu	keep		Fran: forma odmiany hasła pravo, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=pravo	slawista+fran	261210
+sl	drugima	keep		Fran: forma odmiany hasła drugi, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=drugi	slawista+fran	261210
+sl	koristiti	keep		Fran: hasło, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=koristiti	slawista+fran	261210
+sl	lorde	keep		Fran: forma odmiany hasła lord, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=lord	slawista+fran	261210
+sl	narode	keep		Fran: forma odmiany hasła narod, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=narod	slawista+fran	261210
+sl	odbij	keep		Fran: forma odmiany hasła odbiti, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=odbiti	slawista+fran	261210
+sl	milja	keep		Fran: hasło, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=milja	slawista+fran	261210
+sl	pravom	keep		Fran: forma odmiany hasła pravo, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=pravo	slawista+fran	261210
+sl	valja	keep		Fran: forma odmiany hasła valjati, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=valjati	slawista+fran	261210
+sl	nastavimo	keep		Fran: forma odmiany hasła nastaviti, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=nastaviti	slawista+fran	261210
+sl	pobegla	remove		forma sąsiedniego standardu, w normie: pobegnila | Fran Pravopis pobégniti: -il -ila, formy pobegla brak	https://fran.si/iskanje?View=1&Query=pobegniti	slawista+fran	261210
+sl	proizvode	keep		Fran: forma odmiany hasła proizvod, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=proizvod	slawista+fran	261210
+sl	vremenom	keep		Fran: forma odmiany hasła vreme, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=vreme	slawista+fran	261210
+sl	planiraš	keep		Fran: forma odmiany hasła planirati, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=planirati	slawista+fran	261210
+sl	pola	keep		Fran: forma odmiany hasła pol, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=pol	slawista+fran	261210
+sl	dobit	keep		Fran: hasło, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=dobit	slawista+fran	261210
+sl	pustit	keep		Fran: forma odmiany hasła pustiti, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=pustiti	slawista+fran	261210
+sl	spoj	keep		Fran: hasło, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=spoj	slawista+fran	261210
+sl	plakati	keep		Fran: forma odmiany hasła plakat, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=plakat	slawista+fran	261210
+sl	oženiti	keep		Fran: hasło, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=o%C5%BEeniti	slawista+fran	261210
+sl	pozvali	keep		Fran: forma odmiany hasła pozvati, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=pozvati	slawista+fran	261210
+sl	večeri	keep		Fran: forma odmiany hasła večer, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=ve%C4%8Der	slawista+fran	261210
+sl	budi	keep		Fran: forma odmiany hasła buditi, hasło bez kwalifikatora (SSKJ², Pravopis)	https://fran.si/iskanje?View=1&Query=buditi	slawista+fran	261210
+cs	zlatko	keep		ÚJČ: wołacz od zlatka (dawna moneta), bez uwagi	https://prirucka.ujc.cas.cz/?slovo=zlatko	slawista+ujc	261210
+cs	sila	keep		ÚJČ: dopełniacz od silo, bez uwagi	https://prirucka.ujc.cas.cz/?slovo=sila	slawista+ujc	261210
+cs	prvý	keep		ÚJČ: forma rodzima, książkowa, obok první	https://prirucka.ujc.cas.cz/?slovo=prv%C3%BD	slawista+ujc	261210
+cs	nohami	keep		ÚJČ: narzędnik l.mn. od noha, przy znaczeniu kończyna tylko nohama	https://prirucka.ujc.cas.cz/?slovo=nohami	slawista+ujc	261210
+cs	oddych	keep		ÚJČ: wariant od oddech, rzadszy w użyciu	https://prirucka.ujc.cas.cz/?slovo=oddych	slawista+ujc	261210

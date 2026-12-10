@@ -130,7 +130,7 @@ def main():
         sys.exit(1 if selftest(sh) else 0)
     dumps = {k: index(src / f"en-{v}.jsonl.gz") for k, v in
              {"sk": "Slovak", "cs": "Czech", "mk": "Macedonian", "bg": "Bulgarian"}.items()}
-    lines = pending.read_text(encoding="utf-8").splitlines()
+    lines = [l for l in pending.read_text(encoding="utf-8").splitlines() if not l.startswith("#")]
     head = lines[0].split("\t")
     res = []
     for l in lines[1:]:
