@@ -46,6 +46,31 @@ NAMEISH = re.compile(r"→|^(imię|od imion|od imienia|nazwisko)")
 NOT_POLISH = re.compile(r"[\u0400-\u04ff]|^zob\b")
 
 
+# Reviewer verdicts on single translations of a Polish entry (261210), an
+# overlay like dictionary/verdicts.tsv: (word, lang, current) -> target, or
+# drop when the target is empty. Each row carries its source and reviewer.
+OVERLAY = os.path.join(ROOT, "dictionary", "gloss_verdicts.tsv")
+
+
+def load_overlay():
+    rows = {}
+    with open(OVERLAY, encoding="utf-8") as f:
+        for line in f:
+            if line.startswith("#") or line.startswith("word\t") or not line.strip():
+                continue
+            c = line.rstrip("\r\n").split("\t")
+            word, lang, verdict, current, target = c[:5]
+            if verdict not in ("fix", "drop") or (verdict == "fix") != bool(target):
+                raise SystemExit(f"gloss_verdicts.tsv: bad row {c[:5]}")
+            rows[(word, lang, current)] = target
+    return rows
+
+
+# A letter's own entry (`w`: "dwudziesta ósma litera polskiego alfabetu")
+# gave `w` -> en `w`, de `w` beside the preposition (261210).
+LETTER = re.compile(r"litera .*alfabetu|majuskuła")
+
+
 # Plain errors in the source, fixed here until the per-language review keeps
 # its own verdicts (261118, `slawista` sample): (Polish word, language) -> word.
 FIXES = {
@@ -130,6 +155,8 @@ def main():
     names = {l: set() for l in LANGS}        # (head, gloss) kept out of the X -> Polish table
     capital = {l: set() for l in LANGS}      # (head, gloss) of capitalised headwords
     ambiguous, plain = set(), set()          # indices into `trans`: several senses or one
+    shadow = set()                           # capitalised / abbreviation / name entries
+    overlay = load_overlay()
     with gzip.open(SRC, "rt", encoding="utf-8") as f:
         for line in f:
             d = json.loads(line)
@@ -175,6 +202,20 @@ def main():
                     capital[lc].add((word.lower(), g))
             elif lc == "pl":
                 _, tr = one_sense(d.get("translations", []), gloss)
+                for (ow, ol, oc), target in overlay.items():
+                    if word.lower() == ow and tr.get(ol) == oc:
+                        if target:
+                            tr[ol] = target
+                        else:
+                            del tr[ol]
+                senses = [gl for s_ in d.get("senses", []) for gl in s_.get("glosses", [])]
+                if senses and all(LETTER.search(gl) for gl in senses):
+                    tr = {}
+                    shadow.add(len(trans))   # nor filled from the other direction
+                elif word[:1].isupper() or d.get("pos") in ("abbrev", "name"):
+                    # `W` (abbreviation: en `Kn`, de `B`), `Tom` (river: ru
+                    # `Томь`), `ZA` (en `AS`) lowercased onto a common word.
+                    shadow.add(len(trans))
                 for (pw, tl), fixed in FIXES.items():
                     if word.lower() == pw and tl in tr:
                         tr[tl] = fixed
@@ -219,6 +260,28 @@ def main():
         return out
     for l in gloss:
         gloss[l] = drop_shared(gloss[l], l != "de")
+    # A capitalised, abbreviation or name entry gives way to the common word
+    # with the same lowercase key: its translations are dropped, and the
+    # other direction may not fill it either.
+    common = {keys[0] for i, (keys, _) in enumerate(trans) if i not in shadow}
+    for i in shadow:
+        keys, _ = trans[i]
+        if keys and keys[0] in common:
+            trans[i] = (keys, {})
+            ambiguous.add(i)
+    # An entry with no table of its own is not filled from the other direction
+    # when another entry with the same headword has one: the filled line came
+    # first and gave `za` en `the` beside the preposition's `behind` (261210).
+    # Nor an entry whose headword other entries share (`za` adverb "zbyt" beside
+    # the preposition): the other direction knows the word, not the entry.
+    tabled = {keys[0] for keys, tr in trans if tr}
+    heads = {}
+    for keys, _ in trans:
+        if keys:
+            heads[keys[0]] = heads.get(keys[0], 0) + 1
+    for i, (keys, tr) in enumerate(trans):
+        if keys and ((not tr and keys[0] in tabled) or heads[keys[0]] > 1):
+            ambiguous.add(i)
     trans = drop_shared(trans, True)
     # A form whose own page says whose form it is goes to that entry only:
     # `mną` sat under `miąć` ("ze mną" came out as `knittern`) and was missing

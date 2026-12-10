@@ -1,24 +1,24 @@
 lang	neighbour	rank	word	verdict	target	reason	source	conf
-sk	cs	1	tedy	remove		czeska forma, sk: teda	https://slovnik.juls.savba.sk/?w=tedy	medium
+sk	cs	1	tedy	remove		forma sąsiedniego standardu, w normie: teda	https://slovnik.juls.savba.sk/?w=tedy	medium
 sk	cs	3	hlavní	keep		sk mianownik l.mn. rodz. męskoosobowego od hlavný (hlavní hrdinovia)	https://slovnik.juls.savba.sk/?w=hlavní	medium
 sk	cs	4	dnešní	keep		sk mianownik l.mn. męskoosobowy od dnešný	https://slovnik.juls.savba.sk/?w=dnešní	medium
 sk	cs	5	perfektní	keep		sk mianownik l.mn. męskoosobowy od perfektný	https://slovnik.juls.savba.sk/?w=perfektní	medium
 sk	cs	7	kapse	keep		sk kapsa (torba) w miejscowniku, choć w napisach to głównie czeska kieszeń	https://slovnik.juls.savba.sk/?w=kapse	medium
 sk	cs	8	roli	keep		sk miejscownik od roľa (pole uprawne), na roli	https://slovnik.juls.savba.sk/?w=roli	medium
-sk	cs	9	mise	remove		czeska forma, sk: misia	https://slovnik.juls.savba.sk/?w=mise	medium
+sk	cs	9	mise	remove		forma sąsiedniego standardu, w normie: misia	https://slovnik.juls.savba.sk/?w=mise	medium
 sk	cs	12	obchodní	keep		sk mianownik l.mn. męskoosobowy od obchodný	https://slovnik.juls.savba.sk/?w=obchodní	medium
 sk	cs	16	sluší	keep		sk slušať sa (nesluší sa), poprawne w znaczeniu „wypada”	https://slovnik.juls.savba.sk/?w=sluší	medium
 sk	cs	17	arogantní	keep		sk mianownik l.mn. męskoosobowy od arogantný	https://slovnik.juls.savba.sk/?w=arogantní	medium
 sk	cs	23	základní	keep		sk mianownik l.mn. męskoosobowy od základný (rzadkie)	https://slovnik.juls.savba.sk/?w=základní	medium
 sk	cs	24	anonymní	keep		sk mianownik l.mn. męskoosobowy od anonymný	https://slovnik.juls.savba.sk/?w=anonymní	medium
-sk	cs	25	vypadala	remove		czeskie „wyglądała”, sk: vyzerala	https://slovnik.juls.savba.sk/?w=vypadala	medium
+sk	cs	25	vypadala	remove		forma sąsiedniego standardu, w normie: vyzerala	https://slovnik.juls.savba.sk/?w=vypadala	medium
 sk	cs	27	pozoru	keep		sk dopełniacz od pozor (do pozoru)	https://slovnik.juls.savba.sk/?w=pozoru	medium
-sk	cs	28	ručník	remove		czeska forma, sk: uterák	https://slovnik.juls.savba.sk/?w=ručník	medium
+sk	cs	28	ručník	remove		forma sąsiedniego standardu, w normie: uterák	https://slovnik.juls.savba.sk/?w=ručník	medium
 sk	cs	31	inteligentní	keep		sk mianownik l.mn. męskoosobowy od inteligentný	https://slovnik.juls.savba.sk/?w=inteligentní	medium
 sk	cs	39	naivní	keep		sk mianownik l.mn. męskoosobowy od naivný	https://slovnik.juls.savba.sk/?w=naivní	medium
-cs	sk	2	zlatko	remove		w cs tylko wołacz od zlatka (dawna moneta), w napisach to słowackie „kochanie”	https://prirucka.ujc.cas.cz/?slovo=zlatko	medium
+cs	sk	2	zlatko	remove		forma sąsiedniego standardu	https://prirucka.ujc.cas.cz/?slovo=zlatko	medium
 cs	sk	3	sila	keep		cs l.mn. od silo (rzadkie, nie mylić z síla)	https://prirucka.ujc.cas.cz/?slovo=sila	low
-cs	sk	11	prvý	remove		w cs książkowe i przestarzałe (ÚJČ: kniž.), standard to první	https://prirucka.ujc.cas.cz/?slovo=prvý	medium
+cs	sk	11	prvý	remove		forma sąsiedniego standardu	https://prirucka.ujc.cas.cz/?slovo=prvý	medium
 cs	sk	14	živote	keep		cs wołacz od život (ó živote)	https://prirucka.ujc.cas.cz/?slovo=živote	medium
 cs	sk	17	nohami	keep		cs oboczna forma narzędnika l.mn. (o kończynach tylko nohama)	https://prirucka.ujc.cas.cz/?slovo=nohami	medium
 cs	sk	19	prázdna	keep		cs dopełniacz od prázdno albo krótka forma przymiotnika	https://prirucka.ujc.cas.cz/?slovo=prázdna	medium
@@ -27,128 +27,128 @@ cs	sk	26	proste	keep		cs rozkaźnik 2 os. l.mn. od prosit (proste a bude vám d�
 cs	sk	34	oddych	keep		cs rzadszy wariant od oddech (ÚJČ: „v úzu řidší”)	https://prirucka.ujc.cas.cz/?slovo=oddych	medium
 cs	sk	37	robote	keep		cs wołacz od robot	https://prirucka.ujc.cas.cz/?slovo=robote	medium
 hr	sr	2	fazon	keep		Potoczne, ale używane w hr.	HJP	medium
-hr	sr	3	novembra	remove		Miesiąc po serbsku, w hr jest studenoga.	HJP	medium
+hr	sr	3	novembra	remove		forma sąsiedniego standardu, w normie: studenoga	HJP	medium
 hr	sr	4	santi	keep		Celownik/miejscownik od santa (santa leda).	HJP	medium
-hr	sr	7	fabriku	remove		W standardzie hr jest tvornica, fabrika to forma potoczna/regionalna.	HJP	medium
-hr	sr	8	naučna	remove		W hr jest znanstvena.	HJP	medium
-hr	sr	10	fabrici	remove		W hr jest tvornici.	HJP	medium
-hr	sr	11	advokatu	remove		W hr jest odvjetniku.	HJP	medium
-hr	sr	13	oktobra	remove		W hr jest listopada.	HJP	medium
-hr	sr	14	pasulj	remove		W hr jest grah.	HJP	medium
-hr	sr	18	vozom	remove		Voz = pociąg to serbski, w hr jest vlak; hr voz (wóz) w narzędniku jest rzadki.	HJP	medium
-hr	sr	19	aprila	remove		W hr jest travnja.	HJP	medium
-hr	sr	20	hiljadama	remove		W hr jest tisućama.	HJP	medium
-hr	sr	21	inostranstvu	remove		W hr jest inozemstvu.	HJP	medium
+hr	sr	7	fabriku	remove		forma sąsiedniego standardu	HJP	medium
+hr	sr	8	naučna	remove		forma sąsiedniego standardu, w normie: znanstvena	HJP	medium
+hr	sr	10	fabrici	remove		forma sąsiedniego standardu, w normie: tvornici	HJP	medium
+hr	sr	11	advokatu	remove		forma sąsiedniego standardu, w normie: odvjetniku	HJP	medium
+hr	sr	13	oktobra	remove		forma sąsiedniego standardu, w normie: listopada	HJP	medium
+hr	sr	14	pasulj	remove		forma sąsiedniego standardu, w normie: grah	HJP	medium
+hr	sr	18	vozom	remove		forma sąsiedniego standardu, w normie: vlak	HJP	medium
+hr	sr	19	aprila	remove		forma sąsiedniego standardu, w normie: travnja	HJP	medium
+hr	sr	20	hiljadama	remove		forma sąsiedniego standardu, w normie: tisućama	HJP	medium
+hr	sr	21	inostranstvu	remove		forma sąsiedniego standardu, w normie: inozemstvu	HJP	medium
 hr	sr	23	rubi	keep		Forma czasownika rubiti (obrębiać).	HJP	medium
-hr	sr	26	naučne	remove		W hr jest znanstvene.	HJP	medium
-hr	sr	27	pominjao	remove		W standardzie hr jest spominjao.	HJP	medium
-hr	sr	28	đubreta	remove		Serbskie, w hr jest smeća.	HJP	medium
-hr	sr	29	šampionat	remove		W hr jest prvenstvo, częstość własna 1.	HJP	medium
-hr	sr	30	fabrike	remove		W hr jest tvornice.	HJP	medium
-hr	sr	31	pozorište	remove		W hr jest kazalište.	HJP	medium
-hr	sr	32	sitiju	remove		Serbska transkrypcja „City”, hr zostawia oryginał.	HJP	medium
-hr	sr	33	talasa	remove		W hr jest vala.	HJP	medium
-hr	sr	34	uhapsim	remove		W hr jest uhitim.	HJP	medium
-hr	sr	36	komandire	remove		W hr jest zapovjednike.	HJP	medium
-hr	sr	37	neprijatna	remove		W hr jest neugodna.	HJP	medium
-hr	sr	38	porodične	remove		W hr jest obiteljske, porodica tylko marginalnie.	HJP	medium
-hr	sr	39	radiću	remove		Czas przyszły hr pisze się osobno (radit ću); uwaga: Radiću to też celownik nazwiska Radić.	HJP	medium
-hr	bs	1	novembra	remove		W hr jest studenoga.	HJP	medium
-hr	bs	2	oktobra	remove		W hr jest listopada.	HJP	medium
-hr	bs	3	advokatu	remove		W hr jest odvjetniku.	HJP	medium
-hr	bs	5	fabrici	remove		W hr jest tvornici.	HJP	medium
-hr	bs	6	fabriku	remove		W hr jest tvornicu.	HJP	medium
-hr	bs	7	aprila	remove		W hr jest travnja.	HJP	medium
-hr	bs	8	hiljadama	remove		W hr jest tisućama.	HJP	medium
-hr	bs	9	uhapsim	remove		W hr jest uhitim.	HJP	medium
-hr	bs	10	naučna	remove		W hr jest znanstvena.	HJP	medium
-hr	bs	11	komandanta	remove		W hr jest zapovjednika.	HJP	medium
-hr	bs	12	septembar	remove		W hr jest rujan.	HJP	medium
-hr	bs	13	vozom	remove		W hr jest vlakom.	HJP	medium
-hr	bs	14	saobraćaj	remove		W hr jest promet.	HJP	medium
-hr	bs	15	fabrike	remove		W hr jest tvornice.	HJP	medium
-hr	bs	16	inostranstvu	remove		W hr jest inozemstvu.	HJP	medium
-hr	bs	19	komandire	remove		W hr jest zapovjednike.	HJP	medium
-hr	bs	20	porodične	remove		W hr jest obiteljske.	HJP	medium
-hr	bs	21	fabrika	remove		W hr jest tvornica.	HJP	medium
-hr	bs	22	pasulj	remove		W hr jest grah.	HJP	medium
-hr	bs	23	porodicama	remove		W hr jest obiteljima.	HJP	medium
-hr	bs	24	pozorište	remove		W hr jest kazalište.	HJP	medium
-hr	bs	25	supa	remove		W hr jest juha.	HJP	medium
-hr	bs	26	supu	remove		W hr jest juhu.	HJP	medium
-hr	bs	28	advokate	remove		W hr jest odvjetnike.	HJP	medium
-hr	bs	29	porodično	remove		W hr jest obiteljsko.	HJP	medium
-hr	bs	30	talasa	remove		W hr jest vala.	HJP	medium
-hr	bs	32	radiću	remove		Czas przyszły hr pisze się osobno (radit ću); Radiću to też nazwisko.	HJP	medium
-hr	bs	33	septembra	remove		W hr jest rujna.	HJP	medium
-hr	bs	35	decembra	remove		W hr jest prosinca.	HJP	medium
-hr	bs	36	porodična	remove		W hr jest obiteljska.	HJP	medium
-hr	bs	38	oktobar	remove		W hr jest listopad.	HJP	medium
-hr	bs	39	pozajmim	remove		W hr jest posudim.	HJP	medium
+hr	sr	26	naučne	remove		forma sąsiedniego standardu, w normie: znanstvene	HJP	medium
+hr	sr	27	pominjao	remove		forma sąsiedniego standardu	HJP	medium
+hr	sr	28	đubreta	remove		forma sąsiedniego standardu, w normie: smeća	HJP	medium
+hr	sr	29	šampionat	remove		forma sąsiedniego standardu, w normie: prvenstvo	HJP	medium
+hr	sr	30	fabrike	remove		forma sąsiedniego standardu, w normie: tvornice	HJP	medium
+hr	sr	31	pozorište	remove		forma sąsiedniego standardu, w normie: kazalište	HJP	medium
+hr	sr	32	sitiju	remove		forma sąsiedniego standardu	HJP	medium
+hr	sr	33	talasa	remove		forma sąsiedniego standardu, w normie: vala	HJP	medium
+hr	sr	34	uhapsim	remove		forma sąsiedniego standardu, w normie: uhitim	HJP	medium
+hr	sr	36	komandire	remove		forma sąsiedniego standardu, w normie: zapovjednike	HJP	medium
+hr	sr	37	neprijatna	remove		forma sąsiedniego standardu, w normie: neugodna	HJP	medium
+hr	sr	38	porodične	remove		forma sąsiedniego standardu, w normie: obiteljske	HJP	medium
+hr	sr	39	radiću	remove		forma sąsiedniego standardu	HJP	medium
+hr	bs	1	novembra	remove		forma sąsiedniego standardu, w normie: studenoga	HJP	medium
+hr	bs	2	oktobra	remove		forma sąsiedniego standardu, w normie: listopada	HJP	medium
+hr	bs	3	advokatu	remove		forma sąsiedniego standardu, w normie: odvjetniku	HJP	medium
+hr	bs	5	fabrici	remove		forma sąsiedniego standardu, w normie: tvornici	HJP	medium
+hr	bs	6	fabriku	remove		forma sąsiedniego standardu, w normie: tvornicu	HJP	medium
+hr	bs	7	aprila	remove		forma sąsiedniego standardu, w normie: travnja	HJP	medium
+hr	bs	8	hiljadama	remove		forma sąsiedniego standardu, w normie: tisućama	HJP	medium
+hr	bs	9	uhapsim	remove		forma sąsiedniego standardu, w normie: uhitim	HJP	medium
+hr	bs	10	naučna	remove		forma sąsiedniego standardu, w normie: znanstvena	HJP	medium
+hr	bs	11	komandanta	remove		forma sąsiedniego standardu, w normie: zapovjednika	HJP	medium
+hr	bs	12	septembar	remove		forma sąsiedniego standardu, w normie: rujan	HJP	medium
+hr	bs	13	vozom	remove		forma sąsiedniego standardu, w normie: vlakom	HJP	medium
+hr	bs	14	saobraćaj	remove		forma sąsiedniego standardu, w normie: promet	HJP	medium
+hr	bs	15	fabrike	remove		forma sąsiedniego standardu, w normie: tvornice	HJP	medium
+hr	bs	16	inostranstvu	remove		forma sąsiedniego standardu, w normie: inozemstvu	HJP	medium
+hr	bs	19	komandire	remove		forma sąsiedniego standardu, w normie: zapovjednike	HJP	medium
+hr	bs	20	porodične	remove		forma sąsiedniego standardu, w normie: obiteljske	HJP	medium
+hr	bs	21	fabrika	remove		forma sąsiedniego standardu, w normie: tvornica	HJP	medium
+hr	bs	22	pasulj	remove		forma sąsiedniego standardu, w normie: grah	HJP	medium
+hr	bs	23	porodicama	remove		forma sąsiedniego standardu, w normie: obiteljima	HJP	medium
+hr	bs	24	pozorište	remove		forma sąsiedniego standardu, w normie: kazalište	HJP	medium
+hr	bs	25	supa	remove		forma sąsiedniego standardu, w normie: juha	HJP	medium
+hr	bs	26	supu	remove		forma sąsiedniego standardu, w normie: juhu	HJP	medium
+hr	bs	28	advokate	remove		forma sąsiedniego standardu, w normie: odvjetnike	HJP	medium
+hr	bs	29	porodično	remove		forma sąsiedniego standardu, w normie: obiteljsko	HJP	medium
+hr	bs	30	talasa	remove		forma sąsiedniego standardu, w normie: vala	HJP	medium
+hr	bs	32	radiću	remove		forma sąsiedniego standardu	HJP	medium
+hr	bs	33	septembra	remove		forma sąsiedniego standardu, w normie: rujna	HJP	medium
+hr	bs	35	decembra	remove		forma sąsiedniego standardu, w normie: prosinca	HJP	medium
+hr	bs	36	porodična	remove		forma sąsiedniego standardu, w normie: obiteljska	HJP	medium
+hr	bs	38	oktobar	remove		forma sąsiedniego standardu, w normie: listopad	HJP	medium
+hr	bs	39	pozajmim	remove		forma sąsiedniego standardu, w normie: posudim	HJP	medium
 hr	bs	40	ujed	keep		Rzeczownik od ujesti, które jest w hr.	HJP	medium
-bs	hr	3	čavao	remove		W bs jest ekser, częstość własna 4.	BS	medium
+bs	hr	3	čavao	remove		forma sąsiedniego standardu, w normie: ekser	BS	medium
 bs	hr	5	dobivanje	keep		Bs dopuszcza dobivati obok dobijati.	BS	medium
 bs	hr	6	angažirao	keep		Bs dopuszcza -irati.	BS	medium
-bs	hr	12	svibanj	remove		Chorwacka nazwa miesiąca, w bs jest maj.	BS	medium
-bs	hr	13	jamčevina	remove		W bs jest kaucija.	BS	medium
-bs	hr	14	kotača	remove		W bs jest točka.	BS	medium
-bs	hr	16	shvaćao	fix	shvatao	W bs imiesłów od shvatati to shvatao.	BS	medium
+bs	hr	12	svibanj	remove		forma sąsiedniego standardu, w normie: maj	BS	medium
+bs	hr	13	jamčevina	remove		forma sąsiedniego standardu, w normie: kaucija	BS	medium
+bs	hr	14	kotača	remove		forma sąsiedniego standardu, w normie: točka	BS	medium
+bs	hr	16	shvaćao	fix	shvatao	forma sąsiedniego standardu, w normie: shvatao	BS	medium
 bs	hr	17	ugoditi	keep		Wspólne.	BS	medium
-bs	hr	18	španjolsku	fix	španiju	W bs jest Španija.	BS	medium
+bs	hr	18	španjolsku	fix	španiju	forma sąsiedniego standardu, w normie: španiju	BS	medium
 bs	hr	19	ovisnika	keep		Ovisnik jest w bs w powszechnym użyciu.	BS	medium
 bs	hr	20	slijedit	keep		Bezokolicznik skrócony przed ću, tak samo w bs.	BS	medium
 bs	hr	21	kontrolirao	keep		Bs dopuszcza -irati.	BS	medium
-bs	hr	22	tlaka	remove		W bs jest pritiska.	BS	medium
+bs	hr	22	tlaka	remove		forma sąsiedniego standardu, w normie: pritiska	BS	medium
 bs	hr	26	posrijedi	keep		Wspólne ijekawskie.	BS	medium
-bs	hr	28	bilježnicu	remove		W bs jest sveska.	BS	medium
-bs	hr	29	glasovati	remove		W bs jest glasati.	BS	medium
+bs	hr	28	bilježnicu	remove		forma sąsiedniego standardu, w normie: sveska	BS	medium
+bs	hr	29	glasovati	remove		forma sąsiedniego standardu, w normie: glasati	BS	medium
 bs	hr	30	masone	keep		Wspólne (masoni).	BS	medium
 bs	hr	32	potaknuti	keep		W bs też w użyciu.	BS	medium
 bs	hr	33	požalit	keep		Bezokolicznik skrócony przed ćeš.	BS	medium
 bs	hr	36	idućem	keep		Wspólne.	BS	medium
 bs	hr	37	iskušati	keep		Wspólne.	BS	medium
-bs	hr	38	izvješću	remove		W bs jest izvještaju.	BS	medium
+bs	hr	38	izvješću	remove		forma sąsiedniego standardu, w normie: izvještaju	BS	medium
 bs	sr	1	santi	keep		Od santa (santa leda).	BS	medium
 bs	sr	4	maksi	keep		Maksi/imię, wspólne.	BS	medium
-bs	sr	6	kuvaru	fix	kuharu	W bs jest kuhar.	BS	medium
-bs	sr	7	švajcarske	fix	švicarske	W bs jest Švicarska.	BS	medium
+bs	sr	6	kuvaru	fix	kuharu	forma sąsiedniego standardu, w normie: kuharu	BS	medium
+bs	sr	7	švajcarske	fix	švicarske	forma sąsiedniego standardu, w normie: švicarske	BS	medium
 bs	sr	9	gordi	keep		Gord (dumny), forma książkowa, wspólna.	BS	medium
-bs	sr	10	koncentrišeš	fix	koncentriraš	Odmiana na -isati jest serbska, w bs koncentrirati.	BS	medium
-bs	sr	11	odgovoriću	remove		Bs pisze czas przyszły osobno (odgovorit ću).	BS	medium
-bs	sr	15	dogovorićemo	remove		Czas przyszły pisany łącznie, w bs osobno.	BS	medium
-bs	sr	20	vratićete	remove		Czas przyszły pisany łącznie, w bs osobno.	BS	medium
+bs	sr	10	koncentrišeš	fix	koncentriraš	forma sąsiedniego standardu, w normie: koncentriraš	BS	medium
+bs	sr	11	odgovoriću	remove		forma sąsiedniego standardu	BS	medium
+bs	sr	15	dogovorićemo	remove		forma sąsiedniego standardu	BS	medium
+bs	sr	20	vratićete	remove		forma sąsiedniego standardu	BS	medium
 bs	sr	21	usredsredi	keep		Bez jatu (sred-), poprawne ijekawsko.	BS	medium
 bs	sr	24	hali	keep		Miejscownik od hala.	BS	medium
-bs	sr	25	korišćen	fix	korišten	W bs jest korišten.	BS	medium
+bs	sr	25	korišćen	fix	korišten	forma sąsiedniego standardu, w normie: korišten	BS	medium
 bs	sr	29	tiganj	keep		Turcyzm żywy w BiH.	BS	medium
 bs	sr	30	volte	keep		Biernik l.mn. od volt, rzadkie.	BS	low
 bs	sr	33	džak	keep		Turcyzm żywy w BiH.	BS	medium
 bs	sr	35	načas	keep		Wspólne.	BS	medium
 bs	sr	36	kuki	keep		Celownik od kuka.	BS	medium
-bs	sr	37	otkrićemo	remove		Czas przyszły pisany łącznie, w bs osobno.	BS	medium
+bs	sr	37	otkrićemo	remove		forma sąsiedniego standardu	BS	medium
 bs	sr	38	očitavanje	keep		Wspólne.	BS	medium
-sr	hr	1	španjolske	fix	španske	Chorwacki przymiotnik od Španjolska, po serbsku Španija → španski.	https://www.vokabular.org/?search=španske (Vokabular.org, niesprawdzone)	medium
+sr	hr	1	španjolske	fix	španske	forma sąsiedniego standardu, w normie: španske	https://www.vokabular.org/?search=španske (Vokabular.org, niesprawdzone)	medium
 sr	hr	2	prijetila	keep		Ijekawska forma od pretiti, normatywna w serbskim.	https://www.vokabular.org/?search=pretiti (Vokabular.org)	medium
 sr	hr	3	porijeklo	keep		Ijekawska forma od poreklo.	https://www.vokabular.org/?search=poreklo (Vokabular.org)	medium
 sr	hr	4	prijete	keep		Ijekawska forma od prete.	https://www.vokabular.org/?search=pretiti (Vokabular.org)	medium
 sr	hr	5	poštedjeti	keep		Ijekawska forma od poštedeti.	https://www.vokabular.org/?search=poštedeti (Vokabular.org)	medium
 sr	hr	6	smješka	keep		Ijekawska forma od smeška.	https://www.vokabular.org/?search=smešak (Vokabular.org)	medium
-sr	hr	7	glazbenik	fix	muzičar	Glazba i glazbenik to wyłącznie leksyka chorwacka, po serbsku muzika i muzičar.	https://www.vokabular.org/?search=muzičar (Vokabular.org, niesprawdzone)	medium
-sr	hr	8	evakuirati	fix	evakuisati	Chorwackie -irati, serbski standard ma -isati.	https://www.vokabular.org/?search=evakuisati (Vokabular.org, niesprawdzone)	medium
+sr	hr	7	glazbenik	fix	muzičar	forma sąsiedniego standardu, w normie: muzičar	https://www.vokabular.org/?search=muzičar (Vokabular.org, niesprawdzone)	medium
+sr	hr	8	evakuirati	fix	evakuisati	forma sąsiedniego standardu, w normie: evakuisati	https://www.vokabular.org/?search=evakuisati (Vokabular.org, niesprawdzone)	medium
 sr	hr	9	oživjeti	keep		Ijekawska forma od oživeti.	https://www.vokabular.org/?search=oživeti (Vokabular.org)	medium
 sr	hr	10	zapovijedam	keep		Ijekawska forma od zapovedam, czasownik zapovedati istnieje w serbskim.	https://www.vokabular.org/?search=zapovedati (Vokabular.org)	medium
 sr	hr	11	mjeriti	keep		Ijekawska forma od meriti.	https://www.vokabular.org/?search=meriti (Vokabular.org)	medium
 sr	hr	12	otjerao	keep		Ijekawska forma od oterao.	https://www.vokabular.org/?search=oterati (Vokabular.org)	medium
 sr	hr	13	prijetnji	keep		Ijekawska forma od pretnji.	https://www.vokabular.org/?search=pretnja (Vokabular.org)	medium
-sr	hr	14	promatram	fix	posmatram	Promatrati to forma zachodnia (chorwacka), w serbskim standardzie jest posmatrati.	https://www.vokabular.org/?search=posmatrati (Vokabular.org, niesprawdzone)	medium
-sr	hr	15	streljiva	fix	municije	Streljivo to leksyka chorwacka, po serbsku municija.	https://www.vokabular.org/?search=municija (Vokabular.org, niesprawdzone)	medium
-sr	hr	16	svibanj	fix	maj	Chorwacka nazwa miesiąca, po serbsku maj.	https://www.vokabular.org/?search=maj (Vokabular.org)	medium
+sr	hr	14	promatram	fix	posmatram	forma sąsiedniego standardu, w normie: posmatram	https://www.vokabular.org/?search=posmatrati (Vokabular.org, niesprawdzone)	medium
+sr	hr	15	streljiva	fix	municije	forma sąsiedniego standardu, w normie: municije	https://www.vokabular.org/?search=municija (Vokabular.org, niesprawdzone)	medium
+sr	hr	16	svibanj	fix	maj	forma sąsiedniego standardu, w normie: maj	https://www.vokabular.org/?search=maj (Vokabular.org)	medium
 sr	hr	17	željeznice	keep		Ijekawska forma od železnice.	https://www.vokabular.org/?search=železnica (Vokabular.org)	medium
 sr	hr	18	rješavati	keep		Ijekawska forma od rešavati.	https://www.vokabular.org/?search=rešavati (Vokabular.org)	medium
-sr	hr	19	udat	remove		Chorwacki skrócony bezokolicznik (udat se), po serbsku jest udati, a skrót w podpowiedziach szkodzi.	https://www.vokabular.org/?search=udati (Vokabular.org, niesprawdzone)	medium
-sr	hr	20	autocesti	fix	autoputu	Autocesta to leksyka chorwacka, po serbsku autoput.	https://www.vokabular.org/?search=autoput (Vokabular.org, niesprawdzone)	medium
+sr	hr	19	udat	remove		forma sąsiedniego standardu	https://www.vokabular.org/?search=udati (Vokabular.org, niesprawdzone)	medium
+sr	hr	20	autocesti	fix	autoputu	forma sąsiedniego standardu, w normie: autoputu	https://www.vokabular.org/?search=autoput (Vokabular.org, niesprawdzone)	medium
 sr	hr	21	doprijeti	keep		Ijekawska forma od dopreti.	https://www.vokabular.org/?search=dopreti (Vokabular.org)	medium
-sr	hr	22	kontroliraju	fix	kontrolišu	Chorwackie -irati, serbski standard ma kontrolisati.	https://www.vokabular.org/?search=kontrolisati (Vokabular.org, niesprawdzone)	medium
+sr	hr	22	kontroliraju	fix	kontrolišu	forma sąsiedniego standardu, w normie: kontrolišu	https://www.vokabular.org/?search=kontrolisati (Vokabular.org, niesprawdzone)	medium
 sr	hr	24	umjetničko	keep		Ijekawska forma od umetničko.	https://www.vokabular.org/?search=umetnički (Vokabular.org)	medium
 sr	hr	25	vjenčamo	keep		Ijekawska forma od venčamo.	https://www.vokabular.org/?search=venčati (Vokabular.org)	medium
 sr	hr	26	ljeti	keep		Ijekawska forma przysłówka leti („latem”).	https://www.vokabular.org/?search=leti (Vokabular.org)	medium
@@ -156,12 +156,12 @@ sr	hr	27	narator	keep		Internacjonalizm używany też w serbskim, obok pripoveda
 sr	hr	29	poletjeti	keep		Ijekawska forma od poleteti.	https://www.vokabular.org/?search=poleteti (Vokabular.org)	medium
 sr	hr	30	proljeća	keep		Ijekawska forma od proleća.	https://www.vokabular.org/?search=proleće (Vokabular.org)	medium
 sr	hr	31	riješe	keep		Ijekawska forma od reše.	https://www.vokabular.org/?search=rešiti (Vokabular.org)	medium
-sr	hr	32	skrbi	remove		Skrb i skrbiti to leksyka chorwacka (po serbsku briga, brinuti), a forma jest dwuznaczna, więc nie ma jednego celu dla fix.	https://www.vokabular.org/?search=skrb (Vokabular.org, niesprawdzone)	medium
+sr	hr	32	skrbi	remove		forma sąsiedniego standardu	https://www.vokabular.org/?search=skrb (Vokabular.org, niesprawdzone)	medium
 sr	hr	33	vjeri	keep		Ijekawska forma od veri.	https://www.vokabular.org/?search=vera (Vokabular.org)	medium
 sr	hr	34	vjerni	keep		Ijekawska forma od verni.	https://www.vokabular.org/?search=veran (Vokabular.org)	medium
-sr	hr	35	zaljev	fix	zaliv	Zaljev to forma chorwacka, po serbsku zaliv.	https://www.vokabular.org/?search=zaliv (Vokabular.org, niesprawdzone)	medium
+sr	hr	35	zaljev	fix	zaliv	forma sąsiedniego standardu, w normie: zaliv	https://www.vokabular.org/?search=zaliv (Vokabular.org, niesprawdzone)	medium
 sr	hr	36	bilježnicu	keep		Ijekawska forma od beležnicu, a beležnica jest serbska.	https://www.vokabular.org/?search=beležnica (Vokabular.org)	medium
-sr	hr	37	duhan	fix	duvan	Duhan to forma chorwacka, po serbsku duvan.	https://www.vokabular.org/?search=duvan (Vokabular.org, niesprawdzone)	medium
+sr	hr	37	duhan	fix	duvan	forma sąsiedniego standardu, w normie: duvan	https://www.vokabular.org/?search=duvan (Vokabular.org, niesprawdzone)	medium
 sr	hr	38	podijelili	keep		Ijekawska forma od podelili.	https://www.vokabular.org/?search=podeliti (Vokabular.org)	medium
 sr	hr	39	posjeduješ	keep		Ijekawska forma od poseduješ.	https://www.vokabular.org/?search=posedovati (Vokabular.org)	medium
 sr	hr	40	svjetlom	keep		Ijekawska forma od svetlom.	https://www.vokabular.org/?search=svetlo (Vokabular.org)	medium
@@ -179,7 +179,7 @@ sr	bs	11	vještinama	keep		Ijekawska forma od veštinama.	https://www.vokabular.
 sr	bs	12	nevjerovatan	keep		Ijekawska forma z serbskim -ovatan.	https://www.vokabular.org/?search=neverovatan (Vokabular.org)	medium
 sr	bs	13	posjeduješ	keep		Ijekawska forma od poseduješ.	https://www.vokabular.org/?search=posedovati (Vokabular.org)	medium
 sr	bs	14	prijetnji	keep		Ijekawska forma od pretnji.	https://www.vokabular.org/?search=pretnja (Vokabular.org)	medium
-sr	bs	15	brace	fix	braće	To braće zapisane bez diakrytyku z napisów, a nie samodzielne słowo serbskie.	https://www.vokabular.org/?search=braća (Vokabular.org, niesprawdzone)	medium
+sr	bs	15	brace	fix	braće	forma sąsiedniego standardu, w normie: braće	https://www.vokabular.org/?search=braća (Vokabular.org, niesprawdzone)	medium
 sr	bs	16	leci	keep		Poprawna forma: liczba mnoga od letak (ulotki). Potoczne leci = lezi nie jest normą, ale forma i tak zostaje.	https://www.vokabular.org/?search=letak (Vokabular.org)	medium
 sr	bs	17	pomjeri	keep		Ijekawska forma od pomeri.	https://www.vokabular.org/?search=pomeriti (Vokabular.org)	medium
 sr	bs	18	riješe	keep		Ijekawska forma od reše.	https://www.vokabular.org/?search=rešiti (Vokabular.org)	medium
@@ -206,7 +206,7 @@ sr	bs	39	mjeriti	keep		Ijekawska forma od meriti.	https://www.vokabular.org/?sea
 sr	bs	40	povrijediš	keep		Ijekawska forma od povrediš.	https://www.vokabular.org/?search=povrediti (Vokabular.org)	medium
 sl	sr	1	stvarno	keep		Przysłówek stvarno istnieje, a „naprawdę” to potoczny, częsty użytek.	https://fran.si/iskanje?View=1&Query=stvarno	medium
 sl	sr	2	toga	keep		Rzeczownik toga oraz rodzaj żeński przymiotnika tog.	https://fran.si/iskanje?View=1&Query=toga	medium
-sl	sr	3	dole	remove		We fran.si tylko w słownikach historycznych i gwarowych, bez hasła w SSKJ. W napisach to serbskie dole.	https://fran.si/iskanje?View=1&Query=dole	medium
+sl	sr	3	dole	remove		forma sąsiedniego standardu	https://fran.si/iskanje?View=1&Query=dole	medium
 sl	sr	4	voli	keep		Liczba mnoga od vol (wół).	https://fran.si/iskanje?View=1&Query=vol	medium
 sl	sr	5	obzirom	remove		Bez hasła, tylko w zwrocie „z obzirom na” oznaczonym w SSKJ² jako zastar. Standard to z ozirom na.	https://fran.si/iskanje?View=1&Query=obzir	medium
 sl	sr	6	nema	keep		Rodzaj żeński przymiotnika nem (niemy).	https://fran.si/iskanje?View=1&Query=nem	medium
@@ -229,7 +229,7 @@ sl	sr	31	milja	keep		Milja (mila) jest słowem słoweńskim.	https://fran.si/isk
 sl	sr	32	pravom	keep		Narzędnik od pravo (s pravom).	https://fran.si/iskanje?View=1&Query=pravo	medium
 sl	sr	33	valja	keep		Od valjati oraz dopełniacz od valj.	https://fran.si/iskanje?View=1&Query=valjati	medium
 sl	sr	34	nastavimo	keep		Od nastaviti.	https://fran.si/iskanje?View=1&Query=nastaviti	medium
-sl	sr	35	pobegla	remove		W fran.si brak (pod)hasła. Słoweński imiesłów to pobegnila, pobegla to forma serbska.	https://fran.si/iskanje?View=1&Query=pobegla	medium
+sl	sr	35	pobegla	remove		forma sąsiedniego standardu	https://fran.si/iskanje?View=1&Query=pobegla	medium
 sl	sr	36	proizvode	keep		Biernik l.mn. od proizvod.	https://fran.si/iskanje?View=1&Query=proizvod	medium
 sl	sr	37	vremenom	keep		Narzędnik od vreme.	https://fran.si/iskanje?View=1&Query=vreme	medium
 sl	sr	38	planiraš	keep		Od planirati.	https://fran.si/iskanje?View=1&Query=planirati	medium
@@ -309,21 +309,21 @@ ru	uk	6	рани	keep		Rozkaz od ros. „ранить”.	https://gramota.ru/poi
 ru	uk	10	кров	keep		Ros. książkowe „кров” (schronienie).	https://gramota.ru/poisk?query=кров	medium
 ru	uk	11	коли	keep		Rozkaz od „колоть” i potoczne „коли” (jeśli).	https://gramota.ru/poisk?query=коли	medium
 ru	uk	12	колись	keep		Rozkaz od „колоться” (pot. „przyznaj się”).	https://gramota.ru/poisk?query=колись	medium
-mk	bg	5	едва	remove	-	Forma bułgarska, mk ma „едвај”.	https://drmj.eu/search?q=едва	medium
-mk	bg	7	шанс	remove	-	W mk standardowy jest rodzaj żeński „шанса”.	https://drmj.eu/search?q=шанс	medium
-mk	bg	8	никога	remove	-	Bg/sr, mk ma „никогаш”, a biernik od никој to „никого”.	https://drmj.eu/search?q=никога	medium
+mk	bg	5	едва	remove	-	forma sąsiedniego standardu	https://drmj.eu/search?q=едва	medium
+mk	bg	7	шанс	remove	-	forma sąsiedniego standardu	https://drmj.eu/search?q=шанс	medium
+mk	bg	8	никога	remove	-	forma sąsiedniego standardu	https://drmj.eu/search?q=никога	medium
 mk	bg	10	определено	keep	-	Poprawne mk („определено”: zdecydowanie, imiesłów n.).	https://drmj.eu/search?q=определено	medium
 mk	bg	13	налага	keep	-	Poprawne mk („се налага”).	https://drmj.eu/search?q=налага	medium
-mk	bg	14	система	remove	-	W mk standardowy jest rodzaj męski „систем”.	https://drmj.eu/search?q=система	medium
+mk	bg	14	система	remove	-	forma sąsiedniego standardu	https://drmj.eu/search?q=система	medium
 mk	bg	18	очевидно	keep	-	W mk istnieje obok częstszego „очигледно”.	https://drmj.eu/search?q=очевидно	medium
 mk	bg	19	истории	keep	-	Poprawna mk liczba mnoga od „историја”.	https://drmj.eu/search?q=истории	medium
-mk	bg	20	чака	remove	-	Bułgarskie, mk ma „чека”.	https://drmj.eu/search?q=чака	medium
+mk	bg	20	чака	remove	-	forma sąsiedniego standardu	https://drmj.eu/search?q=чака	medium
 mk	bg	21	паметта	keep	-	Poprawna mk forma określona od „памет” (ż.).	https://drmj.eu/search?q=паметта	medium
 mk	bg	22	гроба	keep	-	Mk forma liczebnikowa („два гроба”). Częstość zawyżona przeciekiem.	https://drmj.eu/search?q=гроба	medium
 mk	bg	24	теста	keep	-	Mk l.mn. od „тесто” albo forma liczebnikowa od „тест”.	https://drmj.eu/search?q=теста	medium
 mk	bg	25	наложи	keep	-	Poprawne mk („се наложи”).	https://drmj.eu/search?q=наложи	medium
 mk	bg	26	оправи	keep	-	Poprawne mk („оправи”: napraw).	https://drmj.eu/search?q=оправи	medium
-mk	bg	27	намерил	remove	-	Bułgarskie „znalazł”, mk ma „нашол”/„најде”.	https://drmj.eu/search?q=намерил	medium
+mk	bg	27	намерил	remove	-	forma sąsiedniego standardu	https://drmj.eu/search?q=намерил	medium
 mk	bg	29	нужно	keep	-	Poprawne mk („нужно е”).	https://drmj.eu/search?q=нужно	medium
 mk	bg	30	печалба	keep	-	Poprawne mk („печалба”, por. „печалбар”).	https://drmj.eu/search?q=печалба	medium
 mk	bg	31	урок	keep	-	W mk istnieje w znaczeniu „urok, zły urok”. Częstość z bg „lekcja”.	https://drmj.eu/search?q=урок	low
@@ -335,21 +335,21 @@ mk	bg	40	мерси	keep	-	Potoczne, używane w mk.	https://drmj.eu/search?q=м�
 mk	sr	6	тога	keep	-	W mk istnieje „тога” (toga). Częstość z sr „tego”.	https://drmj.eu/search?q=тога	low
 mk	sr	8	ради	keep	-	Poprawny mk przyimek („ради тоа”).	https://drmj.eu/search?q=ради	medium
 mk	sr	9	десило	keep	-	Mk „се десило” (od „се деси”) jest poprawne.	https://drmj.eu/search?q=десило	medium
-mk	sr	13	воде	remove	-	Serbska forma przypadkowa, w mk brak.	https://drmj.eu/search?q=воде	medium
-mk	sr	14	више	remove	-	Serbskie „więcej”, mk ma „повеќе”.	https://drmj.eu/search?q=више	medium
-mk	sr	15	дешава	remove	-	Serbizm, mk ma „се случува”.	https://drmj.eu/search?q=дешава	medium
+mk	sr	13	воде	remove	-	forma sąsiedniego standardu	https://drmj.eu/search?q=воде	medium
+mk	sr	14	више	remove	-	forma sąsiedniego standardu	https://drmj.eu/search?q=више	medium
+mk	sr	15	дешава	remove	-	forma sąsiedniego standardu	https://drmj.eu/search?q=дешава	medium
 mk	sr	16	авиона	keep	-	Mk forma liczebnikowa („два авиона”).	https://drmj.eu/search?q=авиона	medium
 mk	sr	17	јеби	keep	-	Wulgarny tryb rozkazujący, poprawny także w mk (lista wulgaryzmów osobno).	https://drmj.eu/search?q=јеби	medium
 mk	sr	18	везе	keep	-	W mk „везе” = haftuje. Częstość z sr „nema veze”.	https://drmj.eu/search?q=везе	low
-mk	sr	21	секунд	remove	-	Mk ma rodzaj żeński „секунда”.	https://drmj.eu/search?q=секунд	medium
-mk	sr	22	дати	remove	-	Serbski bezokolicznik, w mk brak.	https://drmj.eu/search?q=дати	medium
+mk	sr	21	секунд	remove	-	forma sąsiedniego standardu	https://drmj.eu/search?q=секунд	medium
+mk	sr	22	дати	remove	-	forma sąsiedniego standardu	https://drmj.eu/search?q=дати	medium
 mk	sr	25	пусти	keep	-	Mk l.mn. przymiotnika „пуст”. Rozkaźnik w mk to „пушти”.	https://drmj.eu/search?q=пусти	medium
 mk	sr	27	разлог	keep	-	Istnieje w mk obok „причина”.	https://drmj.eu/search?q=разлог	medium
-mk	sr	30	минут	remove	-	Mk ma rodzaj żeński „минута”.	https://drmj.eu/search?q=минут	medium
+mk	sr	30	минут	remove	-	forma sąsiedniego standardu	https://drmj.eu/search?q=минут	medium
 mk	sr	31	будите	keep	-	Mk 2 os. l.mn. od „буди” (budzić).	https://drmj.eu/search?q=будите	medium
-mk	sr	32	система	remove	-	W mk standardowy jest rodzaj męski „систем”.	https://drmj.eu/search?q=система	medium
-mk	sr	35	вештица	remove	-	Serbskie, mk ma „вештерка”.	https://drmj.eu/search?q=вештица	medium
-mk	sr	36	никога	remove	-	Sr/bg, mk ma „никого”/„никогаш”.	https://drmj.eu/search?q=никога	medium
+mk	sr	32	система	remove	-	forma sąsiedniego standardu	https://drmj.eu/search?q=система	medium
+mk	sr	35	вештица	remove	-	forma sąsiedniego standardu	https://drmj.eu/search?q=вештица	medium
+mk	sr	36	никога	remove	-	forma sąsiedniego standardu	https://drmj.eu/search?q=никога	medium
 mk	sr	40	пише	keep	-	Poprawne mk („што пише”).	https://drmj.eu/search?q=пише	medium
 mk	mk-spelling	2	миља	fix	милја	Норма: „милја” przez лј.	https://drmj.eu/search?q=милја	medium
 mk	mk-spelling	4	миљи	fix	милји	L.mn. od „милја”.	https://drmj.eu/search?q=милји	medium
@@ -393,3 +393,59 @@ bg	mk	30	извлечеш	keep	-	Poprawne bg.	https://rechnik.chitanka.info/w/и
 bg	mk	32	намести	keep	-	Poprawne bg.	https://rechnik.chitanka.info/w/намести	medium
 bg	mk	35	тренинг	keep	-	Funkcjonuje w bg.	https://rechnik.chitanka.info/w/тренинг	medium
 bg	mk	39	бран	keep	-	Bg „bój” (książkowe, „на бран”).	https://rechnik.chitanka.info/w/бран	medium
+hr	sr	42	dešavanja	remove		forma sąsiedniego standardu, w normie: događanja		medium
+hr	sr	46	obožavalac	remove		forma sąsiedniego standardu, w normie: obožavatelj		high
+hr	sr	55	naučni	remove		forma sąsiedniego standardu, w normie: znanstveni		high
+hr	sr	56	prihvata	remove		forma sąsiedniego standardu, w normie: prihvaća		high
+hr	sr	57	besa	remove		forma sąsiedniego standardu, w normie: bijesa		high
+hr	sr	59	naučno	remove		forma sąsiedniego standardu, w normie: znanstveno		high
+hr	sr	63	kamila	remove		forma sąsiedniego standardu, w normie: deva		medium
+hr	sr	64	krst	remove		forma sąsiedniego standardu, w normie: križ		high
+hr	sr	67	reku	remove		forma sąsiedniego standardu, w normie: rijeku		high
+hr	sr	68	smeo	remove		forma sąsiedniego standardu, w normie: smio		high
+hr	sr	69	sveže	remove		forma sąsiedniego standardu, w normie: svježe		high
+hr	sr	70	vini	remove		forma sąsiedniego standardu		medium
+hr	sr	72	badnje	remove		forma sąsiedniego standardu		medium
+hr	sr	75	insistira	fix	inzistira	forma sąsiedniego standardu, w normie: inzistira		high
+hr	sr	76	komandir	remove		forma sąsiedniego standardu, w normie: zapovjednik		medium
+hr	sr	78	otpozadi	remove		forma sąsiedniego standardu, w normie: straga		medium
+hr	sr	79	pominjem	remove		forma sąsiedniego standardu, w normie: spominjem		medium
+hr	bs	48	novembar	remove		forma sąsiedniego standardu, w normie: studeni		high
+hr	bs	58	magnetno	fix	magnetski	forma sąsiedniego standardu, w normie: magnetski		medium
+hr	bs	66	komandante	remove		forma sąsiedniego standardu, w normie: zapovjednika/zapovjednike		medium
+hr	bs	71	plata	remove		forma sąsiedniego standardu, w normie: plaća		medium
+hr	bs	73	procenata	remove		forma sąsiedniego standardu, w normie: posto/postotaka		medium
+hr	bs	76	šolju	remove		forma sąsiedniego standardu, w normie: šalicu		high
+hr	bs	77	juli	remove		forma sąsiedniego standardu, w normie: srpanj		medium
+hr	bs	79	muva	remove		forma sąsiedniego standardu, w normie: muha		high
+bs	sr	54	upotrebimo	fix	upotrijebimo	forma sąsiedniego standardu, w normie: upotrijebimo		high
+bs	sr	55	uspehu	fix	uspjehu	forma sąsiedniego standardu, w normie: uspjehu		high
+bs	sr	61	poludeću	fix	poludjeću	forma sąsiedniego standardu, w normie: poludjeću		medium
+bs	sr	72	poternicu	fix	potjernicu	forma sąsiedniego standardu, w normie: potjernicu		high
+bs	sr	80	zavoleti	fix	zavoljeti	forma sąsiedniego standardu, w normie: zavoljeti		high
+mk	sr	46	дати	remove		forma sąsiedniego standardu		high
+mk	sr	52	система	remove		forma sąsiedniego standardu		medium
+mk	sr	53	вештица	remove		forma sąsiedniego standardu		medium
+mk	sr	57	тако	remove		forma sąsiedniego standardu		high
+mk	sr	60	војника	remove		forma sąsiedniego standardu		medium
+mk	sr	62	поново	remove		forma sąsiedniego standardu		high
+mk	sr	65	носе	remove		forma sąsiedniego standardu		medium
+mk	sr	67	брата	remove		forma sąsiedniego standardu		medium
+mk	sr	69	ствар	remove		forma sąsiedniego standardu		high
+mk	sr	70	издајник	remove		forma sąsiedniego standardu		medium
+mk	sr	74	дугме	remove		forma sąsiedniego standardu		high
+mk	sr	77	будете	remove		forma sąsiedniego standardu		medium
+mk	sr	78	виши	remove		forma sąsiedniego standardu		medium
+mk	bg	41	наред	remove		forma sąsiedniego standardu		medium
+mk	bg	42	шанс	remove		forma sąsiedniego standardu		medium
+mk	bg	44	безопасност	remove		forma sąsiedniego standardu		high
+mk	bg	45	налага	remove		forma sąsiedniego standardu		high
+mk	bg	47	очевидно	remove		forma sąsiedniego standardu		medium
+mk	bg	49	паметта	remove		forma sąsiedniego standardu		high
+mk	bg	55	намерил	remove		forma sąsiedniego standardu		medium
+mk	bg	80	лекарство	remove		forma sąsiedniego standardu		medium
+sk	cs	48	nezvládnu	fix	nezvládnem	forma sąsiedniego standardu, w normie: nezvládnem		high
+sk	cs	49	bene	remove		obce		low
+sk	cs	68	živou	fix	živú	forma sąsiedniego standardu, w normie: živú		high
+sk	cs	70	paní	fix	pani	forma sąsiedniego standardu, w normie: pani		high
+sk	cs	78	dokonalou	fix	dokonalú	forma sąsiedniego standardu, w normie: dokonalú		high

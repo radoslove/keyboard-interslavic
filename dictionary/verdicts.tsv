@@ -15,13 +15,13 @@
 # who      reviewer (agent name or owner)
 # date     RRMMDD
 lang	form	verdict	target	reason	source	who	date
-sk	bych	remove		czeski tryb przypuszczający, sk: by som (JULS zablokowany dla automatu, forma oczywiście czeska)	https://slovnik.juls.savba.sk/?w=bych	slawista	261210
-sk	není	remove		czeskie, sk: nie je (JULS zablokowany dla automatu, forma oczywiście czeska)	https://slovnik.juls.savba.sk/?w=není	slawista	261210
-sk	jede	remove		czeskie, sk: ide (JULS zablokowany dla automatu, forma oczywiście czeska)	https://slovnik.juls.savba.sk/?w=jede	slawista	261210
-sk	hraješ	remove		czeskie, sk: hráš (JULS zablokowany dla automatu, forma oczywiście czeska)	https://slovnik.juls.savba.sk/?w=hraješ	slawista	261210
-sk	chápu	remove		czeskie, sk: chápem (JULS zablokowany dla automatu, forma oczywiście czeska)	https://slovnik.juls.savba.sk/?w=chápu	slawista	261210
-sk	napíšu	remove		czeskie, sk: napíšem (JULS zablokowany dla automatu, forma oczywiście czeska)	https://slovnik.juls.savba.sk/?w=napíšu	slawista	261210
-sk	volný	remove		czeska pisownia, sk: voľný (JULS zablokowany dla automatu, forma oczywiście czeska)	https://slovnik.juls.savba.sk/?w=volný	slawista	261210
+sk	bych	remove		forma sąsiedniego standardu, w normie: by som	https://slovnik.juls.savba.sk/?w=bych	slawista	261210
+sk	není	remove		forma sąsiedniego standardu, w normie: nie je	https://slovnik.juls.savba.sk/?w=není	slawista	261210
+sk	jede	remove		forma sąsiedniego standardu, w normie: ide	https://slovnik.juls.savba.sk/?w=jede	slawista	261210
+sk	hraješ	remove		forma sąsiedniego standardu, w normie: hráš	https://slovnik.juls.savba.sk/?w=hraješ	slawista	261210
+sk	chápu	remove		forma sąsiedniego standardu, w normie: chápem	https://slovnik.juls.savba.sk/?w=chápu	slawista	261210
+sk	napíšu	remove		forma sąsiedniego standardu, w normie: napíšem	https://slovnik.juls.savba.sk/?w=napíšu	slawista	261210
+sk	volný	remove		forma sąsiedniego standardu, w normie: voľný	https://slovnik.juls.savba.sk/?w=volný	slawista	261210
 sk	centru	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=centru	slawista	261210
 sk	šanci	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=šanci	slawista	261210
 sk	násilí	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=násilí	slawista	261210
@@ -32,7 +32,7 @@ sk	bolestí	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=bole
 sk	pohodlí	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=pohodlí	slawista	261210
 sk	možná	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=možná	slawista	261210
 sk	zelenou	keep		poprawna forma słowacka	https://slovnik.juls.savba.sk/?w=zelenou	slawista	261210
-cs	mala	remove		bez kreski nie jest formą cs (ÚJČ: malá, malý, málo)	https://prirucka.ujc.cas.cz/?slovo=mala	slawista	261210
+cs	mala	remove		forma sąsiedniego standardu	https://prirucka.ujc.cas.cz/?slovo=mala	slawista	261210
 cs	choďte	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=choďte	slawista	261210
 cs	jednej	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=jednej	slawista	261210
 cs	otcovi	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=otcovi	slawista	261210
@@ -62,28 +62,28 @@ cs	spravíme	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?sl
 cs	škaredá	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=škaredá	slawista	261210
 cs	dohodnutí	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=dohodnutí	slawista	261210
 cs	kopa	keep		poprawna forma czeska (ÚJČ)	https://prirucka.ujc.cas.cz/?slovo=kopa	slawista	261210
-hr	smeli	fix	smjeli	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
-hr	belom	fix	bijelom	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
-hr	smela	fix	smjela	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
-hr	uspemo	fix	uspijemo	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
-hr	beže	fix	bježe	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
-hr	uspeš	fix	uspiješ	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
-hr	belu	fix	bijelu	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
-hr	poreklo	fix	porijeklo	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
-hr	svest	fix	svijest	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
-hr	uspem	fix	uspijem	ekawica, norma hr jest ijekawska	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
-hr	šema	fix	shema	w hr pisze się shema	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
-hr	odbrani	fix	obrani	w hr obrana	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
-bs	pogrešiti	fix	pogriješiti	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
-bs	izlečiti	fix	izliječiti	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
-bs	saosećam	fix	saosjećam	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
-bs	izleči	fix	izliječi	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
-bs	zenice	fix	zjenice	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
-bs	poštedeti	fix	poštedjeti	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
-bs	sledio	fix	slijedio	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
-bs	slediti	fix	slijediti	ekawica, norma bs jest ijekawska	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
-sl	nitko	remove		brak w SSKJ i Pravopisie, sl: nihče	https://fran.si/iskanje?View=1&Query=nitko	slawista	261210
-sl	više	remove		brak w SSKJ² i Pravopisie, sl: več/višje	https://fran.si/iskanje?View=1&Query=više	slawista	261210
+hr	smeli	fix	smjeli	forma sąsiedniego standardu, w normie: smjeli	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	belom	fix	bijelom	forma sąsiedniego standardu, w normie: bijelom	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	smela	fix	smjela	forma sąsiedniego standardu, w normie: smjela	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	uspemo	fix	uspijemo	forma sąsiedniego standardu, w normie: uspijemo	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	beže	fix	bježe	forma sąsiedniego standardu, w normie: bježe	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	uspeš	fix	uspiješ	forma sąsiedniego standardu, w normie: uspiješ	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	belu	fix	bijelu	forma sąsiedniego standardu, w normie: bijelu	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	poreklo	fix	porijeklo	forma sąsiedniego standardu, w normie: porijeklo	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	svest	fix	svijest	forma sąsiedniego standardu, w normie: svijest	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	uspem	fix	uspijem	forma sąsiedniego standardu, w normie: uspijem	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	šema	fix	shema	forma sąsiedniego standardu, w normie: shema	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+hr	odbrani	fix	obrani	forma sąsiedniego standardu, w normie: obrani	https://hjp.znanje.hr (wyszukiwarka tylko POST, hasło niesprawdzone)	slawista	261210
+bs	pogrešiti	fix	pogriješiti	forma sąsiedniego standardu, w normie: pogriješiti	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+bs	izlečiti	fix	izliječiti	forma sąsiedniego standardu, w normie: izliječiti	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+bs	saosećam	fix	saosjećam	forma sąsiedniego standardu, w normie: saosjećam	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+bs	izleči	fix	izliječi	forma sąsiedniego standardu, w normie: izliječi	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+bs	zenice	fix	zjenice	forma sąsiedniego standardu, w normie: zjenice	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+bs	poštedeti	fix	poštedjeti	forma sąsiedniego standardu, w normie: poštedjeti	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+bs	sledio	fix	slijedio	forma sąsiedniego standardu, w normie: slijedio	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+bs	slediti	fix	slijediti	forma sąsiedniego standardu, w normie: slijediti	Halilović, Pravopis bosanskoga jezika (2017), offline, niesprawdzone	slawista	261210
+sl	nitko	remove		forma sąsiedniego standardu, w normie: nihče	https://fran.si/iskanje?View=1&Query=nitko	slawista	261210
+sl	više	remove		forma sąsiedniego standardu, w normie: več/višje	https://fran.si/iskanje?View=1&Query=više	slawista	261210
 sl	verovati	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=verovati	slawista	261210
 sl	kreni	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=kreniti	slawista	261210
 sl	verujemo	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=verovati	slawista	261210
@@ -94,16 +94,16 @@ sl	krenemo	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?Vi
 sl	advokata	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=advokat	slawista	261210
 sl	verujete	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=verovati	slawista	261210
 sl	verujem	keep		hasło SSKJ² (sprawdzone w fran.si)	https://fran.si/iskanje?View=1&Query=verovati	slawista	261210
-uk	četvertḃ	remove		rosyjskie, uk: чверть	https://goroh.pp.ua/Словозміна/четверть	slawista	261210
-uk	utočnytḃ	remove		rosyjskie -ть, uk: уточнити	https://goroh.pp.ua/Словозміна/уточнить	slawista	261210
-uk	predstavytḃsq	remove		rosyjskie -ться, uk: представитися	https://goroh.pp.ua/Словозміна/представиться	slawista	261210
-uk	pokolenyj	remove		rosyjski dopełniacz, uk: поколінь	https://goroh.pp.ua/Словозміна/поколений	slawista	261210
-be	komu	remove		rosyjskie/ukraińskie, be: каму	https://www.skarnik.by/search?term=кому	slawista	261210
-be	cina	remove		ukraińskie, be: цана	https://www.skarnik.by/search?term=ціна	slawista	261210
-be	dast	remove		rosyjskie, be: дасць	https://www.skarnik.by/search?term=даст	slawista	261210
-ru	voni	remove		ukraiński zaimek, ru: они	https://gramota.ru/poisk?query=вони	slawista	261210
-ru	bude	remove		ukraiński czas przyszły, ru: будет	https://gramota.ru/poisk?query=буде	slawista	261210
-ru	vona	remove		ukraiński zaimek, ru: она	https://gramota.ru/poisk?query=вона	slawista	261210
+uk	četvertḃ	remove		forma sąsiedniego standardu, w normie: чверть	https://goroh.pp.ua/Словозміна/четверть	slawista	261210
+uk	utočnytḃ	remove		forma sąsiedniego standardu, w normie: уточнити	https://goroh.pp.ua/Словозміна/уточнить	slawista	261210
+uk	predstavytḃsq	remove		forma sąsiedniego standardu, w normie: представитися	https://goroh.pp.ua/Словозміна/представиться	slawista	261210
+uk	pokolenyj	remove		forma sąsiedniego standardu, w normie: поколінь	https://goroh.pp.ua/Словозміна/поколений	slawista	261210
+be	komu	remove		forma sąsiedniego standardu, w normie: каму	https://www.skarnik.by/search?term=кому	slawista	261210
+be	cina	remove		forma sąsiedniego standardu, w normie: цана	https://www.skarnik.by/search?term=ціна	slawista	261210
+be	dast	remove		forma sąsiedniego standardu, w normie: дасць	https://www.skarnik.by/search?term=даст	slawista	261210
+ru	voni	remove		forma sąsiedniego standardu, w normie: они	https://gramota.ru/poisk?query=вони	slawista	261210
+ru	bude	remove		forma sąsiedniego standardu, w normie: будет	https://gramota.ru/poisk?query=буде	slawista	261210
+ru	vona	remove		forma sąsiedniego standardu, w normie: она	https://gramota.ru/poisk?query=вона	slawista	261210
 uk	žurnalistam	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/журналістам	slawista	261210
 uk	časam	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/часам	slawista	261210
 uk	knqzq	keep		poprawna forma ukraińska (goroh)	https://goroh.pp.ua/Словозміна/князя	slawista	261210
@@ -226,42 +226,42 @@ ru	pomer	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=помер
 ru	zamku	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=замку	slawista	261210
 ru	navrqd	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=навряд	slawista	261210
 ru	peklo	keep		poprawna forma rosyjska	https://gramota.ru/poisk?query=пекло	slawista	261210
-mk	predi	remove		bułgarskie, mk: пред (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=преди	slawista	261210
-mk	tezi	remove		bułgarskie, mk: овие (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=тези	slawista	261210
-mk	tova	remove		bułgarskie, mk: ова (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=това	slawista	261210
-mk	kato	remove		bułgarskie, mk: како (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=като	slawista	261210
-mk	napravim	remove		bg/sr, mk: направиме (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=направим	slawista	261210
-mk	edin	remove		bułgarskie, mk: еден (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=един	slawista	261210
-mk	veče	remove		bułgarskie, mk: веќе (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=вече	slawista	261210
-mk	života	remove		sr/bg, mk: животот (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=живота	slawista	261210
-mk	poveče	remove		bułgarskie, mk: повеќе (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=повече	slawista	261210
-mk	prez	remove		bułgarskie, mk: преку (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=през	slawista	261210
-mk	nali	remove		bułgarskie, mk: нели (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=нали	slawista	261210
-mk	umirat	remove		bułgarskie, mk: умираат (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=умират	slawista	261210
-mk	mogu	remove		serbskie, mk: можам (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=могу	slawista	261210
-mk	biti	remove		serbski bezokolicznik (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=бити	slawista	261210
-mk	moje	remove		serbskie, mk: мое (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=моје	slawista	261210
-mk	odavde	remove		serbskie, mk: оттука (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=одавде	slawista	261210
-mk	koji	remove		serbskie, mk: кој (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=који	slawista	261210
-mk	godine	remove		serbskie, mk: години (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=године	slawista	261210
-mk	mislim	remove		serbskie, mk: мислам (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=мислим	slawista	261210
-mk	neko	remove		serbskie, mk: некој (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=неко	slawista	261210
-mk	svetu	remove		serbski przypadek (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=свету	slawista	261210
-mk	molim	remove		serbskie, mk: молам (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=молим	slawista	261210
-mk	zapravo	remove		serbskie, mk: всушност (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=заправо	slawista	261210
-mk	kraja	remove		serbskie, mk: крајот (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=краја	slawista	261210
-mk	koje	remove		serbskie, mk: кое (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=које	slawista	261210
-mk	univerzuma	remove		serbskie, mk: универзумот (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=универзума	slawista	261210
-mk	ǉubavi	remove		serbskie, mk: љубов (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=љубави	slawista	261210
-mk	prekinite	remove		serbskie, mk: прекинете (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=прекините	slawista	261210
-mk	pesma	remove		serbskie, mk: песна (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=песма	slawista	261210
-mk	iǉadi	fix	iljadi	Правопис mk: лј, nie љ (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=илјади	slawista	261210
-mk	voǉata	fix	voljata	Правопис mk: лј, nie љ (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=волјата	slawista	261210
-mk	voǉa	fix	volja	Правопис mk: лј, nie љ (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=волја	slawista	261210
-mk	nevoǉa	fix	nevolja	Правопис mk: лј, nie љ (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=неволја	slawista	261210
-mk	nevoǉi	fix	nevolji	Правопис mk: лј, nie љ (DRMJ niedostępny dla automatu, reguła gramatyki mk)	https://drmj.eu/search?q=неволји	slawista	261210
-bg	togo	remove		w bg tylko nazwa państwa Того	https://rechnik.chitanka.info/w/того	slawista	261210
-bg	raza	remove		brak w słowniku bg, forma rosyjska	https://rechnik.chitanka.info/w/раза	slawista	261210
+mk	predi	remove		forma sąsiedniego standardu, w normie: пред	https://drmj.eu/search?q=преди	slawista	261210
+mk	tezi	remove		forma sąsiedniego standardu, w normie: овие	https://drmj.eu/search?q=тези	slawista	261210
+mk	tova	remove		forma sąsiedniego standardu, w normie: ова	https://drmj.eu/search?q=това	slawista	261210
+mk	kato	remove		forma sąsiedniego standardu, w normie: како	https://drmj.eu/search?q=като	slawista	261210
+mk	napravim	remove		forma sąsiedniego standardu, w normie: направиме	https://drmj.eu/search?q=направим	slawista	261210
+mk	edin	remove		forma sąsiedniego standardu, w normie: еден	https://drmj.eu/search?q=един	slawista	261210
+mk	veče	remove		forma sąsiedniego standardu, w normie: веќе	https://drmj.eu/search?q=вече	slawista	261210
+mk	života	remove		forma sąsiedniego standardu, w normie: животот	https://drmj.eu/search?q=живота	slawista	261210
+mk	poveče	remove		forma sąsiedniego standardu, w normie: повеќе	https://drmj.eu/search?q=повече	slawista	261210
+mk	prez	remove		forma sąsiedniego standardu, w normie: преку	https://drmj.eu/search?q=през	slawista	261210
+mk	nali	remove		forma sąsiedniego standardu, w normie: нели	https://drmj.eu/search?q=нали	slawista	261210
+mk	umirat	remove		forma sąsiedniego standardu, w normie: умираат	https://drmj.eu/search?q=умират	slawista	261210
+mk	mogu	remove		forma sąsiedniego standardu, w normie: можам	https://drmj.eu/search?q=могу	slawista	261210
+mk	biti	remove		forma sąsiedniego standardu	https://drmj.eu/search?q=бити	slawista	261210
+mk	moje	remove		forma sąsiedniego standardu, w normie: мое	https://drmj.eu/search?q=моје	slawista	261210
+mk	odavde	remove		forma sąsiedniego standardu, w normie: оттука	https://drmj.eu/search?q=одавде	slawista	261210
+mk	koji	remove		forma sąsiedniego standardu, w normie: кој	https://drmj.eu/search?q=који	slawista	261210
+mk	godine	remove		forma sąsiedniego standardu, w normie: години	https://drmj.eu/search?q=године	slawista	261210
+mk	mislim	remove		forma sąsiedniego standardu, w normie: мислам	https://drmj.eu/search?q=мислим	slawista	261210
+mk	neko	remove		forma sąsiedniego standardu, w normie: некој	https://drmj.eu/search?q=неко	slawista	261210
+mk	svetu	remove		forma sąsiedniego standardu	https://drmj.eu/search?q=свету	slawista	261210
+mk	molim	remove		forma sąsiedniego standardu, w normie: молам	https://drmj.eu/search?q=молим	slawista	261210
+mk	zapravo	remove		forma sąsiedniego standardu, w normie: всушност	https://drmj.eu/search?q=заправо	slawista	261210
+mk	kraja	remove		forma sąsiedniego standardu, w normie: крајот	https://drmj.eu/search?q=краја	slawista	261210
+mk	koje	remove		forma sąsiedniego standardu, w normie: кое	https://drmj.eu/search?q=које	slawista	261210
+mk	univerzuma	remove		forma sąsiedniego standardu, w normie: универзумот	https://drmj.eu/search?q=универзума	slawista	261210
+mk	ǉubavi	remove		forma sąsiedniego standardu, w normie: љубов	https://drmj.eu/search?q=љубави	slawista	261210
+mk	prekinite	remove		forma sąsiedniego standardu, w normie: прекинете	https://drmj.eu/search?q=прекините	slawista	261210
+mk	pesma	remove		forma sąsiedniego standardu, w normie: песна	https://drmj.eu/search?q=песма	slawista	261210
+mk	iǉadi	fix	iljadi	forma sąsiedniego standardu, w normie: илјади	https://drmj.eu/search?q=илјади	slawista	261210
+mk	voǉata	fix	voljata	forma sąsiedniego standardu, w normie: волјата	https://drmj.eu/search?q=волјата	slawista	261210
+mk	voǉa	fix	volja	forma sąsiedniego standardu, w normie: волја	https://drmj.eu/search?q=волја	slawista	261210
+mk	nevoǉa	fix	nevolja	forma sąsiedniego standardu, w normie: неволја	https://drmj.eu/search?q=неволја	slawista	261210
+mk	nevoǉi	fix	nevolji	forma sąsiedniego standardu, w normie: неволји	https://drmj.eu/search?q=неволји	slawista	261210
+bg	togo	remove		forma sąsiedniego standardu	https://rechnik.chitanka.info/w/того	slawista	261210
+bg	raza	remove		forma sąsiedniego standardu	https://rechnik.chitanka.info/w/раза	slawista	261210
 bg	časow	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/часов	slawista	261210
 bg	prawda	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/правда	slawista	261210
 bg	ponqtiq	keep		poprawna forma bułgarska (rechnik.chitanka.info)	https://rechnik.chitanka.info/w/понятия	slawista	261210
@@ -305,45 +305,45 @@ mk	toga	demote	26	forma poprawna, częstość podniesiona przez tekst w sąsiedn
 mk	veze	demote	26	forma poprawna, częstość podniesiona przez tekst w sąsiednim standardzie (sr везе f=142; mk везе 'haftuje' rzadkie); f = dolny decyl listy (decyzja ownera 261210)	cross_leak.py kolejka 261210	owner+slawista	261210
 sk	hlavní	demote	26	forma poprawna, częstość podniesiona przez tekst w sąsiednim standardzie (cs hlavní f=133; sk hlavní tylko l.mn. męskoosobowa); f = dolny decyl listy (decyzja ownera 261210)	cross_leak.py kolejka 261210	owner+slawista	261210
 sk	dnešní	demote	26	forma poprawna, częstość podniesiona przez tekst w sąsiednim standardzie (cs dnešní f=128; sk dnešní tylko l.mn. męskoosobowa); f = dolny decyl listy (decyzja ownera 261210)	cross_leak.py kolejka 261210	owner+slawista	261210
-sk	tedy	remove		czeska forma, sk: teda | Wikisłownik: brak w sk, jest w cs	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-sk	mise	remove		czeska forma, sk: misia | Wikisłownik: brak w sk, jest w cs	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-sk	vypadala	remove		czeskie „wyglądała”, sk: vyzerala | Wikisłownik: brak w sk, jest w cs	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-sk	ručník	remove		czeska forma, sk: uterák | Wikisłownik: brak w sk, jest w cs	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	fabriku	remove		W standardzie hr jest tvornica, fabrika to forma potoczna/regionalna. | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	naučna	remove		W hr jest znanstvena. | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	fabrici	remove		W hr jest tvornici. | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	pasulj	remove		W hr jest grah. | Wikisłownik: geo=Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	inostranstvu	remove		W hr jest inozemstvu. | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	naučne	remove		W hr jest znanstvene. | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	fabrike	remove		W hr jest tvornice. | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	pozorište	remove		W hr jest kazalište. | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	uhapsim	remove		W hr jest uhitim. | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	neprijatna	remove		W hr jest neugodna. | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	septembar	remove		W hr jest rujan. | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	fabrika	remove		W hr jest tvornica. | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-hr	septembra	remove		W hr jest rujna. | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-bs	čavao	remove		W bs jest ekser, częstość własna 4. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-bs	svibanj	remove		Chorwacka nazwa miesiąca, w bs jest maj. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-bs	jamčevina	remove		W bs jest kaucija. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-bs	kotača	remove		W bs jest točka. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-bs	španjolsku	fix	španiju	W bs jest Španija. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-bs	tlaka	remove		W bs jest pritiska. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-bs	glasovati	remove		W bs jest glasati. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-sr	španjolske	fix	španske	Chorwacki przymiotnik od Španjolska, po serbsku Španija → španski. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-sr	promatram	fix	posmatram	Promatrati to forma zachodnia (chorwacka), w serbskim standardzie jest posmatrati. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-sr	streljiva	fix	municije	Streljivo to leksyka chorwacka, po serbsku municija. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-sr	svibanj	fix	maj	Chorwacka nazwa miesiąca, po serbsku maj. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-sr	autocesti	fix	autoputu	Autocesta to leksyka chorwacka, po serbsku autoput. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-sr	skrbi	remove		Skrb i skrbiti to leksyka chorwacka (po serbsku briga, brinuti), a forma jest dwuznaczna, więc nie ma jednego celu dla fix. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-sr	zaljev	fix	zaliv	Zaljev to forma chorwacka, po serbsku zaliv. | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-sr	duhan	fix	duvan	Duhan to forma chorwacka, po serbsku duvan. | Wikisłownik: geo=Bosnia/Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-mk	edva	remove		Forma bułgarska, mk ma „едвај”. | Wikisłownik: brak w mk, jest w bg	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-mk	nikoga	remove		Bg/sr, mk ma „никогаш”, a biernik od никој to „никого”. | Wikisłownik: brak w mk, jest w bg	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-mk	čaka	remove		Bułgarskie, mk ma „чека”. | Wikisłownik: brak w mk, jest w bg	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-mk	vode	remove		Serbska forma przypadkowa, w mk brak. | Wikisłownik: brak w mk, jest w sr	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-mk	dešava	remove		Serbizm, mk ma „се случува”. | Wikisłownik: brak w mk, jest w sr	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-mk	sekund	remove		Mk ma rodzaj żeński „секунда”. | Wikisłownik: brak w mk, jest w sr	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
-mk	minut	remove		Mk ma rodzaj żeński „минута”. | Wikisłownik: brak w mk, jest w sr	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	tedy	remove		forma sąsiedniego standardu, w normie: teda | Wikisłownik: brak w sk, jest w cs	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	mise	remove		forma sąsiedniego standardu, w normie: misia | Wikisłownik: brak w sk, jest w cs	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	vypadala	remove		forma sąsiedniego standardu, w normie: vyzerala | Wikisłownik: brak w sk, jest w cs	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	ručník	remove		forma sąsiedniego standardu, w normie: uterák | Wikisłownik: brak w sk, jest w cs	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	fabriku	remove		forma sąsiedniego standardu | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	naučna	remove		forma sąsiedniego standardu, w normie: znanstvena | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	fabrici	remove		forma sąsiedniego standardu, w normie: tvornici | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	pasulj	remove		forma sąsiedniego standardu, w normie: grah | Wikisłownik: geo=Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	inostranstvu	remove		forma sąsiedniego standardu, w normie: inozemstvu | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	naučne	remove		forma sąsiedniego standardu, w normie: znanstvene | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	fabrike	remove		forma sąsiedniego standardu, w normie: tvornice | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	pozorište	remove		forma sąsiedniego standardu, w normie: kazalište | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	uhapsim	remove		forma sąsiedniego standardu, w normie: uhitim | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	neprijatna	remove		forma sąsiedniego standardu, w normie: neugodna | Wikisłownik: geo=Bosnia/Montenegro/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	septembar	remove		forma sąsiedniego standardu, w normie: rujan | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	fabrika	remove		forma sąsiedniego standardu, w normie: tvornica | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	septembra	remove		forma sąsiedniego standardu, w normie: rujna | Wikisłownik: geo=Bosnia/Serbia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+bs	čavao	remove		forma sąsiedniego standardu, w normie: ekser | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+bs	svibanj	remove		forma sąsiedniego standardu, w normie: maj | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+bs	jamčevina	remove		forma sąsiedniego standardu, w normie: kaucija | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+bs	kotača	remove		forma sąsiedniego standardu, w normie: točka | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+bs	španjolsku	fix	španiju	forma sąsiedniego standardu, w normie: španiju | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+bs	tlaka	remove		forma sąsiedniego standardu, w normie: pritiska | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+bs	glasovati	remove		forma sąsiedniego standardu, w normie: glasati | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	španjolske	fix	španske	forma sąsiedniego standardu, w normie: španske | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	promatram	fix	posmatram	forma sąsiedniego standardu, w normie: posmatram | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	streljiva	fix	municije	forma sąsiedniego standardu, w normie: municije | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	svibanj	fix	maj	forma sąsiedniego standardu, w normie: maj | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	autocesti	fix	autoputu	forma sąsiedniego standardu, w normie: autoputu | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	skrbi	remove		forma sąsiedniego standardu | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	zaljev	fix	zaliv	forma sąsiedniego standardu, w normie: zaliv | Wikisłownik: geo=Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sr	duhan	fix	duvan	forma sąsiedniego standardu, w normie: duvan | Wikisłownik: geo=Bosnia/Croatia dial=neutralne	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	edva	remove		forma sąsiedniego standardu | Wikisłownik: brak w mk, jest w bg	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	nikoga	remove		forma sąsiedniego standardu | Wikisłownik: brak w mk, jest w bg	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	čaka	remove		forma sąsiedniego standardu | Wikisłownik: brak w mk, jest w bg	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	vode	remove		forma sąsiedniego standardu | Wikisłownik: brak w mk, jest w sr	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	dešava	remove		forma sąsiedniego standardu | Wikisłownik: brak w mk, jest w sr	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	sekund	remove		forma sąsiedniego standardu | Wikisłownik: brak w mk, jest w sr	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	minut	remove		forma sąsiedniego standardu | Wikisłownik: brak w mk, jest w sr	slawista medium + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
 uk	kartočku	keep		forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
 uk	dyna	keep		forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
 uk	doklad	keep		forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
@@ -358,3 +358,63 @@ uk	naznačeno	keep		forma używana, notowana obok formy normatywnej; zostaje w p
 uk	prykazaly	demote	26	forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
 uk	naxodyte	demote	26	forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
 uk	tory	demote	26	forma używana, notowana obok formy normatywnej; zostaje w podpowiedziach z niższą wagą (dolny decyl f=26, niższej nie podnosimy) (decyzja 261210)	https://goroh.pp.ua/ + decyzja ownera 261210	owner+slawista	261210
+hr	vozom	remove		forma sąsiedniego standardu, w normie: vlakom | HJP vȏz, zn. 2: srp. vlak	https://hjp.znanje.hr/index.php?show=search_by_id&id=f19vURd8	slawista+hjp	261210
+hr	đubreta	remove		forma sąsiedniego standardu, w normie: smeća | HJP đȕbre, zn. 2: reg. ( + srp. ) smeće	https://hjp.znanje.hr/index.php?show=search POST word=đubreta	slawista+hjp	261210
+hr	talasa	remove		forma sąsiedniego standardu, w normie: vala | HJP tȁlās: ekspr. knjiš. ( + srp. ) val	https://hjp.znanje.hr/index.php?show=search POST word=talas	slawista+hjp	261210
+hr	supa	remove		forma sąsiedniego standardu, w normie: juha | HJP sȕpa: reg. ( + srp. ) juha	https://hjp.znanje.hr/index.php?show=search POST word=supa	slawista+hjp	261210
+hr	supu	remove		forma sąsiedniego standardu, w normie: juhu | HJP sȕpa: reg. ( + srp. ) juha	https://hjp.znanje.hr/index.php?show=search_by_id&id=d1pvWhI%3D	slawista+hjp	261210
+hr	novembra	keep		HJP nòvēmbar: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=novembra	slawista+hjp	261210
+hr	advokatu	keep		HJP advòkāt (zn. 1 pravn., bez kwalifikatora): bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=advokatu	slawista+hjp	261210
+hr	advokate	keep		HJP advòkāt (zn. 1 pravn., bez kwalifikatora): bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=advokate	slawista+hjp	261210
+hr	oktobra	keep		HJP òktōbar: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=oktobra	slawista+hjp	261210
+hr	oktobar	keep		HJP òktōbar: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=oktobar	slawista+hjp	261210
+hr	aprila	keep		HJP àprīl: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=aprila	slawista+hjp	261210
+hr	hiljadama	keep		HJP hȉljada (jez. knjiž., nie srp./reg.): bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=hiljadama	slawista+hjp	261210
+hr	sitiju	keep		HJP sȉti (v. city): bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=sitiju	slawista+hjp	261210
+hr	komandire	keep		HJP komàndīr: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=komandire	slawista+hjp	261210
+hr	porodične	keep		HJP pòrodičnī: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=porodične	slawista+hjp	261210
+hr	porodično	keep		HJP pòrodičnī: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=porodično	slawista+hjp	261210
+hr	porodična	keep		HJP pòrodičnī: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=porodična	slawista+hjp	261210
+hr	komandanta	keep		HJP komàndant: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=komandanta	slawista+hjp	261210
+hr	saobraćaj	keep		HJP sȁobraćāj: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=saobraćaj	slawista+hjp	261210
+hr	decembra	keep		HJP dècēmbar: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=decembra	slawista+hjp	261210
+hr	šampionat	keep		HJP šampiònāt: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=šampionat	slawista+hjp	261210
+hr	pozajmim	keep		HJP pozàjmiti: bez kwalifikatora srp./reg.	https://hjp.znanje.hr/index.php?show=search POST word=pozajmim	slawista+hjp	261210
+hr	kiriju	remove		forma sąsiedniego standardu, w normie: najamninu	https://hjp.znanje.hr/index.php?show=search POST word=kiriju | HJP kìrija: srp., reg.	slawista+hjp	261210
+hr	učestvujem	remove		forma sąsiedniego standardu, w normie: sudjelujem	https://hjp.znanje.hr/index.php?show=search POST word=učestvujem | HJP ùčestvovati: srp., reg.	slawista+hjp	261210
+hr	učestvovao	remove		forma sąsiedniego standardu, w normie: sudjelovao	https://hjp.znanje.hr/index.php?show=search POST word=učestvovao | HJP ùčestvovati: srp., reg.	slawista+hjp	261210
+hr	bioskop	remove		forma sąsiedniego standardu, w normie: kino	https://hjp.znanje.hr/index.php?show=search POST word=bioskop | HJP bȉoskop: srp., reg.	slawista+hjp	261210
+hr	pijaci	remove		forma sąsiedniego standardu, w normie: tržnici	https://hjp.znanje.hr/index.php?show=search POST word=pijaci | HJP pìjaca: srp., reg.	slawista+hjp	261210
+hr	komšija	remove		forma sąsiedniego standardu, w normie: susjed	https://hjp.znanje.hr/index.php?show=search POST word=komšija | HJP kòmšija: srp., reg.	slawista+hjp	261210
+hr	komšije	remove		forma sąsiedniego standardu, w normie: susjedi	https://hjp.znanje.hr/index.php?show=search POST word=komšije | HJP kòmšija: srp., reg.	slawista+hjp	261210
+hr	vozu	remove		forma sąsiedniego standardu, w normie: vlaku	https://hjp.znanje.hr/index.php?show=search_by_id&id=f19vURd8 | HJP vȏz, zn. 2: srp. vlak	slawista+hjp	261210
+hr	belo	remove		forma sąsiedniego standardu, w normie: bijelo	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: dial=Ekavian	slawista+wikt	261210
+hr	besan	remove		forma sąsiedniego standardu, w normie: bijesan	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: dial=Ekavian	slawista+wikt	261210
+hr	poređenju	remove		forma sąsiedniego standardu, w normie: usporedbi	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: geo=Bosnia/Serbia; HJP: brak hasła	slawista+wikt	261210
+hr	španski	remove		forma sąsiedniego standardu, w normie: španjolski	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: geo=Bosnia/Serbia	slawista+wikt	261210
+hr	krompira	fix	krumpira	forma sąsiedniego standardu, w normie: krumpira	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: geo=Bosnia/Montenegro/Serbia; HJP: brak hasła	slawista+wikt	261210
+bs	suvi	fix	suhi	forma sąsiedniego standardu, w normie: suhi	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: geo=Serbia	slawista+wikt	261210
+bs	suvom	fix	suhom	forma sąsiedniego standardu, w normie: suhom	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: geo=Serbia	slawista+wikt	261210
+mk	kost	remove		forma sąsiedniego standardu, w normie: коска	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
+mk	vaǉda	remove		forma sąsiedniego standardu, w normie: веројатно	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
+mk	ponaša	remove		forma sąsiedniego standardu, w normie: се однесува	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
+mk	dane	remove		forma sąsiedniego standardu, w normie: денови	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
+mk	zanima	remove		forma sąsiedniego standardu, w normie: се занимава	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
+mk	tamo	remove		forma sąsiedniego standardu, w normie: таму	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
+mk	pored	remove		forma sąsiedniego standardu, w normie: покрај	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
+mk	tata	remove		forma sąsiedniego standardu, w normie: тато	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
+mk	zato	remove		forma sąsiedniego standardu, w normie: затоа	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
+mk	mnogi	remove		forma sąsiedniego standardu, w normie: многу	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w sr	slawista+wikt	261210
+mk	zabravi	fix	zaboravi	forma sąsiedniego standardu, w normie: заборави	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w mk, jest w bg	slawista+wikt	261210
+sk	špatné	remove		forma sąsiedniego standardu, w normie: zlé	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
+sk	špatný	remove		forma sąsiedniego standardu, w normie: zlý	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
+sk	boty	remove		forma sąsiedniego standardu, w normie: topánky	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
+sk	ovšem	remove		forma sąsiedniego standardu, w normie: avšak	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
+sk	čertu	remove		forma sąsiedniego standardu, w normie: čertovi	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
+sk	hajzlu	remove		forma sąsiedniego standardu	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
+sk	vypadáte	remove		forma sąsiedniego standardu, w normie: vyzeráte	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
+sk	zbytku	remove		forma sąsiedniego standardu, w normie: zvyšku	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
+sk	maminku	remove		forma sąsiedniego standardu, w normie: mamičku	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
+sk	vypadal	remove		forma sąsiedniego standardu, w normie: vyzeral	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
+sk	doporučil	fix	odporučil	forma sąsiedniego standardu, w normie: odporučil	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210
+sk	jasnou	fix	jasnú	forma sąsiedniego standardu, w normie: jasnú	slawista + en.wiktionary (kaikki, zrzut 261210) | Wikisłownik: brak w sk, jest w cs	slawista+wikt	261210

@@ -1,0 +1,14 @@
+# Reviewer verdicts on single translations in the Polish gloss table - an OVERLAY
+# applied by tools/build_gloss.py while it builds assets/gloss_pl.tsv. The source
+# (Polish Wiktionary dump) is not edited; this file records every change.
+#
+# word     the Polish headword (lowercase)
+# lang     the target language of the translation
+# verdict  fix | drop
+# current  the translation the dump gives (after stress marks are removed)
+# target   for fix: the translation to use instead; for drop: empty
+# reason, source (URL), who, date (RRMMDD) - obligatory
+word	lang	verdict	current	target	reason	source	who	date
+konto	ru	fix	банковский	счёт	człon wyrażenia „банковский счёт” zamiast rzeczownika	https://pl.wiktionary.org/wiki/konto	slawista	261210
+odrobina	uk	fix	ледь	крихта	przysłówek „ledwo” zamiast rzeczownika	https://goroh.pp.ua/Тлумачення/крихта	slawista	261210
+jako	uk	fix	в якості	як	forma sąsiedniego standardu, w normie: як	https://goroh.pp.ua/Тлумачення/як	slawista	261210
