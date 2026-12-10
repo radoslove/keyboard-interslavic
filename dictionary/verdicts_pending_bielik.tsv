@@ -1,5 +1,6 @@
 # License: CC BY-SA 4.0. Model voice (Bielik, SpeakLeash, Apache 2.0 weights) on the pending verdicts.
-# A suggestion only: it counts as a second source solely in pairs where it was measured to hit (uk, ru).
+# A suggestion only: it counts as a second source solely in pairs where it was measured to hit (uk, ru;
+# gold set on Ollama 0.6.3: ru 8/11, uk 11/14; re-measured on 0.40.21, 261210: ru 9/11, uk 11/14).
 # Question: write the form as in the standard of the language, repeat it if already correct; temperature 0.
 lang	word	verdict	bielik_form	bielik_vote	agrees	seconds	model	date
 sk	tedy	remove	teda	SĄSIEDNIA	yes	0.32	bielik-11b-v3.2-instruct-q4km	261210
