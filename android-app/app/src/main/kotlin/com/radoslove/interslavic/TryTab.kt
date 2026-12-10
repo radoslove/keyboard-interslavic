@@ -306,27 +306,28 @@ internal fun SetupActivity.translateBox(text: String, from: String, to: String,
     val tPl = Gloss.table(this, Lang.PL)
     val tFrom = if (from != Lang.PL) Gloss.table(this, from) else tPl
     if (from == Lang.TH) src = cutThai(src, tFrom)
-    val token = Regex("\\p{L}+")
+    // Words as Gloss cuts them: `м’ясо` is one word, not `м` + `ясо` (261210).
+    if (from == Lang.PL && to != Lang.PL && Gloss.has(this, to)) Gloss.back(this, to)
+    val words = Gloss.words(src, from) { w ->
+        (if (direct) Gloss.word(tFrom, w, from, to) else if (w.length > 1) Gloss.through(this, from, w, to) else null) != null }
     val pieces: List<Pair<String, Boolean>> = if (direct) Gloss.pieces(tFrom, src, from, to) else {
         // Word by word, so the TYPED word stays when the Polish entry has no
         // word in [to] (owner 261203: `a` came out as a Polish definition);
         // a single letter is not a word to translate.
         val out = ArrayList<Pair<String, Boolean>>()
         var last = 0
-        for (m in token.findAll(src)) {
-            if (m.range.first > last) out.add(src.substring(last, m.range.first) to true)
-            val w = m.value
+        for ((at, w) in words) {
+            if (at > last) out.add(src.substring(last, at) to true)
             val g = if (w.length > 1) Gloss.through(this, from, w, to) else null
             out.add(if (g == null) w to false
                 else (if (w[0].isUpperCase() && from != Lang.DE) g.replaceFirstChar { it.uppercaseChar() } else g) to true)
-            last = m.range.last + 1
+            last = at + w.length
         }
         if (last < src.length) out.add(src.substring(last) to true)
         out
     }
     val pairs = HashMap<String, String>()
-    for (m in token.findAll(src)) {
-        val w = m.value
+    for ((_, w) in words) {
         val g = if (direct) Gloss.word(tFrom, w, from, to) else if (w.length > 1) Gloss.through(this, from, w, to) else null
         if (g == null) continue
         val typed0 = if (from == Lang.DE) w else w.lowercase()

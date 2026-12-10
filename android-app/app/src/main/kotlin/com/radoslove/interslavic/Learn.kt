@@ -141,8 +141,17 @@ object Learn {
 
     /** The stored card of [word], or a fresh one (not in the deck). */
     @Synchronized
-    fun card(context: Context, lang: String, word: String): Card =
-        load(context)[key(lang, word)] ?: Card(lang, word)
+    fun card(context: Context, lang: String, word: String): Card {
+        val all = load(context)
+        all[key(lang, word)]?.let { return it }
+        // `м’ясо` finds the card made as `м'ясо` (owner 261210): one card, kept
+        // under the spelling it was made with.
+        if (word.any { it == '\'' || it == '’' || it == 'ʼ' }) {
+            val k = Gloss.key(word)
+            all.values.firstOrNull { it.lang == lang && Gloss.key(it.word) == k }?.let { return it }
+        }
+        return Card(lang, word)
+    }
 
     /** Put [word] among the cards; a card met before keeps its history. */
     @Synchronized
