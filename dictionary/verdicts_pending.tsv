@@ -453,3 +453,73 @@ sk	cs	49	bene	remove		obce		low
 sk	cs	68	živou	fix	živú	forma sąsiedniego standardu, w normie: živú		high
 sk	cs	70	paní	fix	pani	forma sąsiedniego standardu, w normie: pani		high
 sk	cs	78	dokonalou	fix	dokonalú	forma sąsiedniego standardu, w normie: dokonalú		high
+hr	sr	83	pretio	remove		forma sąsiedniego standardu, w normie: prijetio		medium
+hr	sr	85	dobiću	remove		forma sąsiedniego standardu, w normie: dobit ću		medium
+hr	sr	87	matursko	remove		forma sąsiedniego standardu, w normie: maturalno		medium
+hr	sr	88	uspeh	remove		forma sąsiedniego standardu, w normie: uspjeh		medium
+hr	sr	92	porekla	remove		forma sąsiedniego standardu, w normie: podrijetla		medium
+hr	sr	93	sledi	remove		forma sąsiedniego standardu, w normie: slijedi		medium
+hr	sr	94	spasavanje	remove		forma sąsiedniego standardu, w normie: spašavanje		medium
+hr	sr	98	razumi	remove		forma sąsiedniego standardu, w normie: razumij		medium
+hr	sr	100	milionima	remove		forma sąsiedniego standardu, w normie: milijunima		medium
+hr	sr	101	vratiće	remove		forma sąsiedniego standardu, w normie: vratit će		medium
+hr	sr	102	zavise	remove		forma sąsiedniego standardu, w normie: ovise		medium
+hr	sr	104	mastilo	remove		forma sąsiedniego standardu, w normie: tinta		medium
+hr	sr	105	cisti	fix	čisti	forma sąsiedniego standardu, w normie: čisti		medium
+hr	sr	107	sumi	fix	šumi	forma sąsiedniego standardu, w normie: šumi		medium
+hr	sr	108	brace	fix	braće	forma sąsiedniego standardu, w normie: braće		medium
+hr	sr	114	milioni	remove		forma sąsiedniego standardu, w normie: milijuni		medium
+hr	sr	116	sprat	remove		forma sąsiedniego standardu, w normie: kat		medium
+hr	sr	118	neudata	remove		forma sąsiedniego standardu, w normie: neudana		medium
+hr	sr	119	insistirala	fix	inzistirala	forma sąsiedniego standardu, w normie: inzistirala		medium
+mk	sr	81	тихи	remove		forma sąsiedniego standardu, w normie: тивки		medium
+mk	sr	82	веза	remove		forma sąsiedniego standardu, w normie: врска		medium
+mk	sr	87	попусти	remove		forma sąsiedniego standardu, w normie: попушти		medium
+mk	sr	91	коњу	remove		forma sąsiedniego standardu, w normie: коњ		medium
+mk	sr	92	малу	remove		forma sąsiedniego standardu, w normie: мала		medium
+mk	sr	94	тоалета	remove		forma sąsiedniego standardu, w normie: тоалет		medium
+mk	sr	95	утакмици	remove		forma sąsiedniego standardu, w normie: натпревари		medium
+mk	sr	98	можда	remove		forma sąsiedniego standardu, w normie: можеби		medium
+mk	sr	100	војно	remove		forma sąsiedniego standardu, w normie: воено		medium
+mk	sr	101	пили	remove		forma sąsiedniego standardu, w normie: пиеле		medium
+mk	sr	102	ствари	remove		forma sąsiedniego standardu, w normie: работи		medium
+mk	sr	103	дојам	remove		forma sąsiedniego standardu, w normie: впечаток		medium
+mk	sr	104	зиме	remove		forma sąsiedniego standardu, w normie: зими		medium
+mk	sr	105	навести	remove		forma sąsiedniego standardu, w normie: наведе		medium
+mk	sr	107	свести	remove		forma sąsiedniego standardu		medium
+mk	sr	109	човека	remove		forma sąsiedniego standardu, w normie: човек		medium
+mk	sr	110	баку	remove		forma sąsiedniego standardu, w normie: баба		medium
+mk	sr	111	боба	remove		forma sąsiedniego standardu		medium
+mk	sr	113	компјутеру	remove		forma sąsiedniego standardu, w normie: компјутер		medium
+mk	sr	114	кривица	remove		forma sąsiedniego standardu, w normie: вина		medium
+mk	sr	116	намештај	remove		forma sąsiedniego standardu, w normie: мебел		medium
+mk	sr	120	крак	remove		forma sąsiedniego standardu, w normie: нога		medium
+mk	sr	121	мечти	remove		forma sąsiedniego standardu, w normie: соништа		medium
+mk	sr	122	мечтите	remove		forma sąsiedniego standardu, w normie: соништата		medium
+mk	sr	123	шампанско	remove		forma sąsiedniego standardu, w normie: шампањ		medium
+mk	sr	124	колеж	fix	колеџ	forma sąsiedniego standardu, w normie: колеџ		medium
+mk	sr	125	тоалетната	remove		forma sąsiedniego standardu, w normie: тоалетот		medium
+mk	sr	126	меча	remove		forma sąsiedniego standardu, w normie: меч		medium
+mk	sr	127	мечта	remove		forma sąsiedniego standardu, w normie: сон		medium
+mk	sr	128	сметана	remove		forma sąsiedniego standardu, w normie: павлака		medium
+mk	sr	129	вожд	remove		forma sąsiedniego standardu, w normie: водач		medium
+mk	sr	130	количества	remove		forma sąsiedniego standardu, w normie: количини		medium
+bs	sr	89	ćutao	fix	ćutio	forma sąsiedniego standardu, w normie: ćutio		high
+bs	sr	90	ćutati	fix	ćutjeti	forma sąsiedniego standardu, w normie: ćutjeti		high
+bs	sr	95	hrišćanin	fix	kršćanin	forma sąsiedniego standardu, w normie: kršćanin		medium
+bs	sr	121	hrišćani	fix	kršćani	forma sąsiedniego standardu, w normie: kršćani		medium
+bs	sr	122	hrišćanski	fix	kršćanski	forma sąsiedniego standardu, w normie: kršćanski		medium
+bs	sr	123	izgorelo	fix	izgorjelo	forma sąsiedniego standardu, w normie: izgorjelo		high
+bs	sr	130	ovlašćenje	fix	ovlaštenje	forma sąsiedniego standardu, w normie: ovlaštenje		medium
+bs	sr	132	posekao	fix	posjekao	forma sąsiedniego standardu, w normie: posjekao		high
+bs	sr	138	sledim	fix	slijedim	forma sąsiedniego standardu, w normie: slijedim		high
+bs	sr	147	izgoreo	fix	izgorio	forma sąsiedniego standardu, w normie: izgorio		high
+bs	sr	156	poludeti	fix	poludjeti	forma sąsiedniego standardu, w normie: poludjeti		high
+bs	sr	158	poteru	fix	potjeru	forma sąsiedniego standardu, w normie: potjeru		high
+sk	cs	88	hnutí	remove		forma sąsiedniego standardu, w normie: hnutie		high
+sk	cs	102	pití	remove		forma sąsiedniego standardu, w normie: pitie		high
+sk	cs	110	vedou	remove		forma sąsiedniego standardu, w normie: vedú		high
+sk	cs	112	budu	remove		forma sąsiedniego standardu, w normie: budem		high
+sk	cs	118	víru	remove		forma sąsiedniego standardu, w normie: vieru		medium
+sk	cs	121	nevypadá	remove		forma sąsiedniego standardu, w normie: nevyzerá		high
+sk	cs	146	nechápu	remove		forma sąsiedniego standardu, w normie: nechápem		high

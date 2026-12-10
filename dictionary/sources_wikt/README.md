@@ -22,7 +22,7 @@ English-Wiktionary extracts per language, used to confirm reviewer verdicts on
 cross-standard leaks (Serbo-Croatian regional labels Croatia / Serbia / Bosnia,
 Ekavian / Ijekavian; presence in Slovak/Czech and Macedonian/Bulgarian):
 
-    for L in Serbo-Croatian Slovak Czech Macedonian Bulgarian; do N=${L//-/}
+    for L in Serbo-Croatian Slovak Czech Macedonian Bulgarian Russian Ukrainian Belarusian; do N=${L//-/}
       curl -sSLfo dictionary/sources_wikt/en-$N.jsonl.gz \
         https://kaikki.org/dictionary/$L/kaikki.org-dictionary-$N.jsonl.gz; done
     python -X utf8 tools/wikt_sieve.py dictionary/sources_wikt dictionary/verdicts_pending.tsv out.tsv --selftest
@@ -38,3 +38,6 @@ contradiction, just no confirmation. Downloaded 2026-12-10; CC BY-SA 4.0.
 The gloss files are **modified** from the Wiktionary extract: one sense per entry, stress
 marks removed for ru/uk/be, and single reviewed corrections listed in
 `dictionary/gloss_verdicts.tsv` (applied by `tools/build_gloss.py`). They stay under CC BY-SA 4.0.
+
+Russian, Ukrainian and Belarusian (261210): presence of a reviewed `keep` form in the
+language's own extract is the second source for `keep` verdicts in `ru` and `be`.

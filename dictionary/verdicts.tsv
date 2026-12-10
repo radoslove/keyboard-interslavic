@@ -460,3 +460,89 @@ cs	sila	keep		ÚJČ: dopełniacz od silo, bez uwagi	https://prirucka.ujc.cas.cz/
 cs	prvý	keep		ÚJČ: forma rodzima, książkowa, obok první	https://prirucka.ujc.cas.cz/?slovo=prv%C3%BD	slawista+ujc	261210
 cs	nohami	keep		ÚJČ: narzędnik l.mn. od noha, przy znaczeniu kończyna tylko nohama	https://prirucka.ujc.cas.cz/?slovo=nohami	slawista+ujc	261210
 cs	oddych	keep		ÚJČ: wariant od oddech, rzadszy w użyciu	https://prirucka.ujc.cas.cz/?slovo=oddych	slawista+ujc	261210
+uk	pobač	keep		Tryb rozkazujący od „побачити”, po białorusku byłoby „пабач”. | Bielik 11B v3.2: forma bez zmian	https://goroh.pp.ua/Словозміна/побач | Bielik 11B v3.2 Instruct Q4_K_M (decision mode, temperatura 0)	slawista+bielik	261210
+uk	mastak	keep		Potoczne ukraińskie „майстер своєї справи”, istnieje, choć rzadkie. | Bielik 11B v3.2: forma bez zmian	https://sum.in.ua/s/mastak | Bielik 11B v3.2 Instruct Q4_K_M (decision mode, temperatura 0)	slawista+bielik	261210
+uk	akurat	keep		Potoczne ukraińskie „якраз”, notowane w słownikach. | Bielik 11B v3.2: forma bez zmian	https://sum.in.ua/s/akurat | Bielik 11B v3.2 Instruct Q4_K_M (decision mode, temperatura 0)	slawista+bielik	261210
+uk	trud	keep		Ukraińskie książkowe „праця, твір” (науковий труд). | Bielik 11B v3.2: forma bez zmian	https://goroh.pp.ua/Словозміна/труд | Bielik 11B v3.2 Instruct Q4_K_M (decision mode, temperatura 0)	slawista+bielik	261210
+uk	mostyk	keep		Hasło ukraińskie w goroh (mostek, zdrobnienie). | Bielik 11B v3.2: forma bez zmian	https://goroh.pp.ua/Словозміна/мостик | Bielik 11B v3.2 Instruct Q4_K_M (decision mode, temperatura 0)	slawista+bielik	261210
+uk	tḃma	keep		Ukraińskie „темрява” (podniosłe) i „тьма-тьмуща”. | Bielik 11B v3.2: forma bez zmian	https://goroh.pp.ua/Словозміна/тьма | Bielik 11B v3.2 Instruct Q4_K_M (decision mode, temperatura 0)	slawista+bielik	261210
+uk	honky	keep		Powszechne po ukraińsku obok „перегони”. | Bielik 11B v3.2: forma bez zmian	https://goroh.pp.ua/Словозміна/гонки | Bielik 11B v3.2 Instruct Q4_K_M (decision mode, temperatura 0)	slawista+bielik	261210
+uk	brendy	keep		Mianownik l.mn. od „бренд” (napój to „бренді”). | Bielik 11B v3.2: forma bez zmian	https://goroh.pp.ua/Словозміна/бренди | Bielik 11B v3.2 Instruct Q4_K_M (decision mode, temperatura 0)	slawista+bielik	261210
+uk	straža	keep		Hasło ukraińskie w goroh, bez kwalifikatora. | Bielik 11B v3.2: forma bez zmian	https://goroh.pp.ua/Словозміна/стража | Bielik 11B v3.2 Instruct Q4_K_M (decision mode, temperatura 0)	slawista+bielik	261210
+uk	stražu	keep		Jak „стража”. | Bielik 11B v3.2: forma bez zmian	https://goroh.pp.ua/Словозміна/стражу | Bielik 11B v3.2 Instruct Q4_K_M (decision mode, temperatura 0)	slawista+bielik	261210
+uk	ordera	keep		Dopełniacz od „ордер” (dokument). | Bielik 11B v3.2: forma bez zmian	https://goroh.pp.ua/Словозміна/ордера | Bielik 11B v3.2 Instruct Q4_K_M (decision mode, temperatura 0)	slawista+bielik	261210
+uk	nekrasyvo	keep		„Красивий/некрасиво” to normatywne ukraińskie słowa. | Bielik 11B v3.2: forma bez zmian	https://goroh.pp.ua/Словозміна/некрасиво | Bielik 11B v3.2 Instruct Q4_K_M (decision mode, temperatura 0)	slawista+bielik	261210
+uk	vklüčena	keep		„Включений” (zawarty, włączony do) jest normatywny. | Bielik 11B v3.2: forma bez zmian	https://goroh.pp.ua/Словозміна/включена | Bielik 11B v3.2 Instruct Q4_K_M (decision mode, temperatura 0)	slawista+bielik	261210
+ru	koli	keep		Rozkaz od „колоть” i potoczne „коли” (jeśli). | Bielik 11B v3.2: forma bez zmian	https://gramota.ru/poisk?query=коли | Bielik 11B v3.2 Instruct Q4_K_M (decision mode, temperatura 0)	slawista+bielik	261210
+be	poza	keep		Biał. „по́за” (poza ciała), akcentowane o zostaje. Wysoka częstość w uk to przyimek. | Wikisłownik: forma hasła поза	https://en.wiktionary.org/wiki/поза#Belarusian | en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+be	ranku	keep		Dopełniacz od biał. „ранак” („да ранку”). | Wikisłownik: forma hasła ранка	https://en.wiktionary.org/wiki/ранка#Belarusian | en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+be	durnq	keep		Dopełniacz od biał. „дурань”. | Wikisłownik: forma hasła дурань	https://en.wiktionary.org/wiki/дурань#Belarusian | en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+be	roku	keep		Dopełniacz od biał. „рок” (los, rok w tekstach), w be rzadszy niż w uk. | Wikisłownik: forma hasła рок	https://en.wiktionary.org/wiki/рок#Belarusian | en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+be	drakona	keep		Akcentowane o, poprawne. | Wikisłownik: forma hasła дракон	https://en.wiktionary.org/wiki/дракон#Belarusian | en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+be	slowu	keep		Celownik od biał. „сло́ва”. | Wikisłownik: forma hasła слова	https://en.wiktionary.org/wiki/слова#Belarusian | en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+be	tatu	keep		Biernik od biał. „тата” i „тату” (tatuaż). | Wikisłownik: forma hasła тата	https://en.wiktionary.org/wiki/тата#Belarusian | en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+be	qkoü	keep		Biał. narzędnik r.ż. „якой (якою)”, oba warianty dopuszczalne. | Wikisłownik: forma hasła якою	https://en.wiktionary.org/wiki/якою#Belarusian | en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+be	pytaemsq	keep		Od biał. „пытацца” (pytać), inne znaczenie niż ros. „próbujemy”. | Wikisłownik: forma hasła пытацца	https://en.wiktionary.org/wiki/пытацца#Belarusian | en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+be	pape	keep		Celownik od „папа”. | Wikisłownik: forma hasła поп	https://en.wiktionary.org/wiki/поп#Belarusian | en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+be	pomnü	keep		Biał. „помніць” (помню, помніш). Skarnik rus→bel tego nie pokazuje, ale słowo jest białoruskie. | Wikisłownik: forma hasła помніць	https://en.wiktionary.org/wiki/помніць#Belarusian | en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+be	trus	keep		Biał. „трус” (królik). | Wikisłownik: forma hasła трус	https://en.wiktionary.org/wiki/трус#Belarusian | en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+ru	rani	keep		Rozkaz od ros. „ранить”. | Wikisłownik: forma hasła рань	https://en.wiktionary.org/wiki/рань#Russian | en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+ru	krov	keep		Ros. książkowe „кров” (schronienie). | Wikisłownik: forma hasła кров	https://en.wiktionary.org/wiki/кров#Russian | en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+ru	kolisḃ	keep		Rozkaz od „колоться” (pot. „przyznaj się”). | Wikisłownik: forma hasła колись	https://en.wiktionary.org/wiki/колись#Russian | en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	parče	remove		forma sąsiedniego standardu, w normie: komad | HJP: srp., reg.	https://hjp.znanje.hr/index.php?show=search POST word=parče	slawista+hjp	261210
+hr	uputstvo	remove		forma sąsiedniego standardu, w normie: uputa | HJP: srp., razg.	https://hjp.znanje.hr/index.php?show=search POST word=uputstvo	slawista+hjp	261210
+hr	učestvovati	remove		forma sąsiedniego standardu, w normie: sudjelovati | HJP: srp., reg.	https://hjp.znanje.hr/index.php?show=search POST word=učestvovati	slawista+hjp	261210
+hr	zvanični	remove		forma sąsiedniego standardu, w normie: službeni | HJP: srp.	https://hjp.znanje.hr/index.php?show=search POST word=zvanični	slawista+hjp	261210
+hr	voza	remove		forma sąsiedniego standardu, w normie: vlaka | HJP vȏz, zn. 2: srp.	https://hjp.znanje.hr/index.php?show=search_by_id&id=f19vURd8	slawista+hjp	261210
+hr	bele	remove		forma sąsiedniego standardu, w normie: bijele | Wikisłownik: geo=neutralne dial=Ekavian; HJP: bez hasła tej formy	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	beli	remove		forma sąsiedniego standardu, w normie: bijeli | Wikisłownik: geo=neutralne dial=Ekavian; HJP: bez hasła tej formy	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	planetama	remove		forma sąsiedniego standardu, w normie: planetima | Wikisłownik: geo=Bosnia/Serbia dial=neutralne; HJP: bez hasła tej formy	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	nogu	remove		forma sąsiedniego standardu, w normie: нога | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	dana	remove		forma sąsiedniego standardu, w normie: дена | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	znate	remove		forma sąsiedniego standardu, w normie: знаете | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	poziv	remove		forma sąsiedniego standardu, w normie: повик | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	govna	remove		forma sąsiedniego standardu, w normie: гомна | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	baka	remove		forma sąsiedniego standardu, w normie: баба | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	zmaj	remove		forma sąsiedniego standardu, w normie: змеј | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	nama	remove		forma sąsiedniego standardu, w normie: нам | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	znakovi	remove		forma sąsiedniego standardu, w normie: знаци | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	ispod	remove		forma sąsiedniego standardu, w normie: под | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	rame	remove		forma sąsiedniego standardu, w normie: рамо | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	niko	remove		forma sąsiedniego standardu, w normie: никој | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	stopala	fix	stapala	forma sąsiedniego standardu, w normie: стапала | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	desi	remove		forma sąsiedniego standardu, w normie: случи | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	lopovi	remove		forma sąsiedniego standardu, w normie: крадци | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	predstavnik	fix	pretstavnik	forma sąsiedniego standardu, w normie: претставник | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	sati	remove		forma sąsiedniego standardu, w normie: саати | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+mk	stopalo	fix	stapalo	forma sąsiedniego standardu, w normie: стапало | Wikisłownik: brak w mk, jest w sr	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	leda	remove		forma sąsiedniego standardu, w normie: ľadu | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	dopisy	remove		forma sąsiedniego standardu, w normie: listy | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	zabezpečení	remove		forma sąsiedniego standardu, w normie: zabezpečenie | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	označení	remove		forma sąsiedniego standardu, w normie: označenie | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	parta	remove		forma sąsiedniego standardu, w normie: partia | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	úsilí	remove		forma sąsiedniego standardu, w normie: úsilie | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	utrpení	remove		forma sąsiedniego standardu, w normie: utrpenie | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	vypadám	remove		forma sąsiedniego standardu, w normie: vyzerám | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	vašemu	remove		forma sąsiedniego standardu, w normie: vášmu | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	vypadalo	remove		forma sąsiedniego standardu, w normie: vyzeralo | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	poblíž	remove		forma sąsiedniego standardu, w normie: blízko | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	hraje	remove		forma sąsiedniego standardu, w normie: hrá | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	znamení	remove		forma sąsiedniego standardu, w normie: znamenie | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	použití	remove		forma sąsiedniego standardu, w normie: použitie | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	šuplíku	remove		forma sąsiedniego standardu, w normie: šuflíku | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	sluchátka	remove		forma sąsiedniego standardu, w normie: slúchadlá | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	medaile	remove		forma sąsiedniego standardu, w normie: medaila | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	okamžiku	remove		forma sąsiedniego standardu, w normie: okamihu | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+sk	postel	fix	posteľ	forma sąsiedniego standardu, w normie: posteľ | Wikisłownik: brak w sk, jest w cs	slawista + en.wiktionary (kaikki, zrzut 261210)	slawista+wikt	261210
+hr	ličnog	keep		HJP: forma potoczna albo bez kwalifikatora (razg.), rodzima; reguła ownera 261210: potoczne zostają	https://hjp.znanje.hr/index.php?show=search POST word=ličnog	hjp	261210
+hr	lična	keep		HJP: forma potoczna albo bez kwalifikatora (razg.), rodzima; reguła ownera 261210: potoczne zostają	https://hjp.znanje.hr/index.php?show=search POST word=lična	hjp	261210
+hr	ličnu	keep		HJP: forma potoczna albo bez kwalifikatora (razg.), rodzima; reguła ownera 261210: potoczne zostają	https://hjp.znanje.hr/index.php?show=search POST word=ličnu	hjp	261210
+hr	lične	keep		HJP: forma potoczna albo bez kwalifikatora (razg.), rodzima; reguła ownera 261210: potoczne zostają	https://hjp.znanje.hr/index.php?show=search POST word=lične	hjp	261210
+hr	lični	keep		HJP: forma potoczna albo bez kwalifikatora (razg.), rodzima; reguła ownera 261210: potoczne zostają	https://hjp.znanje.hr/index.php?show=search POST word=lični	hjp	261210
+hr	štampu	keep		HJP: forma potoczna albo bez kwalifikatora (razg.), rodzima; reguła ownera 261210: potoczne zostają	https://hjp.znanje.hr/index.php?show=search POST word=štampu	hjp	261210
+hr	štampa	keep		HJP: forma potoczna albo bez kwalifikatora (razg.), rodzima; reguła ownera 261210: potoczne zostają	https://hjp.znanje.hr/index.php?show=search POST word=štampa	hjp	261210
+hr	uhapse	keep		HJP: forma potoczna albo bez kwalifikatora (razg.), rodzima; reguła ownera 261210: potoczne zostają	https://hjp.znanje.hr/index.php?show=search POST word=uhapse	hjp	261210
+hr	uhapsila	keep		HJP: forma potoczna albo bez kwalifikatora (razg.), rodzima; reguła ownera 261210: potoczne zostają	https://hjp.znanje.hr/index.php?show=search POST word=uhapsila	hjp	261210
+hr	zavisnost	keep		HJP: forma potoczna albo bez kwalifikatora (bez kwalifikatora), rodzima; reguła ownera 261210: potoczne zostają	https://hjp.znanje.hr/index.php?show=search POST word=zavisnost	hjp	261210
+hr	jezgro	keep		HJP: forma potoczna albo bez kwalifikatora (bez kwalifikatora), rodzima; reguła ownera 261210: potoczne zostają	https://hjp.znanje.hr/index.php?show=search POST word=jezgro	hjp	261210
+hr	platu	keep		HJP: forma potoczna albo bez kwalifikatora (bez kwalifikatora), rodzima; reguła ownera 261210: potoczne zostają	https://hjp.znanje.hr/index.php?show=search POST word=platu	hjp	261210
