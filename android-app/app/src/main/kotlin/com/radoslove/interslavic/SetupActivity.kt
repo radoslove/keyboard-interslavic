@@ -168,11 +168,9 @@ class SetupActivity : Activity() {
         // held letters of the language typed stood here whatever the screen's
         // language was.
 
-        // Polish in Glagolitic: how the add-on alphabet types (iOS 0.6.30). The
-        // text exists in Polish only, so the section shows on a Polish screen.
-        if (ui == "pl" && Lang.PL in Lang.ALL && t("glag_pl_head") != "glag_pl_head") {
-            section(root, "glag_pl_head", "glag_pl_body")
-        }
+        // No "Polish in Glagolitic" section (owner 261210): the alphabet row
+        // below picks the script. The app does not describe alphabets, that
+        // is the website's place.
 
         // The alphabet row names the language TYPED and every alphabet the
         // keyboard writes it in, runes and Morse too ("Polish: Latin /
@@ -449,20 +447,20 @@ class SetupActivity : Activity() {
             textSize = 17f
             setTextColor(cBody)
         }
-        return LinearLayout(this).apply {
-            orientation = LinearLayout.HORIZONTAL
-            gravity = Gravity.CENTER_VERTICAL
+        // Label and value on one line while they fit, the value under the
+        // label when they do not (a26 at font 1.5: the label stood one letter
+        // per line, at 2.0 it was gone).
+        val labelView = TextView(this).apply {
+            text = label
+            textSize = 17f
+            setTextColor(cText)
+        }
+        return PairRow(this, labelView, value, pad).apply {
             setPadding(0, pad, 0, pad)
             isClickable = true
             val tv = android.util.TypedValue()
             context.theme.resolveAttribute(android.R.attr.selectableItemBackground, tv, true)
             setBackgroundResource(tv.resourceId)
-            addView(TextView(this@SetupActivity).apply {
-                text = label
-                textSize = 17f
-                setTextColor(cText)
-            }, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-            addView(value)
             setOnClickListener {
                 android.app.AlertDialog.Builder(this@SetupActivity)
                     .setTitle(label)
@@ -681,12 +679,10 @@ class SetupActivity : Activity() {
                 setPadding((8 * d).toInt(), 0, 0, 0)
             })
         }
-        val head = android.widget.FrameLayout(this).apply {
+        // The title centred on the bar while it clears the icon, beside it or
+        // under it when it does not (a26 at font 1.5: the two ran into each other).
+        val head = HeadRow(this, brand, title, (44 * d).toInt(), (8 * d).toInt()).apply {
             setPadding(0, 0, 0, (6 * d).toInt())
-            addView(brand, android.widget.FrameLayout.LayoutParams(
-                ViewGroup.LayoutParams.WRAP_CONTENT, (44 * d).toInt(), Gravity.START or Gravity.CENTER_VERTICAL))
-            addView(title, android.widget.FrameLayout.LayoutParams(
-                ViewGroup.LayoutParams.MATCH_PARENT, (44 * d).toInt(), Gravity.CENTER))
         }
         val names = mapOf("set" to "settings_head", "try" to "tab_write", "learn" to "learn_head")
         val tabs = listOf("set" to "⚙", "try" to "✎", "learn" to "🎓")
@@ -704,13 +700,26 @@ class SetupActivity : Activity() {
             tryRoot.visibility = if (which == "try") View.VISIBLE else View.GONE
             learnRoot.visibility = if (which == "learn") View.VISIBLE else View.GONE
             setRoot.visibility = if (which == "set") View.VISIBLE else View.GONE
-            for ((i, btn) in buttons.withIndex()) btn.alpha = if (tabs[i].first == which) 1f else 0.45f
+            // As on iOS: icons at full strength, the open tab tinted and outlined.
+            // Dimming to 45 % marked only the coloured 🎓; ⚙ and ✎ looked the
+            // same open or not (owner 261210).
+            val accent = Color.parseColor("#3A66D9")
+            for ((i, btn) in buttons.withIndex()) {
+                val on = tabs[i].first == which
+                btn.isSelected = on
+                btn.background = android.graphics.drawable.GradientDrawable().apply {
+                    cornerRadius = 12 * resources.displayMetrics.density
+                    setColor(if (on) Color.argb(71, 0x3A, 0x66, 0xD9) else col("#D4D7DA", "#3A4045"))
+                    setStroke((2 * resources.displayMetrics.density).toInt(), if (on) accent else Color.TRANSPARENT)
+                }
+            }
             prefs.edit().putString("app_tab", which).apply()
         }
         for ((key, label) in tabs) buttons.add(Button(this).apply {
             text = label
             isAllCaps = false
             textSize = 26f
+            contentDescription = t(names[key] ?: "settings_head")   // the icon alone reads as nothing (iOS: accessibilityLabel)
             setOnClickListener { show(key) }
             bar.addView(this, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
         })

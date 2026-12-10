@@ -344,13 +344,8 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
     }
     val handler = android.os.Handler(mainLooper)
     /** Two wheels on a tile with an edge, ⇄ between them (they change places). */
-    fun wheelRow(a: NumberPicker, b: NumberPicker, swap: () -> Unit) = LinearLayout(this).apply {
-        orientation = LinearLayout.HORIZONTAL
-        gravity = Gravity.CENTER_VERTICAL
-        setPadding((6 * d).toInt(), 0, (6 * d).toInt(), 0)
-        tile(this)
-        addView(a, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
-        addView(Button(this@buildLearnTab).apply {
+    fun wheelRow(a: NumberPicker, b: NumberPicker, swap: () -> Unit) = WheelPair(this, a,
+        Button(this@buildLearnTab).apply {
             text = "⇄"
             textSize = 20f
             isAllCaps = false
@@ -358,8 +353,11 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
             background = null
             setTextColor(cMuted)
             setOnClickListener { swap() }
-        })
-        addView(b, LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1f))
+        }, b, (16 * d).toInt()).apply {
+        // Side by side while the longest name fits a wheel, one above the
+        // other when not (a26 at font 2.0: the names were cut).
+        setPadding((6 * d).toInt(), 0, (6 * d).toInt(), 0)
+        tile(this)
     }
     fun setWheel(p: NumberPicker, labels: Array<String>, v: Int) {
         if (!(p.displayedValues?.contentEquals(labels) ?: false)) {
@@ -367,6 +365,7 @@ internal fun SetupActivity.buildLearnTab(root: LinearLayout) {
             p.minValue = 0
             p.maxValue = maxOf(0, labels.size - 1)
             p.displayedValues = labels
+            (p.parent as? View)?.requestLayout()   // longer names may stack the wheels
         }
         if (p.value != v) p.value = v
     }
