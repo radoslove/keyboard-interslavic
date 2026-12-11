@@ -969,7 +969,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=laugh,f=162
  word=lieutenant,f=162
  word=lived,f=162
- word=lt,f=162
+ word=lt,f=26
  word=machine,f=162
  word=mama,f=162
  word=moved,f=162
@@ -8718,7 +8718,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=grabs,f=118
  word=gravy,f=118
  word=greatness,f=118
- word=gt,f=118
+ word=gt,f=26
  word=guarded,f=118
  word=gutter,f=118
  word=hale,f=118
@@ -17527,7 +17527,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=prude,f=98
  word=punishable,f=98
  word=purses,f=98
- word=quot,f=98
+ word=quot,f=26
  word=ranting,f=98
  word=rapture,f=98
  word=ratchet,f=98

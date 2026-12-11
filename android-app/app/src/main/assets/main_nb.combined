@@ -13267,7 +13267,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=boliger,f=82
  word=kjøperne,f=82
  word=inntatt,f=82
- word=face,f=82
+ word=face,f=26
  word=jagde,f=82
  word=forfalske,f=82
  word=delfiner,f=82
@@ -19955,7 +19955,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=vippe,f=70
  word=hiphop,f=70
  word=kadaveret,f=70
- word=font,f=70
+ word=font,f=26
  word=racing,f=70
  word=sesonger,f=70
  word=guling,f=70

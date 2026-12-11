@@ -5412,7 +5412,7 @@ word=perfektná,f=103
 word=padá,f=103
 word=svetovej,f=103
 word=pohovor,f=103
-word=br,f=103
+word=br,f=26
 word=autobusu,f=103
 word=vydal,f=103
 word=priznaj,f=103
@@ -8425,7 +8425,7 @@ word=kríza,f=93
 word=dohode,f=93
 word=navrhuješ,f=93
 word=istotou,f=93
-word=com,f=93
+word=com,f=26
 word=vyhráš,f=93
 word=nepočúva,f=93
 word=stádo,f=93
@@ -18621,7 +18621,7 @@ word=zúrivosti,f=64
 word=dokážte,f=64
 word=dres,f=64
 word=spoznáme,f=64
-word=face,f=64
+word=face,f=26
 word=jam,f=64
 word=dôležitosť,f=64
 word=nepozrieš,f=64

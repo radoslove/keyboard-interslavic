@@ -2915,7 +2915,7 @@ word=droga,f=114
 word=agenta,f=114
 word=čekali,f=114
 word=alarm,f=114
-word=font,f=114
+word=font,f=26
 word=pijem,f=114
 word=direktor,f=114
 word=zovemo,f=114
@@ -8606,7 +8606,7 @@ word=oblasti,f=92
 word=fantastičan,f=92
 word=zabiti,f=92
 word=vatri,f=92
-word=face,f=92
+word=face,f=26
 word=mamin,f=92
 word=uvrijediti,f=92
 word=zaustavlja,f=92
@@ -27552,7 +27552,7 @@ word=nosorog,f=43
 word=uski,f=43
 word=određujem,f=43
 word=počinjao,f=43
-word=com,f=43
+word=com,f=26
 word=imenujem,f=43
 word=upotrijebimo,f=43
 word=gusku,f=43

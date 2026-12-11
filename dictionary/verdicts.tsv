@@ -1430,3 +1430,32 @@ sr	izliječiti	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.or
 sr	posljednju	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/posljednju	slawista	261211
 sr	slijepa	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/slijepa	slawista	261211
 sr	vlaku	fix	vozu	forma sąsiedniego standardu, w normie: vozu | Wikisłownik: geo=Croatia dial=neutralne	https://en.wiktionary.org/wiki/vlaku	slawista+wikt	261211
+bs	font	demote	26	częstość zawyżona przez znacznik <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+cs	font	demote	26	częstość zawyżona przez znacznik <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+hr	font	demote	26	częstość zawyżona przez znacznik <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+isv	font	demote	26	częstość zawyżona przez znacznik <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+it	font	demote	26	częstość zawyżona przez znacznik <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+nb	font	demote	26	częstość zawyżona przez znacznik <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+pl	font	demote	26	częstość zawyżona przez znacznik <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+ro	font	demote	26	częstość zawyżona przez znacznik <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+cs	face	demote	26	częstość zawyżona przez atrybut face znacznika <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+hr	face	demote	26	częstość zawyżona przez atrybut face znacznika <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+nb	face	demote	26	częstość zawyżona przez atrybut face znacznika <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+nl	face	demote	26	częstość zawyżona przez atrybut face znacznika <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+sk	face	demote	26	częstość zawyżona przez atrybut face znacznika <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+sr	face	demote	26	częstość zawyżona przez atrybut face znacznika <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+de	style	demote	26	częstość zawyżona przez atrybut style z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+pl	style	demote	26	częstość zawyżona przez atrybut style z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+nl	style	demote	26	częstość zawyżona przez atrybut style z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+it	color	demote	26	częstość zawyżona przez atrybut color znacznika <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+ro	color	demote	26	częstość zawyżona przez atrybut color znacznika <font> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+nl	span	demote	26	częstość zawyżona przez znacznik <span> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+sk	br	demote	26	częstość zawyżona przez znacznik <br> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+cs	br	demote	26	częstość zawyżona przez znacznik <br> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+nl	br	demote	26	częstość zawyżona przez znacznik <br> z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+en	lt	demote	26	częstość zawyżona przez encja &lt; z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+en	gt	demote	26	częstość zawyżona przez encja &gt; z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+en	quot	demote	26	częstość zawyżona przez encja &quot; z plików napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+hr	com	demote	26	częstość zawyżona przez końcówka adresów .com w plikach napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+sk	com	demote	26	częstość zawyżona przez końcówka adresów .com w plikach napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
+fr	com	demote	26	częstość zawyżona przez końcówka adresów .com w plikach napisów (FrequencyWords/OpenSubtitles), nie przez użycie słowa	https://github.com/hermitdave/FrequencyWords	owner+pomiar	261211
