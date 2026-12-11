@@ -295,6 +295,11 @@ def folds(w):
             return (plain,)
         # ...and over `ue` `oe` `ae`, the old typewriter spelling
         return (plain, bare, plain.translate(_UMLAUT_E))
+    if LANG == "sv":
+        # Swedish (owner 261211): `å ä ö` are keys, and `a o` reach the word
+        # too (Dictionary.BASE_ROUTE), paying the same UMLAUT_PEN.
+        bare = plain.translate(str.maketrans("åäö", "aao"))
+        return (plain,) if bare == plain else (plain, bare)
     if LANG == "es":
         # Spanish: `ñ` is a key, and the plain `n` reaches the word too
         # (Dictionary.BASE_ROUTE), paying the same UMLAUT_PEN.
@@ -794,7 +799,7 @@ def decode(path, buckets, n=3, mode="pivot", lift_comp=0.0):
             if ideal is None:
                 continue
             score = -shape_dist(rp, ideal) + freq_term(fr) - doubles(folded) * DOUBLE_W - end_pen
-            if LANG in ("de", "es") and folded != fold_word(w):
+            if LANG in ("de", "es", "sv") and folded != fold_word(w):
                 # German: the a-o-u route (same length) or the ue/oe/ae route (longer)
                 score -= UMLAUT_PEN if len(folded) == len(fold_word(w)) else UE_PEN
             if pivots:

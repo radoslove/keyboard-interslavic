@@ -545,23 +545,23 @@ object Dictionary {
      * over `n` still comes out. A held letter needs no such route - it folds
      * onto its base key anyway ([foldBase]).
      */
-    private val BASE_ROUTE = setOf(Lang.DE, Lang.ES)
+    private val BASE_ROUTE = setOf(Lang.DE, Lang.ES, Lang.SV)   // sv: å ä ö over a o (owner 261211)
 
     /** The letters [cls] lacks of the pairs a/ä, o/ö, u/ü (German), n/ñ (Spanish). */
     private fun umlautPartners(cls: String): String {
         val sb = StringBuilder()
         for (c in cls) {
-            val p = when (c) { 'a' -> 'ä'; 'o' -> 'ö'; 'u' -> 'ü'; 'ä' -> 'a'; 'ö' -> 'o'; 'ü' -> 'u'
-                'n' -> 'ñ'; 'ñ' -> 'n'; else -> null }
-            if (p != null && cls.indexOf(p) < 0 && sb.indexOf(p.toString()) < 0) sb.append(p)
+            val ps = when (c) { 'a' -> if (current == Lang.SV) "äå" else "ä"; 'o' -> "ö"; 'u' -> "ü"
+                'ä', 'å' -> "a"; 'ö' -> "o"; 'ü' -> "u"; 'n' -> "ñ"; 'ñ' -> "n"; else -> "" }
+            for (p in ps) if (cls.indexOf(p) < 0 && sb.indexOf(p.toString()) < 0) sb.append(p)
         }
         return sb.toString()
     }
 
-    private fun plainUmlaut(c: Char): Char = when (c) { 'ä' -> 'a'; 'ö' -> 'o'; 'ü' -> 'u'; 'ñ' -> 'n'; else -> c }
+    private fun plainUmlaut(c: Char): Char = when (c) { 'ä', 'å' -> 'a'; 'ö' -> 'o'; 'ü' -> 'u'; 'ñ' -> 'n'; else -> c }
     private fun hasUmlaut(folded: String): Boolean =
         folded.indexOf('ä') >= 0 || folded.indexOf('ö') >= 0 || folded.indexOf('ü') >= 0 ||
-            folded.indexOf('ñ') >= 0
+            folded.indexOf('ñ') >= 0 || folded.indexOf('å') >= 0
     private fun plainUmlauts(folded: String): String =
         String(CharArray(folded.length) { plainUmlaut(folded[it]) })
     /** The third route: `ue` `oe` `ae`, the old typewriter spelling (2026-11-14). One key longer than the word. */
