@@ -97,7 +97,7 @@ object Ui {
             Lang.FR to mapOf(MS to "francuzsky", "pl" to "francuski", "nb" to "fransk", "en" to "French"),
             Lang.NL to mapOf(MS to "holandsky", "pl" to "niderlandzki", "nb" to "nederlandsk", "en" to "Dutch"),
             Lang.RO to mapOf(MS to "rumunjsky", "pl" to "rumuński", "nb" to "rumensk", "en" to "Romanian"),
-            Lang.DA to mapOf(MS to "danjsky", "pl" to "duński", "nb" to "dansk", "en" to "Danish"),
+            Lang.DA to mapOf(MS to "dansky", "pl" to "duński", "nb" to "dansk", "en" to "Danish"),
             Lang.SV to mapOf(MS to "švedsky", "pl" to "szwedzki", "nb" to "svensk", "en" to "Swedish"),
             Lang.CS to mapOf(MS to "češsky", "pl" to "czeski", "nb" to "tsjekkisk", "en" to "Czech"),
             Lang.SK to mapOf(MS to "slovačsky", "pl" to "słowacki", "nb" to "slovakisk", "en" to "Slovak"),

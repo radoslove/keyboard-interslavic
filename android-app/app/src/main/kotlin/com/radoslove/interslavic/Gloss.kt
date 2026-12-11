@@ -180,9 +180,9 @@ object Gloss {
         !has(context, from) -> emptyList()
         // Every keyboard language the Polish Wiktionary translates into, in
         // alphabetical order (owner 261118), the keyboard's own ones no longer first.
-        from == Lang.PL -> listOf(Lang.BE, Lang.BG, Lang.BS, Lang.CS, Lang.DE, Lang.EN, Lang.ES,
+        from == Lang.PL -> listOf(Lang.BE, Lang.BG, Lang.BS, Lang.CS, Lang.DA, Lang.DE, Lang.EN, Lang.ES,
             Lang.FR, Lang.HR, Lang.IT, Lang.MK, Lang.NB, Lang.NL, Lang.RO, Lang.RU, Lang.SK,
-            Lang.SL, Lang.SR, Lang.TH, Lang.UK).filter { has(context, it) }
+            Lang.SL, Lang.SR, Lang.SV, Lang.TH, Lang.UK).filter { has(context, it) }
         else -> listOf(Lang.PL)
     }
 

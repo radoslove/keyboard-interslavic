@@ -28,8 +28,19 @@ SRC = os.path.join(ROOT, "dictionary", "sources_wikt", "pl-extract.jsonl.gz")
 OUT = os.path.join(ROOT, "android-app", "app", "src", "main", "assets")
 
 # Every keyboard language the Polish Wiktionary defines in Polish (es fr it nl ro
-# added 261118). Not isv: its glosses need the dictionary team's consent.
-LANGS = ["be", "bg", "bs", "cs", "de", "en", "es", "fr", "hr", "it", "mk", "nb", "nl", "ro", "ru", "sk", "sl", "sr", "uk"]
+# added 261118, da sv 261211). Not isv: its glosses need the dictionary team's consent.
+LANGS = ["be", "bg", "bs", "cs", "da", "de", "en", "es", "fr", "hr", "it", "mk", "nb", "nl", "ro", "ru", "sk", "sl", "sr", "sv", "uk"]
+# Languages added later ride along: they never change which sense of a Polish
+# entry is taken, which entries are kept or their order, so adding one leaves
+# every other column as it was (261211: da and sv moved ~600 translations of
+# other languages - `pić` lost es `beber` - by tipping the sense count).
+ADDED = {"da", "sv"}
+
+
+def core(tr):
+    return sum(1 for l in tr if l not in ADDED)
+
+
 PL_MAX_ENTRIES = 15000
 # A form listed under more entries than this is an auxiliary, not a form of each.
 SHARED_MAX = 8
@@ -109,7 +120,9 @@ def one_sense(translations, langs):
         by_sense[s].setdefault(tl, unstress(tl, tw.split(",")[0].strip()))
     if not by_sense:
         return "", {}
-    best = max(order, key=lambda s: (len(by_sense[s]), -order.index(s)))
+    best = max(order, key=lambda s: (core(by_sense[s]), -order.index(s)))
+    if not core(by_sense[best]):
+        return "", {}
     return best, by_sense[best]
 
 
@@ -222,7 +235,7 @@ def main():
                 # Filling a missing language from the other direction (below)
                 # cannot tell which sense it fills; it is safe only for an
                 # entry with one sense or no translation table at all.
-                (ambiguous if len(d.get("senses", [])) > 1 and tr else plain).add(len(trans))
+                (ambiguous if len(d.get("senses", [])) > 1 and core(tr) else plain).add(len(trans))
                 trans.append(([k.lower() for k in keys], tr))
                 # A Polish FORM page (`mam`: "1. os. lp od: mieć", `mną`: "... zaimka
                 # osobowego ja") names the lemmas the form belongs to.
@@ -275,13 +288,13 @@ def main():
     # (An entry whose headword other entries share was also kept out, 261210;
     # owner 261210 took that back: it cost 8 % of the translations, `tom` bg/cs
     # among them, and the abbreviation shadows go by their own filter.)
-    tabled = {keys[0] for keys, tr in trans if tr}
+    tabled = {keys[0] for keys, tr in trans if core(tr)}
     heads = {}
     for keys, _ in trans:
         if keys:
             heads[keys[0]] = heads.get(keys[0], 0) + 1
     for i, (keys, tr) in enumerate(trans):
-        if keys and not tr and keys[0] in tabled:
+        if keys and not core(tr) and keys[0] in tabled:
             ambiguous.add(i)
     trans = drop_shared(trans, True)
     # A form whose own page says whose form it is goes to that entry only:
@@ -333,7 +346,7 @@ def main():
                 break
             if l not in tr and keys and keys[0] in rev[l]:
                 tr[l] = rev[l][keys[0]]
-        if tr:
+        if core(tr):
             filled.append((keys, tr))
     trans = filled
     # One line per ENTRY: its forms, a tab, the gloss. A form listed under two
@@ -386,9 +399,9 @@ def main():
     for keys, tr in trans:
         for k in keys[1:]:
             if k != keys[0]:
-                parent[k] = max(parent.get(k, 0), len(tr))
+                parent[k] = max(parent.get(k, 0), core(tr))
     trans = [(keys, tr) for keys, tr in trans
-             if not (keys[0] in parent and len(tr) <= 3 and parent[keys[0]] > 2 * len(tr))]
+             if not (keys[0] in parent and core(tr) <= 3 and parent[keys[0]] > 2 * core(tr))]
     # A word with an entry of its own is looked up there, not under another
     # entry that lists it as a form: `pole` under the rare `poła` (`Schoß`),
     # `wino` under `wina`, `droga` under `drogi` (2026-11-16).
@@ -396,15 +409,15 @@ def main():
     # beside the thin adjective, `ryby` with `ryba` beside the zodiac sign.
     own = {}
     for keys, tr in trans:
-        own[keys[0]] = max(own.get(keys[0], 0), len(tr))
-    trans = [([keys[0]] + [k for k in keys[1:] if 2 * own.get(k, 0) < len(tr)], tr)
+        own[keys[0]] = max(own.get(keys[0], 0), core(tr))
+    trans = [([keys[0]] + [k for k in keys[1:] if 2 * own.get(k, 0) < core(tr)], tr)
              for keys, tr in trans]
     kept = []
     for keys, tr in trans:
         best = min((rank[k] for k in keys if k in rank), default=None)
         if best is not None:
             kept.append((best, keys, tr))
-    kept.sort(key=lambda t: (t[0], -len(t[2])))   # a tie goes to the richer entry
+    kept.sort(key=lambda t: (t[0], -core(t[2])))   # a tie goes to the richer entry
     kept = kept[:PL_MAX_ENTRIES]
     with open(os.path.join(OUT, "gloss_pl.tsv"), "w", encoding="utf-8", newline="\n") as f:
         for _, keys, tr in kept:
