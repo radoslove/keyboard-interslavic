@@ -47,6 +47,11 @@ PAIRS = [
     # list built from OpenSubtitles; the gap alone does not prove a leak there
     # (homographs, loanwords), so these pairs only feed the review queue.
     ("nl", "en"), ("fr", "en"), ("it", "en"), ("es", "en"), ("de", "en"),
+    # Remaining neighbours (261211): Polish, Romance, Dutch/German.
+    ("pl", "cs"), ("pl", "sk"),
+    ("es", "it"), ("es", "fr"), ("es", "ro"), ("it", "es"), ("it", "fr"), ("it", "ro"),
+    ("fr", "es"), ("fr", "it"), ("fr", "ro"), ("ro", "it"), ("ro", "es"), ("ro", "fr"),
+    ("nl", "de"), ("de", "nl"),
 ]
 # Frequency units (0-255) by which B must beat A. Calibrated 261118 on the
 # five known leaks from the slawista sample (--check).
@@ -69,6 +74,10 @@ KNOWN_LEAKS = [
     ("nl", "en", "without"), # 61 / 187, Dutch: zonder
     ("fr", "en", "have"),    # 100 / 228, not French
     ("it", "en", "know"),    # 98 / 225, not Italian
+    ("es", "fr", "elle"),    # 64 / 178, Spanish: ella
+    ("it", "es", "para"),    # 67 / 188, Italian: per
+    ("ro", "fr", "bonjour"), # 63 / 153, Romanian: bună ziua
+    ("nl", "de", "wollen"),  # 60 / 195, Dutch: willen
 ]
 
 SR_LAT2CYR = [
@@ -217,7 +226,8 @@ def main():
         # "finds" the leaks. Shared function words must NOT be flagged.
         for a, b, key in [("sk", "cs", "alebo"), ("hr", "sr", "nešto"),
                          ("da", "sv", "hund"), ("sv", "da", "telefon"),
-                         ("nl", "en", "dollar"), ("fr", "en", "comment")]:
+                         ("nl", "en", "dollar"), ("fr", "en", "comment"),
+                         ("es", "it", "idea"), ("ro", "it", "idee")]:
             hit = any(r[1] == key for r in found[(a, b)])
             print(f"{'OK  ' if not hit else 'FLAG'} {a}<-{b} {key} (must not be flagged)")
             bad += hit

@@ -816,7 +816,7 @@ word=appuntamento,f=133
 word=chiami,f=133
 word=vecchia,f=133
 word=detective,f=133
-word=pero,f=133
+word=pero,f=26
 word=metti,f=133
 word=grado,f=133
 word=vanno,f=133
@@ -4510,7 +4510,7 @@ word=funzionerà,f=105
 word=vola,f=105
 word=luoghi,f=105
 word=verdi,f=105
-word=ella,f=105
+word=ella,f=26
 word=guardano,f=105
 word=somma,f=105
 word=osi,f=105
@@ -6804,7 +6804,7 @@ word=zucca,f=96
 word=carrello,f=96
 word=scuro,f=96
 word=esibizione,f=96
-word=mais,f=96
+word=mais,f=26
 word=investire,f=96
 word=continueremo,f=96
 word=strip,f=96
@@ -9788,7 +9788,7 @@ word=irresponsabile,f=86
 word=ignoranza,f=86
 word=disperati,f=86
 word=fornitore,f=86
-word=alma,f=86
+word=alma,f=26
 word=shampoo,f=86
 word=inciso,f=86
 word=ricordava,f=86
@@ -11949,7 +11949,7 @@ word=getti,f=79
 word=tonnellata,f=79
 word=defunta,f=79
 word=lise,f=79
-word=elle,f=79
+word=elle,f=26
 word=fanatico,f=79
 word=vissuta,f=79
 word=vedevamo,f=79
@@ -11987,7 +11987,7 @@ word=caricatore,f=79
 word=pedina,f=79
 word=flauto,f=79
 word=infedele,f=79
-word=ciel,f=79
+word=ciel,f=26
 word=osservatore,f=79
 word=saltano,f=79
 word=gradevole,f=79
@@ -12841,7 +12841,7 @@ word=tenervi,f=77
 word=finiva,f=77
 word=masse,f=77
 word=contaminato,f=77
-word=creo,f=77
+word=creo,f=26
 word=installare,f=77
 word=annullamento,f=77
 word=recensioni,f=77
@@ -13348,7 +13348,7 @@ word=lavorassi,f=75
 word=breccia,f=75
 word=tollerare,f=75
 word=restava,f=75
-word=merde,f=75
+word=merde,f=26
 word=tau,f=75
 word=matrice,f=75
 word=infezioni,f=75
@@ -15153,7 +15153,7 @@ word=finirebbe,f=70
 word=sentivamo,f=70
 word=avvisati,f=70
 word=sedotto,f=70
-word=barato,f=70
+word=barato,f=26
 word=lavorativa,f=70
 word=unirci,f=70
 word=evidenti,f=70
@@ -15363,7 +15363,7 @@ word=occupatene,f=69
 word=sonniferi,f=69
 word=calzoni,f=69
 word=letame,f=69
-word=loco,f=69
+word=loco,f=26
 word=dovervi,f=69
 word=clandestina,f=69
 word=metanfetamine,f=69
@@ -15539,7 +15539,7 @@ word=malaria,f=68
 word=sacerdoti,f=68
 word=umidità,f=68
 word=incluse,f=68
-word=acero,f=68
+word=acero,f=26
 word=immaturo,f=68
 word=gruppetto,f=68
 word=pio,f=68

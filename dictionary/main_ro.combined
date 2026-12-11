@@ -6041,7 +6041,7 @@ word=Rex,f=99
 word=fețele,f=99
 word=Georgia,f=99
 word=subțire,f=99
-word=favor,f=99
+word=favor,f=26
 word=vase,f=99
 word=porter,f=99
 word=demn,f=99
@@ -7613,7 +7613,7 @@ word=introdus,f=93
 word=întinde-te,f=93
 word=terapia,f=93
 word=forțe,f=93
-word=para,f=93
+word=para,f=26
 word=datorita,f=93
 word=fulger,f=93
 word=întunericului,f=93
@@ -7625,7 +7625,7 @@ word=artificii,f=93
 word=Rio,f=93
 word=festivalul,f=93
 word=plimbi,f=93
-word=come,f=93
+word=come,f=26
 word=curul,f=93
 word=amiralul,f=93
 word=resturi,f=93
@@ -8498,7 +8498,6 @@ word=calificat,f=90
 word=google,f=90
 word=ferește,f=90
 word=meniul,f=90
-word=manca,f=90
 word=balcon,f=90
 word=global,f=90
 word=capră,f=90
@@ -10568,7 +10567,7 @@ word=spectacolului,f=83
 word=ăla-i,f=83
 word=complot,f=83
 word=chineză,f=83
-word=ancora,f=83
+word=ancora,f=26
 word=aprinse,f=83
 word=gat,f=83
 word=aruncate,f=83
@@ -11733,7 +11732,7 @@ word=disperate,f=79
 word=căruța,f=79
 word=frânge,f=79
 word=trădători,f=79
-word=idea,f=79
+word=idea,f=26
 word=coroană,f=79
 word=pictez,f=79
 word=Odin,f=79
@@ -12836,7 +12835,6 @@ word=indiană,f=76
 word=avantajele,f=76
 word=aranjamente,f=76
 word=autorităților,f=76
-word=seul,f=76
 word=Titus,f=76
 word=capela,f=76
 word=ironie,f=76
@@ -14948,7 +14946,7 @@ word=Alfonso,f=70
 word=amenințată,f=70
 word=binecuvântați,f=70
 word=testeze,f=70
-word=chico,f=70
+word=chico,f=26
 word=medalion,f=70
 word=înotăm,f=70
 word=terminase,f=70
@@ -16251,7 +16249,7 @@ word=urata,f=66
 word=încheieturile,f=66
 word=plasează,f=66
 word=ludovic,f=66
-word=sera,f=66
+word=sera,f=26
 word=avertizăm,f=66
 word=retrageți,f=66
 word=vorbeați,f=66
@@ -16692,7 +16690,7 @@ word=organică,f=64
 word=acadea,f=64
 word=răzbunător,f=64
 word=reaminti,f=64
-word=paso,f=64
+word=paso,f=26
 word=reflectoarelor,f=64
 word=încercările,f=64
 word=însoțească,f=64
@@ -16748,7 +16746,7 @@ word=descărca,f=64
 word=stabile,f=64
 word=îmbeți,f=64
 word=menționa,f=64
-word=trace,f=64
+word=trace,f=26
 word=stripteuză,f=64
 word=maturitate,f=64
 word=măsoară,f=64
@@ -17321,7 +17319,6 @@ word=superstar,f=63
 word=da-le,f=63
 word=tratarea,f=63
 word=vițel,f=63
-word=bonjour,f=63
 word=consulatul,f=63
 word=concentrează,f=63
 word=moravuri,f=63
@@ -18276,7 +18273,7 @@ word=brutărie,f=60
 word=carcasa,f=60
 word=perlele,f=60
 word=arderea,f=60
-word=romano,f=60
+word=romano,f=26
 word=Wales,f=60
 word=distrasă,f=60
 word=puți,f=60
@@ -18525,7 +18522,7 @@ word=iubiri,f=60
 word=divorța,f=60
 word=pepeni,f=60
 word=azot,f=60
-word=travers,f=60
+word=travers,f=26
 word=informată,f=60
 word=clipit,f=60
 word=travestit,f=60
