@@ -41,6 +41,10 @@ keystore.properties
 !/dictionary/sources_es/README.md
 /dictionary/sources_fr/*
 !/dictionary/sources_fr/README.md
+/dictionary/sources_da/*
+!/dictionary/sources_da/README.md
+/dictionary/sources_sv/*
+!/dictionary/sources_sv/README.md
 /dictionary/sources_nl/*
 !/dictionary/sources_nl/README.md
 /dictionary/sources_ro/*

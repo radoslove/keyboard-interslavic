@@ -189,7 +189,7 @@ internal object Speak {
     private val LOCALES = mapOf(
         "th" to "th-TH", "pl" to "pl-PL", "en" to "en-GB", "de" to "de-DE", "es" to "es-ES", "fr" to "fr-FR",
         "it" to "it-IT", "nl" to "nl-NL", "ro" to "ro-RO", "cs" to "cs-CZ", "sk" to "sk-SK", "hr" to "hr-HR",
-        "ru" to "ru-RU", "uk" to "uk-UA", "bg" to "bg-BG", "nb" to "nb-NO", "sl" to "sl-SI",
+        "ru" to "ru-RU", "uk" to "uk-UA", "bg" to "bg-BG", "nb" to "nb-NO", "sl" to "sl-SI", "da" to "da-DK", "sv" to "sv-SE",
     )
 
     private val attrs = AudioAttributes.Builder()

@@ -59,6 +59,9 @@ FLOORS = {
     "nl": 81.4,
     # Romanian, 2026-11-17 (Android 3.10.28): QWERTY, linear frequency, `ș ț` comma.
     "ro": 81.6,
+    # Danish and Swedish, 2026-12-11 (Android 3.12): national rows of 11, linear
+    # frequency (log: da 76.1, sv 76.0), names, hunspell sieve.
+    "da": 81.3, "sv": 82.7,
 }
 # Languages measured with the settings the phone uses for them.
 SEED_ENV = {"de": {"SWIPE_ROWS": "qwertz", "SWIPE_LINEAR": "isc,nb,en,pl,cs,de"},
@@ -66,7 +69,9 @@ SEED_ENV = {"de": {"SWIPE_ROWS": "qwertz", "SWIPE_LINEAR": "isc,nb,en,pl,cs,de"}
             "es": {"SWIPE_LINEAR": "isc,nb,en,pl,cs,de,it,es"},
             "fr": {"SWIPE_ROWS": "azerty", "SWIPE_LINEAR": "isc,nb,en,pl,cs,de,it,es,fr"},
             "nl": {"SWIPE_LINEAR": "isc,nb,en,pl,cs,de,it,es,fr,nl"},
-            "ro": {"SWIPE_LINEAR": "isc,nb,en,pl,cs,de,it,es,fr,nl,ro"}}
+            "ro": {"SWIPE_LINEAR": "isc,nb,en,pl,cs,de,it,es,fr,nl,ro"},
+            "da": {"SWIPE_LINEAR": "isc,nb,en,pl,cs,de,it,es,fr,nl,ro,da"},
+            "sv": {"SWIPE_LINEAR": "isc,nb,en,pl,cs,de,it,es,fr,nl,ro,sv"}}
 FLOOR_MARGIN = 4.0
 
 

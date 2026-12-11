@@ -46,7 +46,7 @@ import kotlin.math.sqrt
 @SuppressLint("ViewConstructor", "SetTextI18n", "ClickableViewAccessibility")
 /** Languages whose glide strip does NOT add the winner's other endings: they
  *  inflect little, and `Haus` -> `Haut`, `Haupt` would only be noise. */
-private val NO_ENDING_ROW = setOf(Lang.DE, Lang.EN, Lang.NB, Lang.ISC)
+private val NO_ENDING_ROW = setOf(Lang.DE, Lang.EN, Lang.NB, Lang.ISC, Lang.DA, Lang.SV)
 
 /** German words after which a glide's case twin is the NOUN (`das Leben`). */
 private val DE_BEFORE_NOUN = setOf(
@@ -223,7 +223,7 @@ class KeyboardView(
     /** Norwegian compounds are long (`søtningsstoff`) and take longer to read,
      *  so a letter typed after a Norwegian glide extends it for longer (isc 0.1.3). */
     private val SWIPE_WIPE_WINDOW_MS: Long
-        get() = if (Lang.current(context) in setOf(Lang.NB, Lang.ISC)) 2500L else 1200L
+        get() = if (Lang.current(context) in setOf(Lang.NB, Lang.ISC, Lang.DA, Lang.SV)) 2500L else 1200L
     /** How long after a glide a letter may still complete a MORE frequent word. */
     private val LATE_EXTEND_MS = 8000L
     /** What the last whole-word wipe took out; read by a held backspace. */
@@ -687,6 +687,8 @@ class KeyboardView(
         try { context.packageManager.getApplicationIcon(context.packageName) } catch (_: Throwable) { null }
     }
     private var popupLeft = 0f
+    /** The finger ran past the end of a letter strip ([movePopup]). */
+    private var popupOut = false
     private var popupTop = 0f
     private var popupBottom = 0f
     private var popupCell = 0f
@@ -712,6 +714,7 @@ class KeyboardView(
                           mayOverhang: Boolean = false, raw: Boolean = false,
                           stripOnly: Boolean = false) {
         popupRaw = raw
+        popupOut = false
         val row = tv.parent as? android.view.View ?: return
         hideKeyPreview()
         val keyLeft = (row.left + tv.left).toFloat()
@@ -788,10 +791,18 @@ class KeyboardView(
      *  key, along the row, off to the side - does nothing (owner 261129:
      *  "it stays at the bottom, I let go, and something from the top jumps
      *  in anyway"). Letter strips keep picking the nearest item. */
-    private fun movePopup(tv: TextView, x: Float, y: Float? = null) {
+    private fun movePopup(tv: TextView, x: Float, y: Float? = null, letter: Boolean = false) {
         val row = tv.parent as? android.view.View ?: return
         val kx = row.left + tv.left + x
         var i = popupIndex(kx)
+        // A letter strip: a finger that runs past either end by half a cell
+        // picks nothing - it is a glide that started with a rest on the key
+        // (owner 261211, variant 1: `skal` after a hold on `s`).
+        if (letter) {
+            popupOut = kx < popupLeft - popupCell / 2f ||
+                kx > popupLeft + popupCell * popupOrder.size + popupCell / 2f
+            if (popupOut) i = -1
+        }
         if (y != null) {
             val ky = row.top + tv.top + y
             val w = popupCell * popupOrder.size
@@ -1530,7 +1541,7 @@ class KeyboardView(
         val on = Lang.enabled(context)
         // Alphabetically by the code shown, Interslavic among the rest
         // (iOS, 261202), so a language is easy to find; only the panel is
-        // sorted - the space bar and 🌐 keep Lang.ALL order.
+        // sorted - and since 261211 the space bar and 🌐 go round in the same order.
         val langItems: List<Triple<String, Boolean, () -> Unit>> =
             Lang.ALL.sorted().map { code ->
                 Triple<String, Boolean, () -> Unit>(code, code in on, {
@@ -1959,8 +1970,11 @@ class KeyboardView(
                         }
                         listed -> if (pick != null && pick != now) switchLanguage(pick)
                         abs(dx) >= dp(30) && on.size > 1 -> {
-                            val i = on.indexOf(now).coerceAtLeast(0)
-                            switchLanguage(on[(i + if (dx > 0) 1 else on.size - 1) % on.size])
+                            // Alphabetically by code, like the list on the
+                            // hold and the panel (owner 261211).
+                            val order = on.sorted()
+                            val i = order.indexOf(now).coerceAtLeast(0)
+                            switchLanguage(order[(i + if (dx > 0) 1 else order.size - 1) % order.size])
                         }
                         else -> commit(" ")
                     }
@@ -2181,7 +2195,7 @@ class KeyboardView(
                 }
                 MotionEvent.ACTION_MOVE -> {
                     holdPoint(e)
-                    if (popupItems != null) { movePopup(tv, e.x); return@setOnTouchListener true }
+                    if (popupItems != null) { movePopup(tv, e.x, letter = true); return@setOnTouchListener true }
                     if (abs(e.x - downX) > touchSlop || abs(e.y - downY) > touchSlop) {
                         flickHandler.removeCallbacks(longPress)
                         hideKeyPreview()          // becoming a flick/glide, not a tap
@@ -2196,7 +2210,17 @@ class KeyboardView(
                     if (popupItems == null && !handled) hideKeyPreviewSoon() else hideKeyPreview()
                     holdPoint(e)
                     val stripWasUp = popupItems != null
+                    val out = stripWasUp && popupOut
+                    popupOut = false
                     val chosen = closePopup()
+                    if (out && chosen == null && holdPts.size >= 9 &&
+                        trailLength(ArrayList(holdPts)) > keyWidth(computeCenters()) * 2f) {
+                        // Variant 1 (owner 261211): past the strip's end and
+                        // over two keys away - the whole path from the touch
+                        // down goes to the decoder as a glide.
+                        decodeSwipe(ArrayList(holdPts))
+                        return@setOnTouchListener true
+                    }
                     if (stripWasUp) logHoldTravel(ArrayList(holdPts), chosen)
                     chosen?.let { item ->
                         val t = Titlo.split(item)
@@ -3521,6 +3545,10 @@ class KeyboardView(
     }
 
     private fun clearSlots() {
+        // New words start at the left edge. The strip kept the scroll of the
+        // last pick, so after a word taken from the far end the next words
+        // sat off-screen to the LEFT and the strip looked empty (owner 261211).
+        stripScroller?.scrollTo(0, 0)
         for (i in suggestionViews.indices) {
             slotWord[i] = null
             slotIsSave[i] = false
@@ -3706,7 +3734,12 @@ class KeyboardView(
         var maxDy = 0f
         var i = 0
         while (i + 1 < pts.size) { maxDy = maxOf(maxDy, abs(pts[i + 1] - pts[1])); i += 3 }
-        if (trailLength(pts) > kw * MIN_GLIDE_KEYS && maxDy > kw * 0.6f) {
+        // Or sideways over more than two keys (261211): `skal` runs along one
+        // row, so a hold on `s` followed by s-k-a-l never left the row and
+        // fell under the vertical test - a gesture that typed nothing and left
+        // no line. A pick along the strip may land here too; `chosen` tells.
+        val len = trailLength(pts)
+        if (len > kw * MIN_GLIDE_KEYS && (maxDy > kw * 0.6f || len > kw * 2f)) {
             GestureLog.committed(pts, centers, emptyList(), chosen ?: "", -1,
                 Lang.current(context), Script.mode(context).name.lowercase())
             GestureLog.resolve("dropped_hold", chosen)
@@ -4108,6 +4141,9 @@ class KeyboardView(
 
     private fun showPreview(words: List<String>) {
         previewWords = words
+        // A glide's live words from the left edge too (see [clearSlots]); not
+        // while the finger is on a chip, which would slide it away.
+        if (stripPick < 0) stripScroller?.let { if (it.scrollX != 0) it.scrollTo(0, 0) }
         for (i in suggestionViews.indices) {
             // Cased the way it will actually be inserted. Showing the decoder's
             // raw lowercase here is a lie about the outcome, and it is the half

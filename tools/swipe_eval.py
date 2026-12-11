@@ -103,6 +103,12 @@ FR = LANG == "fr"
 AZERTY = os.environ.get("SWIPE_ROWS", "qwerty") == "azerty"
 if FR and AZERTY:
     LATIN_ROWS = ["azertyuiop", "qsdfghjklm", "wxcvbn"]
+# Danish and Swedish (2026-12-11): the national rows of 11 (Layout.daRows /
+# svRows) - `å` ends the top row, `æ ø` (da) or `ö ä` (sv) the middle one.
+if LANG == "da":
+    LATIN_ROWS = ["qwertyuiopå", "asdfghjklæø", "zxcvbnm"]
+elif LANG == "sv":
+    LATIN_ROWS = ["qwertyuiopå", "asdfghjklöä", "zxcvbnm"]
 DIGRAPH_KEYS = SCRIPT != "latin"
 # Serbian Cyrillic (JUS I.K1.003, added 2026-11-10) differs from the Interslavic
 # one in both directions: the national layout is QWERTZ, and `џ` is a LETTER
@@ -193,8 +199,10 @@ for _src, _dst in [("čć", "c"), ("šś", "s"), ("žżź", "z"), ("ěęéèê",
                    ("ť", "t"), ("ďđ", "d"),
                    # Norwegian holds ä ö on its own æ ø keys; everywhere else
                    # (Slovak `ä`) they sit on a and o, as in Dictionary.foldBase.
-                   ("ä", "æ" if LANG in ("nb", "isc") else "a"),
-                   ("ö", "ø" if LANG in ("nb", "isc") else "o"),
+                   ("ä", "æ" if LANG in ("nb", "isc", "da") else "ä" if LANG == "sv" else "a"),
+                   ("ö", "ø" if LANG in ("nb", "isc", "da") else "ö" if LANG == "sv" else "o"),
+                   # Swedish holds the Danish/Norwegian æ ø on its ä ö keys.
+                   ("ø", "ö" if LANG == "sv" else "ø"),
                    # Macedonian's internal Latin (tools/build_mk_wordlist.py):
                    # one character per Cyrillic letter, folded onto the key it
                    # is drawn on - `ǉ ǌ ǆ` are the `q w x` keys themselves,
@@ -215,7 +223,8 @@ for _src, _dst in [("čć", "c"), ("šś", "s"), ("žżź", "z"), ("ěęéèê",
                    ("ç", "c"), ("â", "a"), ("ÿ", "y"), ("œ", "o"),
                    # Romanian ă ș ț (and the cedilla ş ţ). Mirrors foldBase.
                    ("ă", "a"), ("șş", "s"), ("țţ", "t")] + (
-                      [] if LANG in ("nb", "isc") else [("æ", "a")]):
+                      [] if LANG in ("nb", "isc", "da") else [("æ", "ä")] if LANG == "sv"
+                      else [("æ", "a")]):
     for _ch in _src:
         _FOLD[_ch] = _dst
 # The Ukrainian apostrophe is written but never drawn: it folds to nothing.
@@ -238,7 +247,7 @@ if JCUKEN:
 
 
 def fold(ch):
-    if LANG in ("de", "fr", "nl", "ro"):
+    if LANG in ("de", "fr", "nl", "ro", "da", "sv"):
         ch = ch.lower()       # German nouns are capitalised in the list (`Haus`)
     return _FOLD.get(ch, ch)
 

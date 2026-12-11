@@ -174,6 +174,8 @@ object Alphabets {
         Lang.SR to "a b c č ć d dž đ e f g h i j k l lj m n nj o p r s š t u v z ž",
         Lang.EN to "a b c d e f g h i j k l m n o p q r s t u v w x y z",
         Lang.NB to "a b c d e f g h i j k l m n o p q r s t u v w x y z æ ø å",
+        Lang.DA to "a b c d e f g h i j k l m n o p q r s t u v w x y z æ ø å",
+        Lang.SV to "a b c d e f g h i j k l m n o p q r s t u v w x y z å ä ö",
         Lang.DE to "a ä b c d e f g h i j k l m n o ö p q r s ß t u ü v w x y z",
         Lang.ES to "a b c d e f g h i j k l m n ñ o p q r s t u v w x y z",
         Lang.IT to "a b c d e f g h i l m n o p q r s t u v z",

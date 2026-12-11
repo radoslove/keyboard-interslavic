@@ -25,7 +25,17 @@ and the polite `Sie` were missing. The Leipzig corpora keep the case, so:
      above) and they occur at least [LEIPZIG_MIN] times, ranked BELOW every
      subtitle word (f 1..[NEW_TOP]), at most [LEIPZIG_MAX_NEW] of them.
 
-Usage:  python tools/build_freq_wordlist.py nb|en|de
+Danish (da) and Swedish (sv), 2026-12-11: the nb recipe (tools/build_nb_wordlist.py)
+inside this script. FrequencyWords `da_50k` / `sv_50k`, sieved by hunspell da_DK /
+sv_SE (LibreOffice dictionaries, read with spylls, LOOKUP only - see
+dictionary/sources_da|sv/README.md): accepted lowercase -> kept; accepted only
+with a capital -> a proper name, kept capitalised (`København`, `Sverige`), as
+the skill asks for every new language; neither -> out. The genitive -s is
+accepted on a stem hunspell knows (as in nb). Subtitle-file markup (`font`,
+`span`, `quot`...) keeps the lowest weight, as in the other lists (verdicts
+261211). `--no-hunspell` builds from the frequency list alone.
+
+Usage:  python tools/build_freq_wordlist.py nb|en|de|da|sv [--no-hunspell]
 """
 import csv
 import math
@@ -243,5 +253,93 @@ def main(lang):
     print(f"{out}: {len(freq):,} words ({len(bad):,} forms on the reject list)")
 
 
+# --- Danish and Swedish (2026-12-11) ---------------------------------------
+NORDIC = {
+    # lang: (frequency list, hunspell base, letters, one-letter words, name)
+    "da": ("sources_da/da_50k.txt", "sources_da/da_DK", "abcdefghijklmnopqrstuvwxyzæøåéèêóòôàäöü",
+           {"i", "å", "ø"}, "Dansk"),
+    "sv": ("sources_sv/sv_50k.txt", "sources_sv/sv_SE", "abcdefghijklmnopqrstuvwxyzåäöéèêàüæø",
+           {"i", "å", "ö"}, "Svenska"),
+}
+# Tokens of subtitle-file markup (`<font face=...>`, `&quot;`, `.com`): none
+# is an everyday Danish or Swedish word, so they keep the lowest weight the
+# verdict overlay gives them in the other lists (`demote 26`, owner 261211).
+MARKUP = {"font", "face", "style", "color", "span", "br", "lt", "gt", "quot", "com"}
+MARKUP_F = 26
+NAME_F_CUT = 3000        # English subtitle lines: `The`, `New` are not Danish names
+
+
+def english_top():
+    out = set()
+    with open(os.path.join(DICT, "main_en.combined"), encoding="utf-8") as f:
+        for line in f:
+            m = re.search(r"word=([^,]+),", line)
+            if m:
+                out.add(m.group(1))
+                if len(out) >= NAME_F_CUT:
+                    break
+    return out
+
+
+def main_nordic(lang, use_hunspell=True):
+    src, hun_base, letters, one, name = NORDIC[lang]
+    letters = set(letters)
+    look = None
+    if use_hunspell:
+        from spylls.hunspell import Dictionary
+        d = Dictionary.from_files(os.path.join(DICT, hun_base))
+
+        def look(w):
+            try:
+                return d.lookup(w)
+            except Exception:
+                return False
+    english = english_top()
+    counts, order = {}, []
+    out_unknown = out_other = names = 0
+    with open(os.path.join(DICT, src), encoding="utf-8") as f:
+        for line in f:
+            p = line.split()
+            if len(p) != 2:
+                continue
+            w, n = p[0].lower(), int(p[1])
+            if not set(w) <= letters or (len(w) == 1 and w not in one):
+                out_other += 1
+                continue
+            form = w
+            if look is not None:
+                genitive = w.endswith("s") and len(w) > 3 and look(w[:-1])
+                if not look(w) and not genitive:
+                    cap = w[:1].upper() + w[1:]
+                    if len(w) > 2 and w not in english and look(cap):
+                        form = cap
+                        names += 1
+                    else:
+                        out_unknown += 1
+                        continue
+            if form not in counts:
+                order.append(form)
+            counts[form] = max(counts.get(form, 0), n)
+    top = math.log(counts[order[0]])
+    path = os.path.join(DICT, f"main_{lang}.combined")
+    rows = []
+    for form in order:
+        fv = MARKUP_F if form.lower() in MARKUP else max(1, min(255, round(255 * math.log(counts[form]) / top)))
+        rows.append((form, fv))
+    rows.sort(key=lambda t: -t[1])      # stable: the list's own order inside one f
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        src_note = f"FrequencyWords CC BY-SA 4.0{' + hunspell ' + os.path.basename(hun_base) if use_hunspell else ''}"
+        f.write(f"dictionary=main:{lang},locale={lang},description={name} ({src_note}),"
+                f"date={int(time.time())},version=56\n")
+        for form, fv in rows:
+            f.write(f" word={form},f={fv}\n")
+    print(f"{path}: {len(rows):,} forms, {names:,} proper names; out: "
+          f"{out_unknown:,} hunspell does not know, {out_other:,} other letters / stray letters"
+          f"{'' if use_hunspell else ' (hunspell OFF)'}")
+
+
 if __name__ == "__main__":
-    main(sys.argv[1])
+    if sys.argv[1] in NORDIC:
+        main_nordic(sys.argv[1], use_hunspell="--no-hunspell" not in sys.argv)
+    else:
+        main(sys.argv[1])

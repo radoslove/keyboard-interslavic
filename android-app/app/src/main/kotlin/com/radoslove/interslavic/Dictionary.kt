@@ -449,14 +449,20 @@ object Dictionary {
         'ç' -> 'c'; 'â' -> 'a'; 'ÿ' -> 'y'; 'œ' -> 'o'
         // Romanian: ă on a, ș ț on s t (and the old cedilla ş ţ with them).
         'ă' -> 'a'; 'ș', 'ş' -> 's'; 'ț', 'ţ' -> 't'
-        'æ' -> if (current == Lang.NB || current == Lang.ISC) 'æ' else 'a'
+        // Danish keeps æ ø as keys like Norwegian; Swedish holds them on ä ö.
+        'æ' -> if (current == Lang.NB || current == Lang.ISC || current == Lang.DA) 'æ'
+            else if (current == Lang.SV) 'ä' else 'a'
+        'ø' -> if (current == Lang.SV) 'ö' else c
         // Norwegian: ä and ö are held on æ and ø, which are keys of their own.
         // Everywhere else (Slovak `ä`) they sit on a and o - folding Slovak `ä`
         // onto a key the keyboard does not have took every such word out of the
         // glide.
         // German: `ä` and `ö` are keys of their own.
-        'ä' -> if (current == Lang.NB || current == Lang.ISC) 'æ' else if (current == Lang.DE) 'ä' else 'a'
-        'ö' -> if (current == Lang.NB || current == Lang.ISC) 'ø' else if (current == Lang.DE) 'ö' else 'o'
+        // Swedish: `ä` and `ö` are keys of their own as well.
+        'ä' -> if (current == Lang.NB || current == Lang.ISC || current == Lang.DA) 'æ'
+            else if (current == Lang.DE || current == Lang.SV) 'ä' else 'a'
+        'ö' -> if (current == Lang.NB || current == Lang.ISC || current == Lang.DA) 'ø'
+            else if (current == Lang.DE || current == Lang.SV) 'ö' else 'o'
         else -> c
     }
     }
@@ -876,7 +882,7 @@ object Dictionary {
     // uniformly from 412 k forms it is a wash (61 % both ways) and on the rare
     // half it costs nothing, so the gain is real but narrow - it buys the
     // frequent words, which is what running text is made of.
-    private val LINEAR_FREQ = setOf(Lang.ISC, Lang.NB, Lang.EN, Lang.PL, Lang.CS, Lang.DE, Lang.IT, Lang.ES, Lang.FR, Lang.NL, Lang.RO)
+    private val LINEAR_FREQ = setOf(Lang.ISC, Lang.NB, Lang.EN, Lang.PL, Lang.CS, Lang.DE, Lang.IT, Lang.ES, Lang.FR, Lang.NL, Lang.RO, Lang.DA, Lang.SV)
 
     private fun freqTerm(f: Int): Double {
         val log = Math.log((f + 1).toDouble()) * FREQ_W

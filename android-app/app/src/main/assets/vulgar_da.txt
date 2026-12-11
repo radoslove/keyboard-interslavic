@@ -1,0 +1,19 @@
+# da: words the keyboard does not offer while the swearing switch is off
+# (owner 261130; off by default for a 13+ rating). One regular expression per
+# line, matched against the lowercase word AS STORED in main_da.combined.
+# Draft 261211, awaiting review by `germanista`. Measured 261211: 110 of 41813 forms.
+^fanden|^fandeme|^fandme
+^helvede(?!sild)
+^satan(?:s)?$
+^lort(?:e|en|et|ene)?$|^lorte
+^pis$|^pisse
+^kusse
+^fisse
+^pik(?:ken|ke|ker|kene)?$
+^kælling
+^luder
+^røvhul
+^knepp
+^skide
+^shit$|^fuck
+^neger$|^negre|^nigger|^perker

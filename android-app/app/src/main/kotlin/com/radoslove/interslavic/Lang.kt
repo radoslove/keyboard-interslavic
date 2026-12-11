@@ -70,11 +70,20 @@ object Lang {
      *  the subtitle sources is folded onto it). Hyphenated forms (`s-a`,
      *  `într-o`, `spune-mi`) stay whole and the glide does not draw `-`. */
     const val RO = "ro"
+    /** Danish (2026-12-11, owner): the Danish national layout - `å` at the end
+     *  of the top row, `æ ø` at the end of the middle row (Norwegian has them
+     *  the other way round, `ø æ`). The other Nordic letters are held on their
+     *  analogous key (`ä` on æ, `ö` on ø), as in Norwegian. */
+    const val DA = "da"
+    /** Swedish (2026-12-11, owner): the Swedish national layout - `å` at the end
+     *  of the top row, `ö ä` at the end of the middle row. The Norwegian and
+     *  Danish `æ ø` are held on their analogous key (`æ` on ä, `ø` on ö). */
+    const val SV = "sv"
 
     /** Languages whose wordlist holds capitalised words, read case-blind by the
      *  glide and the completions: German nouns (`Haus`) and Spanish proper
      *  names (`María`, `España`), so a name is offered, not typed by hand. */
-    val CASED = setOf(DE, ES, FR, NL, RO)
+    val CASED = setOf(DE, ES, FR, NL, RO, DA, SV)
     const val CS = "cs"
     const val SK = "sk"
     const val SL = "sl"
@@ -207,7 +216,7 @@ object Lang {
 
     private fun fromLocale(code: String): String? = when (code) {
         "pl" -> PL; "cs" -> CS; "sk" -> SK; "sl" -> SL; "hr" -> HR
-        "sr" -> SR; "bs" -> BS; "mk" -> MK; "ru" -> RU; "uk" -> UK; "bg" -> BG; "be" -> BE; "de" -> DE; "it" -> IT; "es" -> ES; "fr" -> FR; "nl" -> NL; "ro" -> RO
+        "sr" -> SR; "bs" -> BS; "mk" -> MK; "ru" -> RU; "uk" -> UK; "bg" -> BG; "be" -> BE; "de" -> DE; "it" -> IT; "es" -> ES; "fr" -> FR; "nl" -> NL; "ro" -> RO; "da" -> DA; "sv" -> SV
         "nb", "no", "nn" -> NB
         "en" -> EN
         else -> null
@@ -224,7 +233,7 @@ object Lang {
 
     /** The ticked language after (or, [back], before) the current one, round the list. */
     fun step(context: Context, back: Boolean = false): String {
-        val on = enabled(context)
+        val on = enabled(context).sorted()   // alphabetically, as on the space bar (owner 261211)
         val i = on.indexOf(current(context)).coerceAtLeast(0)
         return on[(i + if (back) on.size - 1 else 1) % on.size]
     }
@@ -255,6 +264,8 @@ object Lang {
         FR -> "Français"
         NL -> "Nederlands"
         RO -> "Română"
+        DA -> "Dansk"
+        SV -> "Svenska"
         CS -> "Čeština"
         // Added with the languages themselves (2026-11-10): without a row here
         // the space bar fell back to the app's own name, so a phone typing

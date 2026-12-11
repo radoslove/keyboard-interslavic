@@ -304,7 +304,9 @@
    "uk": "Мови клавіатури",
    "bg": "Езици на клавиатурата",
    "be": "Мовы клавіятуры",
-   "de": "Tastatursprachen"
+   "de": "Tastatursprachen",
+   "da": "Tastatursprog",
+   "sv": "Tangentbordsspråk"
   },
   "langs_now": {
    "platforms": [
@@ -365,7 +367,9 @@
    "uk": "Розкладка клавіш",
    "bg": "Подредба на клавишите",
    "be": "Раскладка клавіш",
-   "de": "Tastaturlayout"
+   "de": "Tastaturlayout",
+   "da": "Tastaturlayout",
+   "sv": "Tangentbordslayout"
   },
   "letters_head": {
    "platforms": [
@@ -982,7 +986,9 @@
    "uk": "Латиниця, кирилиця чи глаголиця",
    "bg": "Латиница, кирилица или глаголица",
    "be": "Лацінка, кірыліца ці глаголіца",
-   "de": "Lateinisch, Kyrillisch oder Glagolitisch"
+   "de": "Lateinisch, Kyrillisch oder Glagolitisch",
+   "da": "Latinsk, kyrillisk eller glagolitisk",
+   "sv": "Latinskt, kyrilliskt eller glagolitiskt"
   },
   "script_latin": {
    "platforms": [
@@ -1104,7 +1110,9 @@
    "ru": "Звук и вибрация клавиш",
    "uk": "Звук і вібрація клавіш",
    "bg": "Звук и вибрация на клавишите",
-   "be": "Гук і вібрацыя клавіш"
+   "be": "Гук і вібрацыя клавіш",
+   "da": "Tastelyd og vibration",
+   "sv": "Knappljud och vibration"
   },
   "space_body": {
    "platforms": [
@@ -1164,7 +1172,9 @@
    "ru": "Умный пробел",
    "uk": "Розумний пробіл",
    "bg": "Интелигентен интервал",
-   "be": "Разумны прабел"
+   "be": "Разумны прабел",
+   "da": "Smart mellemrum",
+   "sv": "Smart mellanslag"
   },
   "st_new": {
    "platforms": [
@@ -1544,7 +1554,9 @@
    "uk": "Тема клавіатури",
    "bg": "Тема на клавиатурата",
    "be": "Тэма клавіятуры",
-   "de": "Tastaturdesign"
+   "de": "Tastaturdesign",
+   "da": "Tastaturtema",
+   "sv": "Tangentbordstema"
   },
   "theme_light": {
    "platforms": [
@@ -1733,7 +1745,9 @@
    "uk": "Мої слова",
    "bg": "Моите думи",
    "be": "Мае словы",
-   "de": "Meine Wörter"
+   "de": "Meine Wörter",
+   "da": "Mine ord",
+   "sv": "Mina ord"
   },
   "words_none": {
    "platforms": [
@@ -1876,7 +1890,9 @@
    "uk": "Велика літера на початку речення",
    "bg": "Главна буква в началото на изречението",
    "be": "Вялікая літара ў пачатку сказа",
-   "de": "Großbuchstabe am Satzanfang"
+   "de": "Großbuchstabe am Satzanfang",
+   "da": "Stort forbogstav først i sætningen",
+   "sv": "Stor bokstav i början av meningen"
   },
   "de_nouns_sw": {
    "platforms": [
@@ -1898,7 +1914,9 @@
    "uk": "Німецька: іменники з великої літери",
    "bg": "Немски: съществителни с главна буква",
    "be": "Нямецкая: назоўнікі з вялікай літары",
-   "de": "Deutsch: Nomen großschreiben"
+   "de": "Deutsch: Nomen großschreiben",
+   "da": "Tysk: navneord med stort forbogstav",
+   "sv": "Tyska: substantiv med stor bokstav"
   },
   "tab_keyboard": {
    "platforms": [
@@ -2779,7 +2797,9 @@
    "es": "palabrotas",
    "fr": "gros mots",
    "nl": "scheldwoorden",
-   "ro": "înjurături"
+   "ro": "înjurături",
+   "da": "bandeord",
+   "sv": "svordomar"
   },
   "emails_head": {
    "platforms": [
@@ -2806,7 +2826,9 @@
    "es": "direcciones de correo",
    "fr": "adresses e-mail",
    "nl": "e-mailadressen",
-   "ro": "adrese de e-mail"
+   "ro": "adrese de e-mail",
+   "da": "e-mailadresser",
+   "sv": "e-postadresser"
   }
  }
 }

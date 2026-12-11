@@ -1,0 +1,17 @@
+# sv: words the keyboard does not offer while the swearing switch is off
+# (owner 261130; off by default for a 13+ rating). One regular expression per
+# line, matched against the lowercase word AS STORED in main_sv.combined.
+# Draft 261211, awaiting review by `germanista`. Measured 261211: 71 of 41077 forms.
+^fan$|^fanskap
+^jävl|^jävel
+^helvete
+^satan(?:s)?$
+^skit$|^skita|^skiter|^sket$|^skitstövel
+^kuk(?:en|ar|arna)?$|^kuksugare
+^fitt(?:a|an|or|orna)$
+^hor(?:a|an|or|orna)$|^horunge
+^knull
+^rövhål
+^piss$|^pissa
+^shit$|^fuck
+^neger$|^negrer|^nigger|^svartskall

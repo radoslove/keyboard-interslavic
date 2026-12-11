@@ -67,6 +67,16 @@ object Layout {
         'æ' to listOf("ä"), 'ø' to listOf("ö"), 'å' to listOf("ä", "ö"),
     )
 
+    /** Swedish: `å ä ö` have keys of their own; held, the analogous letters of
+     *  the Norwegian and Danish neighbours (`æ` on ä, `ø` on ö - owner rule
+     *  261201: a new sign under its analogous letter). Accents for loanwords
+     *  on the base letters, as in Norwegian (`idé`, `armé`, `müsli`). Danish
+     *  uses [nbOwn]: the same letters, only `æ ø` swap places on the keys. */
+    private val svOwn: Map<Char, List<String>> = mapOf(
+        'e' to listOf("é", "è", "ê"), 'o' to listOf("ó", "ò", "ô"), 'a' to listOf("à"),
+        'u' to listOf("ü"), 'ä' to listOf("æ"), 'ö' to listOf("ø"),
+    )
+
     /**
      * Czech keyboard: the háček and length marks live on LONGPRESS of their base
      * letter, exactly like the Interslavic ones - a Czech national keyboard puts
@@ -207,6 +217,21 @@ object Layout {
     private val nbRows: List<String> = listOf(
         "qwertyuiopå",
         "asdfghjkløæ",
+        "zxcvbnm",
+    )
+
+    /** Danish national layout: `å` ends the top row as in Norwegian, but the
+     *  middle row ends `æ ø` (Norwegian: `ø æ`). */
+    private val daRows: List<String> = listOf(
+        "qwertyuiopå",
+        "asdfghjklæø",
+        "zxcvbnm",
+    )
+
+    /** Swedish national layout: `å` ends the top row, `ö ä` the middle row. */
+    private val svRows: List<String> = listOf(
+        "qwertyuiopå",
+        "asdfghjklöä",
         "zxcvbnm",
     )
 
@@ -478,6 +503,8 @@ object Layout {
         lang == Lang.ES -> esRows
         lang == Lang.FR -> if (qwertz) frAzertyRows else latinRows
         lang == Lang.NB || lang == Lang.ISC -> nbRows
+        lang == Lang.DA -> daRows
+        lang == Lang.SV -> svRows
         script != Script.Mode.LATIN && lang == Lang.SR -> srCyrillicRows
         lang == Lang.MK -> mkCyrillicRows
         // Russian, Ukrainian, Bulgarian: their letters take all 26 Latin keys;
@@ -601,7 +628,8 @@ object Layout {
         Lang.BG -> bgOwn
         Lang.SLA -> slaOwn
         Lang.BE -> beOwn
-        Lang.NB, Lang.ISC -> nbOwn
+        Lang.NB, Lang.ISC, Lang.DA -> nbOwn
+        Lang.SV -> svOwn
         Lang.DE -> deOwn
         Lang.IT -> itOwn
         Lang.ES -> esOwn
@@ -656,7 +684,11 @@ object Layout {
         }
         if (!latin) return mine.map { cased(it, uppercase) }
         val extra = foreign[key].orEmpty() + if (lang == Lang.PL) isvOnPl[key].orEmpty() else emptyList()
-        return (mine + extra.filter { it !in mine }).distinct().map { cased(it, uppercase) }
+        // No `ß` in Danish or Norwegian (owner 261211): it opened under a thumb
+        // resting on `s` and was typed instead of the glide that followed.
+        val noSharpS = lang == Lang.DA || lang == Lang.NB
+        return (mine + extra.filter { it !in mine && !(noSharpS && it == "ß") })
+            .distinct().map { cased(it, uppercase) }
     }
 
     /** Letters of the old Cyrillic orthographies (owner 261201): ѣ jat, ѫ big
@@ -735,7 +767,7 @@ object KeyRows {
 
     /** Languages where the choice exists at all (ЙЦУКЕН: ru uk be, 261201). */
     fun offered(lang: String) =
-        lang != Lang.NB && lang != Lang.ISC && lang != Lang.ES &&
+        lang != Lang.NB && lang != Lang.ISC && lang != Lang.ES && lang != Lang.DA && lang != Lang.SV &&
             (lang !in Lang.SINGLE_LETTER_KEYS || Layout.jcukenOffered(lang))
 
     private const val PREFS = "isv_collector"

@@ -17,7 +17,7 @@ object App {
      *  `isc` is off this list while it is an experiment (its own app, the isc
      *  flavor, keeps it); a stored tick or current language of `isc` is simply
      *  ignored by [Lang], and its word files stay on the phone. */
-    val LANGS = listOf("isv", "pl", "nb", "en", "de", "it", "es", "fr", "nl", "ro", "cs", "sk", "sl", "hr", "sr", "bs", "mk", "ru", "uk", "bg", "be", "sla", "th")
+    val LANGS = listOf("isv", "pl", "nb", "da", "sv", "en", "de", "it", "es", "fr", "nl", "ro", "cs", "sk", "sl", "hr", "sr", "bs", "mk", "ru", "uk", "bg", "be", "sla", "th")
 
     /** The main language's name in itself, in exports. */
     const val MAIN_NAME = "Medžuslovjansky"
