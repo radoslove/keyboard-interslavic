@@ -1211,3 +1211,149 @@ pl	cs		boty	demote	26	opinia recenzenta: Polish plural of "bot" or archaic footw
 pl	sk		seba	demote	26	opinia recenzenta: Polish only slang or lowercase name "Seba"; frequency is Slovak reflexive "seba"	https://en.wiktionary.org/wiki/seba#Polish	medium
 pl	cs		pistoli	demote	26	opinia recenzenta: not standard Polish (pistolet, pistoletu), passed hunspell, wikt BRAK; frequency is Czech "pistoli"	https://en.wiktionary.org/wiki/pistoli#Polish	medium
 pl	sk		spojenie	demote	26	opinia recenzenta: Polish noun (joint, fusion), technical and rare in dialogue; frequency is Slovak "spojenie" (connection)	https://en.wiktionary.org/wiki/spojenie#Polish	medium
+da	nb		selvsagt	demote	26	opinia recenzenta: exists in Danish but less common; Danish usually: selvfølgelig	https://en.wiktionary.org/wiki/selvsagt#Danish	medium
+da	sv		polis	demote	26	opinia recenzenta: Swedish 'police'; Danish: politi; Danish 'polis' (city-state) rare	https://en.wiktionary.org/wiki/polis#Danish	medium
+da	sv		borde	demote	26	opinia recenzenta: Swedish 'should'; Danish: burde; Danish plural of bord exists	https://en.wiktionary.org/wiki/borde#Danish	medium
+da	nb		akkurat	keep		opinia recenzenta: normal Danish adverb (lige akkurat)	https://en.wiktionary.org/wiki/akkurat#Danish	medium
+da	sv		tvungen	demote	26	opinia recenzenta: Swedish predicative form; Danish predicative: tvunget	https://en.wiktionary.org/wiki/tvungen#Danish	medium
+da	sv		jaha	demote	26	opinia recenzenta: Swedish/Norwegian interjection; Danish: nå, jaså	https://en.wiktionary.org/wiki/jaha#Danish	medium
+da	nb		vennen	keep		opinia recenzenta: normal Danish definite form of ven	https://en.wiktionary.org/wiki/vennen#Danish	medium
+da	sv		hade	demote	26	opinia recenzenta: Swedish 'had'; Danish: havde; Danish verb 'hade' (hate) exists	https://en.wiktionary.org/wiki/hade#Danish	medium
+da	nb		gutten	demote	26	opinia recenzenta: Norwegian 'the boy'; Danish: drengen; Danish 'gut' colloquial	https://en.wiktionary.org/wiki/gutten#Danish	medium
+da	nb		vært	demote	26	opinia recenzenta: Norwegian 'been'; Danish: været; Danish noun 'vært' (host) exists	https://en.wiktionary.org/wiki/vært#Danish	medium
+da	nb		adjø	demote	26	opinia recenzenta: exists in Danish but dated; Danish usually: farvel	https://en.wiktionary.org/wiki/adjø#Danish	medium
+da	nb		broren	demote	26	opinia recenzenta: Norwegian 'the brother'; Danish standard: broderen	https://en.wiktionary.org/wiki/broren#Danish	medium
+da	nb		altfor	keep		opinia recenzenta: Danish norm allows altfor or alt for	https://en.wiktionary.org/wiki/altfor#Danish	medium
+da	sv		priset	demote	26	opinia recenzenta: Swedish 'the price'; Danish: prisen; Danish participle 'priset' rare	https://en.wiktionary.org/wiki/priset#Danish	medium
+da	sv		beror	demote	26	opinia recenzenta: exists in Danish (bero på); frequency from Swedish	https://en.wiktionary.org/wiki/beror#Danish	medium
+da	sv		farbror	demote	26	opinia recenzenta: exists in Danish; frequency from Swedish	https://en.wiktionary.org/wiki/farbror#Danish	medium
+da	sv		morse	demote	26	opinia recenzenta: Norwegian 'i morse'; Danish: i morges; Danish 'morse' (code) rare	https://en.wiktionary.org/wiki/morse#Danish	medium
+da	sv		kunde	keep		opinia recenzenta: normal Danish noun 'customer'	https://en.wiktionary.org/wiki/kunde#Danish	medium
+da	sv		henne	keep		opinia recenzenta: normal Danish adverb (hvor er du henne)	https://en.wiktionary.org/wiki/henne#Danish	medium
+da	sv		just	demote	26	opinia recenzenta: Swedish 'just'; Danish: lige; Danish 'just' dated	https://en.wiktionary.org/wiki/just#Danish	medium
+da	nb		høres	keep		opinia recenzenta: normal Danish passive (det høres godt ud)	https://en.wiktionary.org/wiki/høres#Danish	medium
+da	nb		stans	demote	26	opinia recenzenta: Norwegian 'stop'; Danish: stands	https://en.wiktionary.org/wiki/stans#Danish	medium
+da	nb		rømme	demote	26	opinia recenzenta: exists in Danish; frequency from Norwegian	https://en.wiktionary.org/wiki/rømme#Danish	medium
+da	nb		vanskelig	keep		opinia recenzenta: normal Danish adjective	https://en.wiktionary.org/wiki/vanskelig#Danish	medium
+da	nb		antagelig	keep		opinia recenzenta: normal Danish adverb	https://en.wiktionary.org/wiki/antagelig#Danish	medium
+da	sv		definitivt	demote	26	opinia recenzenta: exists in Danish; frequency from Swedish	https://en.wiktionary.org/wiki/definitivt#Danish	medium
+da	sv		lilla	demote	26	opinia recenzenta: Swedish 'little'; Danish: lille; Danish 'lilla' (purple) rarer	https://en.wiktionary.org/wiki/lilla#Danish	medium
+da	sv		morbror	demote	26	opinia recenzenta: exists in Danish; frequency from Swedish	https://en.wiktionary.org/wiki/morbror#Danish	medium
+da	sv		ordning	keep		opinia recenzenta: normal Danish noun	https://en.wiktionary.org/wiki/ordning#Danish	medium
+da	nb		videregående	demote	26	opinia recenzenta: exists in Danish; frequency from Norwegian school term	https://en.wiktionary.org/wiki/videregående#Danish	medium
+da	sv		armé	keep		opinia recenzenta: normal Danish noun	https://en.wiktionary.org/wiki/armé#Danish	medium
+da	nb		moren	keep		opinia recenzenta: Danish norm allows moren beside moderen	https://en.wiktionary.org/wiki/moren#Danish	medium
+da	sv		delen	keep		opinia recenzenta: normal Danish definite form	https://en.wiktionary.org/wiki/delen#Danish	medium
+da	sv		påminde	demote	26	opinia recenzenta: exists in Danish; frequency from Swedish past tense	https://en.wiktionary.org/wiki/påminde#Danish	medium
+da	sv		anledning	keep		opinia recenzenta: normal Danish noun	https://en.wiktionary.org/wiki/anledning#Danish	medium
+da	nb		lure	keep		opinia recenzenta: normal Danish verb (lure nogen)	https://en.wiktionary.org/wiki/lure#Danish	medium
+da	sv		grej	demote	26	opinia recenzenta: Swedish 'thing'; Danish: ting; Danish 'grej' (gear) rarer	https://en.wiktionary.org/wiki/grej#Danish	medium
+da	sv		relation	keep		opinia recenzenta: normal Danish noun	https://en.wiktionary.org/wiki/relation#Danish	medium
+da	nb		faren	keep		opinia recenzenta: normal Danish definite form	https://en.wiktionary.org/wiki/faren#Danish	medium
+da	nb		fælt	demote	26	opinia recenzenta: exists in Danish; frequency from Norwegian	https://en.wiktionary.org/wiki/fælt#Danish	medium
+da	nb		lurer	demote	26	opinia recenzenta: Norwegian 'wonders'; Danish: spekulerer; Danish 'lurer' exists	https://en.wiktionary.org/wiki/lurer#Danish	medium
+da	nb		meldingen	demote	26	opinia recenzenta: Norwegian 'the message'; Danish: beskeden	https://en.wiktionary.org/wiki/meldingen#Danish	medium
+da	nb		slik	demote	26	opinia recenzenta: Norwegian 'such'; Danish: sådan; Danish 'slik' (candy) exists	https://en.wiktionary.org/wiki/slik#Danish	medium
+da	sv		anledningen	keep		opinia recenzenta: normal Danish definite form	https://en.wiktionary.org/wiki/anledningen#Danish	medium
+da	sv		ordningen	keep		opinia recenzenta: normal Danish definite form	https://en.wiktionary.org/wiki/ordningen#Danish	medium
+da	nb		kult	demote	26	opinia recenzenta: Norwegian 'cool'; Danish: sejt; Danish 'kult' (cult) exists	https://en.wiktionary.org/wiki/kult#Danish	medium
+da	nb		stygt	demote	26	opinia recenzenta: exists in Danish; frequency from Norwegian	https://en.wiktionary.org/wiki/stygt#Danish	medium
+da	nb		vanskeligere	keep		opinia recenzenta: normal Danish comparative	https://en.wiktionary.org/wiki/vanskeligere#Danish	medium
+da	sv		bits	demote	26	opinia recenzenta: loan exists in Danish; frequency from Swedish	https://en.wiktionary.org/wiki/bits#Danish	medium
+da	sv		parkeringen	keep		opinia recenzenta: normal Danish definite form	https://en.wiktionary.org/wiki/parkeringen#Danish	medium
+da	nb		kvartaler	demote	26	opinia recenzenta: Norwegian 'blocks'; Danish: karréer; Danish 'quarters' rarer	https://en.wiktionary.org/wiki/kvartaler#Danish	medium
+da	nb		mate	demote	26	opinia recenzenta: Norwegian 'feed'; Danish: made	https://en.wiktionary.org/wiki/mate#Danish	medium
+da	sv		fort	keep		opinia recenzenta: normal Danish adverb and noun	https://en.wiktionary.org/wiki/fort#Danish	medium
+da	nb		akter	demote	26	opinia recenzenta: Norwegian verb 'intends'; Danish 'akter' (acts) rarer	https://en.wiktionary.org/wiki/akter#Danish	medium
+da	nb		applaus	keep		opinia recenzenta: normal Danish noun	https://en.wiktionary.org/wiki/applaus#Danish	medium
+da	nb		fæle	demote	26	opinia recenzenta: exists in Danish; frequency from Norwegian	https://en.wiktionary.org/wiki/fæle#Danish	medium
+da	nb		nevøen	keep		opinia recenzenta: normal Danish definite form	https://en.wiktionary.org/wiki/nevøen#Danish	medium
+da	sv		bort	keep		opinia recenzenta: normal Danish adverb	https://en.wiktionary.org/wiki/bort#Danish	medium
+da	sv		lappen	demote	26	opinia recenzenta: exists in Danish; frequency from Swedish	https://en.wiktionary.org/wiki/lappen#Danish	medium
+da	nb		borte	keep		opinia recenzenta: normal Danish adverb	https://en.wiktionary.org/wiki/borte#Danish	medium
+da	nb		brus	keep		opinia recenzenta: normal Danish noun (soda)	https://en.wiktionary.org/wiki/brus#Danish	medium
+da	nb		tryggere	keep		opinia recenzenta: normal Danish comparative	https://en.wiktionary.org/wiki/tryggere#Danish	medium
+da	nb		tulle	demote	26	opinia recenzenta: Norwegian 'joke'; Danish: spøge; Danish 'tulle' colloquial rare	https://en.wiktionary.org/wiki/tulle#Danish	medium
+da	sv		akten	demote	26	opinia recenzenta: exists in Danish; frequency from Swedish	https://en.wiktionary.org/wiki/akten#Danish	medium
+da	sv		drog	keep		opinia recenzenta: normal Danish past tense of drage and noun 'drug'	https://en.wiktionary.org/wiki/drog#Danish	medium
+da	sv		legat	demote	26	opinia recenzenta: Swedish supine 'lain'; Danish 'legat' (grant) rarer	https://en.wiktionary.org/wiki/legat#Danish	medium
+da	sv		skallen	keep		opinia recenzenta: normal Danish definite form	https://en.wiktionary.org/wiki/skallen#Danish	medium
+da	sv		sprit	keep		opinia recenzenta: normal Danish noun	https://en.wiktionary.org/wiki/sprit#Danish	medium
+da	sv		intensivt	keep		opinia recenzenta: normal Danish neuter adjective	https://en.wiktionary.org/wiki/intensivt#Danish	medium
+da	sv		tanten	keep		opinia recenzenta: normal Danish definite form	https://en.wiktionary.org/wiki/tanten#Danish	medium
+da	nb		vanskeligste	keep		opinia recenzenta: normal Danish superlative	https://en.wiktionary.org/wiki/vanskeligste#Danish	medium
+da	sv		rest	keep		opinia recenzenta: normal Danish noun	https://en.wiktionary.org/wiki/rest#Danish	medium
+da	nb		bestandig	demote	26	opinia recenzenta: Norwegian 'always'; Danish: altid	https://en.wiktionary.org/wiki/bestandig#Danish	medium
+da	nb		dopet	demote	26	opinia recenzenta: exists in Danish; frequency from Norwegian	https://en.wiktionary.org/wiki/dopet#Danish	medium
+da	nb		konstabel	keep		opinia recenzenta: normal Danish noun	https://en.wiktionary.org/wiki/konstabel#Danish	medium
+da	nb		skip	demote	26	opinia recenzenta: Norwegian 'ship'; Danish: skib; Danish imperative of skippe rare	https://en.wiktionary.org/wiki/skip#Danish	medium
+da	nb		snublet	keep		opinia recenzenta: normal Danish participle	https://en.wiktionary.org/wiki/snublet#Danish	medium
+da	sv		falskt	keep		opinia recenzenta: normal Danish neuter adjective	https://en.wiktionary.org/wiki/falskt#Danish	medium
+da	sv		final	demote	26	opinia recenzenta: Swedish 'final'; Danish: finale	https://en.wiktionary.org/wiki/final#Danish	medium
+da	sv		isoleringen	keep		opinia recenzenta: normal Danish definite form	https://en.wiktionary.org/wiki/isoleringen#Danish	medium
+da	sv		plast	keep		opinia recenzenta: normal Danish noun	https://en.wiktionary.org/wiki/plast#Danish	medium
+da	nb		klandrer	keep		opinia recenzenta: normal Danish verb form	https://en.wiktionary.org/wiki/klandrer#Danish	medium
+da	nb		vitsen	demote	26	opinia recenzenta: Norwegian 'the point'; Danish: pointen	https://en.wiktionary.org/wiki/vitsen#Danish	medium
+da	sv		bilder	demote	26	opinia recenzenta: Swedish 'pictures'; Danish: billeder; Danish 'bilder sig ind' exists	https://en.wiktionary.org/wiki/bilder#Danish	medium
+da	sv		galler	demote	26	opinia recenzenta: Swedish 'bars'; Danish: tremmer	https://en.wiktionary.org/wiki/galler#Danish	medium
+da	nb		bagen	keep		opinia recenzenta: normal Danish definite form	https://en.wiktionary.org/wiki/bagen#Danish	medium
+da	nb		festet	demote	26	opinia recenzenta: Norwegian 'fastened'; Danish: fæstnet; Danish 'festet' exists	https://en.wiktionary.org/wiki/festet#Danish	medium
+da	nb		roer	keep		opinia recenzenta: normal Danish verb form (roer sig)	https://en.wiktionary.org/wiki/roer#Danish	medium
+sv	da		lort	demote	26	opinia recenzenta: Swedish colloquial noun exists; frequency inflated by Danish	https://en.wiktionary.org/wiki/lort#Swedish	medium
+sv	da		okay	demote	26	opinia recenzenta: English spelling; Swedish norm: okej	https://en.wiktionary.org/wiki/okay#Swedish	medium
+sv	da		faktisk	demote	26	opinia recenzenta: Swedish adjective exists; adverb is faktiskt; frequency from Danish/Norwegian	https://en.wiktionary.org/wiki/faktisk#Swedish	medium
+sv	nb		unna	demote	26	opinia recenzenta: Swedish verb unna exists; frequency from Norwegian adverb; Swedish: undan	https://en.wiktionary.org/wiki/unna#Swedish	medium
+sv	da		timer	demote	26	opinia recenzenta: Swedish loan timer (device) exists; frequency from Danish/Norwegian plural; Swedish: timmar	https://en.wiktionary.org/wiki/timer#Swedish	medium
+sv	nb		raskt	demote	26	opinia recenzenta: Swedish raskt exists; frequency from Norwegian; Swedish: snabbt	https://en.wiktionary.org/wiki/raskt#Swedish	medium
+sv	da		enig	keep		opinia recenzenta: shared Swedish word	https://en.wiktionary.org/wiki/enig#Swedish	medium
+sv	da		parat	demote	26	opinia recenzenta: Swedish parat exists; frequency from Danish; Swedish: redo	https://en.wiktionary.org/wiki/parat#Swedish	medium
+sv	da		anden	demote	26	opinia recenzenta: Swedish anden (the spirit) exists; frequency from Danish; Swedish: den andra	https://en.wiktionary.org/wiki/anden#Swedish	medium
+sv	nb		flott	demote	26	opinia recenzenta: Swedish flott exists; frequency from Norwegian; Swedish: fin, toppen	https://en.wiktionary.org/wiki/flott#Swedish	medium
+sv	da		kasse	keep		opinia recenzenta: shared Swedish word	https://en.wiktionary.org/wiki/kasse#Swedish	medium
+sv	nb		lukter	demote	26	opinia recenzenta: Swedish plural noun exists; frequency from Norwegian verb; Swedish: luktar	https://en.wiktionary.org/wiki/lukter#Swedish	medium
+sv	da		perfekte	demote	26	opinia recenzenta: Swedish masculine weak form rare; Swedish: perfekta	https://en.wiktionary.org/wiki/perfekte#Swedish	medium
+sv	nb		tull	keep		opinia recenzenta: shared Swedish word	https://en.wiktionary.org/wiki/tull#Swedish	medium
+sv	da		sket	demote	26	opinia recenzenta: Swedish past of skita exists; frequency from Danish; Swedish: hänt	https://en.wiktionary.org/wiki/sket#Swedish	medium
+sv	da		vred	demote	26	opinia recenzenta: Swedish past of vrida exists; frequency from Danish adjective; Swedish: arg	https://en.wiktionary.org/wiki/vred#Swedish	medium
+sv	da		bundet	keep		opinia recenzenta: shared Swedish word	https://en.wiktionary.org/wiki/bundet#Swedish	medium
+sv	da		bygge	demote	26	opinia recenzenta: Swedish noun bygge exists; Danish/Norwegian verb; Swedish: bygga	https://en.wiktionary.org/wiki/bygge#Swedish	medium
+sv	da		taxa	demote	26	opinia recenzenta: Swedish taxa (tariff) exists; frequency from Danish noun; Swedish: taxi	https://en.wiktionary.org/wiki/taxa#Swedish	medium
+sv	da		ankommer	demote	26	opinia recenzenta: formal Swedish; frequency from Danish; Swedish: anländer, kommer	https://en.wiktionary.org/wiki/ankommer#Swedish	medium
+sv	da		maler	demote	26	opinia recenzenta: Swedish maler (grinds) exists; Danish noun/verb; Swedish: målare, målar	https://en.wiktionary.org/wiki/maler#Swedish	medium
+sv	da		onkel	keep		opinia recenzenta: shared Swedish word	https://en.wiktionary.org/wiki/onkel#Swedish	medium
+sv	da		lovligt	demote	26	opinia recenzenta: Swedish lovligt exists; frequency from Danish; Swedish: lagligt	https://en.wiktionary.org/wiki/lovligt#Swedish	medium
+sv	nb		lett	keep		opinia recenzenta: shared Swedish word (supine of leda)	https://en.wiktionary.org/wiki/lett#Swedish	medium
+sv	nb		pater	demote	26	opinia recenzenta: Swedish pater (priest) exists; frequency from Norwegian	https://en.wiktionary.org/wiki/pater#Swedish	medium
+sv	nb		pratet	keep		opinia recenzenta: shared Swedish word	https://en.wiktionary.org/wiki/pratet#Swedish	medium
+sv	da		mission	demote	26	opinia recenzenta: Swedish mission exists; frequency from Danish; Swedish: uppdrag	https://en.wiktionary.org/wiki/mission#Swedish	medium
+sv	da		missionen	demote	26	opinia recenzenta: Swedish missionen exists; frequency from Danish; Swedish: uppdraget	https://en.wiktionary.org/wiki/missionen#Swedish	medium
+sv	da		skilt	demote	26	opinia recenzenta: Swedish skilt exists; frequency from Danish noun; Swedish: skylt	https://en.wiktionary.org/wiki/skilt#Swedish	medium
+sv	nb		vant	demote	26	opinia recenzenta: Swedish vant exists; frequency from Norwegian adjective; Swedish: van	https://en.wiktionary.org/wiki/vant#Swedish	medium
+sv	da		givet	keep		opinia recenzenta: shared Swedish word	https://en.wiktionary.org/wiki/givet#Swedish	medium
+sv	da		omgivet	demote	26	opinia recenzenta: Swedish omgivet exists; frequency from Danish	https://en.wiktionary.org/wiki/omgivet#Swedish	medium
+sv	da		orlov	demote	26	opinia recenzenta: dated Swedish; frequency from Danish; Swedish: permission, ledighet	https://en.wiktionary.org/wiki/orlov#Swedish	medium
+sv	nb		dress	demote	26	opinia recenzenta: Swedish dress (outfit) exists; Norwegian noun; Swedish: kostym	https://en.wiktionary.org/wiki/dress#Swedish	medium
+sv	nb		smaker	demote	26	opinia recenzenta: Swedish plural noun exists; Norwegian verb; Swedish: smakar	https://en.wiktionary.org/wiki/smaker#Swedish	medium
+sv	da		lille	demote	26	opinia recenzenta: Swedish masculine form exists; frequency from Danish; Swedish: lilla	https://en.wiktionary.org/wiki/lille#Swedish	medium
+sv	da		sandwich	demote	26	opinia recenzenta: Swedish sandwich exists; frequency from Danish; Swedish: smörgås	https://en.wiktionary.org/wiki/sandwich#Swedish	medium
+sv	da		slet	demote	26	opinia recenzenta: Swedish past of slita exists; frequency from Danish adverb; Swedish: alls	https://en.wiktionary.org/wiki/slet#Swedish	medium
+sv	da		spis	demote	26	opinia recenzenta: Swedish spis (stove) exists; frequency from Danish imperative; Swedish: ät	https://en.wiktionary.org/wiki/spis#Swedish	medium
+sv	da		syntes	demote	26	opinia recenzenta: Swedish past passive exists; frequency from Danish; Swedish: tyckte	https://en.wiktionary.org/wiki/syntes#Swedish	medium
+sv	da		rart	keep		opinia recenzenta: shared Swedish word	https://en.wiktionary.org/wiki/rart#Swedish	medium
+sv	nb		bruk	demote	26	opinia recenzenta: Swedish bruk exists; frequency from Norwegian; Swedish: användning, använd	https://en.wiktionary.org/wiki/bruk#Swedish	medium
+sv	nb		slapp	keep		opinia recenzenta: shared Swedish word (past of slippa)	https://en.wiktionary.org/wiki/slapp#Swedish	medium
+sv	da		loftet	demote	26	opinia recenzenta: Swedish loftet exists; frequency from Danish noun; Swedish: taket	https://en.wiktionary.org/wiki/loftet#Swedish	medium
+sv	da		slås	keep		opinia recenzenta: shared Swedish word	https://en.wiktionary.org/wiki/slås#Swedish	medium
+sv	nb		kvinnfolk	demote	26	opinia recenzenta: dated Swedish; frequency from Norwegian	https://en.wiktionary.org/wiki/kvinnfolk#Swedish	medium
+sv	nb		trolig	demote	26	opinia recenzenta: Swedish trolig exists; frequency from Norwegian adverb; Swedish: troligen	https://en.wiktionary.org/wiki/trolig#Swedish	medium
+sv	da		store	demote	26	opinia recenzenta: Swedish masculine weak form exists; Swedish: stora	https://en.wiktionary.org/wiki/store#Swedish	medium
+sv	da		styre	demote	26	opinia recenzenta: Swedish noun styre exists; Danish verb; Swedish: styra	https://en.wiktionary.org/wiki/styre#Swedish	medium
+sv	da		undgå	demote	26	opinia recenzenta: Swedish undgå exists; frequency from Danish; Swedish: undvika	https://en.wiktionary.org/wiki/undgå#Swedish	medium
+sv	da		jura	demote	26	opinia recenzenta: frequency from Danish; Swedish: juridik	https://en.wiktionary.org/wiki/jura#Swedish	medium
+sv	da		lyder	demote	26	opinia recenzenta: Swedish lyder (obeys) exists; frequency from Danish; Swedish: låter	https://en.wiktionary.org/wiki/lyder#Swedish	medium
+sv	nb		finner	keep		opinia recenzenta: shared Swedish word	https://en.wiktionary.org/wiki/finner#Swedish	medium
+sv	da		amok	demote	26	opinia recenzenta: Swedish amok exists; frequency from Danish	https://en.wiktionary.org/wiki/amok#Swedish	medium
+sv	da		andens	demote	26	opinia recenzenta: Swedish andens exists; frequency from Danish	https://en.wiktionary.org/wiki/andens#Swedish	medium
+sv	da		kuren	demote	26	opinia recenzenta: Swedish kuren exists; frequency from Danish	https://en.wiktionary.org/wiki/kuren#Swedish	medium
+sv	nb		dominion	demote	26	opinia recenzenta: rare loan; frequency from Norwegian	https://en.wiktionary.org/wiki/dominion#Swedish	medium
+sv	nb		hatt	keep		opinia recenzenta: shared Swedish word	https://en.wiktionary.org/wiki/hatt#Swedish	medium

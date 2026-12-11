@@ -5149,7 +5149,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=anspændt,f=113
  word=forrige,f=113
  word=dater,f=113
- word=dags,f=113
+ word=dags,f=26
  word=rode,f=113
  word=behageligt,f=113
  word=do,f=113
@@ -7395,7 +7395,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=galaksen,f=105
  word=Underwood,f=105
  word=ejendomme,f=105
- word=roll,f=105
  word=overskud,f=105
  word=kvajede,f=105
  word=lokkemad,f=105
@@ -10624,7 +10623,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=eliminere,f=96
  word=renard,f=96
  word=lim,f=96
- word=like,f=96
+ word=like,f=26
  word=fladt,f=96
  word=nedtrykt,f=96
  word=nederdel,f=96
@@ -12102,7 +12101,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=begreb,f=93
  word=bruddet,f=93
  word=uhørt,f=93
- word=glass,f=93
  word=udsalg,f=93
  word=bombet,f=93
  word=staters,f=93
@@ -12785,7 +12783,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=løgnen,f=92
  word=eksotiske,f=92
  word=berømthed,f=92
- word=bilde,f=92
+ word=bilde,f=26
  word=samvittigheden,f=92
  word=plagede,f=92
  word=luftangreb,f=92
@@ -13468,7 +13466,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=orv,f=90
  word=ter,f=90
  word=hilste,f=90
- word=tåget,f=90
+ word=tåget,f=26
  word=geder,f=90
  word=Budapest,f=90
  word=præsentationen,f=90
@@ -13670,7 +13668,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=tres,f=90
  word=Lukas,f=90
  word=forsyne,f=90
- word=våger,f=90
+ word=våger,f=26
  word=cruise,f=90
  word=spekuleret,f=90
  word=pickles,f=90
@@ -14206,7 +14204,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=dokumentation,f=89
  word=respons,f=89
  word=opfindelser,f=89
- word=lagen,f=89
+ word=lagen,f=26
  word=frækhed,f=89
  word=strande,f=89
  word=Ruben,f=89
@@ -14246,7 +14244,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=globalt,f=89
  word=bizart,f=89
  word=overskredet,f=89
- word=komma,f=89
+ word=komma,f=26
  word=udfør,f=89
  word=indtal,f=89
  word=bamsen,f=89
@@ -15120,7 +15118,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=opdragelse,f=87
  word=albany,f=87
  word=overdrev,f=87
- word=visa,f=87
+ word=visa,f=26
  word=rablende,f=87
  word=macho,f=87
  word=gennemgang,f=87
@@ -16532,7 +16530,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=klinger,f=85
  word=førsteprioritet,f=85
  word=bevogt,f=85
- word=vakt,f=85
+ word=vakt,f=26
  word=knyttede,f=85
  word=udspørger,f=85
  word=Olympia,f=85
@@ -16552,7 +16550,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=organismer,f=85
  word=statuer,f=85
  word=egyptiske,f=85
- word=pass,f=85
  word=hamrede,f=85
  word=bibliotekar,f=85
  word=bookmaker,f=85
@@ -17082,7 +17079,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=sommers,f=84
  word=skotte,f=84
  word=hylderne,f=84
- word=resurser,f=84
+ word=resurser,f=26
  word=indbrudstyv,f=84
  word=psykotiske,f=84
  word=skattebasse,f=84
@@ -17301,7 +17298,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=penthouse,f=84
  word=pøblen,f=84
  word=markerede,f=84
- word=sedan,f=84
+ word=sedan,f=26
  word=lama,f=84
  word=Browning,f=84
  word=børneværelset,f=84
@@ -17480,7 +17477,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=praktik,f=83
  word=underminere,f=83
  word=syntetiske,f=83
- word=tankene,f=83
+ word=tankene,f=26
  word=fordømmende,f=83
  word=gengælder,f=83
  word=forsvarsløse,f=83
@@ -17537,7 +17534,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=erhvervslivet,f=83
  word=maskerne,f=83
  word=Saxon,f=83
- word=åstedet,f=83
+ word=åstedet,f=26
  word=veste,f=83
  word=fristelsen,f=83
  word=realitet,f=83
@@ -18040,7 +18037,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=sætningen,f=82
  word=underholder,f=82
  word=magiker,f=82
- word=mamma,f=82
  word=endeløs,f=82
  word=barrys,f=82
  word=Malin,f=82
@@ -18205,7 +18201,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=kombinere,f=82
  word=smigrer,f=82
  word=Loch,f=82
- word=press,f=82
  word=mindsker,f=82
  word=sirene,f=82
  word=lydighed,f=82
@@ -18813,7 +18808,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=saboterede,f=81
  word=Toyota,f=81
  word=terningen,f=81
- word=takle,f=81
  word=revnet,f=81
  word=modtagelig,f=81
  word=karret,f=81
@@ -19009,7 +19003,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=opsigt,f=81
  word=skolepige,f=81
  word=elevatorer,f=81
- word=beslut,f=81
+ word=beslut,f=26
  word=udgravningen,f=81
  word=Buick,f=81
  word=åen,f=81
@@ -19738,7 +19732,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=pølsen,f=80
  word=asen,f=80
  word=træffes,f=80
- word=syns,f=80
+ word=syns,f=26
  word=godset,f=80
  word=værtinden,f=80
  word=fodboldspiller,f=80
@@ -20447,7 +20441,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Mexicos,f=79
  word=karsten,f=79
  word=strækning,f=79
- word=puss,f=79
  word=Avalon,f=79
  word=hyggelige,f=79
  word=tæpperne,f=79
@@ -20588,7 +20581,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=grillede,f=79
  word=Octavian,f=79
  word=dip,f=79
- word=till,f=79
  word=frisuren,f=79
  word=visuelt,f=79
  word=soap,f=79
@@ -20784,7 +20776,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=ideologi,f=79
  word=volde,f=79
  word=udflugter,f=79
- word=galen,f=79
+ word=galen,f=26
  word=Lili,f=79
  word=kradsede,f=79
  word=Newcastle,f=79
@@ -21020,7 +21012,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=løbere,f=78
  word=stripperen,f=78
  word=familiefar,f=78
- word=brist,f=78
+ word=brist,f=26
  word=Una,f=78
  word=mekanikeren,f=78
  word=Andys,f=78
@@ -21127,7 +21119,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=blokade,f=78
  word=bidraget,f=78
  word=guldgrube,f=78
- word=striden,f=78
+ word=striden,f=26
  word=kvaje,f=78
  word=sjal,f=78
  word=Ria,f=78
@@ -21678,7 +21670,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=cougar,f=77
  word=Guineas,f=77
  word=opsætning,f=77
- word=gjord,f=77
+ word=gjord,f=26
  word=fisket,f=77
  word=kulturel,f=77
  word=legitim,f=77
@@ -22121,7 +22113,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=eksponering,f=77
  word=Sydkorea,f=77
  word=vækkeur,f=77
- word=still,f=77
  word=udklædt,f=77
  word=femogtyve,f=77
  word=minivan,f=77
@@ -22617,7 +22608,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=clairvoyant,f=76
  word=krybende,f=76
  word=Olivier,f=76
- word=ganger,f=76
+ word=ganger,f=26
  word=entreprenører,f=76
  word=rehabilitering,f=76
  word=cowboyen,f=76
@@ -22977,7 +22968,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=hemmeligstemplet,f=75
  word=ruderne,f=75
  word=stiktosset,f=75
- word=bomb,f=75
+ word=bomb,f=26
  word=opløftende,f=75
  word=svejser,f=75
  word=afskrække,f=75
@@ -24019,7 +24010,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=dobbeltliv,f=74
  word=Cleopatra,f=74
  word=afbrydelser,f=74
- word=finne,f=74
+ word=finne,f=26
  word=sul,f=74
  word=agtigt,f=74
  word=Lilo,f=74
@@ -24039,7 +24030,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Palermo,f=74
  word=lanceringen,f=74
  word=hedensk,f=74
- word=åren,f=74
+ word=åren,f=26
  word=fortrin,f=74
  word=trommehvirvel,f=74
  word=nikos,f=74
@@ -25028,7 +25019,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=versus,f=73
  word=Snickers,f=73
  word=katalysator,f=73
- word=bild,f=73
+ word=bild,f=26
  word=specifikationer,f=73
  word=pedalen,f=73
  word=havre,f=73
@@ -25185,7 +25176,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Nikolaj,f=73
  word=bananen,f=73
  word=nervesystemet,f=73
- word=elskling,f=73
  word=lystre,f=73
  word=afstår,f=73
  word=understøttelse,f=73
@@ -26328,7 +26318,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=dobbeltdate,f=72
  word=universelle,f=72
  word=informeres,f=72
- word=mans,f=72
+ word=mans,f=26
  word=ufattelige,f=72
  word=arbejdsløsheden,f=72
  word=Jordans,f=72
@@ -26536,7 +26526,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=opdateres,f=71
  word=ugyldigt,f=71
  word=Luann,f=71
- word=gratulerer,f=71
+ word=gratulerer,f=26
  word=bøssede,f=71
  word=afvigere,f=71
  word=biltyv,f=71
@@ -27111,7 +27101,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=torpedoerne,f=71
  word=Jennas,f=71
  word=spillereglerne,f=71
- word=spurte,f=71
+ word=spurte,f=26
  word=taktikker,f=71
  word=holografisk,f=71
  word=immigrant,f=71
@@ -27314,7 +27304,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Trina,f=70
  word=kaotiske,f=70
  word=forces,f=70
- word=buren,f=70
  word=opfindelsen,f=70
  word=Sie,f=70
  word=kriminalforsorgen,f=70
@@ -27504,7 +27493,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=definér,f=70
  word=mishandle,f=70
  word=tredjepladsen,f=70
- word=spår,f=70
+ word=spår,f=26
  word=skefuld,f=70
  word=Goya,f=70
  word=akse,f=70
@@ -29008,7 +28997,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=enkeltstående,f=69
  word=portieren,f=69
  word=tildeles,f=69
- word=lage,f=69
+ word=lage,f=26
  word=violette,f=69
  word=indkaldelse,f=69
  word=klodser,f=69
@@ -29968,7 +29957,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=udtænker,f=68
  word=leet,f=68
  word=placér,f=68
- word=kutter,f=68
+ word=kutter,f=26
  word=vagtværn,f=68
  word=krydrede,f=68
  word=ufrivilligt,f=68
@@ -30345,7 +30334,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=favoriserer,f=68
  word=afkroge,f=68
  word=Ragnars,f=68
- word=raskt,f=68
+ word=raskt,f=26
  word=fasan,f=68
  word=pedal,f=68
  word=rådvild,f=68
@@ -30431,7 +30420,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=dødsofre,f=67
  word=arbejdstøj,f=67
  word=detektivarbejde,f=67
- word=rase,f=67
+ word=rase,f=26
  word=hastemøde,f=67
  word=airbags,f=67
  word=irs,f=67
@@ -30504,7 +30493,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=længsler,f=67
  word=uforlignelige,f=67
  word=forsage,f=67
- word=kule,f=67
+ word=kule,f=26
  word=dagdrømme,f=67
  word=grundlæggerne,f=67
  word=sovesalen,f=67
@@ -30556,7 +30545,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=personalechef,f=67
  word=statsmand,f=67
  word=cappella,f=67
- word=stad,f=67
+ word=stad,f=26
  word=mane,f=67
  word=Issa,f=67
  word=Thierry,f=67
@@ -30585,7 +30574,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=madkuponer,f=67
  word=Duncans,f=67
  word=tilsmiler,f=67
- word=etter,f=67
+ word=etter,f=26
  word=fodboldspillere,f=67
  word=Gable,f=67
  word=frarøvet,f=67
@@ -30927,7 +30916,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=randol,f=67
  word=formulering,f=67
  word=bøtten,f=67
- word=givetvis,f=67
+ word=givetvis,f=26
  word=Ami,f=67
  word=radiosignal,f=67
  word=afdelingerne,f=67
@@ -30939,7 +30928,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Rosenthal,f=67
  word=bæredygtig,f=67
  word=Somerset,f=67
- word=finner,f=67
+ word=finner,f=26
  word=redaktører,f=67
  word=Preben,f=67
  word=checkene,f=67
@@ -31028,7 +31017,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=udpeg,f=67
  word=ytringsfriheden,f=67
  word=sjuske,f=67
- word=reiser,f=67
  word=Aurelius,f=67
  word=volumen,f=67
  word=episke,f=67
@@ -31318,7 +31306,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=opdateringen,f=67
  word=pentagram,f=67
  word=efternavne,f=67
- word=skor,f=67
+ word=skor,f=26
  word=altfor,f=67
  word=folketinget,f=67
  word=sikkerhedsniveau,f=67
@@ -32135,7 +32123,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=flashforward,f=66
  word=lodder,f=66
  word=Reagans,f=66
- word=kvitte,f=66
  word=løvehjerte,f=66
  word=afskærmet,f=66
  word=orkerne,f=66
@@ -32187,9 +32174,9 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=kriminalteknikerne,f=66
  word=skammel,f=66
  word=genoplives,f=66
- word=styrelsen,f=66
+ word=styrelsen,f=26
  word=manifestation,f=66
- word=heder,f=66
+ word=heder,f=26
  word=oralt,f=66
  word=snæversynede,f=66
  word=regnvand,f=66
@@ -32305,7 +32292,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=stjerneport,f=66
  word=linguini,f=66
  word=vener,f=66
- word=takler,f=66
  word=rørledning,f=66
  word=bagateller,f=66
  word=flyttemændene,f=66
@@ -32626,7 +32612,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=edderkopperne,f=65
  word=forsendelser,f=65
  word=Krüger,f=65
- word=snur,f=65
+ word=snur,f=26
  word=mimer,f=65
  word=appeller,f=65
  word=astronomisk,f=65
@@ -32964,7 +32950,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=rogn,f=65
  word=rystes,f=65
  word=vidneforklaringer,f=65
- word=ytre,f=65
+ word=ytre,f=26
  word=klejner,f=65
  word=kolesteroltal,f=65
  word=Burgund,f=65
@@ -33035,7 +33021,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=ærgerrighed,f=65
  word=beskød,f=65
  word=Abba,f=65
- word=tron,f=65
+ word=tron,f=26
  word=grammy,f=65
  word=winger,f=65
  word=Springfields,f=65
@@ -33477,7 +33463,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=jiddisch,f=65
  word=ægteskabsrådgiver,f=65
  word=undere,f=65
- word=stilig,f=65
+ word=stilig,f=26
  word=halvhjertet,f=65
  word=transit,f=65
  word=drivende,f=65
@@ -34947,7 +34933,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=tålmod,f=63
  word=bevillinger,f=63
  word=essentielle,f=63
- word=helse,f=63
+ word=helse,f=26
  word=ottere,f=63
  word=parvis,f=63
  word=dokken,f=63
@@ -35026,7 +35012,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=tæthed,f=63
  word=vielsesattest,f=63
  word=reservoir,f=63
- word=sura,f=63
+ word=sura,f=26
  word=pryd,f=63
  word=økonomichef,f=63
  word=anmeldelserne,f=63
@@ -35269,7 +35255,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=saksere,f=63
  word=rejseplaner,f=63
  word=Alvaro,f=63
- word=svart,f=63
+ word=svart,f=26
  word=husstand,f=63
  word=marsken,f=63
  word=kyniker,f=63
@@ -35301,7 +35287,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=udebane,f=63
  word=violets,f=63
  word=udfordringerne,f=63
- word=funker,f=63
+ word=funker,f=26
  word=hundekiks,f=63
  word=klynk,f=63
  word=ballistiske,f=63
@@ -36180,7 +36166,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=tinde,f=62
  word=indberetning,f=62
  word=selvtægtsmænd,f=62
- word=rakt,f=62
+ word=rakt,f=26
  word=Antonov,f=62
  word=fobier,f=62
  word=blockbuster,f=62
@@ -36743,7 +36729,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=transportstrålen,f=62
  word=greens,f=62
  word=koalitionen,f=62
- word=dock,f=62
  word=yngler,f=62
  word=databaserne,f=62
  word=officers,f=62
@@ -36813,7 +36798,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=sanskrit,f=62
  word=badekåben,f=62
  word=tværede,f=62
- word=tyst,f=62
+ word=tyst,f=26
  word=stryknin,f=62
  word=røntgensyn,f=62
  word=skoleinspektøren,f=62
@@ -37146,7 +37131,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=oversøiske,f=61
  word=svinebugten,f=61
  word=varianter,f=61
- word=vita,f=61
+ word=vita,f=26
  word=indskuddet,f=61
  word=Adela,f=61
  word=feltflaske,f=61
@@ -37432,7 +37417,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=suspenderede,f=61
  word=lokalpolitiet,f=61
  word=forsikringspenge,f=61
- word=fler,f=61
  word=trigonometri,f=61
  word=fabrikere,f=61
  word=skinhellige,f=61
@@ -37501,7 +37485,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=noteres,f=61
  word=solstik,f=61
  word=Lilah,f=61
- word=nest,f=61
  word=henkastet,f=61
  word=malket,f=61
  word=karavane,f=61
@@ -37815,7 +37798,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=disketter,f=61
  word=Jovan,f=61
  word=fremmaner,f=61
- word=vene,f=61
+ word=vene,f=26
  word=afbrænding,f=61
  word=racerbanen,f=61
  word=gætterier,f=61
@@ -38218,7 +38201,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=udfordres,f=60
  word=delle,f=60
  word=morgens,f=60
- word=staden,f=60
+ word=staden,f=26
  word=skattekiste,f=60
  word=Edi,f=60
  word=kommandosoldat,f=60
@@ -38988,7 +38971,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=hårdhed,f=60
  word=karantænezonen,f=60
  word=forelægge,f=60
- word=taper,f=60
+ word=taper,f=26
  word=politikaptajn,f=60
  word=sortfisken,f=60
  word=påpeget,f=60
@@ -39081,7 +39064,6 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=medfart,f=60
  word=whiplash,f=60
  word=metaldetektorer,f=60
- word=genom,f=60
  word=skæmt,f=60
  word=indsaml,f=60
  word=købslå,f=60

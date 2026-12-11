@@ -2034,7 +2034,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=lådan,f=135
  word=snarare,f=135
  word=lördag,f=135
- word=ting,f=135
+ word=ting,f=26
  word=åsikt,f=135
  word=käft,f=135
  word=byn,f=135
@@ -2058,7 +2058,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=filmer,f=134
  word=längs,f=134
  word=imponerande,f=134
- word=andre,f=134
+ word=andre,f=26
  word=bomb,f=134
  word=europa,f=134
  word=druckit,f=134
@@ -4156,7 +4156,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=nykter,f=120
  word=mattan,f=120
  word=sexigt,f=120
- word=denne,f=120
+ word=denne,f=26
  word=party,f=120
  word=fruktan,f=120
  word=gentleman,f=120
@@ -4522,13 +4522,13 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=källor,f=118
  word=missfoster,f=118
  word=arbetare,f=118
- word=leve,f=118
+ word=leve,f=26
  word=äldsta,f=118
  word=kämpat,f=118
  word=huden,f=118
  word=föreslog,f=118
  word=brottslingar,f=118
- word=live,f=118
+ word=live,f=26
  word=vardagsrummet,f=118
  word=smälta,f=118
  word=butik,f=118
@@ -5089,7 +5089,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=lurad,f=116
  word=bevakar,f=116
  word=knep,f=116
- word=best,f=116
+ word=best,f=26
  word=reporter,f=116
  word=behandlas,f=116
  word=familjens,f=116
@@ -5333,7 +5333,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=tortyr,f=115
  word=fruktansvärd,f=115
  word=anställde,f=115
- word=siste,f=115
  word=Saul,f=115
  word=mobiltelefon,f=115
  word=överhuvudtaget,f=115
@@ -5431,7 +5430,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=religiös,f=114
  word=zombie,f=114
  word=bränt,f=114
- word=intet,f=114
+ word=intet,f=26
  word=kira,f=114
  word=akuten,f=114
  word=byggdes,f=114
@@ -6288,7 +6287,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kopplingen,f=111
  word=svagt,f=111
  word=elias,f=111
- word=skal,f=111
+ word=skal,f=26
  word=baklänges,f=111
  word=släkting,f=111
  word=häromdan,f=111
@@ -7138,7 +7137,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=olyckligt,f=108
  word=specifikt,f=108
  word=drogs,f=108
- word=vite,f=108
+ word=vite,f=26
  word=päls,f=108
  word=södern,f=108
  word=greppet,f=108
@@ -7327,7 +7326,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=ställas,f=108
  word=smula,f=108
  word=otäck,f=108
- word=lang,f=108
  word=killens,f=108
  word=burken,f=108
  word=nuet,f=108
@@ -7508,7 +7506,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=prostituerade,f=107
  word=Caitlin,f=107
  word=Oswald,f=107
- word=mens,f=107
+ word=mens,f=26
  word=kredit,f=107
  word=mänsklighetens,f=107
  word=experimentet,f=107
@@ -7759,7 +7757,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=avundas,f=106
  word=action,f=106
  word=juridik,f=106
- word=like,f=106
+ word=like,f=26
  word=såvitt,f=106
  word=santos,f=106
  word=staketet,f=106
@@ -7916,7 +7914,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kampanjen,f=106
  word=bästis,f=106
  word=översta,f=106
- word=lyset,f=106
+ word=lyset,f=26
  word=trottoaren,f=106
  word=tolererar,f=106
  word=informerad,f=106
@@ -8432,7 +8430,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=frigiven,f=105
  word=regissör,f=105
  word=uppskattning,f=105
- word=svarte,f=105
+ word=svarte,f=26
  word=Newton,f=105
  word=peruk,f=105
  word=havets,f=105
@@ -8451,7 +8449,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=koppar,f=104
  word=rökning,f=104
  word=säkerligen,f=104
- word=kalle,f=104
+ word=kalle,f=26
  word=kontrollerade,f=104
  word=ketchup,f=104
  word=Alma,f=104
@@ -8885,7 +8883,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=objektet,f=103
  word=blues,f=103
  word=uppfinning,f=103
- word=stadig,f=103
+ word=stadig,f=26
  word=tuffare,f=103
  word=exfru,f=103
  word=badet,f=103
@@ -9456,7 +9454,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=bibel,f=102
  word=bråket,f=102
  word=bärga,f=102
- word=måtte,f=102
+ word=måtte,f=26
  word=gångerna,f=102
  word=flest,f=102
  word=serveras,f=102
@@ -10126,7 +10124,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=specifika,f=100
  word=undvikit,f=100
  word=betett,f=100
- word=onde,f=100
+ word=onde,f=26
  word=mäns,f=100
  word=pappren,f=100
  word=knivhuggen,f=100
@@ -10628,7 +10626,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Michel,f=99
  word=Walters,f=99
  word=förlåtit,f=99
- word=skrevet,f=99
+ word=skrevet,f=26
  word=korsade,f=99
  word=intyga,f=99
  word=Jasmine,f=99
@@ -11023,7 +11021,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=vittnena,f=98
  word=böna,f=98
  word=intar,f=98
- word=stop,f=98
+ word=stop,f=26
  word=smälla,f=98
  word=babblar,f=98
  word=kristin,f=98
@@ -11183,7 +11181,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kvarlevorna,f=98
  word=sinnessjuk,f=98
  word=parasit,f=98
- word=vilde,f=98
+ word=vilde,f=26
  word=ninja,f=98
  word=Ahmed,f=98
  word=lösningar,f=98
@@ -11473,7 +11471,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=internationellt,f=97
  word=antarktis,f=97
  word=förbrytare,f=97
- word=jobben,f=97
+ word=jobben,f=26
  word=Royce,f=97
  word=överväldigad,f=97
  word=dömas,f=97
@@ -11628,7 +11626,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=löneförhöjning,f=97
  word=dolk,f=97
  word=prisjägare,f=97
- word=flyt,f=97
+ word=flyt,f=26
  word=yrket,f=97
  word=olaga,f=97
  word=väpnat,f=97
@@ -11650,7 +11648,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=infektionen,f=97
  word=ömsesidigt,f=97
  word=torterar,f=97
- word=samme,f=97
+ word=samme,f=26
  word=överföring,f=97
  word=digitala,f=97
  word=produktionen,f=97
@@ -11752,7 +11750,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=logisk,f=97
  word=utbildade,f=97
  word=tacos,f=97
- word=spiller,f=97
+ word=spiller,f=26
  word=svik,f=97
  word=hala,f=97
  word=Porsche,f=97
@@ -11761,7 +11759,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=iland,f=97
  word=ryder,f=97
  word=Ally,f=97
- word=alle,f=97
+ word=alle,f=26
  word=gen,f=97
  word=sysselsatt,f=97
  word=sovjetiska,f=97
@@ -11777,7 +11775,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=overkligt,f=97
  word=termin,f=97
  word=stav,f=97
- word=synes,f=97
+ word=synes,f=26
  word=boet,f=97
  word=borgmästarens,f=97
  word=lunga,f=97
@@ -11946,7 +11944,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=skadats,f=96
  word=smälte,f=96
  word=hundratusentals,f=96
- word=dumme,f=96
+ word=dumme,f=26
  word=tillhört,f=96
  word=folkmassan,f=96
  word=separata,f=96
@@ -12174,7 +12172,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=vulkanen,f=96
  word=kirurgen,f=96
  word=manipulerar,f=96
- word=fine,f=96
+ word=fine,f=26
  word=uppvärmning,f=96
  word=medeltiden,f=96
  word=dårhus,f=96
@@ -12366,7 +12364,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Freud,f=95
  word=öppningen,f=95
  word=spiken,f=95
- word=vise,f=95
+ word=vise,f=26
  word=hedersord,f=95
  word=stormade,f=95
  word=andningen,f=95
@@ -12653,7 +12651,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=skådat,f=95
  word=århundradets,f=95
  word=Tamara,f=95
- word=vagt,f=95
+ word=vagt,f=26
  word=käken,f=95
  word=bärs,f=95
  word=tanden,f=95
@@ -13734,7 +13732,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=geten,f=93
  word=anus,f=93
  word=Ahmad,f=93
- word=tager,f=93
+ word=tager,f=26
  word=förvirra,f=93
  word=fontänen,f=93
  word=tillvägagångssätt,f=93
@@ -13757,7 +13755,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=tillverkat,f=93
  word=livsfarligt,f=93
  word=stabilitet,f=93
- word=siden,f=93
+ word=siden,f=26
  word=Spindelmannen,f=93
  word=väntrummet,f=93
  word=repetition,f=93
@@ -13901,7 +13899,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=orkestern,f=92
  word=kablar,f=92
  word=begrav,f=92
- word=teller,f=92
  word=frikänd,f=92
  word=salsa,f=92
  word=ömma,f=92
@@ -14073,7 +14070,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=revbenen,f=92
  word=medierna,f=92
  word=immuna,f=92
- word=dager,f=92
+ word=dager,f=26
  word=ömtålig,f=92
  word=tillverkas,f=92
  word=vinkade,f=92
@@ -14107,7 +14104,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=brödraskap,f=92
  word=skördar,f=92
  word=nyaste,f=92
- word=fyren,f=92
+ word=fyren,f=26
  word=jurister,f=92
  word=exorcism,f=92
  word=skräckfilm,f=92
@@ -14188,7 +14185,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=förstärker,f=92
  word=öar,f=92
  word=soptunna,f=92
- word=arme,f=92
+ word=arme,f=26
  word=sibirien,f=92
  word=impuls,f=92
  word=skakad,f=92
@@ -14347,7 +14344,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=misstänksamma,f=92
  word=bokstav,f=92
  word=intala,f=92
- word=vilje,f=92
+ word=vilje,f=26
  word=lättaste,f=92
  word=rullstolen,f=92
  word=tiotusentals,f=92
@@ -14560,7 +14557,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=signalerna,f=91
  word=avlyssnar,f=91
  word=koreanska,f=91
- word=hospital,f=91
+ word=hospital,f=26
  word=snokade,f=91
  word=plutonen,f=91
  word=kompetent,f=91
@@ -14973,13 +14970,13 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=grundades,f=90
  word=shopping,f=90
  word=intervjuar,f=90
- word=slem,f=90
+ word=slem,f=26
  word=Bolton,f=90
  word=rymlingar,f=90
  word=begrepp,f=90
  word=forum,f=90
  word=beundransvärt,f=90
- word=flotte,f=90
+ word=flotte,f=26
  word=frånskild,f=90
  word=försenat,f=90
  word=dm,f=90
@@ -15121,7 +15118,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=brallor,f=90
  word=förebyggande,f=90
  word=rekryter,f=90
- word=lange,f=90
+ word=lange,f=26
  word=förutspådde,f=90
  word=fotbollsspelare,f=90
  word=intressantare,f=90
@@ -15753,7 +15750,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=hysteriskt,f=89
  word=rumänien,f=89
  word=snurrade,f=89
- word=kult,f=89
+ word=kult,f=26
  word=route,f=89
  word=dass,f=89
  word=avi,f=89
@@ -15771,7 +15768,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=resväskan,f=89
  word=slets,f=89
  word=installerat,f=89
- word=rett,f=89
+ word=rett,f=26
  word=vattenfall,f=89
  word=kapat,f=89
  word=artiga,f=89
@@ -15925,7 +15922,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=tvättas,f=89
  word=tillägnad,f=89
  word=sektionen,f=89
- word=bane,f=89
+ word=bane,f=26
  word=jagare,f=89
  word=enskilda,f=89
  word=förnedra,f=89
@@ -16159,7 +16156,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=svimmat,f=89
  word=scoop,f=89
  word=strupe,f=89
- word=dollars,f=89
+ word=dollars,f=26
  word=tån,f=89
  word=kombinera,f=89
  word=genomförde,f=89
@@ -16305,7 +16302,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=lillan,f=88
  word=bridges,f=88
  word=uråldrig,f=88
- word=begynnelsen,f=88
+ word=begynnelsen,f=26
  word=por,f=88
  word=Erich,f=88
  word=vrålhungrig,f=88
@@ -16341,7 +16338,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=födsel,f=88
  word=ädle,f=88
  word=uppblåst,f=88
- word=virke,f=88
+ word=virke,f=26
  word=vädjar,f=88
  word=Armand,f=88
  word=socialtjänsten,f=88
@@ -16480,7 +16477,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=tel,f=88
  word=ormarna,f=88
  word=kliché,f=88
- word=mann,f=88
  word=barnkammaren,f=88
  word=hänvisar,f=88
  word=dramat,f=88
@@ -16840,7 +16836,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=omoraliskt,f=88
  word=olöst,f=88
  word=förfalskat,f=88
- word=lovet,f=88
+ word=lovet,f=26
  word=festerna,f=88
  word=upprättelse,f=88
  word=ål,f=88
@@ -16957,7 +16953,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=musse,f=87
  word=Aires,f=87
  word=mysig,f=87
- word=fanken,f=87
+ word=fanken,f=26
  word=Nicaragua,f=87
  word=tysthet,f=87
  word=ligister,f=87
@@ -17021,7 +17017,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=rättad,f=87
  word=gammalmodig,f=87
  word=smack,f=87
- word=andres,f=87
  word=larver,f=87
  word=rörliga,f=87
  word=schaktet,f=87
@@ -17262,7 +17257,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Leningrad,f=87
  word=fosterland,f=87
  word=kyles,f=87
- word=amerikanske,f=87
+ word=amerikanske,f=26
  word=artificiell,f=87
  word=guida,f=87
  word=spanat,f=87
@@ -17397,7 +17392,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Rolex,f=87
  word=läpp,f=87
  word=loggen,f=87
- word=finne,f=87
+ word=finne,f=26
  word=bekräftas,f=87
  word=Mathias,f=87
  word=legioner,f=87
@@ -17552,7 +17547,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=stammarna,f=87
  word=vittnesbåset,f=87
  word=högar,f=87
- word=smed,f=87
+ word=smed,f=26
  word=ifjol,f=87
  word=bekantskap,f=87
  word=pensionatet,f=87
@@ -17937,7 +17932,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=bössa,f=86
  word=rymdstationen,f=86
  word=odjuren,f=86
- word=spill,f=86
+ word=spill,f=26
  word=undercover,f=86
  word=dinosaurierna,f=86
  word=organismer,f=86
@@ -17953,7 +17948,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=hörna,f=86
  word=tore,f=86
  word=hemvägen,f=86
- word=hull,f=86
+ word=hull,f=26
  word=upptäcks,f=86
  word=sigillet,f=86
  word=pärlan,f=86
@@ -18212,7 +18207,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=buffé,f=85
  word=minimum,f=85
  word=permanenta,f=85
- word=krigen,f=85
+ word=krigen,f=26
  word=haha,f=85
  word=banor,f=85
  word=förberedelse,f=85
@@ -19173,7 +19168,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=mobila,f=84
  word=inblick,f=84
  word=högmod,f=84
- word=tall,f=84
+ word=tall,f=26
  word=stämplar,f=84
  word=skingras,f=84
  word=Rosita,f=84
@@ -19941,7 +19936,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=okunniga,f=83
  word=Faulkner,f=83
  word=porrstjärna,f=83
- word=samfund,f=83
+ word=samfund,f=26
  word=förvirringen,f=83
  word=pepperoni,f=83
  word=tillvaron,f=83
@@ -20261,7 +20256,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=motsvarighet,f=83
  word=distraktioner,f=83
  word=utstötta,f=83
- word=lurt,f=83
  word=föräldraskap,f=83
  word=nutiden,f=83
  word=märkligaste,f=83
@@ -20304,7 +20298,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=improviserade,f=83
  word=julfesten,f=83
  word=undertecknad,f=83
- word=tyske,f=83
+ word=tyske,f=26
  word=turnera,f=83
  word=bybor,f=83
  word=avråder,f=83
@@ -20404,11 +20398,11 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=fräscht,f=82
  word=myndig,f=82
  word=kuggfråga,f=82
- word=franske,f=82
+ word=franske,f=26
  word=styrker,f=82
  word=hjälmar,f=82
  word=jasmin,f=82
- word=trappen,f=82
+ word=trappen,f=26
  word=seglen,f=82
  word=relaterade,f=82
  word=störas,f=82
@@ -20515,9 +20509,9 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=hanar,f=82
  word=nassar,f=82
  word=avresa,f=82
- word=kastet,f=82
+ word=kastet,f=26
  word=handavtryck,f=82
- word=skapt,f=82
+ word=skapt,f=26
  word=internerna,f=82
  word=skytte,f=82
  word=latinska,f=82
@@ -20842,7 +20836,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=pudra,f=82
  word=lumen,f=82
  word=kontinenter,f=82
- word=snille,f=82
+ word=snille,f=26
  word=slipsar,f=82
  word=Stephens,f=82
  word=påverkades,f=82
@@ -21132,7 +21126,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=räddaren,f=81
  word=Lima,f=81
  word=surar,f=81
- word=danser,f=81
+ word=danser,f=26
  word=patrice,f=81
  word=adresserna,f=81
  word=snappade,f=81
@@ -21274,7 +21268,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=förakta,f=81
  word=studs,f=81
  word=buk,f=81
- word=virket,f=81
+ word=virket,f=26
  word=biltvätten,f=81
  word=Esmeralda,f=81
  word=nagellack,f=81
@@ -21895,7 +21889,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=lydig,f=80
  word=mossa,f=80
  word=yla,f=80
- word=redde,f=80
+ word=redde,f=26
  word=bakhållet,f=80
  word=jättefort,f=80
  word=loggade,f=80
@@ -22021,7 +22015,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Beijing,f=80
  word=flygbiljetter,f=80
  word=tee,f=80
- word=natta,f=80
+ word=natta,f=26
  word=roder,f=80
  word=bisexuell,f=80
  word=aktieägarna,f=80
@@ -22325,7 +22319,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=tömd,f=80
  word=förråden,f=80
  word=char,f=80
- word=blinde,f=80
+ word=blinde,f=26
  word=rådets,f=80
  word=transportmedel,f=80
  word=klona,f=80
@@ -22442,7 +22436,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=volleyboll,f=80
  word=skvallret,f=80
  word=grodd,f=80
- word=mora,f=80
+ word=mora,f=26
  word=fördröjer,f=80
  word=vapeninnehav,f=80
  word=jäkta,f=80
@@ -22624,7 +22618,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=skolkade,f=80
  word=modige,f=80
  word=tillägnar,f=80
- word=tanker,f=80
+ word=tanker,f=26
  word=finkamma,f=80
  word=rävar,f=80
  word=sinnesro,f=80
@@ -22702,7 +22696,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=förvärrar,f=80
  word=muntrar,f=80
  word=sågade,f=80
- word=gaten,f=80
  word=Alexa,f=80
  word=specialiserar,f=80
  word=arturo,f=80
@@ -22915,7 +22908,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=tjugofyra,f=79
  word=sensorn,f=79
  word=satta,f=79
- word=smider,f=79
+ word=smider,f=26
  word=kalsingar,f=79
  word=informellt,f=79
  word=majorn,f=79
@@ -23111,7 +23104,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=torskar,f=79
  word=extraordinär,f=79
  word=sorti,f=79
- word=viste,f=79
  word=redaktionen,f=79
  word=rörlighet,f=79
  word=kroppsvätskor,f=79
@@ -23123,7 +23115,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Ariadne,f=79
  word=android,f=79
  word=införde,f=79
- word=ballade,f=79
  word=löken,f=79
  word=förödelsen,f=79
  word=nybyggare,f=79
@@ -23393,7 +23384,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=bluffmakare,f=79
  word=adresserat,f=79
  word=fågelskrämma,f=79
- word=avis,f=79
+ word=avis,f=26
  word=belägenhet,f=79
  word=krom,f=79
  word=heroiska,f=79
@@ -23973,7 +23964,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=hetsig,f=78
  word=kattmat,f=78
  word=arrangemanget,f=78
- word=sving,f=78
+ word=sving,f=26
  word=demonstranterna,f=78
  word=tinningen,f=78
  word=älvorna,f=78
@@ -24148,7 +24139,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=krigsveteran,f=78
  word=skönhetstävling,f=78
  word=pling,f=78
- word=lyst,f=78
+ word=lyst,f=26
  word=korruptionen,f=78
  word=etern,f=78
  word=brödrosten,f=78
@@ -24626,7 +24617,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=musikerna,f=77
  word=Christoffer,f=77
  word=galaktiska,f=77
- word=vist,f=77
+ word=vist,f=26
  word=kontoren,f=77
  word=känslosamma,f=77
  word=erövrare,f=77
@@ -24936,7 +24927,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=rökelse,f=77
  word=surfade,f=77
  word=stoppats,f=77
- word=stoppet,f=77
+ word=stoppet,f=26
  word=utmattande,f=77
  word=uppfyllde,f=77
  word=fraktskepp,f=77
@@ -25454,7 +25445,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=hindrande,f=76
  word=nummerplåt,f=76
  word=korvarna,f=76
- word=hang,f=76
+ word=hang,f=26
  word=träskalle,f=76
  word=vickers,f=76
  word=nerslagen,f=76
@@ -25539,7 +25530,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=skamliga,f=76
  word=dröjsmålet,f=76
  word=uppringd,f=76
- word=rask,f=76
+ word=rask,f=26
  word=småsak,f=76
  word=egoistiskt,f=76
  word=bakterierna,f=76
@@ -25704,7 +25695,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=köksbordet,f=76
  word=avrådde,f=76
  word=utdöd,f=76
- word=ballen,f=76
+ word=ballen,f=26
  word=sått,f=76
  word=straffregister,f=76
  word=asbest,f=76
@@ -26022,7 +26013,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Quebec,f=76
  word=pant,f=76
  word=barnmorskan,f=76
- word=sang,f=76
  word=övernattning,f=76
  word=kvadrant,f=76
  word=skitarg,f=76
@@ -26179,7 +26169,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=gruppsex,f=76
  word=planenligt,f=76
  word=yachten,f=76
- word=restaurant,f=76
+ word=restaurant,f=26
  word=sprängämnena,f=76
  word=attrahera,f=76
  word=hypnotiserad,f=76
@@ -26414,13 +26404,13 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=corpus,f=75
  word=joggade,f=75
  word=stämda,f=75
- word=late,f=75
+ word=late,f=26
  word=kras,f=75
  word=korean,f=75
  word=sparas,f=75
  word=foga,f=75
  word=utspelas,f=75
- word=vunnet,f=75
+ word=vunnet,f=26
  word=bönar,f=75
  word=lesbiskt,f=75
  word=skrämdes,f=75
@@ -26511,7 +26501,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=lantisar,f=75
  word=ångesten,f=75
  word=produkterna,f=75
- word=stoff,f=75
+ word=stoff,f=26
  word=föråldrad,f=75
  word=tårarnas,f=75
  word=lans,f=75
@@ -26721,7 +26711,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=underbarnet,f=75
  word=osmakligt,f=75
  word=överdelen,f=75
- word=sporer,f=75
+ word=sporer,f=26
  word=påvisa,f=75
  word=spritbutiken,f=75
  word=arbetslag,f=75
@@ -26875,7 +26865,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Balkan,f=75
  word=mössor,f=75
  word=diplomatiskt,f=75
- word=vanlige,f=75
+ word=vanlige,f=26
  word=tekannan,f=75
  word=oxen,f=75
  word=strejka,f=75
@@ -27084,7 +27074,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=vespa,f=75
  word=snurrande,f=75
  word=greenberg,f=75
- word=dust,f=75
+ word=dust,f=26
  word=spelad,f=75
  word=oanständiga,f=75
  word=svarare,f=75
@@ -27315,7 +27305,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=konspirationer,f=74
  word=utrustat,f=74
  word=hagelgeväret,f=74
- word=jaget,f=74
+ word=jaget,f=26
  word=Masons,f=74
  word=sinnes,f=74
  word=värja,f=74
@@ -27587,7 +27577,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=runkat,f=74
  word=kladdig,f=74
  word=attraktionen,f=74
- word=nåde,f=74
+ word=nåde,f=26
  word=beklagade,f=74
  word=allianser,f=74
  word=stympade,f=74
@@ -27860,7 +27850,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Eriksen,f=74
  word=natthimlen,f=74
  word=återförsäljare,f=74
- word=engelske,f=74
+ word=engelske,f=26
  word=mandlar,f=74
  word=orten,f=74
  word=österrikiska,f=74
@@ -28073,7 +28063,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=bokklubben,f=74
  word=röva,f=74
  word=hundbajs,f=74
- word=galt,f=74
+ word=galt,f=26
  word=utbildas,f=74
  word=medkännande,f=74
  word=omodern,f=74
@@ -28198,7 +28188,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=tränarna,f=74
  word=efterträda,f=74
  word=Baltimores,f=74
- word=lidelse,f=74
+ word=lidelse,f=26
  word=Krishna,f=74
  word=Quasimodo,f=74
  word=sparpengar,f=74
@@ -28486,7 +28476,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=henriks,f=73
  word=kapaciteten,f=73
  word=årtusenden,f=73
- word=millioner,f=73
+ word=millioner,f=26
  word=varulvarna,f=73
  word=passiva,f=73
  word=adressbok,f=73
@@ -28534,7 +28524,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=smaskiga,f=73
  word=handlag,f=73
  word=infria,f=73
- word=million,f=73
+ word=million,f=26
  word=nekades,f=73
  word=evakuerats,f=73
  word=läxar,f=73
@@ -28786,7 +28776,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=hummus,f=73
  word=toker,f=73
  word=basketspelare,f=73
- word=falske,f=73
+ word=falske,f=26
  word=servitörer,f=73
  word=plågsamma,f=73
  word=uteblir,f=73
@@ -28800,7 +28790,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=överbelastade,f=73
  word=molekyl,f=73
  word=slopa,f=73
- word=fantastiske,f=73
+ word=fantastiske,f=26
  word=nattvakt,f=73
  word=skithålet,f=73
  word=kontaktuppgifter,f=73
@@ -30829,7 +30819,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=bombplanen,f=71
  word=dons,f=71
  word=aktiemarknaden,f=71
- word=verken,f=71
+ word=verken,f=26
  word=läckage,f=71
  word=skattebetalarnas,f=71
  word=äganderätten,f=71
@@ -30904,7 +30894,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=ihåligt,f=71
  word=förtur,f=71
  word=Fairfield,f=71
- word=bena,f=71
+ word=bena,f=26
  word=insättning,f=71
  word=meritförteckning,f=71
  word=juridiken,f=71
@@ -31130,7 +31120,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Roslin,f=71
  word=raderades,f=71
  word=stifta,f=71
- word=grim,f=71
  word=klibbigt,f=71
  word=oinbjuden,f=71
  word=vanställd,f=71
@@ -31505,7 +31494,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Provence,f=70
  word=byråchef,f=70
  word=gärningen,f=70
- word=tone,f=70
+ word=tone,f=26
  word=skvallerbytta,f=70
  word=rankade,f=70
  word=granskningen,f=70
@@ -31606,10 +31595,10 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=klonerna,f=70
  word=mörkblå,f=70
  word=gungade,f=70
- word=straffen,f=70
+ word=straffen,f=26
  word=idrotten,f=70
  word=smakbit,f=70
- word=hage,f=70
+ word=hage,f=26
  word=Salazars,f=70
  word=servetterna,f=70
  word=borgmästarvalet,f=70
@@ -32376,7 +32365,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=medverkat,f=69
  word=Walther,f=69
  word=kosmiskt,f=69
- word=skutt,f=69
+ word=skutt,f=26
  word=tillfällena,f=69
  word=flaggskepp,f=69
  word=afrodisiakum,f=69
@@ -32421,7 +32410,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=samariten,f=69
  word=specialförband,f=69
  word=lokaltidningen,f=69
- word=lyse,f=69
+ word=lyse,f=26
  word=sydafrikas,f=69
  word=proffsig,f=69
  word=häftapparat,f=69
@@ -32511,7 +32500,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kamomill,f=69
  word=affärspartners,f=69
  word=simulerade,f=69
- word=gull,f=69
+ word=gull,f=26
  word=klimatförändringarna,f=69
  word=föräldramöte,f=69
  word=grunts,f=69
@@ -33002,7 +32991,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=guidade,f=69
  word=ertappas,f=69
  word=byggjobbare,f=69
- word=dens,f=69
  word=dubbelsäng,f=69
  word=offergåva,f=69
  word=besökstid,f=69
@@ -33152,7 +33140,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=grundregler,f=69
  word=roddbåt,f=69
  word=överse,f=69
- word=private,f=69
+ word=private,f=26
  word=rännan,f=69
  word=förlamar,f=69
  word=brer,f=69
@@ -33161,7 +33149,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=konkurrerande,f=69
  word=accessoarer,f=69
  word=uppklädda,f=69
- word=avtalen,f=69
+ word=avtalen,f=26
  word=briljera,f=69
  word=strateg,f=69
  word=sensationell,f=69
@@ -33236,7 +33224,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=snattare,f=69
  word=butikschef,f=69
  word=talismanen,f=69
- word=kinesiske,f=69
+ word=kinesiske,f=26
  word=uppdelat,f=69
  word=minnestal,f=69
  word=däckar,f=69
@@ -33455,7 +33443,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Leonie,f=68
  word=jättelikt,f=68
  word=universella,f=68
- word=stump,f=68
+ word=stump,f=26
  word=Mitchells,f=68
  word=valsar,f=68
  word=växtlighet,f=68
@@ -33943,7 +33931,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kommentarerna,f=68
  word=framgångarna,f=68
  word=överskottet,f=68
- word=pose,f=68
  word=skokartong,f=68
  word=framställning,f=68
  word=piroger,f=68
@@ -33989,7 +33976,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=besläktade,f=68
  word=underskrivet,f=68
  word=mordoffret,f=68
- word=krysset,f=68
+ word=krysset,f=26
  word=synske,f=68
  word=kanyl,f=68
  word=stillastående,f=68
@@ -34002,7 +33989,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=långdistans,f=68
  word=skuldran,f=68
  word=resmål,f=68
- word=kassen,f=68
+ word=kassen,f=26
  word=attaché,f=68
  word=kelgris,f=68
  word=nazisten,f=68
@@ -34041,7 +34028,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=herrera,f=68
  word=hunnerna,f=68
  word=kosacker,f=68
- word=aber,f=68
+ word=aber,f=26
  word=sprudlande,f=68
  word=goes,f=68
  word=fulhet,f=68
@@ -34599,7 +34586,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=armada,f=68
  word=torken,f=68
  word=omfattas,f=68
- word=gammel,f=68
  word=banar,f=68
  word=lindrig,f=68
  word=kryssningsfartyg,f=68
@@ -34978,7 +34964,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=bepansrad,f=67
  word=katapult,f=67
  word=barnlös,f=67
- word=slipp,f=67
+ word=slipp,f=26
  word=ytbärgare,f=67
  word=pundhuvud,f=67
  word=basist,f=67
@@ -35144,7 +35130,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=hallucinogen,f=67
  word=avslitna,f=67
  word=Exxon,f=67
- word=tapet,f=67
+ word=tapet,f=26
  word=febrig,f=67
  word=täppt,f=67
  word=omvände,f=67
@@ -35215,7 +35201,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=köttsliga,f=67
  word=förlöst,f=67
  word=modernisera,f=67
- word=evige,f=67
+ word=evige,f=26
  word=kreditkortsnummer,f=67
  word=pudlar,f=67
  word=ergo,f=67
@@ -35252,7 +35238,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=avstängningen,f=67
  word=bilstölder,f=67
  word=bondpojke,f=67
- word=mate,f=67
+ word=mate,f=26
  word=farfarsfar,f=67
  word=kompletterar,f=67
  word=obotliga,f=67
@@ -35286,7 +35272,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=uträttade,f=67
  word=apex,f=67
  word=utövat,f=67
- word=rare,f=67
+ word=rare,f=26
  word=homoäktenskap,f=67
  word=fiffel,f=67
  word=Ferry,f=67
@@ -35382,7 +35368,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=skönhetssalongen,f=67
  word=kotknackare,f=67
  word=frisläppta,f=67
- word=spanske,f=67
+ word=spanske,f=26
  word=ögla,f=67
  word=Ericsson,f=67
  word=talisman,f=67
@@ -35424,7 +35410,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=sexbrott,f=67
  word=spikklubba,f=67
  word=muntras,f=67
- word=lufta,f=67
+ word=lufta,f=26
  word=vanhedrande,f=67
  word=handgemäng,f=67
  word=yttrade,f=67
@@ -35774,7 +35760,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=intressantaste,f=67
  word=lättsinnig,f=67
  word=uppkom,f=67
- word=nakne,f=67
+ word=nakne,f=26
  word=förtappade,f=67
  word=lekarna,f=67
  word=titlarna,f=67
@@ -36055,14 +36041,13 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=formera,f=66
  word=sannolik,f=66
  word=iraks,f=66
- word=flink,f=66
+ word=flink,f=26
  word=tjocke,f=66
  word=detonationen,f=66
  word=essäer,f=66
  word=hejarklacksledare,f=66
  word=regelrätt,f=66
  word=deltaga,f=66
- word=bring,f=66
  word=tarvliga,f=66
  word=begravningsplatsen,f=66
  word=markytan,f=66
@@ -36127,7 +36112,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=spat,f=66
  word=pittoreskt,f=66
  word=fikade,f=66
- word=listen,f=66
+ word=listen,f=26
  word=Gulag,f=66
  word=aktiviteterna,f=66
  word=körtlar,f=66
@@ -36143,7 +36128,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=häxdoktor,f=66
  word=sprängladdningen,f=66
  word=upphävde,f=66
- word=glade,f=66
+ word=glade,f=26
  word=villfarelse,f=66
  word=påtryckning,f=66
  word=saxare,f=66
@@ -36269,7 +36254,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=knaprig,f=66
  word=snålskjuts,f=66
  word=strängare,f=66
- word=trynet,f=66
+ word=trynet,f=26
  word=kvastskaft,f=66
  word=drös,f=66
  word=colleget,f=66
@@ -36321,7 +36306,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=välkomstkommitté,f=66
  word=inbillad,f=66
  word=militärledningen,f=66
- word=smarte,f=66
+ word=smarte,f=26
  word=besvarad,f=66
  word=hematom,f=66
  word=lyckosamma,f=66
@@ -36388,7 +36373,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=antända,f=66
  word=skrotar,f=66
  word=sovjetiskt,f=66
- word=bekymret,f=66
+ word=bekymret,f=26
  word=sjökapten,f=66
  word=mognare,f=66
  word=trampolin,f=66
@@ -36757,7 +36742,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=pressens,f=66
  word=illustrera,f=66
  word=knarklangarna,f=66
- word=bare,f=66
+ word=bare,f=26
  word=koraller,f=66
  word=sänghalmen,f=66
  word=sympatiska,f=66
@@ -37023,7 +37008,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=tidszon,f=65
  word=plundrarna,f=65
  word=stridsklara,f=65
- word=skrider,f=65
+ word=skrider,f=26
  word=divisionens,f=65
  word=fundamentala,f=65
  word=pepparmint,f=65
@@ -37234,7 +37219,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=avsagt,f=65
  word=australiensiska,f=65
  word=sucka,f=65
- word=pisset,f=65
+ word=pisset,f=26
  word=skymtar,f=65
  word=Tallinn,f=65
  word=fakultet,f=65
@@ -37602,7 +37587,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=hukar,f=65
  word=kanadensiskt,f=65
  word=perserna,f=65
- word=biologiske,f=65
+ word=biologiske,f=26
  word=mästra,f=65
  word=skalbaggarna,f=65
  word=surrade,f=65
@@ -38089,7 +38074,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kupor,f=65
  word=linnea,f=65
  word=Galway,f=65
- word=slip,f=65
+ word=slip,f=26
  word=episoden,f=65
  word=porerna,f=65
  word=antågande,f=65
@@ -38136,7 +38121,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=bannlysa,f=65
  word=baguette,f=65
  word=vägled,f=65
- word=regnen,f=65
+ word=regnen,f=26
  word=Mirandas,f=65
  word=intagande,f=65
  word=patiens,f=65
@@ -38398,7 +38383,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=hemmafronten,f=64
  word=bowlade,f=64
  word=snävt,f=64
- word=sure,f=64
+ word=sure,f=26
  word=redskapet,f=64
  word=anmälda,f=64
  word=förstaplats,f=64
@@ -38691,7 +38676,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=konstruktioner,f=64
  word=Kinshasa,f=64
  word=uppkommit,f=64
- word=langs,f=64
  word=urmakare,f=64
  word=systematisk,f=64
  word=mariner,f=64
@@ -38922,7 +38906,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=eftersläntrare,f=64
  word=vetja,f=64
  word=rakapparat,f=64
- word=kristne,f=64
+ word=kristne,f=26
  word=stänka,f=64
  word=livgardet,f=64
  word=hängivet,f=64
@@ -39044,7 +39028,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Nevadas,f=64
  word=eldunderstöd,f=64
  word=tillträdande,f=64
- word=kutter,f=64
+ word=kutter,f=26
  word=sidledes,f=64
  word=uppoffra,f=64
  word=ofint,f=64
@@ -39198,12 +39182,12 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=fabricerade,f=64
  word=Folketinget,f=64
  word=biometriska,f=64
- word=barsk,f=64
+ word=barsk,f=26
  word=Holbrook,f=64
  word=manade,f=64
  word=Kidman,f=64
  word=förlägenhet,f=64
- word=lokale,f=64
+ word=lokale,f=26
  word=förhäxa,f=64
  word=krångliga,f=64
  word=lysena,f=64
@@ -39285,7 +39269,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=vunnen,f=64
  word=kondis,f=64
  word=stationschefen,f=64
- word=fins,f=64
  word=förångas,f=64
  word=krigsmateriel,f=64
  word=nordmark,f=64
@@ -39441,7 +39424,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=slantarna,f=64
  word=tulpan,f=64
  word=rökigt,f=64
- word=kart,f=64
+ word=kart,f=26
  word=dispyten,f=64
  word=gola,f=64
  word=fjantig,f=64
@@ -39793,7 +39776,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=matador,f=63
  word=avhålla,f=63
  word=ögonläkare,f=63
- word=finnes,f=63
+ word=finnes,f=26
  word=rölli,f=63
  word=kungadömena,f=63
  word=oladdad,f=63
@@ -39809,7 +39792,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=överklagat,f=63
  word=falskleg,f=63
  word=mjölkbudet,f=63
- word=loven,f=63
+ word=loven,f=26
  word=snattran,f=63
  word=avresan,f=63
  word=bojan,f=63
@@ -39948,7 +39931,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=markeringarna,f=63
  word=långhelg,f=63
  word=jöns,f=63
- word=koner,f=63
+ word=koner,f=26
  word=felbehandling,f=63
  word=uppvaktad,f=63
  word=baklås,f=63
@@ -40828,7 +40811,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=spektrumet,f=63
  word=tråna,f=63
  word=gedigen,f=63
- word=aske,f=63
+ word=aske,f=26
  word=bommar,f=63
  word=skyltdockor,f=63
  word=arameiska,f=63
@@ -41023,7 +41006,6 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=motorrummet,f=63
  word=jättenöjd,f=63
  word=bländade,f=63
- word=naturligvis,f=63
  word=gymnastikskor,f=63
  word=vaginal,f=63
  word=Sjöberg,f=63
@@ -41064,7 +41046,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=broschyrerna,f=63
  word=viljestark,f=63
  word=manualer,f=63
- word=mirakler,f=63
+ word=mirakler,f=26
  word=kärlekslöst,f=63
  word=forskningsanläggning,f=63
  word=vaxade,f=63
