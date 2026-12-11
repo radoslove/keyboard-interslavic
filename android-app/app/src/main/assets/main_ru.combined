@@ -5426,7 +5426,7 @@ word=dumaq,f=104
 word=rodstvenniki,f=104
 word=nora,f=104
 word=zastrelili,f=104
-word=mnoü,f=104
+word=mnoü,f=26
 word=odinakovye,f=104
 word=poluhal,f=104
 word=zakryty,f=104
@@ -7439,7 +7439,7 @@ word=draki,f=97
 word=iznasiloval,f=97
 word=uezžaj,f=97
 word=sidim,f=97
-word=tatu,f=97
+word=tatu,f=26
 word=udarḃ,f=97
 word=umen,f=97
 word=lady,f=97
@@ -7980,7 +7980,7 @@ word=nosila,f=95
 word=tqželye,f=95
 word=russkix,f=95
 word=podskazyvaet,f=95
-word=stati,f=95
+word=stati,f=26
 word=židkostḃ,f=95
 word=planiruü,f=95
 word=vyjdite,f=95
@@ -8716,7 +8716,7 @@ word=ranenie,f=93
 word=kartowku,f=93
 word=pravleniq,f=93
 word=ežednevno,f=93
-word=razom,f=93
+word=razom,f=26
 word=trenera,f=93
 word=geroev,f=93
 word=tajnoj,f=93
@@ -9491,7 +9491,7 @@ word=tatuirovka,f=90
 word=obḅqsniwḃ,f=90
 word=uhisḃ,f=90
 word=fort,f=90
-word=velika,f=90
+word=velika,f=26
 word=reputacii,f=90
 word=poklqstḃsq,f=90
 word=obleghitḃ,f=90
@@ -9935,7 +9935,7 @@ word=prazdnika,f=89
 word=hḃe,f=89
 word=myslitḃ,f=89
 word=soberu,f=89
-word=toboü,f=89
+word=toboü,f=26
 word=zaveritḃ,f=89
 word=neobxodimye,f=89
 word=priloženie,f=89
@@ -10153,7 +10153,7 @@ word=tolk,f=88
 word=akcentom,f=88
 word=dyma,f=88
 word=vyrvatḃsq,f=88
-word=hasu,f=88
+word=hasu,f=26
 word=rom,f=88
 word=soldatom,f=88
 word=daty,f=88
@@ -10235,7 +10235,7 @@ word=tohke,f=88
 word=kulak,f=88
 word=pozvoleno,f=88
 word=posledstvij,f=88
-word=othe,f=88
+word=othe,f=26
 word=metrax,f=88
 word=vyqsnila,f=88
 word=žiznqmi,f=88
@@ -10735,7 +10735,7 @@ word=obraŵaetsq,f=87
 word=kuk,f=87
 word=gripp,f=87
 word=herepaxa,f=87
-word=robota,f=87
+word=robota,f=26
 word=vozmožnostḃü,f=87
 word=otdadim,f=87
 word=kraže,f=87
@@ -13634,7 +13634,7 @@ word=bolḃnogo,f=79
 word=durackoj,f=79
 word=razruwatḃ,f=79
 word=ulybki,f=79
-word=stara,f=79
+word=stara,f=26
 word=rulq,f=79
 word=složnym,f=79
 word=požertvovaniq,f=79
@@ -13808,7 +13808,7 @@ word=polosy,f=78
 word=raspisaniü,f=78
 word=medicinskogo,f=78
 word=mužskie,f=78
-word=uhastḃ,f=78
+word=uhastḃ,f=26
 word=sigary,f=78
 word=melodiü,f=78
 word=podajte,f=78
@@ -14692,7 +14692,7 @@ word=zajmite,f=76
 word=bawka,f=76
 word=ubityj,f=76
 word=predyduŵej,f=76
-word=rota,f=76
+word=rota,f=26
 word=predpohli,f=76
 word=pusta,f=76
 word=komnatoj,f=76
@@ -15095,7 +15095,7 @@ word=mawinam,f=75
 word=terpit,f=75
 word=ostanoviwḃ,f=75
 word=sinqk,f=75
-word=hasom,f=75
+word=hasom,f=26
 word=wkolḃnaq,f=75
 word=cezarq,f=75
 word=izbavlüsḃ,f=75
@@ -15453,7 +15453,7 @@ word=zapravke,f=74
 word=obnaružena,f=74
 word=blagopoluhno,f=74
 word=uhenikom,f=74
-word=stav,f=74
+word=stav,f=26
 word=dosadno,f=74
 word=rabohim,f=74
 word=mudro,f=74
@@ -16203,7 +16203,7 @@ word=ugolovnoe,f=72
 word=zakryvaet,f=72
 word=voditelḃskie,f=72
 word=generalḃnogo,f=72
-word=mala,f=72
+word=mala,f=26
 word=sudarḃ,f=72
 word=akkuratnej,f=72
 word=owibalisḃ,f=72
@@ -17793,7 +17793,7 @@ word=rqdax,f=68
 word=ženatym,f=68
 word=povestke,f=68
 word=avtomaty,f=68
-word=doktore,f=68
+word=doktore,f=26
 word=radar,f=68
 word=voeval,f=68
 word=pirožki,f=68
@@ -17939,7 +17939,7 @@ word=pereezžaem,f=67
 word=uložil,f=67
 word=porazitḃ,f=67
 word=velikolepnye,f=67
-word=hester,f=67
+word=hester,f=26
 word=dvigalsq,f=67
 word=kaznqt,f=67
 word=oknu,f=67
@@ -18942,7 +18942,7 @@ word=vyrubilsq,f=65
 word=kulakami,f=65
 word=namëk,f=65
 word=kola,f=65
-word=boku,f=65
+word=boku,f=26
 word=prostitutku,f=65
 word=sdastsq,f=65
 word=kriket,f=65
@@ -18961,7 +18961,7 @@ word=raspoloženy,f=65
 word=instrumentami,f=65
 word=mqtež,f=65
 word=spokojny,f=65
-word=brexnq,f=65
+word=brexnq,f=26
 word=kladut,f=65
 word=razvelasḃ,f=65
 word=osužden,f=65
@@ -19137,7 +19137,7 @@ word=prevosxodnaq,f=64
 word=vertoleta,f=64
 word=prizrakami,f=64
 word=rassuždatḃ,f=64
-word=durenḃ,f=64
+word=durenḃ,f=26
 word=vstrehaü,f=64
 word=proektov,f=64
 word=posluwaet,f=64
@@ -19806,7 +19806,7 @@ word=braslety,f=63
 word=razmeru,f=63
 word=xuli,f=63
 word=arendovatḃ,f=63
-word=gori,f=63
+word=gori,f=26
 word=prekratit,f=63
 word=svalku,f=63
 word=uspeete,f=63
@@ -20061,7 +20061,7 @@ word=poxudel,f=62
 word=izliwne,f=62
 word=histiliŵe,f=62
 word=ispytatelḃnyj,f=62
-word=tipu,f=62
+word=tipu,f=26
 word=vremennogo,f=62
 word=modulḃ,f=62
 word=krestḃqne,f=62
@@ -20213,7 +20213,7 @@ word=razberewḃsq,f=62
 word=vtornika,f=62
 word=ringe,f=62
 word=gorami,f=62
-word=poza,f=62
+word=poza,f=26
 word=vyberut,f=62
 word=ponimanii,f=62
 word=okrestnostqx,f=62

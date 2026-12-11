@@ -1197,3 +1197,138 @@ bg	mirisa	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni
 bg	gradi	keep		forma w normie: 3 os. od градя	https://rechnik.chitanka.info/w/гради	slawista	261211
 bg	obŝestwa	keep		forma w normie: l.mn. poprawna	https://rechnik.chitanka.info/w/общества	slawista	261211
 bg	nazowi	keep		forma w normie: rozkaźnik od назова	https://rechnik.chitanka.info/w/назови	slawista	261211
+be	mama	keep		forma w normie: zwykłe słowo białoruskie	https://www.skarnik.by/search?term=мама	slawista	261211
+be	mnoj	keep		forma w normie: norma dopuszcza мной i мною	https://www.skarnik.by/search?term=мной	slawista	261211
+be	laska	keep		forma w normie: калі ласка	https://www.skarnik.by/search?term=ласка	slawista	261211
+be	waša	keep		forma w normie: zaimek w normie	https://www.skarnik.by/search?term=ваша	slawista	261211
+be	papa	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: тата	https://www.skarnik.by/search?term=папа	slawista	261211
+be	skavu	keep		forma w normie: przyszły od сказаць	https://www.skarnik.by/search?term=скажу	slawista	261211
+be	lüblü	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=люблю	slawista	261211
+be	wašu	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=вашу	slawista	261211
+be	dumala	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=думала	slawista	261211
+be	škoda	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://www.skarnik.by/search?term=шкода	slawista	261211
+be	malenxkaq	keep		forma w normie: маленькі, маленькая w normie	https://www.skarnik.by/search?term=маленькая	slawista	261211
+be	udar	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=удар	slawista	261211
+be	twoj	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=твой	slawista	261211
+be	mamu	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=маму	slawista	261211
+be	mnoü	keep		forma w normie: wariant normy obok мной	https://www.skarnik.by/search?term=мною	slawista	261211
+be	sekundu	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=секунду	slawista	261211
+be	mozg	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=мозг	slawista	261211
+be	dumaem	keep		forma w normie: думаць: думаем	https://www.skarnik.by/search?term=думаем	slawista	261211
+be	qzyk	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://www.skarnik.by/search?term=язык	slawista	261211
+be	štany	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=штаны	slawista	261211
+be	čula	keep		forma w normie: чуць: чула	https://www.skarnik.by/search?term=чула	slawista	261211
+be	stolx	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://www.skarnik.by/search?term=столь	slawista	261211
+be	wernemsq	keep		forma w normie: вярнуцца: вернемся	https://www.skarnik.by/search?term=вернемся	slawista	261211
+be	vart	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=жарт	slawista	261211
+be	agenta	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=агента	slawista	261211
+be	agent	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=агент	slawista	261211
+be	stop	keep		forma w normie: wykrzyknik w normie	https://www.skarnik.by/search?term=стоп	slawista	261211
+be	uwaga	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=увага	slawista	261211
+be	drugomu	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=другому	slawista	261211
+be	lord	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=лорд	slawista	261211
+be	mame	keep		forma w normie: celownik od мама	https://www.skarnik.by/search?term=маме	slawista	261211
+be	kawu	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=каву	slawista	261211
+be	palec	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=палец	slawista	261211
+be	vurnal	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=журнал	slawista	261211
+be	lodku	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=лодку	slawista	261211
+be	bednaq	keep		forma w normie: бедны, бедная w normie	https://www.skarnik.by/search?term=бедная	slawista	261211
+be	pustoj	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: пусты	https://www.skarnik.by/search?term=пустой	slawista	261211
+be	nawerh	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=наверх	slawista	261211
+be	zamok	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=замок	slawista	261211
+be	knopku	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=кнопку	slawista	261211
+be	kawa	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=кава	slawista	261211
+be	glawa	keep		forma w normie: „kierownik”, rozdział = раздзел	https://www.skarnik.by/search?term=глава	slawista	261211
+be	toma	keep		forma w normie: dopełniacz od том	https://www.skarnik.by/search?term=тома	slawista	261211
+be	kuhnü	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=кухню	slawista	261211
+be	trubku	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=трубку	slawista	261211
+be	norme	keep		forma w normie: celownik/miejscownik od норма	https://www.skarnik.by/search?term=норме	slawista	261211
+be	sumku	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=сумку	slawista	261211
+be	poezd	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: цягнік	https://www.skarnik.by/search?term=поезд	slawista	261211
+be	zaklad	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=заклад	slawista	261211
+be	zalog	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://www.skarnik.by/search?term=залог	slawista	261211
+be	kulq	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=куля	slawista	261211
+be	tualet	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=туалет	slawista	261211
+be	takomu	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=такому	slawista	261211
+be	papu	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: тату	https://www.skarnik.by/search?term=папу	slawista	261211
+be	bandy	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=банды	slawista	261211
+be	pustaq	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=пустая	slawista	261211
+be	fokus	keep		forma w normie: forma w normie	https://www.skarnik.by/search?term=фокус	slawista	261211
+uk	menw	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/менш	slawista	261211
+uk	sklad	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/склад	slawista	261211
+uk	ministr	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/міністр	slawista	261211
+uk	prosta	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/проста	slawista	261211
+uk	ruxu	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/руху	slawista	261211
+uk	častku	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/частку	slawista	261211
+uk	slovax	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/словах	slawista	261211
+uk	kompleks	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/комплекс	slawista	261211
+uk	častka	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/частка	slawista	261211
+uk	ramkax	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/рамках	slawista	261211
+uk	ministra	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/міністра	slawista	261211
+uk	fondu	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/фонду	slawista	261211
+uk	mežax	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/межах	slawista	261211
+uk	hrup	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/груп	slawista	261211
+uk	zamka	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/замка	slawista	261211
+uk	frontu	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/фронту	slawista	261211
+uk	zroblena	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/зроблена	slawista	261211
+uk	mora	fix	morq	forma sąsiedniego standardu, w normie: моря | Bielik 11B zapisał w normie: моря	https://goroh.pp.ua/Словозміна/мора	slawista+bielik	261211
+uk	rostu	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/росту	slawista	261211
+uk	turniru	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/турніру	slawista	261211
+uk	parlament	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/парламент	slawista	261211
+uk	sportu	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/спорту	slawista	261211
+uk	zadaču	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/задачу	slawista	261211
+uk	strukturu	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/структуру	slawista	261211
+uk	punktu	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/пункту	slawista	261211
+uk	naležala	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/належала	slawista	261211
+uk	sezonu	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/сезону	slawista	261211
+uk	realḃnosty	fix	realḃnosti	forma sąsiedniego standardu, w normie: реальності | Bielik 11B zapisał w normie: реальності	https://goroh.pp.ua/Словозміна/реальности	slawista+bielik	261211
+uk	skorosty	remove		forma sąsiedniego standardu, w normie: швидкості | Bielik 11B zapisał w normie: швидкості	https://goroh.pp.ua/Словозміна/скорости	slawista+bielik	261211
+uk	kulḃtur	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/культур	slawista	261211
+uk	klimat	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/клімат	slawista	261211
+uk	nastup	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/наступ	slawista	261211
+uk	pronyknutḃ	keep		forma w normie: 3 os. l.mn. od проникнути	https://goroh.pp.ua/Словозміна/проникнуть	slawista	261211
+uk	qdra	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/ядра	slawista	261211
+uk	žurnalist	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/журналіст	slawista	261211
+uk	sudna	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/судна	slawista	261211
+uk	form	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/форм	slawista	261211
+uk	ustanovyly	keep		forma w normie: wariant obok встановили	https://goroh.pp.ua/Словозміна/установили	slawista	261211
+uk	dostupu	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/доступу	slawista	261211
+uk	majstra	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/майстра	slawista	261211
+uk	miru	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/міру	slawista	261211
+uk	perevedeno	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/переведено	slawista	261211
+uk	pokazanyj	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/показаний	slawista	261211
+uk	hotovlü	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: готую	https://goroh.pp.ua/Словозміна/готовлю	slawista	261211
+uk	nižni	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/ніжні	slawista	261211
+uk	kulḃtura	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/культура	slawista	261211
+uk	zakonam	keep		forma w normie: forma w normie	https://goroh.pp.ua/Словозміна/законам	slawista	261211
+uk	ostanetesḃ	keep		forma w normie: -сь po samogłosce dopuszczalne	https://goroh.pp.ua/Словозміна/останетесь	slawista	261211
+ru	mnoü	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: мной	https://gramota.ru/poisk?query=мною	slawista	261211
+ru	skazav	keep		forma w normie: imiesłów przysłówkowy	https://gramota.ru/poisk?query=сказав	slawista	261211
+ru	tatu	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=тату	slawista	261211
+ru	stati	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=стати	slawista	261211
+ru	razom	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=разом	slawista	261211
+ru	porqdku	keep		forma w normie: „по порядку”	https://gramota.ru/poisk?query=порядку	slawista	261211
+ru	velika	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=велика	slawista	261211
+ru	toboü	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: тобой	https://gramota.ru/poisk?query=тобою	slawista	261211
+ru	hasu	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=часу	slawista	261211
+ru	othe	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=отче	slawista	261211
+ru	robota	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=робота	slawista	261211
+ru	stara	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=стара	slawista	261211
+ru	uhastḃ	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=участь	slawista	261211
+ru	rota	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=рота	slawista	261211
+ru	hasom	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=часом	slawista	261211
+ru	stav	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=став	slawista	261211
+ru	rodu	keep		forma w normie: forma w normie	https://gramota.ru/poisk?query=роду	slawista	261211
+ru	mala	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=мала	slawista	261211
+ru	seksu	keep		forma w normie: forma w normie	https://gramota.ru/poisk?query=сексу	slawista	261211
+ru	doktore	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=докторе	slawista	261211
+ru	hester	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=честер	slawista	261211
+ru	boku	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=боку	slawista	261211
+ru	zabirajsq	keep		forma w normie: tryb rozkazujący	https://gramota.ru/poisk?query=забирайся	slawista	261211
+ru	brexnq	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=брехня	slawista	261211
+ru	durenḃ	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=дурень	slawista	261211
+ru	gori	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=гори	slawista	261211
+ru	straxu	keep		forma w normie: forma w normie	https://gramota.ru/poisk?query=страху	slawista	261211
+ru	tipu	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=типу	slawista	261211
+ru	poza	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=поза	slawista	261211
+ru	parku	keep		forma w normie: forma w normie	https://gramota.ru/poisk?query=парку	slawista	261211

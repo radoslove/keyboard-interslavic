@@ -551,3 +551,7 @@ mk	sr	r5-13	претвара	fix	претвора	forma sąsiedniego standardu, 
 mk	sr	r5-14	терет	remove		forma sąsiedniego standardu, w normie: товар		medium
 mk	sr	r5-15	картица	fix	картичка	forma sąsiedniego standardu, w normie: картичка		medium
 bg	ru	r6-1	убийца	remove		forma sąsiedniego standardu, w normie: убиец | Wikisłownik: jest w bg		high
+be	ru	r7-1	воды	fix	вады	forma sąsiedniego standardu, w normie: вады		high
+be	ru	r7-2	мозга	fix	мозгу	forma sąsiedniego standardu, w normie: мозгу		medium
+uk	ru	r7-3	чести	fix	честі	forma sąsiedniego standardu, w normie: честі | Bielik: forma poprawna		high
+uk	ru	r7-4	полотенце	remove		forma sąsiedniego standardu, w normie: рушник | Bielik: forma poprawna		high
