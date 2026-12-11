@@ -2422,7 +2422,7 @@ word=mayores,f=117
 word=grado,f=117
 word=tratamiento,f=117
 word=blancos,f=117
-word=lord,f=117
+word=lord,f=26
 word=anterior,f=117
 word=comisario,f=117
 word=pizza,f=117
@@ -4364,7 +4364,7 @@ word=remedio,f=106
 word=harta,f=106
 word=muéstrame,f=106
 word=acostumbrado,f=106
-word=green,f=106
+word=green,f=26
 word=disfraz,f=106
 word=termino,f=106
 word=hombros,f=106
@@ -5049,7 +5049,7 @@ word=inversión,f=103
 word=gemelos,f=103
 word=minas,f=103
 word=falsos,f=103
-word=times,f=103
+word=times,f=26
 word=pat,f=103
 word=matarnos,f=103
 word=cogí,f=103
@@ -6645,10 +6645,10 @@ word=pintor,f=98
 word=ejercito,f=98
 word=conocieron,f=98
 word=delantera,f=98
-word=time,f=98
+word=time,f=26
 word=forman,f=98
 word=disfrute,f=98
-word=hope,f=98
+word=hope,f=26
 word=ríen,f=98
 word=campanas,f=98
 word=dijeras,f=98
@@ -7223,7 +7223,6 @@ word=tronco,f=95
 word=empezaré,f=95
 word=aplicación,f=95
 word=todopoderoso,f=95
-word=gray,f=95
 word=monja,f=95
 word=encontrada,f=95
 word=campesinos,f=95
@@ -7898,7 +7897,7 @@ word=trabajadora,f=93
 word=asado,f=93
 word=tímida,f=93
 word=inmediata,f=93
-word=data,f=93
+word=data,f=26
 word=resaca,f=93
 word=Ángela,f=93
 word=conocerlos,f=93
@@ -7916,7 +7915,6 @@ word=defensor,f=93
 word=sentó,f=93
 word=villano,f=93
 word=soviética,f=93
-word=grand,f=93
 word=perdonarme,f=93
 word=universitario,f=93
 word=optimista,f=93
@@ -8262,7 +8260,7 @@ word=cásate,f=92
 word=invitarte,f=92
 word=traten,f=92
 word=echamos,f=92
-word=cross,f=92
+word=cross,f=26
 word=mueves,f=92
 word=pésimo,f=92
 word=directores,f=92
@@ -9157,7 +9155,6 @@ word=montando,f=89
 word=practica,f=89
 word=utilizan,f=89
 word=bebió,f=89
-word=home,f=89
 word=joyería,f=89
 word=tambor,f=89
 word=protagonista,f=89
@@ -9211,7 +9208,7 @@ word=glorioso,f=88
 word=irresponsable,f=88
 word=honores,f=88
 word=supervivientes,f=88
-word=place,f=88
+word=place,f=26
 word=funcionaría,f=88
 word=tirada,f=88
 word=pedía,f=88
@@ -9350,7 +9347,7 @@ word=símbolos,f=88
 word=aliviar,f=88
 word=yes,f=88
 word=visitarme,f=88
-word=pope,f=88
+word=pope,f=26
 word=racional,f=88
 word=espionaje,f=88
 word=electrónica,f=88
@@ -9401,7 +9398,7 @@ word=satisfecha,f=88
 word=Alfredo,f=88
 word=intentemos,f=88
 word=activar,f=88
-word=marine,f=88
+word=marine,f=26
 word=cuadrado,f=88
 word=dejaran,f=88
 word=futuros,f=88
@@ -11189,7 +11186,7 @@ word=protegeré,f=83
 word=alce,f=83
 word=despiertes,f=83
 word=vivieron,f=83
-word=more,f=83
+word=more,f=26
 word=venderla,f=83
 word=aposentos,f=83
 word=Gonzalo,f=83
@@ -11892,7 +11889,7 @@ word=rampa,f=80
 word=importado,f=80
 word=formando,f=80
 word=hundir,f=80
-word=fine,f=80
+word=fine,f=26
 word=ampliar,f=80
 word=prestada,f=80
 word=cucaracha,f=80
@@ -12325,7 +12322,7 @@ word=temores,f=79
 word=aterrizó,f=79
 word=rió,f=79
 word=guardó,f=79
-word=tell,f=79
+word=tell,f=26
 word=desconectado,f=79
 word=patines,f=79
 word=grabadora,f=79
@@ -13133,7 +13130,6 @@ word=ocular,f=77
 word=divide,f=77
 word=puras,f=77
 word=finalistas,f=77
-word=olive,f=77
 word=independientemente,f=77
 word=recados,f=77
 word=higiene,f=77
@@ -13608,7 +13604,7 @@ word=invitarla,f=75
 word=escenarios,f=75
 word=racismo,f=75
 word=abandonando,f=75
-word=rice,f=75
+word=rice,f=26
 word=campeona,f=75
 word=hormiga,f=75
 word=fósforo,f=75
@@ -14299,7 +14295,7 @@ word=háblale,f=73
 word=superó,f=73
 word=tapas,f=73
 word=cogerte,f=73
-word=dance,f=73
+word=dance,f=26
 word=venado,f=73
 word=guido,f=73
 word=productora,f=73
@@ -16718,7 +16714,6 @@ word=respetas,f=66
 word=investigó,f=66
 word=formalidades,f=66
 word=cosméticos,f=66
-word=rouge,f=66
 word=precipitado,f=66
 word=expresado,f=66
 word=principiantes,f=66
@@ -17188,7 +17183,6 @@ word=misteriosamente,f=65
 word=fascinación,f=65
 word=tranquiliza,f=65
 word=cantará,f=65
-word=rain,f=65
 word=nado,f=65
 word=protestantes,f=65
 word=forzando,f=65
@@ -17602,7 +17596,7 @@ word=antidepresivos,f=64
 word=fascinantes,f=64
 word=cese,f=64
 word=dormirme,f=64
-word=guineas,f=64
+word=guineas,f=26
 word=retrospectiva,f=64
 word=asistido,f=64
 word=pinchado,f=64
@@ -17822,7 +17816,7 @@ word=separando,f=63
 word=volcanes,f=63
 word=colado,f=63
 word=proteges,f=63
-word=linden,f=63
+word=linden,f=26
 word=gastes,f=63
 word=recámara,f=63
 word=impaciencia,f=63
@@ -17942,7 +17936,7 @@ word=salten,f=63
 word=improvisación,f=63
 word=absorbe,f=63
 word=modificaciones,f=63
-word=pops,f=63
+word=pops,f=26
 word=dudando,f=63
 word=consultado,f=63
 word=oírle,f=63
@@ -18263,7 +18257,7 @@ word=esperarlo,f=62
 word=Gustavo,f=62
 word=concluyente,f=62
 word=patología,f=62
-word=veer,f=62
+word=veer,f=26
 word=bondadoso,f=62
 word=sentíamos,f=62
 word=sobriedad,f=62
@@ -19055,7 +19049,6 @@ word=sentirnos,f=60
 word=corderos,f=60
 word=rogamos,f=60
 word=especular,f=60
-word=true,f=60
 word=permanentes,f=60
 word=abrazó,f=60
 word=mantel,f=60

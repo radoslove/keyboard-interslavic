@@ -5002,7 +5002,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=stirbst,f=129
  word=störe,f=129
  word=süßes,f=129
- word=time,f=129
+ word=time,f=26
  word=toter,f=129
  word=traurige,f=129
  word=ungewöhnlich,f=129
@@ -7646,7 +7646,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=privaten,f=117
  word=redete,f=117
  word=reichlich,f=117
- word=roll,f=117
+ word=roll,f=26
  word=scheine,f=117
  word=schmerzt,f=117
  word=schockiert,f=117
@@ -8115,7 +8115,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=auslösen,f=115
  word=ausstehen,f=115
  word=auswendig,f=115
- word=back,f=115
+ word=back,f=26
  word=backen,f=115
  word=befürchten,f=115
  word=bellen,f=115
@@ -12981,7 +12981,6 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=beschleunigt,f=102
  word=beschränkt,f=102
  word=besorgst,f=102
- word=best,f=102
  word=bestelle,f=102
  word=bestochen,f=102
  word=beteiligen,f=102
@@ -13526,7 +13525,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=hingehe,f=101
  word=hinhalten,f=101
  word=hinterlasse,f=101
- word=hold,f=101
+ word=hold,f=26
  word=holden,f=101
  word=höllisch,f=101
  word=ignoriere,f=101
@@ -14117,7 +14116,6 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=verzerrt,f=100
  word=verzichtet,f=100
  word=vibriert,f=100
- word=vice,f=100
  word=vielversprechend,f=100
  word=vorbestraft,f=100
  word=vorhatte,f=100
@@ -16739,7 +16737,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=jeglichen,f=95
  word=kante,f=95
  word=kehr,f=95
- word=kill,f=95
+ word=kill,f=26
  word=klassischer,f=95
  word=klaute,f=95
  word=klone,f=95
@@ -18668,7 +18666,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=totlachen,f=92
  word=traditionellen,f=92
  word=traumatisiert,f=92
- word=turn,f=92
+ word=turn,f=26
  word=türkischen,f=92
  word=umstellen,f=92
  word=umzuziehen,f=92
@@ -18720,7 +18718,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=vordringt,f=92
  word=voreingenommen,f=92
  word=wahrgenommen,f=92
- word=walk,f=92
+ word=walk,f=26
  word=wandelt,f=92
  word=wasserdicht,f=92
  word=weglegen,f=92
@@ -19318,7 +19316,6 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=reize,f=91
  word=revolutionäre,f=91
  word=rhythmische,f=91
- word=rolling,f=91
  word=rülpst,f=91
  word=sanften,f=91
  word=schlucke,f=91
@@ -22031,7 +22028,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=hingekommen,f=87
  word=hochgenommen,f=87
  word=holde,f=87
- word=human,f=87
+ word=human,f=26
  word=hungrigen,f=87
  word=häusliche,f=87
  word=häuten,f=87
@@ -22895,7 +22892,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=schwärmt,f=86
  word=schärfste,f=86
  word=sehnte,f=86
- word=sense,f=86
+ word=sense,f=26
  word=sentimentale,f=86
  word=siegreich,f=86
  word=simulieren,f=86
@@ -23615,7 +23612,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=löschte,f=85
  word=managen,f=85
  word=massiert,f=85
- word=matter,f=85
+ word=matter,f=26
  word=missfallen,f=85
  word=mitfühlend,f=85
  word=mitspielt,f=85
@@ -24473,7 +24470,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=mystischen,f=84
  word=nachprüfen,f=84
  word=nebenher,f=84
- word=nerve,f=84
+ word=nerve,f=26
  word=nervige,f=84
  word=neugeborenen,f=84
  word=neugeborenes,f=84
@@ -26904,7 +26901,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=bestrafst,f=81
  word=bewerkstelligen,f=81
  word=bezwecken,f=81
- word=blast,f=81
+ word=blast,f=26
  word=brennendes,f=81
  word=cetera,f=81
  word=christlich,f=81
@@ -28052,7 +28049,6 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=sichtbare,f=80
  word=simpler,f=80
  word=singend,f=80
- word=smoke,f=80
  word=sparte,f=80
  word=speist,f=80
  word=spezifisch,f=80
@@ -28821,7 +28817,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=defekten,f=79
  word=deinetwillen,f=79
  word=derartigen,f=79
- word=desperate,f=79
+ word=desperate,f=26
  word=deute,f=79
  word=dezent,f=79
  word=drangen,f=79
@@ -28944,7 +28940,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=hochladen,f=79
  word=hockst,f=79
  word=hoffnungslosen,f=79
- word=hurt,f=79
+ word=hurt,f=26
  word=häufigsten,f=79
  word=häuslich,f=79
  word=häuslicher,f=79
@@ -32147,7 +32143,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=plastischen,f=76
  word=platonisch,f=76
  word=preist,f=76
- word=priest,f=76
+ word=priest,f=26
  word=professionelles,f=76
  word=qualmt,f=76
  word=ranghöchste,f=76
@@ -33215,7 +33211,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=pathetisch,f=75
  word=picknicken,f=75
  word=pinke,f=75
- word=planes,f=75
+ word=planes,f=26
  word=platsch,f=75
  word=plötzliches,f=75
  word=potenzieller,f=75
@@ -37681,7 +37677,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=empfindlicher,f=71
  word=engagierter,f=71
  word=entdeckst,f=71
- word=enter,f=71
+ word=enter,f=26
  word=entgegenstellen,f=71
  word=enthüllte,f=71
  word=entlohnen,f=71
@@ -37807,7 +37803,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=katastrophalen,f=71
  word=kellern,f=71
  word=kirre,f=71
- word=kitten,f=71
+ word=kitten,f=26
  word=klebrigen,f=71
  word=klingende,f=71
  word=klingonisch,f=71
@@ -38076,7 +38072,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=väterliche,f=71
  word=wahnsinniges,f=71
  word=wanderten,f=71
- word=warn,f=71
+ word=warn,f=26
  word=weggejagt,f=71
  word=wegzuschaffen,f=71
  word=wehte,f=71
@@ -39002,7 +38998,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=lasch,f=70
  word=lauteten,f=70
  word=lebhaften,f=70
- word=legend,f=70
+ word=legend,f=26
  word=leibhaftige,f=70
  word=liegenbleiben,f=70
  word=liegenden,f=70
@@ -39068,7 +39064,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=revers,f=70
  word=rezitieren,f=70
  word=rhythmisch,f=70
- word=rotten,f=70
+ word=rotten,f=26
  word=rumliegt,f=70
  word=rumzustehen,f=70
  word=runterkommst,f=70
@@ -41752,7 +41748,7 @@ dictionary=main:de,locale=de,description=Deutsch (FrequencyWords CC BY-SA 4.0 + 
  word=mulmig,f=68
  word=murmelst,f=68
  word=musizieren,f=68
- word=mute,f=68
+ word=mute,f=26
  word=nachhaken,f=68
  word=nachkommt,f=68
  word=nachsichtiger,f=68

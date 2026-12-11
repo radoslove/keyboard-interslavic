@@ -3486,7 +3486,6 @@ word=abbandonare,f=110
 word=impresa,f=110
 word=ringraziare,f=110
 word=programmi,f=110
-word=love,f=110
 word=scrittore,f=110
 word=addirittura,f=110
 word=poesia,f=110
@@ -4409,7 +4408,6 @@ word=averle,f=106
 word=cronaca,f=106
 word=attori,f=106
 word=vengano,f=106
-word=time,f=106
 word=averli,f=106
 word=assoluto,f=106
 word=servo,f=106
@@ -6413,7 +6411,6 @@ word=poeta,f=98
 word=polo,f=98
 word=porteranno,f=98
 word=mutandine,f=98
-word=know,f=98
 word=incantevole,f=98
 word=violenta,f=98
 word=imboscata,f=98
@@ -6799,7 +6796,7 @@ word=segrete,f=96
 word=applausi,f=96
 word=insetto,f=96
 word=ucciderli,f=96
-word=pope,f=96
+word=pope,f=26
 word=fammelo,f=96
 word=palude,f=96
 word=scusare,f=96
@@ -7332,7 +7329,6 @@ word=sporche,f=95
 word=parlavano,f=95
 word=bridge,f=95
 word=assaggio,f=95
-word=secret,f=95
 word=nascondermi,f=95
 word=violino,f=95
 word=rubate,f=95
@@ -8505,7 +8501,7 @@ word=avvicinamento,f=90
 word=raggiunge,f=90
 word=possedere,f=90
 word=viventi,f=90
-word=empire,f=90
+word=empire,f=26
 word=sepolta,f=90
 word=maggiordomo,f=90
 word=nuziale,f=90
@@ -8927,7 +8923,6 @@ word=budino,f=89
 word=permettetemi,f=89
 word=togliamo,f=89
 word=scia,f=89
-word=clarence,f=89
 word=vesti,f=89
 word=romanzi,f=89
 word=ritenuto,f=89
@@ -9270,7 +9265,6 @@ word=condannati,f=88
 word=figure,f=88
 word=soia,f=87
 word=sedili,f=87
-word=coroner,f=87
 word=pento,f=87
 word=schiacciato,f=87
 word=gemello,f=87
@@ -9765,7 +9759,6 @@ word=reagisce,f=86
 word=imbrogliato,f=86
 word=es,f=86
 word=pizzico,f=86
-word=prince,f=86
 word=suore,f=86
 word=sposeremo,f=86
 word=commozione,f=86
@@ -11588,7 +11581,6 @@ word=pranzato,f=80
 word=riprova,f=80
 word=mancherebbe,f=80
 word=architettura,f=80
-word=bear,f=80
 word=rapinatori,f=80
 word=definirei,f=80
 word=scambiati,f=80
@@ -13790,7 +13782,7 @@ word=ciliegia,f=74
 word=valutando,f=74
 word=pagherete,f=74
 word=fisco,f=74
-word=full,f=74
+word=full,f=26
 word=pesos,f=74
 word=pezzetti,f=74
 word=pesche,f=74
@@ -15016,7 +15008,7 @@ word=distruggerò,f=70
 word=pardon,f=70
 word=comunica,f=70
 word=ennesima,f=70
-word=some,f=70
+word=some,f=26
 word=meravigliosamente,f=70
 word=parlò,f=70
 word=addestrata,f=70
@@ -15387,7 +15379,7 @@ word=cercherai,f=69
 word=sfruttamento,f=69
 word=aggrappati,f=69
 word=canticchia,f=69
-word=gotta,f=69
+word=gotta,f=26
 word=pareggiare,f=69
 word=scarichi,f=69
 word=industriali,f=69
@@ -15699,7 +15691,7 @@ word=parlino,f=68
 word=collabori,f=68
 word=aprirmi,f=68
 word=seppellita,f=68
-word=once,f=68
+word=once,f=26
 word=utopia,f=68
 word=brucio,f=68
 word=vegetariana,f=68
@@ -15724,7 +15716,7 @@ word=trasporta,f=68
 word=presidentessa,f=68
 word=minerali,f=68
 word=mezzora,f=68
-word=alone,f=68
+word=alone,f=26
 word=comprese,f=68
 word=pizzo,f=68
 word=scoparsi,f=68
@@ -16244,7 +16236,6 @@ word=oche,f=66
 word=gore,f=66
 word=sbucato,f=66
 word=porzioni,f=66
-word=made,f=66
 word=ringraziarlo,f=66
 word=orsa,f=66
 word=cacciano,f=66
@@ -16565,7 +16556,7 @@ word=nuocere,f=65
 word=miccia,f=65
 word=duplice,f=65
 word=kimono,f=65
-word=france,f=65
+word=france,f=26
 word=cattivone,f=65
 word=smash,f=65
 word=neutralizzare,f=65
@@ -17701,7 +17692,6 @@ word=simbolico,f=62
 word=permetterle,f=62
 word=informarti,f=62
 word=esistessero,f=62
-word=crown,f=62
 word=pelli,f=62
 word=goditela,f=62
 word=accadeva,f=62

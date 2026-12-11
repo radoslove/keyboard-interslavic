@@ -557,3 +557,450 @@ uk	ru	r7-3	чести	fix	честі	forma sąsiedniego standardu, w normie: ч�
 uk	ru	r7-4	полотенце	remove		forma sąsiedniego standardu, w normie: рушник | Bielik: forma poprawna		high
 cs	sk	r8-1	zmizni	fix	zmiz	forma sąsiedniego standardu, w normie: zmiz		medium
 sr	hr	r8-2	kutu	fix	uglu	forma sąsiedniego standardu, w normie: uglu		medium
+nl	en		miss	demote	26	opinia recenzenta: rare Dutch loan (beauty title), frequency from English lines; Dutch: missen	https://en.wiktionary.org/wiki/miss#Dutch	medium
+nl	en		lady	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: dame	https://en.wiktionary.org/wiki/lady#Dutch	medium
+nl	en		high	demote	26	opinia recenzenta: rare colloquial loan (stoned), frequency from English lines; Dutch: hoog	https://en.wiktionary.org/wiki/high#Dutch	medium
+nl	en		lord	demote	26	opinia recenzenta: rare Dutch loan (British title), frequency from English lines; Dutch: heer	https://en.wiktionary.org/wiki/lord#Dutch	medium
+nl	en		beer	keep		opinia recenzenta: native Dutch word (bear)	https://en.wiktionary.org/wiki/beer#Dutch	medium
+nl	en		fuck	keep		opinia recenzenta: colloquial loan used in spoken Dutch	https://en.wiktionary.org/wiki/fuck#Dutch	medium
+nl	en		live	keep		opinia recenzenta: established loanword (live broadcast)	https://en.wiktionary.org/wiki/live#Dutch	medium
+nl	en		happy	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines; Dutch: blij	https://en.wiktionary.org/wiki/happy#Dutch	medium
+nl	en		bitch	keep		opinia recenzenta: colloquial loan used in spoken Dutch	https://en.wiktionary.org/wiki/bitch#Dutch	medium
+nl	en		shock	keep		opinia recenzenta: established Dutch medical term	https://en.wiktionary.org/wiki/shock#Dutch	medium
+nl	en		buddy	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: maat	https://en.wiktionary.org/wiki/buddy#Dutch	medium
+nl	en		match	keep		opinia recenzenta: established loanword (sport), esp. Belgian Dutch	https://en.wiktionary.org/wiki/match#Dutch	medium
+nl	en		down	demote	26	opinia recenzenta: rare colloquial loan (depressed), frequency from English lines	https://en.wiktionary.org/wiki/down#Dutch	medium
+nl	en		scene	demote	26	opinia recenzenta: Dutch spelling: scène, frequency from English lines	https://en.wiktionary.org/wiki/scene#Dutch	medium
+nl	en		light	demote	26	opinia recenzenta: rare Dutch loan (diet product), frequency from English lines; Dutch: licht	https://en.wiktionary.org/wiki/light#Dutch	medium
+nl	en		lucky	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines; Dutch: gelukkig	https://en.wiktionary.org/wiki/lucky#Dutch	medium
+nl	en		cross	demote	26	opinia recenzenta: rare Dutch loan (cyclocross), frequency from English lines	https://en.wiktionary.org/wiki/cross#Dutch	medium
+nl	en		unit	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: eenheid	https://en.wiktionary.org/wiki/unit#Dutch	medium
+nl	en		alien	keep		opinia recenzenta: established loanword (film)	https://en.wiktionary.org/wiki/alien#Dutch	medium
+nl	en		drive	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines	https://en.wiktionary.org/wiki/drive#Dutch	medium
+nl	en		crew	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: bemanning	https://en.wiktionary.org/wiki/crew#Dutch	medium
+nl	en		center	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: centrum	https://en.wiktionary.org/wiki/center#Dutch	medium
+nl	en		just	demote	26	opinia recenzenta: rare archaic Dutch form, frequency from English lines; Dutch: juist	https://en.wiktionary.org/wiki/just#Dutch	medium
+nl	en		clean	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines; Dutch: schoon	https://en.wiktionary.org/wiki/clean#Dutch	medium
+nl	en		madam	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: mevrouw	https://en.wiktionary.org/wiki/madam#Dutch	medium
+nl	en		security	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: beveiliging	https://en.wiktionary.org/wiki/security#Dutch	medium
+nl	en		vice	demote	26	opinia recenzenta: Dutch prefix only, frequency from English lines	https://en.wiktionary.org/wiki/vice#Dutch	medium
+nl	en		back	demote	26	opinia recenzenta: rare Dutch loan (football defender), frequency from English lines; Dutch: terug	https://en.wiktionary.org/wiki/back#Dutch	medium
+nl	en		power	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines; Dutch: kracht	https://en.wiktionary.org/wiki/power#Dutch	medium
+nl	en		gate	demote	26	opinia recenzenta: rare Dutch loan (airport), frequency from English lines; Dutch: poort	https://en.wiktionary.org/wiki/gate#Dutch	medium
+nl	en		professional	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: professioneel	https://en.wiktionary.org/wiki/professional#Dutch	medium
+nl	en		call	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines	https://en.wiktionary.org/wiki/call#Dutch	medium
+nl	en		speed	keep		opinia recenzenta: established loanword (amphetamine)	https://en.wiktionary.org/wiki/speed#Dutch	medium
+nl	en		empire	demote	26	opinia recenzenta: rare Dutch loan (style), frequency from English lines; Dutch: rijk	https://en.wiktionary.org/wiki/empire#Dutch	medium
+nl	en		international	demote	26	opinia recenzenta: rare Dutch noun (sports player), frequency from English lines; Dutch: internationaal	https://en.wiktionary.org/wiki/international#Dutch	medium
+nl	en		boys	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines; Dutch: jongens	https://en.wiktionary.org/wiki/boys#Dutch	medium
+nl	en		rush	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines	https://en.wiktionary.org/wiki/rush#Dutch	medium
+nl	en		credit	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: krediet	https://en.wiktionary.org/wiki/credit#Dutch	medium
+nl	en		babe	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/babe#Dutch	medium
+nl	en		smoking	demote	26	opinia recenzenta: rare Dutch homograph (tuxedo), frequency from English lines	https://en.wiktionary.org/wiki/smoking#Dutch	medium
+nl	en		masters	keep		opinia recenzenta: established loanword (degree)	https://en.wiktionary.org/wiki/masters#Dutch	medium
+nl	en		fair	keep		opinia recenzenta: established loanword	https://en.wiktionary.org/wiki/fair#Dutch	medium
+nl	en		junk	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/junk#Dutch	medium
+nl	en		pass	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: pas	https://en.wiktionary.org/wiki/pass#Dutch	medium
+nl	en		stick	keep		opinia recenzenta: established loanword	https://en.wiktionary.org/wiki/stick#Dutch	medium
+nl	en		bullshit	keep		opinia recenzenta: colloquial loan used in spoken Dutch	https://en.wiktionary.org/wiki/bullshit#Dutch	medium
+nl	en		safe	demote	26	opinia recenzenta: rare Dutch loan (strongbox), frequency from English lines; Dutch: veilig	https://en.wiktionary.org/wiki/safe#Dutch	medium
+nl	en		bowl	keep		opinia recenzenta: established loanword	https://en.wiktionary.org/wiki/bowl#Dutch	medium
+nl	en		court	demote	26	opinia recenzenta: rare Dutch loan (tennis), frequency from English lines; Dutch: rechtbank	https://en.wiktionary.org/wiki/court#Dutch	medium
+nl	en		cloud	demote	26	opinia recenzenta: rare Dutch loan (computing), frequency from English lines; Dutch: wolk	https://en.wiktionary.org/wiki/cloud#Dutch	medium
+nl	en		dope	keep		opinia recenzenta: established colloquial loan	https://en.wiktionary.org/wiki/dope#Dutch	medium
+nl	en		scotch	demote	26	opinia recenzenta: rare Dutch loan (whisky), frequency from English lines	https://en.wiktionary.org/wiki/scotch#Dutch	medium
+nl	en		baseball	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: honkbal	https://en.wiktionary.org/wiki/baseball#Dutch	medium
+nl	en		bunny	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: konijntje	https://en.wiktionary.org/wiki/bunny#Dutch	medium
+nl	en		punch	keep		opinia recenzenta: established loanword	https://en.wiktionary.org/wiki/punch#Dutch	medium
+nl	en		reporter	keep		opinia recenzenta: established loanword	https://en.wiktionary.org/wiki/reporter#Dutch	medium
+nl	en		entertainment	keep		opinia recenzenta: established loanword	https://en.wiktionary.org/wiki/entertainment#Dutch	medium
+nl	en		blues	keep		opinia recenzenta: established loanword (music genre)	https://en.wiktionary.org/wiki/blues#Dutch	medium
+nl	en		dance	demote	26	opinia recenzenta: rare Dutch loan (music genre), frequency from English lines; Dutch: dans	https://en.wiktionary.org/wiki/dance#Dutch	medium
+nl	en		private	demote	26	opinia recenzenta: rare Dutch form, frequency from English lines; Dutch: privé	https://en.wiktionary.org/wiki/private#Dutch	medium
+nl	en		release	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines	https://en.wiktionary.org/wiki/release#Dutch	medium
+nl	en		august	demote	26	opinia recenzenta: rare Dutch adjective (venerable), frequency from English lines; Dutch: augustus	https://en.wiktionary.org/wiki/august#Dutch	medium
+nl	en		gossip	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: roddel	https://en.wiktionary.org/wiki/gossip#Dutch	medium
+nl	en		bodyguard	keep		opinia recenzenta: established loanword	https://en.wiktionary.org/wiki/bodyguard#Dutch	medium
+nl	en		case	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: zaak	https://en.wiktionary.org/wiki/case#Dutch	medium
+nl	en		crime	demote	26	opinia recenzenta: rare Dutch homograph (nightmare), frequency from English lines; Dutch: misdaad	https://en.wiktionary.org/wiki/crime#Dutch	medium
+nl	en		soul	demote	26	opinia recenzenta: rare Dutch loan (music genre), frequency from English lines; Dutch: ziel	https://en.wiktionary.org/wiki/soul#Dutch	medium
+nl	en		gentleman	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: heer	https://en.wiktionary.org/wiki/gentleman#Dutch	medium
+nl	en		hack	keep		opinia recenzenta: established loanword	https://en.wiktionary.org/wiki/hack#Dutch	medium
+nl	en		trust	demote	26	opinia recenzenta: rare Dutch loan (economics), frequency from English lines; Dutch: vertrouwen	https://en.wiktionary.org/wiki/trust#Dutch	medium
+nl	en		award	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: prijs	https://en.wiktionary.org/wiki/award#Dutch	medium
+nl	en		speaker	keep		opinia recenzenta: established loanword (loudspeaker)	https://en.wiktionary.org/wiki/speaker#Dutch	medium
+nl	en		body	demote	26	opinia recenzenta: rare Dutch loan (bodysuit), frequency from English lines; Dutch: lichaam	https://en.wiktionary.org/wiki/body#Dutch	medium
+nl	en		break	demote	26	opinia recenzenta: rare Dutch loan (tennis), frequency from English lines; Dutch: pauze	https://en.wiktionary.org/wiki/break#Dutch	medium
+nl	en		smart	keep		opinia recenzenta: native Dutch word (grief) and loan	https://en.wiktionary.org/wiki/smart#Dutch	medium
+nl	en		cheers	keep		opinia recenzenta: established colloquial loan	https://en.wiktionary.org/wiki/cheers#Dutch	medium
+nl	en		lounge	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines	https://en.wiktionary.org/wiki/lounge#Dutch	medium
+nl	en		trick	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines; Dutch: truc	https://en.wiktionary.org/wiki/trick#Dutch	medium
+nl	en		prime	demote	26	opinia recenzenta: rare Dutch loan (prime time), frequency from English lines	https://en.wiktionary.org/wiki/prime#Dutch	medium
+nl	en		chick	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/chick#Dutch	medium
+nl	en		pension	keep		opinia recenzenta: native Dutch word (guesthouse)	https://en.wiktionary.org/wiki/pension#Dutch	medium
+nl	en		blanche	keep		opinia recenzenta: part of Dutch idiom carte blanche	https://en.wiktionary.org/wiki/blanche#Dutch	medium
+nl	en		romance	keep		opinia recenzenta: established Dutch loanword (romance, affair)	https://en.wiktionary.org/wiki/romance#Dutch	medium
+nl	en		tube	demote	26	opinia recenzenta: Dutch word (tube of paste), frequency inflated by English lines	https://en.wiktionary.org/wiki/tube#Dutch	medium
+nl	en		essay	keep		opinia recenzenta: established Dutch word	https://en.wiktionary.org/wiki/essay#Dutch	medium
+nl	en		story	demote	26	opinia recenzenta: rare colloquial loan (social media story); Dutch: verhaal; frequency from English lines	https://en.wiktionary.org/wiki/story#Dutch	medium
+nl	en		building	demote	26	opinia recenzenta: rare Dutch loan (mainly Belgian), frequency from English lines	https://en.wiktionary.org/wiki/building#Dutch	medium
+nl	en		frame	keep		opinia recenzenta: established Dutch loanword (bicycle frame, picture frame)	https://en.wiktionary.org/wiki/frame#Dutch	medium
+nl	en		soap	keep		opinia recenzenta: established Dutch loanword (soap series)	https://en.wiktionary.org/wiki/soap#Dutch	medium
+nl	en		chopper	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/chopper#Dutch	medium
+nl	en		hulk	demote	26	opinia recenzenta: rare Dutch word (old ship hull) and character name, frequency from English lines	https://en.wiktionary.org/wiki/hulk#Dutch	medium
+nl	en		ping	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines	https://en.wiktionary.org/wiki/ping#Dutch	medium
+nl	en		block	demote	26	opinia recenzenta: colloquial loan at most; Dutch: blok; frequency from English lines	https://en.wiktionary.org/wiki/block#Dutch	medium
+nl	en		soft	keep		opinia recenzenta: established colloquial Dutch loanword	https://en.wiktionary.org/wiki/soft#Dutch	medium
+nl	en		cast	keep		opinia recenzenta: established Dutch loanword (film cast)	https://en.wiktionary.org/wiki/cast#Dutch	medium
+nl	en		comedy	demote	26	opinia recenzenta: loan used in compounds; standalone frequency from English lines	https://en.wiktionary.org/wiki/comedy#Dutch	medium
+nl	en		supervisor	demote	26	opinia recenzenta: rare business loan, frequency from English lines	https://en.wiktionary.org/wiki/supervisor#Dutch	medium
+nl	en		psych	demote	26	opinia recenzenta: rare informal clipping, frequency from English lines	https://en.wiktionary.org/wiki/psych#Dutch	medium
+nl	en		cutter	demote	26	opinia recenzenta: rare Dutch loan (film editor), frequency from English lines	https://en.wiktionary.org/wiki/cutter#Dutch	medium
+nl	en		play	demote	26	opinia recenzenta: rare loan (play button), frequency from English lines	https://en.wiktionary.org/wiki/play#Dutch	medium
+nl	en		inch	demote	26	opinia recenzenta: Dutch unit word, frequency inflated by English lines	https://en.wiktionary.org/wiki/inch#Dutch	medium
+nl	en		amusement	keep		opinia recenzenta: native Dutch noun	https://en.wiktionary.org/wiki/amusement#Dutch	medium
+nl	en		easy	demote	26	opinia recenzenta: colloquial loan at most, frequency from English lines	https://en.wiktionary.org/wiki/easy#Dutch	medium
+nl	en		spirit	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines	https://en.wiktionary.org/wiki/spirit#Dutch	medium
+nl	en		dating	demote	26	opinia recenzenta: loan used in compounds (datingsite), frequency from English lines	https://en.wiktionary.org/wiki/dating#Dutch	medium
+nl	en		flip	demote	26	opinia recenzenta: Dutch verb form (flippen), frequency inflated by English lines	https://en.wiktionary.org/wiki/flip#Dutch	medium
+nl	en		francs	demote	26	opinia recenzenta: rare Dutch plural (franc), frequency from English lines	https://en.wiktionary.org/wiki/francs#Dutch	medium
+nl	en		lords	demote	26	opinia recenzenta: rare Dutch plural (lord), frequency from English lines	https://en.wiktionary.org/wiki/lords#Dutch	medium
+nl	en		backstage	keep		opinia recenzenta: established Dutch loanword	https://en.wiktionary.org/wiki/backstage#Dutch	medium
+nl	en		reality	demote	26	opinia recenzenta: loan used in compounds (realitysoap), frequency from English lines	https://en.wiktionary.org/wiki/reality#Dutch	medium
+nl	en		shift	keep		opinia recenzenta: established Dutch loanword (work shift, key)	https://en.wiktionary.org/wiki/shift#Dutch	medium
+nl	en		yards	demote	26	opinia recenzenta: rare Dutch plural (yard, unit), frequency from English lines	https://en.wiktionary.org/wiki/yards#Dutch	medium
+nl	en		skipper	demote	26	opinia recenzenta: rare sailing loan; Dutch: schipper; frequency from English lines	https://en.wiktionary.org/wiki/skipper#Dutch	medium
+nl	en		yuan	demote	26	opinia recenzenta: currency name, frequency from English lines	https://en.wiktionary.org/wiki/yuan#Dutch	medium
+nl	en		bypass	keep		opinia recenzenta: established Dutch loanword (medical)	https://en.wiktionary.org/wiki/bypass#Dutch	medium
+nl	en		beauty	demote	26	opinia recenzenta: loan used in compounds, frequency from English lines	https://en.wiktionary.org/wiki/beauty#Dutch	medium
+nl	en		shake	demote	26	opinia recenzenta: rare Dutch loan (milkshake), frequency from English lines	https://en.wiktionary.org/wiki/shake#Dutch	medium
+nl	en		units	demote	26	opinia recenzenta: rare Dutch plural (unit), frequency from English lines	https://en.wiktionary.org/wiki/units#Dutch	medium
+nl	en		surf	keep		opinia recenzenta: Dutch verb form (surfen)	https://en.wiktionary.org/wiki/surf#Dutch	medium
+nl	en		recorder	demote	26	opinia recenzenta: rare Dutch loan (cassetterecorder), frequency from English lines	https://en.wiktionary.org/wiki/recorder#Dutch	medium
+nl	en		squadron	demote	26	opinia recenzenta: rare Dutch military word, frequency from English lines	https://en.wiktionary.org/wiki/squadron#Dutch	medium
+nl	en		immense	keep		opinia recenzenta: native Dutch adjective (immens, inflected)	https://en.wiktionary.org/wiki/immense#Dutch	medium
+nl	en		battle	demote	26	opinia recenzenta: rare colloquial loan (rap battle), frequency from English lines	https://en.wiktionary.org/wiki/battle#Dutch	medium
+nl	en		cooler	demote	26	opinia recenzenta: colloquial comparative of cool, frequency from English lines	https://en.wiktionary.org/wiki/cooler#Dutch	medium
+nl	en		disk	keep		opinia recenzenta: established Dutch loanword (computer disk)	https://en.wiktionary.org/wiki/disk#Dutch	medium
+nl	en		jumper	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines	https://en.wiktionary.org/wiki/jumper#Dutch	medium
+nl	en		player	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/player#Dutch	medium
+nl	en		pilot	demote	26	opinia recenzenta: rare loan (TV pilot); Dutch: piloot; frequency from English lines	https://en.wiktionary.org/wiki/pilot#Dutch	medium
+nl	en		foundation	demote	26	opinia recenzenta: rare Dutch loan (make-up), frequency from English lines	https://en.wiktionary.org/wiki/foundation#Dutch	medium
+nl	en		patch	demote	26	opinia recenzenta: rare Dutch loan (software patch), frequency from English lines	https://en.wiktionary.org/wiki/patch#Dutch	medium
+nl	en		wizard	demote	26	opinia recenzenta: rare software loan, frequency from English lines	https://en.wiktionary.org/wiki/wizard#Dutch	medium
+nl	en		lire	demote	26	opinia recenzenta: rare currency plural, frequency from English lines	https://en.wiktionary.org/wiki/lire#Dutch	medium
+nl	en		board	demote	26	opinia recenzenta: rare business loan, frequency from English lines	https://en.wiktionary.org/wiki/board#Dutch	medium
+nl	en		director	demote	26	opinia recenzenta: rare Dutch form; Dutch: directeur; frequency from English lines	https://en.wiktionary.org/wiki/director#Dutch	medium
+nl	en		shotgun	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/shotgun#Dutch	medium
+nl	en		blunt	demote	26	opinia recenzenta: rare slang loan, frequency from English lines	https://en.wiktionary.org/wiki/blunt#Dutch	medium
+nl	en		awards	demote	26	opinia recenzenta: loan used in names, frequency from English lines	https://en.wiktionary.org/wiki/awards#Dutch	medium
+nl	en		overall	demote	26	opinia recenzenta: rare Dutch noun (garment), frequency from English lines	https://en.wiktionary.org/wiki/overall#Dutch	medium
+nl	en		jets	demote	26	opinia recenzenta: rare Dutch plural (jet), frequency from English lines	https://en.wiktionary.org/wiki/jets#Dutch	medium
+nl	en		move	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/move#Dutch	medium
+nl	en		heavy	demote	26	opinia recenzenta: colloquial loan at most, frequency from English lines	https://en.wiktionary.org/wiki/heavy#Dutch	medium
+nl	en		social	demote	26	opinia recenzenta: loan used in compounds (social media); Dutch: sociaal; frequency from English lines	https://en.wiktionary.org/wiki/social#Dutch	medium
+nl	en		magnum	demote	26	opinia recenzenta: rare Dutch word and brand name, frequency from English lines	https://en.wiktionary.org/wiki/magnum#Dutch	medium
+nl	en		range	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/range#Dutch	medium
+nl	en		underground	demote	26	opinia recenzenta: rare Dutch loan (subculture), frequency from English lines	https://en.wiktionary.org/wiki/underground#Dutch	medium
+nl	en		claus	demote	26	opinia recenzenta: name only, frequency from English lines	https://en.wiktionary.org/wiki/claus#Dutch	medium
+nl	en		loft	keep		opinia recenzenta: established Dutch loanword	https://en.wiktionary.org/wiki/loft#Dutch	medium
+nl	en		bases	keep		opinia recenzenta: Dutch plural (basis, base)	https://en.wiktionary.org/wiki/bases#Dutch	medium
+nl	en		vortex	demote	26	opinia recenzenta: rare technical word, frequency from English lines	https://en.wiktionary.org/wiki/vortex#Dutch	medium
+nl	en		touch	demote	26	opinia recenzenta: rare loan, frequency from English lines	https://en.wiktionary.org/wiki/touch#Dutch	medium
+nl	en		area	demote	26	opinia recenzenta: rare Dutch word, frequency from English lines	https://en.wiktionary.org/wiki/area#Dutch	medium
+nl	en		shell	demote	26	opinia recenzenta: brand name and rare loan, frequency from English lines	https://en.wiktionary.org/wiki/shell#Dutch	medium
+nl	en		rage	demote	26	opinia recenzenta: Dutch homograph (craze), frequency inflated by English lines	https://en.wiktionary.org/wiki/rage#Dutch	medium
+nl	en		skinny	demote	26	opinia recenzenta: rare loan (skinny jeans), frequency from English lines	https://en.wiktionary.org/wiki/skinny#Dutch	medium
+nl	en		prior	demote	26	opinia recenzenta: rare Dutch noun (prior of a monastery), frequency from English lines	https://en.wiktionary.org/wiki/prior#Dutch	medium
+nl	en		rider	demote	26	opinia recenzenta: rare loan; Dutch: ruiter; frequency from English lines	https://en.wiktionary.org/wiki/rider#Dutch	medium
+nl	en		royalty	demote	26	opinia recenzenta: rare Dutch loan (licence fee), frequency from English lines	https://en.wiktionary.org/wiki/royalty#Dutch	medium
+nl	en		commodore	demote	26	opinia recenzenta: rare naval rank, frequency from English lines	https://en.wiktionary.org/wiki/commodore#Dutch	medium
+nl	en		step	demote	26	opinia recenzenta: Dutch homograph (scooter), frequency inflated by English lines	https://en.wiktionary.org/wiki/step#Dutch	medium
+nl	en		short	demote	26	opinia recenzenta: rare Dutch loan (shorts), frequency from English lines	https://en.wiktionary.org/wiki/short#Dutch	medium
+nl	en		kidnapping	demote	26	opinia recenzenta: rare Dutch loan; Dutch: ontvoering; frequency from English lines	https://en.wiktionary.org/wiki/kidnapping#Dutch	medium
+nl	en		fiction	demote	26	opinia recenzenta: loan used in compounds; Dutch: fictie; frequency from English lines	https://en.wiktionary.org/wiki/fiction#Dutch	medium
+nl	en		prefect	keep		opinia recenzenta: native Dutch noun (prefect)	https://en.wiktionary.org/wiki/prefect#Dutch	medium
+nl	en		living	keep		opinia recenzenta: established Dutch loanword (living room, mainly Belgian)	https://en.wiktionary.org/wiki/living#Dutch	medium
+nl	en		straight	demote	26	opinia recenzenta: rare slang loan, frequency from English lines	https://en.wiktionary.org/wiki/straight#Dutch	medium
+nl	en		mobile	demote	26	opinia recenzenta: rare Dutch noun (hanging mobile); Dutch: mobiel; frequency from English lines	https://en.wiktionary.org/wiki/mobile#Dutch	medium
+nl	en		engineering	demote	26	opinia recenzenta: rare business loan, frequency from English lines	https://en.wiktionary.org/wiki/engineering#Dutch	medium
+nl	en		panel	keep		opinia recenzenta: established Dutch word	https://en.wiktionary.org/wiki/panel#Dutch	medium
+nl	en		ferry	demote	26	opinia recenzenta: rare Dutch loan; Dutch: veerboot; frequency from English lines	https://en.wiktionary.org/wiki/ferry#Dutch	medium
+nl	en		para	keep		opinia recenzenta: established Dutch clipping (paratrooper)	https://en.wiktionary.org/wiki/para#Dutch	medium
+nl	en		cyborg	keep		opinia recenzenta: established Dutch word	https://en.wiktionary.org/wiki/cyborg#Dutch	medium
+nl	en		base	demote	26	opinia recenzenta: rare Dutch noun (chemistry), frequency from English lines	https://en.wiktionary.org/wiki/base#Dutch	medium
+nl	en		smash	demote	26	opinia recenzenta: rare sports loan, frequency from English lines	https://en.wiktionary.org/wiki/smash#Dutch	medium
+nl	en		quote	demote	26	opinia recenzenta: rare Dutch loan; Dutch: citaat; frequency from English lines	https://en.wiktionary.org/wiki/quote#Dutch	medium
+nl	en		bolt	demote	26	opinia recenzenta: rare Dutch form, frequency from English lines	https://en.wiktionary.org/wiki/bolt#Dutch	medium
+nl	en		crews	demote	26	opinia recenzenta: rare Dutch plural (crew), frequency from English lines	https://en.wiktionary.org/wiki/crews#Dutch	medium
+nl	en		birdie	demote	26	opinia recenzenta: rare golf loan, frequency from English lines	https://en.wiktionary.org/wiki/birdie#Dutch	medium
+nl	en		baton	demote	26	opinia recenzenta: rare Dutch word, frequency from English lines	https://en.wiktionary.org/wiki/baton#Dutch	medium
+nl	en		class	demote	26	opinia recenzenta: rare colloquial loan (style); Dutch: klasse; frequency from English lines	https://en.wiktionary.org/wiki/class#Dutch	medium
+nl	en		standing	demote	26	opinia recenzenta: rare Dutch loan (status), frequency from English lines	https://en.wiktionary.org/wiki/standing#Dutch	medium
+nl	en		stamp	demote	26	opinia recenzenta: Dutch verb form (stampen), frequency inflated by English lines	https://en.wiktionary.org/wiki/stamp#Dutch	medium
+nl	en		cottage	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines	https://en.wiktionary.org/wiki/cottage#Dutch	medium
+nl	en		perimeter	demote	26	opinia recenzenta: rare technical word, frequency from English lines	https://en.wiktionary.org/wiki/perimeter#Dutch	medium
+nl	en		funky	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/funky#Dutch	medium
+nl	en		credits	keep		opinia recenzenta: established Dutch loanword (film credits)	https://en.wiktionary.org/wiki/credits#Dutch	medium
+nl	en		chateau	keep		opinia recenzenta: established Dutch word	https://en.wiktionary.org/wiki/chateau#Dutch	medium
+nl	en		pulp	keep		opinia recenzenta: established Dutch word	https://en.wiktionary.org/wiki/pulp#Dutch	medium
+nl	en		gaga	keep		opinia recenzenta: established colloquial Dutch word	https://en.wiktionary.org/wiki/gaga#Dutch	medium
+nl	en		button	demote	26	opinia recenzenta: rare Dutch loan (badge), frequency from English lines	https://en.wiktionary.org/wiki/button#Dutch	medium
+nl	en		wave	demote	26	opinia recenzenta: rare Dutch loan, frequency from English lines	https://en.wiktionary.org/wiki/wave#Dutch	medium
+nl	en		services	keep		opinia recenzenta: established Dutch plural (service)	https://en.wiktionary.org/wiki/services#Dutch	medium
+nl	en		surprise	demote	26	opinia recenzenta: Dutch homograph (Sinterklaas gift), frequency inflated by English lines	https://en.wiktionary.org/wiki/surprise#Dutch	medium
+nl	en		mess	demote	26	opinia recenzenta: rare Dutch noun (mess hall), frequency from English lines	https://en.wiktionary.org/wiki/mess#Dutch	medium
+nl	en		community	keep		opinia recenzenta: established Dutch loanword	https://en.wiktionary.org/wiki/community#Dutch	medium
+nl	en		fancy	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/fancy#Dutch	medium
+nl	en		boots	demote	26	opinia recenzenta: rare Dutch loan and name, frequency from English lines	https://en.wiktionary.org/wiki/boots#Dutch	medium
+nl	en		commercial	keep		opinia recenzenta: established Dutch loanword (TV advertisement)	https://en.wiktionary.org/wiki/commercial#Dutch	medium
+nl	en		jumbo	keep		opinia recenzenta: established Dutch word (jumbojet)	https://en.wiktionary.org/wiki/jumbo#Dutch	medium
+nl	en		stealth	demote	26	opinia recenzenta: rare loan used in compounds, frequency from English lines	https://en.wiktionary.org/wiki/stealth#Dutch	medium
+nl	en		vogue	demote	26	opinia recenzenta: rare loan (in vogue), frequency from English lines	https://en.wiktionary.org/wiki/vogue#Dutch	medium
+nl	en		rein	demote	26	opinia recenzenta: Dutch homograph (pure), frequency inflated by English lines	https://en.wiktionary.org/wiki/rein#Dutch	medium
+nl	en		stuff	demote	26	opinia recenzenta: rare slang loan, frequency from English lines	https://en.wiktionary.org/wiki/stuff#Dutch	medium
+nl	en		leader	demote	26	opinia recenzenta: rare sports loan; Dutch: leider; frequency from English lines	https://en.wiktionary.org/wiki/leader#Dutch	medium
+nl	en		lover	keep		opinia recenzenta: native Dutch homograph (foliage) and established loan	https://en.wiktionary.org/wiki/lover#Dutch	medium
+nl	en		percent	demote	26	opinia recenzenta: Dutch word (also procent), frequency inflated by English lines	https://en.wiktionary.org/wiki/percent#Dutch	medium
+nl	en		skills	demote	26	opinia recenzenta: rare colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/skills#Dutch	medium
+nl	en		crunch	demote	26	opinia recenzenta: rare loan, frequency from English lines	https://en.wiktionary.org/wiki/crunch#Dutch	medium
+nl	en		hazard	demote	26	opinia recenzenta: rare Dutch word (mainly Belgian) and name, frequency from English lines	https://en.wiktionary.org/wiki/hazard#Dutch	medium
+nl	en		pitcher	demote	26	opinia recenzenta: rare baseball loan, frequency from English lines	https://en.wiktionary.org/wiki/pitcher#Dutch	medium
+nl	en		swagger	demote	26	opinia recenzenta: rare slang loan, frequency from English lines	https://en.wiktionary.org/wiki/swagger#Dutch	medium
+de	en		happy	keep		opinia recenzenta: established colloquial loan (happy sein)	https://en.wiktionary.org/wiki/happy#German	medium
+de	en		real	demote	26	opinia recenzenta: rare German adjective, frequency from English lines	https://en.wiktionary.org/wiki/real#German	medium
+de	en		just	demote	26	opinia recenzenta: rare German adverb, frequency from English lines	https://en.wiktionary.org/wiki/just#German	medium
+de	en		down	demote	26	opinia recenzenta: colloquial loan (down sein), frequency from English lines	https://en.wiktionary.org/wiki/down#German	medium
+de	en		clean	demote	26	opinia recenzenta: colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/clean#German	medium
+de	en		lost	demote	26	opinia recenzenta: rare form of losen or colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/lost#German	medium
+de	en		kick	demote	26	opinia recenzenta: German Kick and kicken exist, frequency from English lines	https://en.wiktionary.org/wiki/kick#German	medium
+de	en		double	keep		opinia recenzenta: established loan (Double, Stuntdouble)	https://en.wiktionary.org/wiki/double#German	medium
+de	en		express	keep		opinia recenzenta: German noun Express	https://en.wiktionary.org/wiki/express#German	medium
+de	en		order	demote	26	opinia recenzenta: German noun Order is rare, frequency from English lines	https://en.wiktionary.org/wiki/order#German	medium
+de	en		piano	keep		opinia recenzenta: German noun Piano and musical term	https://en.wiktionary.org/wiki/piano#German	medium
+de	en		rings	demote	26	opinia recenzenta: German rings and genitive Rings exist, frequency from English lines	https://en.wiktionary.org/wiki/rings#German	medium
+de	en		tough	demote	26	opinia recenzenta: colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/tough#German	medium
+de	en		multiple	demote	26	opinia recenzenta: German inflected multipel, frequency from English lines	https://en.wiktionary.org/wiki/multiple#German	medium
+de	en		dealt	demote	26	opinia recenzenta: form of dealen, frequency from English lines	https://en.wiktionary.org/wiki/dealt#German	medium
+de	en		relax	demote	26	opinia recenzenta: colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/relax#German	medium
+de	en		rage	keep		opinia recenzenta: German noun Rage (in Rage)	https://en.wiktionary.org/wiki/rage#German	medium
+de	en		pump	demote	26	opinia recenzenta: German Pump (auf Pump) exists, frequency from English lines	https://en.wiktionary.org/wiki/pump#German	medium
+de	en		soft	demote	26	opinia recenzenta: colloquial loan, frequency from English lines	https://en.wiktionary.org/wiki/soft#German	medium
+de	en		spinal	demote	26	opinia recenzenta: rare German medical adjective, frequency from English lines	https://en.wiktionary.org/wiki/spinal#German	medium
+de	en		imperial	demote	26	opinia recenzenta: rare German adjective, frequency from English lines	https://en.wiktionary.org/wiki/imperial#German	medium
+de	en		superb	keep		opinia recenzenta: German adjective superb	https://en.wiktionary.org/wiki/superb#German	medium
+de	en		tramp	demote	26	opinia recenzenta: German noun Tramp is rare, frequency from English lines	https://en.wiktionary.org/wiki/tramp#German	medium
+de	en		apart	demote	26	opinia recenzenta: rare German adjective, frequency from English lines	https://en.wiktionary.org/wiki/apart#German	medium
+de	en		charter	demote	26	opinia recenzenta: German Charter exists, frequency from English lines	https://en.wiktionary.org/wiki/charter#German	medium
+de	en		cleaner	demote	26	opinia recenzenta: rare loan, frequency from English lines	https://en.wiktionary.org/wiki/cleaner#German	medium
+de	en		lunar	demote	26	opinia recenzenta: rare German adjective, frequency from English lines	https://en.wiktionary.org/wiki/lunar#German	medium
+de	en		nobles	demote	26	opinia recenzenta: rare inflected nobel, frequency from English lines	https://en.wiktionary.org/wiki/nobles#German	medium
+de	en		bourgeois	keep		opinia recenzenta: German adjective bourgeois	https://en.wiktionary.org/wiki/bourgeois#German	medium
+fr	en		miss	demote	26	opinia recenzenta: rare French loan (beauty-contest title), frequency from English lines	https://en.wiktionary.org/wiki/miss#French	medium
+fr	en		major	keep		opinia recenzenta: French noun (top of class, army rank)	https://en.wiktionary.org/wiki/major#French	medium
+fr	en		street	demote	26	opinia recenzenta: used only in French compounds (street art), frequency from English lines	https://en.wiktionary.org/wiki/street#French	medium
+fr	en		black	demote	26	opinia recenzenta: colloquial French loan, frequency mostly from English lines	https://en.wiktionary.org/wiki/black#French	medium
+fr	en		miles	keep		opinia recenzenta: French noun (plural of mile)	https://en.wiktionary.org/wiki/miles#French	medium
+fr	en		relax	keep		opinia recenzenta: colloquial loanword in spoken French	https://en.wiktionary.org/wiki/relax#French	medium
+fr	en		gentleman	keep		opinia recenzenta: established loanword in French	https://en.wiktionary.org/wiki/gentleman#French	medium
+fr	en		look	demote	26	opinia recenzenta: French loan (style), frequency mostly from English lines	https://en.wiktionary.org/wiki/look#French	medium
+fr	en		hello	keep		opinia recenzenta: colloquial greeting used in spoken French	https://en.wiktionary.org/wiki/hello#French	medium
+fr	en		deal	keep		opinia recenzenta: colloquial loanword in spoken French	https://en.wiktionary.org/wiki/deal#French	medium
+fr	en		home	demote	26	opinia recenzenta: rare French loan (home cinéma), frequency from English lines; French: maison	https://en.wiktionary.org/wiki/home#French	medium
+fr	en		clean	demote	26	opinia recenzenta: colloquial French loan, frequency mostly from English lines	https://en.wiktionary.org/wiki/clean#French	medium
+fr	en		mama	demote	26	opinia recenzenta: rare in French (maman), frequency from English lines	https://en.wiktionary.org/wiki/mama#French	medium
+fr	en		alien	keep		opinia recenzenta: loanword used in French (extraterrestrial)	https://en.wiktionary.org/wiki/alien#French	medium
+fr	en		media	demote	26	opinia recenzenta: unaccented variant of média, frequency from English lines	https://en.wiktionary.org/wiki/media#French	medium
+fr	en		break	keep		opinia recenzenta: colloquial loanword in spoken French	https://en.wiktionary.org/wiki/break#French	medium
+fr	en		trauma	keep		opinia recenzenta: French medical noun	https://en.wiktionary.org/wiki/trauma#French	medium
+fr	en		light	keep		opinia recenzenta: loanword used in French (diet products)	https://en.wiktionary.org/wiki/light#French	medium
+fr	en		trip	keep		opinia recenzenta: colloquial loanword in spoken French	https://en.wiktionary.org/wiki/trip#French	medium
+fr	en		loser	keep		opinia recenzenta: colloquial loanword in spoken French	https://en.wiktionary.org/wiki/loser#French	medium
+fr	en		country	demote	26	opinia recenzenta: rare French loan (music genre), frequency from English lines; French: pays	https://en.wiktionary.org/wiki/country#French	medium
+fr	en		mate	keep		opinia recenzenta: colloquial French verb form (mater)	https://en.wiktionary.org/wiki/mate#French	medium
+fr	en		news	demote	26	opinia recenzenta: rare French loan, frequency from English lines; French: nouvelles	https://en.wiktionary.org/wiki/news#French	medium
+fr	en		people	demote	26	opinia recenzenta: French loan (celebrity press), frequency mostly from English lines; French: gens	https://en.wiktionary.org/wiki/people#French	medium
+fr	en		live	demote	26	opinia recenzenta: colloquial French loan (en live), frequency mostly from English lines	https://en.wiktionary.org/wiki/live#French	medium
+fr	en		promise	keep		opinia recenzenta: native French participle (promettre)	https://en.wiktionary.org/wiki/promise#French	medium
+fr	en		rangers	keep		opinia recenzenta: loanword used in French	https://en.wiktionary.org/wiki/rangers#French	medium
+fr	en		chip	demote	26	opinia recenzenta: rare French loan (electronics), frequency from English lines; French: puce	https://en.wiktionary.org/wiki/chip#French	medium
+fr	en		drive	demote	26	opinia recenzenta: rare French loan, frequency mostly from English lines	https://en.wiktionary.org/wiki/drive#French	medium
+fr	en		gentlemen	demote	26	opinia recenzenta: rare French loan plural, frequency from English lines	https://en.wiktionary.org/wiki/gentlemen#French	medium
+fr	en		soul	keep		opinia recenzenta: French word (soûl variant, soul music)	https://en.wiktionary.org/wiki/soul#French	medium
+fr	en		valentine	demote	26	opinia recenzenta: rare French common noun, frequency from English lines	https://en.wiktionary.org/wiki/valentine#French	medium
+fr	en		shit	demote	26	opinia recenzenta: French slang loan (hashish), frequency mostly from English lines	https://en.wiktionary.org/wiki/shit#French	medium
+fr	en		speed	keep		opinia recenzenta: colloquial loanword in spoken French (être speed)	https://en.wiktionary.org/wiki/speed#French	medium
+fr	en		drama	demote	26	opinia recenzenta: colloquial French loan, frequency mostly from English lines; French: drame	https://en.wiktionary.org/wiki/drama#French	medium
+fr	en		slim	demote	26	opinia recenzenta: rare French loan (jeans cut), frequency from English lines	https://en.wiktionary.org/wiki/slim#French	medium
+fr	en		open	demote	26	opinia recenzenta: rare French loan (tournament), frequency mostly from English lines	https://en.wiktionary.org/wiki/open#French	medium
+fr	en		losers	keep		opinia recenzenta: colloquial loanword in spoken French	https://en.wiktionary.org/wiki/losers#French	medium
+fr	en		ecstasy	demote	26	opinia recenzenta: French loan (drug name), frequency mostly from English lines	https://en.wiktionary.org/wiki/ecstasy#French	medium
+fr	en		tech	keep		opinia recenzenta: colloquial short form used in French	https://en.wiktionary.org/wiki/tech#French	medium
+fr	en		feeling	keep		opinia recenzenta: established loanword in spoken French (avoir un bon feeling)	https://en.wiktionary.org/wiki/feeling#French	medium
+fr	en		swing	demote	26	opinia recenzenta: French loan (music, golf), frequency from English lines and lyrics	https://en.wiktionary.org/wiki/swing#French	medium
+fr	en		sweat	keep		opinia recenzenta: colloquial French noun (sweatshirt)	https://en.wiktionary.org/wiki/sweat#French	medium
+fr	en		tanks	demote	26	opinia recenzenta: rare French loan (char), frequency from English lines	https://en.wiktionary.org/wiki/tanks#French	medium
+fr	en		waters	demote	26	opinia recenzenta: dated French colloquial noun (toilets), frequency from English lines	https://en.wiktionary.org/wiki/waters#French	medium
+fr	en		patch	keep		opinia recenzenta: established loanword in French	https://en.wiktionary.org/wiki/patch#French	medium
+fr	en		psycho	keep		opinia recenzenta: colloquial French clipping (psychologie, psychopathe)	https://en.wiktionary.org/wiki/psycho#French	medium
+fr	en		shot	keep		opinia recenzenta: colloquial French loan (drink, photo)	https://en.wiktionary.org/wiki/shot#French	medium
+fr	en		coroner	keep		opinia recenzenta: French noun used for anglophone contexts	https://en.wiktionary.org/wiki/coroner#French	medium
+fr	en		pine	demote	26	opinia recenzenta: rare vulgar French homograph, frequency from English lines	https://en.wiktionary.org/wiki/pine#French	medium
+fr	en		tong	demote	26	opinia recenzenta: rare French singular (tongs), frequency from English lines	https://en.wiktionary.org/wiki/tong#French	medium
+fr	en		margarita	demote	26	opinia recenzenta: cocktail name, frequency from English lines and names	https://en.wiktionary.org/wiki/margarita#French	medium
+fr	en		math	keep		opinia recenzenta: colloquial French clipping (maths)	https://en.wiktionary.org/wiki/math#French	medium
+fr	en		pops	demote	26	opinia recenzenta: rare French plural, frequency from English lines	https://en.wiktionary.org/wiki/pops#French	medium
+fr	en		crackers	demote	26	opinia recenzenta: rare French loan, frequency from English lines	https://en.wiktionary.org/wiki/crackers#French	medium
+fr	en		latte	keep		opinia recenzenta: native French noun (lath) and coffee name	https://en.wiktionary.org/wiki/latte#French	medium
+fr	en		mess	demote	26	opinia recenzenta: rare French noun (officers' mess), frequency from English lines	https://en.wiktionary.org/wiki/mess#French	medium
+fr	en		blacks	keep		opinia recenzenta: colloquial French noun	https://en.wiktionary.org/wiki/blacks#French	medium
+fr	en		milady	keep		opinia recenzenta: French form of address in period fiction	https://en.wiktionary.org/wiki/milady#French	medium
+fr	en		shots	demote	26	opinia recenzenta: French loan plural, frequency from English lines	https://en.wiktionary.org/wiki/shots#French	medium
+fr	en		container	demote	26	opinia recenzenta: rare French loan (French: conteneur), frequency from English lines	https://en.wiktionary.org/wiki/container#French	medium
+fr	en		pets	demote	26	opinia recenzenta: French plural of pet (fart), frequency from English lines	https://en.wiktionary.org/wiki/pets#French	medium
+fr	en		funk	demote	26	opinia recenzenta: music genre name, frequency from English lines and lyrics	https://en.wiktionary.org/wiki/funk#French	medium
+fr	en		cloud	demote	26	opinia recenzenta: French loan (computing), frequency from English lines	https://en.wiktionary.org/wiki/cloud#French	medium
+fr	en		singer	demote	26	opinia recenzenta: rare French verb (to ape), frequency from English lines	https://en.wiktionary.org/wiki/singer#French	medium
+fr	en		twist	keep		opinia recenzenta: established loanword in French	https://en.wiktionary.org/wiki/twist#French	medium
+fr	en		rounds	keep		opinia recenzenta: French loan plural (boxing)	https://en.wiktionary.org/wiki/rounds#French	medium
+fr	en		nerd	demote	26	opinia recenzenta: colloquial French loan, frequency from English lines	https://en.wiktionary.org/wiki/nerd#French	medium
+fr	en		single	keep		opinia recenzenta: French loan (record, single person)	https://en.wiktionary.org/wiki/single#French	medium
+fr	en		management	keep		opinia recenzenta: established loanword in French	https://en.wiktionary.org/wiki/management#French	medium
+fr	en		cottage	demote	26	opinia recenzenta: rare French loan, frequency from English lines	https://en.wiktionary.org/wiki/cottage#French	medium
+fr	en		snipers	keep		opinia recenzenta: French loan plural	https://en.wiktionary.org/wiki/snipers#French	medium
+fr	en		smash	demote	26	opinia recenzenta: French loan (tennis), frequency from English lines	https://en.wiktionary.org/wiki/smash#French	medium
+fr	en		turbo	keep		opinia recenzenta: common French noun and prefix word	https://en.wiktionary.org/wiki/turbo#French	medium
+fr	en		shooter	demote	26	opinia recenzenta: French loan, frequency from English lines	https://en.wiktionary.org/wiki/shooter#French	medium
+fr	en		commodore	keep		opinia recenzenta: French noun (naval rank)	https://en.wiktionary.org/wiki/commodore#French	medium
+fr	en		softball	keep		opinia recenzenta: French loan (sport name)	https://en.wiktionary.org/wiki/softball#French	medium
+fr	en		dharma	demote	26	opinia recenzenta: religious term rare in French, frequency from English lines	https://en.wiktionary.org/wiki/dharma#French	medium
+fr	en		boomer	keep		opinia recenzenta: colloquial French loan	https://en.wiktionary.org/wiki/boomer#French	medium
+fr	en		shoot	demote	26	opinia recenzenta: French loan (photo, drug), frequency from English lines	https://en.wiktionary.org/wiki/shoot#French	medium
+fr	en		trick	demote	26	opinia recenzenta: rare French loan (bridge, skate), frequency from English lines	https://en.wiktionary.org/wiki/trick#French	medium
+fr	en		speech	keep		opinia recenzenta: colloquial French loan	https://en.wiktionary.org/wiki/speech#French	medium
+fr	en		bride	demote	26	opinia recenzenta: rare French homograph (bridle), frequency from English lines	https://en.wiktionary.org/wiki/bride#French	medium
+fr	en		cupcake	demote	26	opinia recenzenta: rare French loan, frequency from English lines	https://en.wiktionary.org/wiki/cupcake#French	medium
+fr	en		malaria	keep		opinia recenzenta: French noun (synonym of paludisme)	https://en.wiktionary.org/wiki/malaria#French	medium
+fr	en		martinis	demote	26	opinia recenzenta: cocktail name plural, frequency from English lines	https://en.wiktionary.org/wiki/martinis#French	medium
+fr	en		slow	keep		opinia recenzenta: colloquial French loan (slow dance)	https://en.wiktionary.org/wiki/slow#French	medium
+fr	en		funky	keep		opinia recenzenta: colloquial French loan	https://en.wiktionary.org/wiki/funky#French	medium
+fr	en		scans	demote	26	opinia recenzenta: French loan plural, frequency from English lines	https://en.wiktionary.org/wiki/scans#French	medium
+fr	en		sahib	demote	26	opinia recenzenta: rare title in French, frequency from English lines	https://en.wiktionary.org/wiki/sahib#French	medium
+fr	en		kaiser	demote	26	opinia recenzenta: historical title used as proper noun, frequency from English lines	https://en.wiktionary.org/wiki/kaiser#French	medium
+fr	en		indistinct	demote	26	opinia recenzenta: French adjective, frequency from English subtitle tags (indistinct chatter)	https://en.wiktionary.org/wiki/indistinct#French	medium
+fr	en		staff	keep		opinia recenzenta: colloquial French loan	https://en.wiktionary.org/wiki/staff#French	medium
+fr	en		cyborg	keep		opinia recenzenta: French noun (science fiction)	https://en.wiktionary.org/wiki/cyborg#French	medium
+fr	en		browning	demote	26	opinia recenzenta: dated French noun (pistol), frequency from English lines	https://en.wiktionary.org/wiki/browning#French	medium
+fr	en		step	demote	26	opinia recenzenta: rare French loan (fitness), frequency from English lines	https://en.wiktionary.org/wiki/step#French	medium
+fr	en		underground	keep		opinia recenzenta: established loanword in French	https://en.wiktionary.org/wiki/underground#French	medium
+fr	en		pickles	keep		opinia recenzenta: French loan (plural)	https://en.wiktionary.org/wiki/pickles#French	medium
+it	en		miss	keep		opinia recenzenta: used in Italian as title and in Miss contests, frequency partly from English lines	https://en.wiktionary.org/wiki/miss#Italian	medium
+it	en		city	demote	26	opinia recenzenta: rare loan in Italian, frequency from English lines	https://en.wiktionary.org/wiki/city#Italian	medium
+it	en		park	keep		opinia recenzenta: loan used in Italian compounds and names, frequency partly from English	https://en.wiktionary.org/wiki/park#Italian	medium
+it	en		baby	keep		opinia recenzenta: loan used colloquially in Italian	https://en.wiktionary.org/wiki/baby#Italian	medium
+it	en		professor	keep		opinia recenzenta: truncated Italian form before a surname (professor Rossi)	https://en.wiktionary.org/wiki/professor#Italian	medium
+it	en		india	keep		opinia recenzenta: Italian country name, same spelling	https://en.wiktionary.org/wiki/india#Italian	medium
+it	en		bang	keep		opinia recenzenta: onomatopoeia used in Italian	https://en.wiktionary.org/wiki/bang#Italian	medium
+it	en		gonna	keep		opinia recenzenta: common Italian noun (skirt), frequency partly from English gonna	https://en.wiktionary.org/wiki/gonna#Italian	medium
+it	en		blue	demote	26	opinia recenzenta: marginal in Italian outside compounds; Italian: blu	https://en.wiktionary.org/wiki/blue#Italian	medium
+it	en		look	keep		opinia recenzenta: established loanword in Italian (nuovo look)	https://en.wiktionary.org/wiki/look#Italian	medium
+it	en		hard	demote	26	opinia recenzenta: used in Italian only in compounds, frequency from English lines	https://en.wiktionary.org/wiki/hard#Italian	medium
+it	en		down	demote	26	opinia recenzenta: rare Italian use (sindrome di Down), frequency from English lines	https://en.wiktionary.org/wiki/down#Italian	medium
+it	en		ring	keep		opinia recenzenta: established loanword in Italian (boxing ring)	https://en.wiktionary.org/wiki/ring#Italian	medium
+it	en		country	keep		opinia recenzenta: loan used in Italian for the music genre, frequency partly from English	https://en.wiktionary.org/wiki/country#Italian	medium
+it	en		water	keep		opinia recenzenta: established loanword in Italian (toilet), frequency partly from English	https://en.wiktionary.org/wiki/water#Italian	medium
+it	en		crack	keep		opinia recenzenta: loan used in Italian (drug, financial crash)	https://en.wiktionary.org/wiki/crack#Italian	medium
+it	en		strip	keep		opinia recenzenta: loan used colloquially in Italian (striptease)	https://en.wiktionary.org/wiki/strip#Italian	medium
+it	en		more	demote	26	opinia recenzenta: Italian plural of mora, frequency from English lines	https://en.wiktionary.org/wiki/more#Italian	medium
+it	en		dance	demote	26	opinia recenzenta: used in Italian only as music genre, frequency from English lines	https://en.wiktionary.org/wiki/dance#Italian	medium
+it	en		task	demote	26	opinia recenzenta: marginal loan in Italian (task force), frequency from English lines	https://en.wiktionary.org/wiki/task#Italian	medium
+it	en		check	keep		opinia recenzenta: loan used colloquially in Italian (check-in, fare un check)	https://en.wiktionary.org/wiki/check#Italian	medium
+it	en		drive	demote	26	opinia recenzenta: marginal loan in Italian, frequency from English lines	https://en.wiktionary.org/wiki/drive#Italian	medium
+it	en		roll	demote	26	opinia recenzenta: used in Italian only in compounds, frequency from English lines	https://en.wiktionary.org/wiki/roll#Italian	medium
+it	en		mine	demote	26	opinia recenzenta: Italian plural of mina, frequency from English lines	https://en.wiktionary.org/wiki/mine#Italian	medium
+it	en		strike	demote	26	opinia recenzenta: rare loan in Italian (bowling), frequency from English lines	https://en.wiktionary.org/wiki/strike#Italian	medium
+it	en		game	keep		opinia recenzenta: loan used in Italian (tennis, videogame), frequency partly from English	https://en.wiktionary.org/wiki/game#Italian	medium
+it	en		rush	demote	26	opinia recenzenta: rare loan in Italian (rush finale), frequency from English lines	https://en.wiktionary.org/wiki/rush#Italian	medium
+it	en		senior	keep		opinia recenzenta: established loanword in Italian	https://en.wiktionary.org/wiki/senior#Italian	medium
+it	en		fast	demote	26	opinia recenzenta: used in Italian only in fast food, frequency from English lines	https://en.wiktionary.org/wiki/fast#Italian	medium
+it	en		station	demote	26	opinia recenzenta: used in Italian only in station wagon, frequency from English lines	https://en.wiktionary.org/wiki/station#Italian	medium
+it	en		cottage	demote	26	opinia recenzenta: rare loan in Italian, frequency from English lines	https://en.wiktionary.org/wiki/cottage#Italian	medium
+it	en		gate	keep		opinia recenzenta: loan used in Italian (airport gate)	https://en.wiktionary.org/wiki/gate#Italian	medium
+it	en		wrestling	keep		opinia recenzenta: loan used in Italian for the sport	https://en.wiktionary.org/wiki/wrestling#Italian	medium
+it	en		convention	keep		opinia recenzenta: loan used in Italian (political convention)	https://en.wiktionary.org/wiki/convention#Italian	medium
+it	en		space	demote	26	opinia recenzenta: rare loan in Italian, frequency from English lines; Italian: spazio	https://en.wiktionary.org/wiki/space#Italian	medium
+it	en		trip	keep		opinia recenzenta: loan used colloquially in Italian (farsi un trip)	https://en.wiktionary.org/wiki/trip#Italian	medium
+it	en		garden	demote	26	opinia recenzenta: rare loan in Italian (garden center), frequency from English lines	https://en.wiktionary.org/wiki/garden#Italian	medium
+it	en		bureau	demote	26	opinia recenzenta: rare French loan in Italian, frequency from English lines	https://en.wiktionary.org/wiki/bureau#Italian	medium
+it	en		robe	keep		opinia recenzenta: colloquial Italian plural of roba	https://en.wiktionary.org/wiki/robe#Italian	medium
+it	en		talk	demote	26	opinia recenzenta: marginal loan in Italian (talk show), frequency from English lines	https://en.wiktionary.org/wiki/talk#Italian	medium
+it	en		real	demote	26	opinia recenzenta: rare truncated Italian form, frequency from English lines	https://en.wiktionary.org/wiki/real#Italian	medium
+it	en		open	demote	26	opinia recenzenta: marginal loan in Italian (open space, tennis Open), frequency from English lines	https://en.wiktionary.org/wiki/open#Italian	medium
+it	en		special	demote	26	opinia recenzenta: rare loan in Italian (TV special), frequency from English lines	https://en.wiktionary.org/wiki/special#Italian	medium
+it	en		punch	demote	26	opinia recenzenta: rare loan in Italian, frequency from English lines	https://en.wiktionary.org/wiki/punch#Italian	medium
+it	en		badge	keep		opinia recenzenta: established loanword in Italian (badge aziendale)	https://en.wiktionary.org/wiki/badge#Italian	medium
+it	en		medium	keep		opinia recenzenta: established loanword in Italian (psychic medium)	https://en.wiktionary.org/wiki/medium#Italian	medium
+it	en		play	demote	26	opinia recenzenta: rare loan in Italian outside compounds, frequency from English lines	https://en.wiktionary.org/wiki/play#Italian	medium
+it	en		body	keep		opinia recenzenta: loan used in Italian (garment)	https://en.wiktionary.org/wiki/body#Italian	medium
+it	en		free	demote	26	opinia recenzenta: marginal loan in Italian, frequency from English lines	https://en.wiktionary.org/wiki/free#Italian	medium
+it	en		liberty	demote	26	opinia recenzenta: rare loan in Italian (stile Liberty), frequency from English lines	https://en.wiktionary.org/wiki/liberty#Italian	medium
+it	en		buffalo	demote	26	opinia recenzenta: rare loan in Italian, frequency from English lines; Italian: bufalo	https://en.wiktionary.org/wiki/buffalo#Italian	medium
+it	en		lame	keep		opinia recenzenta: native Italian word, plural of lama	https://en.wiktionary.org/wiki/lame#Italian	medium
+it	en		teenager	keep		opinia recenzenta: loan used in Italian	https://en.wiktionary.org/wiki/teenager#Italian	medium
+it	en		tank	demote	26	opinia recenzenta: rare loan in Italian, frequency from English lines	https://en.wiktionary.org/wiki/tank#Italian	medium
+it	en		cape	demote	26	opinia recenzenta: rare Italian homograph (regional capa), frequency from English lines	https://en.wiktionary.org/wiki/cape#Italian	medium
+it	en		bare	keep		opinia recenzenta: native Italian word, plural of bara	https://en.wiktionary.org/wiki/bare#Italian	medium
+it	en		spring	demote	26	opinia recenzenta: rare loan in Italian, frequency from English lines	https://en.wiktionary.org/wiki/spring#Italian	medium
+it	en		forge	demote	26	opinia recenzenta: rare Italian plural of forgia, frequency from English lines	https://en.wiktionary.org/wiki/forge#Italian	medium
+it	en		core	demote	26	opinia recenzenta: poetic Italian form of cuore, frequency from English lines	https://en.wiktionary.org/wiki/core#Italian	medium
+it	en		loop	keep		opinia recenzenta: loan used in Italian (in loop)	https://en.wiktionary.org/wiki/loop#Italian	medium
+it	en		nightclub	keep		opinia recenzenta: loan used in Italian	https://en.wiktionary.org/wiki/nightclub#Italian	medium
+it	en		breakfast	demote	26	opinia recenzenta: used in Italian only in bed and breakfast, frequency from English lines	https://en.wiktionary.org/wiki/breakfast#Italian	medium
+it	en		pardon	keep		opinia recenzenta: colloquial French loan in Italian	https://en.wiktionary.org/wiki/pardon#Italian	medium
+it	en		soap	keep		opinia recenzenta: loan used in Italian (soap opera, una soap)	https://en.wiktionary.org/wiki/soap#Italian	medium
+it	en		trust	demote	26	opinia recenzenta: rare loan in Italian (financial trust), frequency from English lines	https://en.wiktionary.org/wiki/trust#Italian	medium
+it	en		serge	demote	26	opinia recenzenta: rare word or foreign name, frequency from English and French lines	https://en.wiktionary.org/wiki/serge#Italian	medium
+it	en		market	demote	26	opinia recenzenta: used in Italian mainly in compounds (minimarket), frequency from English lines	https://en.wiktionary.org/wiki/market#Italian	medium
+it	en		comfort	keep		opinia recenzenta: established loanword in Italian	https://en.wiktionary.org/wiki/comfort#Italian	medium
+it	en		gore	keep		opinia recenzenta: loan used in Italian for the film genre	https://en.wiktionary.org/wiki/gore#Italian	medium
+it	en		promise	demote	26	opinia recenzenta: literary Italian past form (promettere), frequency from English lines	https://en.wiktionary.org/wiki/promise#Italian	medium
+it	en		range	demote	26	opinia recenzenta: rare loan in Italian, frequency from English lines	https://en.wiktionary.org/wiki/range#Italian	medium
+it	en		stars	demote	26	opinia recenzenta: plural not used in Italian (star is invariable), frequency from English lines	https://en.wiktionary.org/wiki/stars#Italian	medium
+it	en		trace	demote	26	opinia recenzenta: rare Italian homograph, frequency from English lines	https://en.wiktionary.org/wiki/trace#Italian	medium
+it	en		detector	demote	26	opinia recenzenta: used in Italian only in metal detector, frequency from English lines	https://en.wiktionary.org/wiki/detector#Italian	medium
+it	en		nomination	keep		opinia recenzenta: loan used in Italian (Oscar nomination)	https://en.wiktionary.org/wiki/nomination#Italian	medium
+it	en		kaiser	keep		opinia recenzenta: loan used in Italian as a title	https://en.wiktionary.org/wiki/kaiser#Italian	medium
+it	en		beat	demote	26	opinia recenzenta: rare Italian form (beat generation, truncated beato), frequency from English lines	https://en.wiktionary.org/wiki/beat#Italian	medium
+it	en		model	demote	26	opinia recenzenta: used in Italian mainly in top model, frequency from English lines	https://en.wiktionary.org/wiki/model#Italian	medium
+it	en		mass	demote	26	opinia recenzenta: used in Italian only in mass media, frequency from English lines	https://en.wiktionary.org/wiki/mass#Italian	medium
+it	en		pale	keep		opinia recenzenta: native Italian word, plural of pala	https://en.wiktionary.org/wiki/pale#Italian	medium
+it	en		casual	keep		opinia recenzenta: loan used in Italian (abbigliamento casual)	https://en.wiktionary.org/wiki/casual#Italian	medium
+it	en		rouge	demote	26	opinia recenzenta: rare French loan in Italian, frequency from English and French lines	https://en.wiktionary.org/wiki/rouge#Italian	medium
+it	en		front	demote	26	opinia recenzenta: used in Italian only in front office, frequency from English lines	https://en.wiktionary.org/wiki/front#Italian	medium
+it	en		minor	demote	26	opinia recenzenta: rare truncated Italian form, frequency from English lines	https://en.wiktionary.org/wiki/minor#Italian	medium
+it	en		pack	demote	26	opinia recenzenta: marginal loan in Italian, frequency from English lines	https://en.wiktionary.org/wiki/pack#Italian	medium
+it	en		rise	demote	26	opinia recenzenta: literary Italian past form (ridere), frequency from English lines	https://en.wiktionary.org/wiki/rise#Italian	medium
+it	en		wagon	demote	26	opinia recenzenta: used in Italian only in station wagon, frequency from English lines	https://en.wiktionary.org/wiki/wagon#Italian	medium
+it	en		alter	demote	26	opinia recenzenta: used in Italian only in alter ego, frequency from English lines	https://en.wiktionary.org/wiki/alter#Italian	medium
+it	en		palate	keep		opinia recenzenta: native Italian word, plural of palata (a palate)	https://en.wiktionary.org/wiki/palate#Italian	medium
+it	en		thai	keep		opinia recenzenta: loan used in Italian (cucina thai)	https://en.wiktionary.org/wiki/thai#Italian	medium
+it	en		trainer	keep		opinia recenzenta: loan used in Italian (personal trainer)	https://en.wiktionary.org/wiki/trainer#Italian	medium
+es	en		lady	demote	26	opinia recenzenta: rare loan, frequency from English lines (Spanish: dama, señora)	https://en.wiktionary.org/wiki/lady#Spanish	medium
+es	en		miss	demote	26	opinia recenzenta: loan limited to pageants/teacher address, frequency from English lines	https://en.wiktionary.org/wiki/miss#Spanish	medium
+es	en		case	keep		opinia recenzenta: native Spanish word (subjunctive of casar), frequency partly from English lines	https://en.wiktionary.org/wiki/case#Spanish	medium
+es	en		hall	keep		opinia recenzenta: established loanword (entrance hall), frequency partly from English lines	https://en.wiktionary.org/wiki/hall#Spanish	medium
+es	en		chance	keep		opinia recenzenta: colloquial loanword in Latin American Spanish	https://en.wiktionary.org/wiki/chance#Spanish	medium
+es	en		boom	keep		opinia recenzenta: established loanword (economic boom)	https://en.wiktionary.org/wiki/boom#Spanish	medium
+es	en		film	keep		opinia recenzenta: established loanword (Spain)	https://en.wiktionary.org/wiki/film#Spanish	medium
+es	en		amen	keep		opinia recenzenta: native Spanish word (subjunctive of amar), frequency partly from English lines	https://en.wiktionary.org/wiki/amen#Spanish	medium
+es	en		cricket	demote	26	opinia recenzenta: rare loan (sport), frequency from English lines	https://en.wiktionary.org/wiki/cricket#Spanish	medium
+es	en		temple	keep		opinia recenzenta: native Spanish word (noun, verb form of templar), frequency partly from English lines	https://en.wiktionary.org/wiki/temple#Spanish	medium
+es	en		homo	keep		opinia recenzenta: Spanish word (homo sapiens, colloquial), frequency partly from English lines	https://en.wiktionary.org/wiki/homo#Spanish	medium
+es	en		chances	keep		opinia recenzenta: colloquial loanword in Latin American Spanish	https://en.wiktionary.org/wiki/chances#Spanish	medium
+es	en		prime	demote	26	opinia recenzenta: rare loan, frequency from English lines	https://en.wiktionary.org/wiki/prime#Spanish	medium
+es	en		guinea	keep		opinia recenzenta: Spanish word (Guinea, guinea), frequency partly from English lines	https://en.wiktionary.org/wiki/guinea#Spanish	medium
+es	en		scooter	keep		opinia recenzenta: established loanword	https://en.wiktionary.org/wiki/scooter#Spanish	medium
+es	en		stand	demote	26	opinia recenzenta: rare loan (exhibition stand), frequency from English lines	https://en.wiktionary.org/wiki/stand#Spanish	medium
+es	en		films	keep		opinia recenzenta: established loanword (Spain), plural of film	https://en.wiktionary.org/wiki/films#Spanish	medium
+es	en		ares	keep		opinia recenzenta: native Spanish word (plural of área unit), frequency partly from name Ares	https://en.wiktionary.org/wiki/ares#Spanish	medium
+es	en		rene	demote	26	opinia recenzenta: rare Spanish noun, frequency from name René and English lines	https://en.wiktionary.org/wiki/rene#Spanish	medium

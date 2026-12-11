@@ -1596,7 +1596,6 @@ word=kussen,f=125
 word=date,f=125
 word=ster,f=125
 word=gezocht,f=125
-word=captain,f=125
 word=wezen,f=125
 word=roep,f=124
 word=details,f=124
@@ -1667,7 +1666,6 @@ word=pond,f=124
 word=ballen,f=124
 word=duizenden,f=124
 word=gedoe,f=124
-word=city,f=124
 word=nerveus,f=124
 word=locatie,f=124
 word=blik,f=124
@@ -2122,7 +2120,6 @@ word=wijs,f=120
 word=buik,f=120
 word=vinger,f=120
 word=gespeeld,f=120
-word=king,f=120
 word=feiten,f=120
 word=virus,f=120
 word=Jeff,f=120
@@ -2347,7 +2344,6 @@ word=april,f=119
 word=Marcus,f=119
 word=veilige,f=119
 word=beroep,f=119
-word=black,f=119
 word=motief,f=119
 word=Molly,f=119
 word=betaalde,f=119
@@ -2596,7 +2592,7 @@ word=nummers,f=117
 word=verzamelen,f=117
 word=jongeman,f=117
 word=huiswerk,f=117
-word=house,f=117
+word=house,f=26
 word=koude,f=117
 word=verontschuldigen,f=117
 word=gevaarlijke,f=117
@@ -2955,7 +2951,6 @@ word=expert,f=115
 word=tieten,f=115
 word=Jess,f=115
 word=feesten,f=115
-word=white,f=115
 word=zegen,f=115
 word=Travis,f=115
 word=rommel,f=115
@@ -3094,7 +3089,7 @@ word=vóór,f=114
 word=smaakt,f=114
 word=soep,f=114
 word=nul,f=114
-word=green,f=114
+word=green,f=26
 word=oordeel,f=114
 word=bloeddruk,f=114
 word=wegkomt,f=114
@@ -3395,7 +3390,7 @@ word=vlag,f=112
 word=moderne,f=112
 word=werkten,f=112
 word=rollen,f=112
-word=angel,f=112
+word=angel,f=26
 word=gespannen,f=112
 word=terugkeren,f=112
 word=crisis,f=112
@@ -3535,7 +3530,6 @@ word=gekleed,f=112
 word=star,f=112
 word=gemak,f=112
 word=overleeft,f=112
-word=boss,f=112
 word=eerwaarde,f=112
 word=long,f=112
 word=motel,f=112
@@ -3673,7 +3667,7 @@ word=mobiele,f=111
 word=interne,f=111
 word=luisterde,f=111
 word=toegestaan,f=111
-word=hall,f=111
+word=hall,f=26
 word=beleefd,f=111
 word=Stanley,f=111
 word=blok,f=111
@@ -3808,7 +3802,7 @@ word=gloria,f=111
 word=stok,f=111
 word=Batman,f=111
 word=weigert,f=111
-word=time,f=111
+word=time,f=26
 word=afspreken,f=110
 word=bossen,f=110
 word=gus,f=110
@@ -3845,7 +3839,6 @@ word=uitgevoerd,f=110
 word=borg,f=110
 word=doodsoorzaak,f=110
 word=bevrijd,f=110
-word=football,f=110
 word=gewoonte,f=110
 word=Nederlandse,f=110
 word=cirkel,f=110
@@ -3864,7 +3857,6 @@ word=vermoed,f=110
 word=von,f=110
 word=internationale,f=110
 word=lesje,f=110
-word=blue,f=110
 word=wegkomen,f=110
 word=Collins,f=110
 word=flikker,f=110
@@ -4183,7 +4175,7 @@ word=blank,f=109
 word=lamp,f=109
 word=district,f=109
 word=vermoorde,f=109
-word=arrest,f=109
+word=arrest,f=26
 word=Elliot,f=109
 word=stoer,f=109
 word=verklaar,f=109
@@ -4373,7 +4365,7 @@ word=operaties,f=108
 word=Manhattan,f=108
 word=raketten,f=108
 word=prioriteit,f=108
-word=special,f=108
+word=special,f=26
 word=intelligent,f=108
 word=Lawrence,f=108
 word=therapeut,f=108
@@ -4387,13 +4379,12 @@ word=afnemen,f=108
 word=kofferbak,f=108
 word=uitleg,f=108
 word=fascinerend,f=108
-word=grand,f=108
 word=schuilplaats,f=108
 word=service,f=108
 word=schilderen,f=108
 word=mekaar,f=108
 word=boekje,f=108
-word=hope,f=108
+word=hope,f=26
 word=kruipen,f=108
 word=tempo,f=108
 word=Cameron,f=108
@@ -4491,7 +4482,7 @@ word=hunter,f=107
 word=mazzel,f=107
 word=blinde,f=107
 word=lijkschouwer,f=107
-word=lost,f=107
+word=lost,f=26
 word=naald,f=107
 word=vreemden,f=107
 word=koeien,f=107
@@ -4621,7 +4612,6 @@ word=spieren,f=107
 word=aangetrokken,f=107
 word=haak,f=107
 word=violet,f=107
-word=world,f=107
 word=herstel,f=107
 word=nachtmerries,f=107
 word=wijsheid,f=107
@@ -4984,7 +4974,6 @@ word=bonen,f=105
 word=Stella,f=105
 word=belooft,f=105
 word=geleverd,f=105
-word=hunt,f=105
 word=schapen,f=105
 word=uitgelegd,f=105
 word=vrijuit,f=105
@@ -5210,7 +5199,7 @@ word=scoren,f=104
 word=bescheiden,f=104
 word=financiën,f=104
 word=synchronisatie,f=104
-word=gold,f=104
+word=gold,f=26
 word=Regina,f=104
 word=koppen,f=104
 word=vluchtte,f=104
@@ -5556,7 +5545,7 @@ word=auto-ongeluk,f=103
 word=bol,f=103
 word=republiek,f=103
 word=bevestigt,f=103
-word=close,f=103
+word=close,f=26
 word=irritant,f=103
 word=vervelende,f=103
 word=Ari,f=103
@@ -5616,7 +5605,6 @@ word=scheren,f=103
 word=trouwe,f=103
 word=schilden,f=103
 word=overgenomen,f=103
-word=state,f=103
 word=cm,f=103
 word=di,f=103
 word=geduwd,f=103
@@ -5886,7 +5874,6 @@ word=ontvang,f=102
 word=vergelijking,f=102
 word=accepteert,f=102
 word=althans,f=102
-word=force,f=102
 word=gepast,f=102
 word=geparkeerd,f=102
 word=kolonie,f=102
@@ -6014,7 +6001,6 @@ word=insgelijks,f=101
 word=vervolgd,f=101
 word=immers,f=101
 word=ondersteuning,f=101
-word=zero,f=101
 word=gram,f=101
 word=verstoren,f=101
 word=betrekking,f=101
@@ -6088,7 +6074,6 @@ word=wetenschappelijk,f=101
 word=Sherlock,f=101
 word=Wesley,f=101
 word=belle,f=101
-word=first,f=101
 word=meten,f=101
 word=ais,f=101
 word=chili,f=101
@@ -6575,7 +6560,7 @@ word=doorgang,f=100
 word=Sylvia,f=100
 word=geschreeuw,f=100
 word=kantine,f=100
-word=royal,f=100
+word=royal,f=26
 word=allereerst,f=100
 word=liefs,f=100
 word=weeshuis,f=100
@@ -6789,7 +6774,6 @@ word=Claude,f=99
 word=Damien,f=99
 word=cruise,f=99
 word=experts,f=99
-word=league,f=99
 word=spellen,f=99
 word=feliciteren,f=99
 word=Dante,f=99
@@ -6850,7 +6834,7 @@ word=plaatste,f=99
 word=verrekte,f=99
 word=afgestudeerd,f=99
 word=comité,f=99
-word=like,f=99
+word=like,f=26
 word=vegen,f=99
 word=Abe,f=99
 word=blokkeren,f=99
@@ -6926,7 +6910,6 @@ word=gezakt,f=99
 word=regelde,f=99
 word=vega,f=99
 word=belachelijke,f=99
-word=home,f=99
 word=instrument,f=99
 word=aanhouden,f=99
 word=tang,f=99
@@ -6948,7 +6931,7 @@ word=cape,f=98
 word=ontstaat,f=98
 word=angsten,f=98
 word=bedreigt,f=98
-word=bridge,f=98
+word=bridge,f=26
 word=gearriveerd,f=98
 word=binnenuit,f=98
 word=verblijft,f=98
@@ -7060,7 +7043,6 @@ word=Marion,f=98
 word=architect,f=98
 word=hotels,f=98
 word=vastbesloten,f=98
-word=death,f=98
 word=geneeskunde,f=98
 word=heerst,f=98
 word=marihuana,f=98
@@ -7185,7 +7167,6 @@ word=alias,f=98
 word=doorgegeven,f=98
 word=madam,f=98
 word=mix,f=98
-word=square,f=98
 word=stromen,f=98
 word=Glen,f=98
 word=Pearl,f=98
@@ -7197,7 +7178,7 @@ word=foutje,f=98
 word=handtas,f=98
 word=rijken,f=98
 word=gehackt,f=98
-word=sleep,f=98
+word=sleep,f=26
 word=opfrissen,f=98
 word=Dee,f=98
 word=bruidegom,f=98
@@ -7211,7 +7192,6 @@ word=nodigen,f=98
 word=ballon,f=98
 word=zwijn,f=98
 word=Esther,f=98
-word=chance,f=98
 word=missies,f=98
 word=paraat,f=98
 word=verdoofd,f=98
@@ -7254,10 +7234,8 @@ word=zadel,f=98
 word=Alaska,f=98
 word=Sherman,f=98
 word=krabben,f=97
-word=right,f=97
 word=rondloopt,f=97
 word=stichting,f=97
-word=summer,f=97
 word=Mallory,f=97
 word=Santos,f=97
 word=bevolen,f=97
@@ -7327,13 +7305,13 @@ word=verzameling,f=97
 word=Pedro,f=97
 word=beschouwen,f=97
 word=concentratie,f=97
-word=golden,f=97
+word=golden,f=26
 word=mengen,f=97
 word=burgeroorlog,f=97
 word=meebrengen,f=97
 word=kristal,f=97
-word=look,f=97
-word=name,f=97
+word=look,f=26
+word=name,f=26
 word=spirituele,f=97
 word=verdiepingen,f=97
 word=runt,f=97
@@ -7602,7 +7580,6 @@ word=spuiten,f=96
 word=verloving,f=96
 word=drong,f=96
 word=functies,f=96
-word=navy,f=96
 word=Elijah,f=96
 word=Bree,f=96
 word=Dominic,f=96
@@ -7674,7 +7651,7 @@ word=streep,f=96
 word=werkwijze,f=96
 word=kraan,f=96
 word=rondjes,f=96
-word=take,f=96
+word=take,f=26
 word=bandje,f=96
 word=bordeel,f=96
 word=magazine,f=96
@@ -7905,7 +7882,6 @@ word=grijpt,f=95
 word=luchtje,f=95
 word=meedoet,f=95
 word=klimaat,f=95
-word=major,f=95
 word=somber,f=95
 word=studeert,f=95
 word=verroer,f=95
@@ -7934,7 +7910,6 @@ word=ontsteking,f=95
 word=tegenaan,f=95
 word=Atlantis,f=95
 word=Millie,f=95
-word=five,f=95
 word=vloeken,f=95
 word=cheerleader,f=95
 word=innerlijke,f=95
@@ -8069,7 +8044,6 @@ word=pikte,f=95
 word=eindeloze,f=95
 word=kijkers,f=95
 word=kompas,f=95
-word=crazy,f=95
 word=dekt,f=95
 word=gevangenisstraf,f=95
 word=management,f=95
@@ -8078,7 +8052,7 @@ word=achterlaat,f=95
 word=intuïtie,f=95
 word=uittrekken,f=95
 word=verzamelt,f=95
-word=country,f=95
+word=country,f=26
 word=duivelse,f=95
 word=koor,f=95
 word=trotse,f=95
@@ -8372,7 +8346,6 @@ word=verlicht,f=94
 word=afgrond,f=94
 word=armoede,f=94
 word=sloop,f=94
-word=duck,f=94
 word=klik,f=94
 word=paraplu,f=94
 word=Nevada,f=94
@@ -8562,7 +8535,7 @@ word=knijp,f=93
 word=lullen,f=93
 word=moslim,f=93
 word=pijlen,f=93
-word=presents,f=93
+word=presents,f=26
 word=rekent,f=93
 word=uitgestorven,f=93
 word=walvissen,f=93
@@ -8635,7 +8608,6 @@ word=behoorlijke,f=93
 word=beschuldig,f=93
 word=bevriezen,f=93
 word=bijwerkingen,f=93
-word=candy,f=93
 word=joint,f=93
 word=pleiten,f=93
 word=tast,f=93
@@ -8787,7 +8759,7 @@ word=Mississippi,f=92
 word=Oswald,f=92
 word=gekoppeld,f=92
 word=golfen,f=92
-word=more,f=92
+word=more,f=26
 word=nalatenschap,f=92
 word=ongeduldig,f=92
 word=dusver,f=92
@@ -8815,7 +8787,7 @@ word=gewijzigd,f=92
 word=linkse,f=92
 word=opdraaien,f=92
 word=warp,f=92
-word=went,f=92
+word=went,f=26
 word=alternatieve,f=92
 word=or,f=92
 word=studente,f=92
@@ -8870,7 +8842,6 @@ word=producent,f=92
 word=vaardigheid,f=92
 word=Nico,f=92
 word=bereidt,f=92
-word=card,f=92
 word=masters,f=92
 word=pick-up,f=92
 word=slokje,f=92
@@ -8893,7 +8864,7 @@ word=aanleiding,f=92
 word=federaal,f=92
 word=gedanst,f=92
 word=griezel,f=92
-word=have,f=92
+word=have,f=26
 word=onroerend,f=92
 word=trailer,f=92
 word=app,f=92
@@ -8912,7 +8883,6 @@ word=hartstilstand,f=92
 word=herboren,f=92
 word=jeans,f=92
 word=onmiddellijke,f=92
-word=yard,f=92
 word=Arabische,f=92
 word=babbelen,f=92
 word=doorrijden,f=92
@@ -9032,7 +9002,6 @@ word=examens,f=92
 word=faalde,f=92
 word=fusie,f=92
 word=geloofwaardig,f=92
-word=monk,f=92
 word=rif,f=92
 word=babe,f=92
 word=frisdrank,f=92
@@ -9192,7 +9161,6 @@ word=ondertitels,f=91
 word=Santiago,f=91
 word=boden,f=91
 word=donatie,f=91
-word=fine,f=91
 word=nagel,f=91
 word=Wendell,f=91
 word=bh,f=91
@@ -9261,7 +9229,7 @@ word=adviseren,f=91
 word=beoordeeld,f=91
 word=docent,f=91
 word=katoen,f=91
-word=make,f=91
+word=make,f=26
 word=rails,f=91
 word=vergaderingen,f=91
 word=weinige,f=91
@@ -9634,7 +9602,7 @@ word=meeslepen,f=90
 word=pauzeren,f=90
 word=shilling,f=90
 word=waarnaar,f=90
-word=wake,f=90
+word=wake,f=26
 word=Ernest,f=90
 word=aardbeien,f=90
 word=desnoods,f=89
@@ -9697,7 +9665,6 @@ word=onderdrukken,f=89
 word=posters,f=89
 word=Obama,f=89
 word=afgevallen,f=89
-word=camp,f=89
 word=geachte,f=89
 word=gelach,f=89
 word=Reyes,f=89
@@ -9728,7 +9695,6 @@ word=straalt,f=89
 word=toelaat,f=89
 word=zen,f=89
 word=Fish,f=89
-word=dark,f=89
 word=doms,f=89
 word=farm,f=89
 word=ombrengen,f=89
@@ -9776,7 +9742,7 @@ word=uien,f=89
 word=uitslagen,f=89
 word=Sonja,f=89
 word=bloedde,f=89
-word=dragon,f=89
+word=dragon,f=26
 word=ertussen,f=89
 word=lichaamsdelen,f=89
 word=manuscript,f=89
@@ -10004,7 +9970,6 @@ word=driehoek,f=88
 word=jatten,f=88
 word=knoeien,f=88
 word=laars,f=88
-word=nature,f=88
 word=uil,f=88
 word=wachtkamer,f=88
 word=chemisch,f=88
@@ -10058,7 +10023,7 @@ word=omgeven,f=88
 word=roddelen,f=88
 word=vrijgezellenfeest,f=88
 word=Alvin,f=88
-word=angels,f=88
+word=angels,f=26
 word=beledigt,f=88
 word=blijk,f=88
 word=brancard,f=88
@@ -10129,7 +10094,6 @@ word=vondst,f=88
 word=Spartacus,f=88
 word=Zweedse,f=88
 word=buffet,f=88
-word=care,f=88
 word=hectare,f=88
 word=manen,f=88
 word=onrustig,f=88
@@ -10150,7 +10114,7 @@ word=noodsituatie,f=88
 word=spier,f=88
 word=steunde,f=88
 word=veiligheidsdienst,f=88
-word=wars,f=88
+word=wars,f=26
 word=Porsche,f=88
 word=beschadigde,f=88
 word=gen,f=88
@@ -10160,7 +10124,7 @@ word=patriot,f=88
 word=protesteren,f=88
 word=vreesde,f=88
 word=advocate,f=88
-word=tree,f=88
+word=tree,f=26
 word=verwonden,f=88
 word=waterdicht,f=88
 word=beau,f=88
@@ -10170,7 +10134,6 @@ word=introduceren,f=88
 word=lap,f=88
 word=overtuig,f=88
 word=rade,f=88
-word=seal,f=88
 word=tankstation,f=88
 word=Fleming,f=88
 word=cockpit,f=88
@@ -10254,7 +10217,6 @@ word=cloud,f=88
 word=onderdrukt,f=88
 word=opgegraven,f=88
 word=opmerkelijke,f=88
-word=people,f=88
 word=schopt,f=88
 word=tapes,f=88
 word=uitoefenen,f=88
@@ -10467,7 +10429,6 @@ word=gluren,f=87
 word=overlopen,f=87
 word=schrappen,f=87
 word=smoesjes,f=87
-word=society,f=87
 word=Ridge,f=87
 word=Turkse,f=87
 word=hevige,f=87
@@ -10595,7 +10556,6 @@ word=serienummer,f=87
 word=vermomd,f=87
 word=Alabama,f=87
 word=gevierd,f=87
-word=field,f=87
 word=geplast,f=87
 word=opgeborgen,f=87
 word=schetsen,f=87
@@ -10664,7 +10624,6 @@ word=beschouwt,f=87
 word=geïnvesteerd,f=87
 word=parels,f=87
 word=hapjes,f=87
-word=hole,f=87
 word=oesters,f=87
 word=ondergaat,f=87
 word=onwetendheid,f=87
@@ -10702,7 +10661,6 @@ word=verzorging,f=87
 word=blanco,f=87
 word=externe,f=87
 word=joeg,f=87
-word=keen,f=87
 word=nagedachtenis,f=87
 word=nietes,f=87
 word=operatiekamer,f=87
@@ -10812,7 +10770,7 @@ word=Nicolas,f=86
 word=aquarium,f=86
 word=barkeeper,f=86
 word=dronkaard,f=86
-word=garden,f=86
+word=garden,f=26
 word=maandenlang,f=86
 word=overspel,f=86
 word=terras,f=86
@@ -11010,7 +10968,6 @@ word=dijen,f=86
 word=immigranten,f=86
 word=kasten,f=86
 word=legden,f=86
-word=never,f=86
 word=platte,f=86
 word=regime,f=86
 word=slijm,f=86
@@ -11030,7 +10987,7 @@ word=bespaart,f=86
 word=fouilleren,f=86
 word=jeuk,f=86
 word=jongelui,f=86
-word=roof,f=86
+word=roof,f=26
 word=tenten,f=86
 word=verscheuren,f=86
 word=Koreaanse,f=86
@@ -11081,7 +11038,7 @@ word=Main,f=86
 word=advertenties,f=86
 word=afbeelding,f=86
 word=nuttigs,f=86
-word=strike,f=86
+word=strike,f=26
 word=tolk,f=86
 word=verhinderen,f=86
 word=verraste,f=86
@@ -11442,7 +11399,6 @@ word=wantrouwen,f=85
 word=Singapore,f=85
 word=dramatische,f=85
 word=imponeren,f=85
-word=kings,f=85
 word=lezers,f=85
 word=schatting,f=85
 word=speet,f=85
@@ -11548,7 +11504,6 @@ word=dokken,f=84
 word=gelofte,f=84
 word=ingegaan,f=84
 word=kuil,f=84
-word=music,f=84
 word=oplossingen,f=84
 word=Edna,f=84
 word=Gladys,f=84
@@ -11701,7 +11656,6 @@ word=geantwoord,f=84
 word=kutwijf,f=84
 word=nevel,f=84
 word=schudt,f=84
-word=secret,f=84
 word=telefoneren,f=84
 word=zwendel,f=84
 word=Picasso,f=84
@@ -11743,7 +11697,6 @@ word=verzenden,f=84
 word=voetsporen,f=84
 word=Abbey,f=84
 word=friet,f=84
-word=full,f=84
 word=intense,f=84
 word=Ruben,f=84
 word=geruststellend,f=84
@@ -11822,7 +11775,7 @@ word=forceren,f=84
 word=geplukt,f=84
 word=hoedje,f=84
 word=hoogstens,f=84
-word=horn,f=84
+word=horn,f=26
 word=metgezel,f=84
 word=ongewenste,f=84
 word=opperbevelhebber,f=84
@@ -11837,7 +11790,7 @@ word=Parsons,f=84
 word=Roth,f=84
 word=bewuste,f=84
 word=cyanide,f=84
-word=dancing,f=84
+word=dancing,f=26
 word=diplomaat,f=84
 word=koek,f=84
 word=mijnwerkers,f=84
@@ -11849,7 +11802,6 @@ word=collega's,f=84
 word=eigenwijs,f=84
 word=heftige,f=84
 word=peetvader,f=84
-word=second,f=84
 word=stabiliteit,f=84
 word=verlos,f=84
 word=vlaggen,f=84
@@ -11894,7 +11846,6 @@ word=spiritueel,f=83
 word=sprakeloos,f=83
 word=tiran,f=83
 word=Monique,f=83
-word=cold,f=83
 word=containers,f=83
 word=droogte,f=83
 word=graaft,f=83
@@ -12087,7 +12038,6 @@ word=havens,f=83
 word=obligaties,f=83
 word=toom,f=83
 word=verdachts,f=83
-word=weed,f=83
 word=zondaar,f=83
 word=Joanne,f=83
 word=Maddox,f=83
@@ -12104,7 +12054,6 @@ word=uitzonderingen,f=83
 word=ventilator,f=83
 word=verbeeld,f=83
 word=bewakingsbeelden,f=83
-word=family,f=83
 word=gedeeltelijke,f=83
 word=registreren,f=83
 word=stagiaire,f=83
@@ -12265,7 +12214,7 @@ word=liggend,f=82
 word=lounge,f=82
 word=luiden,f=82
 word=ontwijkt,f=82
-word=page,f=82
+word=page,f=26
 word=pascal,f=82
 word=verlengen,f=82
 word=zakgeld,f=82
@@ -12277,7 +12226,6 @@ word=ex-vriend,f=82
 word=functioneert,f=82
 word=gaar,f=82
 word=gamma,f=82
-word=office,f=82
 word=permissie,f=82
 word=sauna,f=82
 word=verlovingsring,f=82
@@ -12529,7 +12477,6 @@ word=nalatigheid,f=81
 word=Ming,f=81
 word=beschermengel,f=81
 word=bindt,f=81
-word=bloody,f=81
 word=huurling,f=81
 word=mank,f=81
 word=riepen,f=81
@@ -12586,7 +12533,6 @@ word=Moses,f=81
 word=bekrompen,f=81
 word=blijvend,f=81
 word=handlangers,f=81
-word=horse,f=81
 word=kniel,f=81
 word=kortsluiting,f=81
 word=laatje,f=81
@@ -12668,7 +12614,6 @@ word=uitverkoren,f=81
 word=Conner,f=81
 word=dictator,f=81
 word=escort,f=81
-word=farmer,f=81
 word=geklaard,f=81
 word=jurist,f=81
 word=mad,f=81
@@ -12726,7 +12671,7 @@ word=mejuffrouw,f=81
 word=mengsel,f=81
 word=toegetakeld,f=81
 word=Deense,f=81
-word=charge,f=81
+word=charge,f=26
 word=dolblij,f=81
 word=echtpaar,f=81
 word=ergers,f=81
@@ -12915,7 +12860,6 @@ word=aanstelling,f=80
 word=arbeider,f=80
 word=bevredigen,f=80
 word=bladen,f=80
-word=chow,f=80
 word=dichte,f=80
 word=irritante,f=80
 word=koester,f=80
@@ -12978,7 +12922,6 @@ word=koppeling,f=80
 word=omleggen,f=80
 word=rabbijn,f=80
 word=staakt,f=80
-word=upper,f=80
 word=welpen,f=80
 word=achtbaan,f=80
 word=bijwonen,f=80
@@ -13025,7 +12968,6 @@ word=Ricardo,f=80
 word=aangemoedigd,f=80
 word=achterwerk,f=80
 word=atleten,f=80
-word=bash,f=80
 word=flexibel,f=80
 word=fysica,f=80
 word=gescheurde,f=80
@@ -13188,7 +13130,6 @@ word=hartstocht,f=80
 word=heengegaan,f=80
 word=hoogtevrees,f=80
 word=hoorns,f=80
-word=hour,f=80
 word=inkopen,f=80
 word=instabiel,f=80
 word=moleculen,f=80
@@ -13299,7 +13240,7 @@ word=afhangt,f=79
 word=benutten,f=79
 word=beveiligingssysteem,f=79
 word=blijdschap,f=79
-word=metal,f=79
+word=metal,f=26
 word=schroef,f=79
 word=vallende,f=79
 word=vervagen,f=79
@@ -13319,7 +13260,6 @@ word=superieuren,f=79
 word=uitbreiding,f=79
 word=Lukas,f=79
 word=baantjes,f=79
-word=free,f=79
 word=harteloos,f=79
 word=kever,f=79
 word=lampje,f=79
@@ -13605,7 +13545,7 @@ word=edelen,f=78
 word=filmde,f=78
 word=invoeren,f=78
 word=nieuwelingen,f=78
-word=peel,f=78
+word=peel,f=26
 word=ping,f=78
 word=stikstof,f=78
 word=trompet,f=78
@@ -13730,7 +13670,7 @@ word=maalt,f=78
 word=mikken,f=78
 word=overgrootvader,f=78
 word=stink,f=78
-word=telling,f=78
+word=telling,f=26
 word=toegankelijk,f=78
 word=trage,f=78
 word=verdubbeld,f=78
@@ -13880,7 +13820,7 @@ word=samoerai,f=78
 word=schooier,f=78
 word=trappenhuis,f=78
 word=uitwerpselen,f=78
-word=waste,f=78
+word=waste,f=26
 word=Odessa,f=78
 word=Ripley,f=78
 word=Suzy,f=78
@@ -13978,7 +13918,7 @@ word=aanzet,f=77
 word=bestelen,f=77
 word=christelijk,f=77
 word=gedetailleerde,f=77
-word=happen,f=77
+word=happen,f=26
 word=identieke,f=77
 word=instellingen,f=77
 word=machinegeweren,f=77
@@ -14366,7 +14306,7 @@ word=uitgelachen,f=77
 word=Vancouver,f=77
 word=addertje,f=77
 word=baksteen,f=77
-word=beef,f=77
+word=beef,f=26
 word=buffer,f=77
 word=gelijkheid,f=77
 word=identificeer,f=77
@@ -14374,7 +14314,7 @@ word=levensgevaarlijk,f=77
 word=pijnloos,f=77
 word=slechtere,f=77
 word=virussen,f=77
-word=weren,f=77
+word=weren,f=26
 word=wroeging,f=77
 word=Reuben,f=77
 word=Rhys,f=77
@@ -14423,7 +14363,6 @@ word=hedendaagse,f=76
 word=ijsthee,f=76
 word=lijkschouwing,f=76
 word=ontspant,f=76
-word=running,f=76
 word=soa,f=76
 word=sociopaat,f=76
 word=uitga,f=76
@@ -14730,7 +14669,7 @@ word=bekers,f=76
 word=bloedcellen,f=76
 word=brandhout,f=76
 word=buikje,f=76
-word=continue,f=76
+word=continue,f=26
 word=creativiteit,f=76
 word=dijbeen,f=76
 word=donkerste,f=76
@@ -15121,7 +15060,7 @@ word=minister-president,f=74
 word=oorlogsschip,f=74
 word=polis,f=74
 word=rationele,f=74
-word=sage,f=74
+word=sage,f=26
 word=sinaasappels,f=74
 word=stro,f=74
 word=treffer,f=74
@@ -15168,7 +15107,6 @@ word=Cecilia,f=74
 word=Cunningham,f=74
 word=geobserveerd,f=74
 word=harp,f=74
-word=jock,f=74
 word=kettingzaag,f=74
 word=levensgevaar,f=74
 word=maden,f=74
@@ -15283,7 +15221,6 @@ word=Rembrandt,f=74
 word=Willem,f=74
 word=jury's,f=74
 word=ka,f=74
-word=lion,f=74
 word=managers,f=74
 word=ongeldig,f=74
 word=projectiel,f=74
@@ -15319,7 +15256,6 @@ word=administratieve,f=74
 word=barak,f=74
 word=bedje,f=74
 word=blaadje,f=74
-word=crown,f=74
 word=figuurlijk,f=74
 word=jachtgeweer,f=74
 word=kerncentrale,f=74
@@ -15396,7 +15332,6 @@ word=honkbalknuppel,f=74
 word=impulsen,f=74
 word=knapt,f=74
 word=knipoog,f=74
-word=manor,f=74
 word=onderzochten,f=74
 word=openden,f=74
 word=overgeleverd,f=74
@@ -15705,7 +15640,7 @@ word=flitsen,f=73
 word=grootheid,f=73
 word=interpreteren,f=73
 word=kamermeisje,f=73
-word=keep,f=73
+word=keep,f=26
 word=larven,f=73
 word=massief,f=73
 word=omschreven,f=73
@@ -15734,7 +15669,6 @@ word=interface,f=73
 word=kabouter,f=73
 word=kwartjes,f=73
 word=mixen,f=73
-word=money,f=73
 word=onderbroeken,f=73
 word=onderging,f=73
 word=ontstonden,f=73
@@ -15791,7 +15725,7 @@ word=coördineren,f=72
 word=helium,f=72
 word=knipt,f=72
 word=knokkels,f=72
-word=made,f=72
+word=made,f=26
 word=mango,f=72
 word=markten,f=72
 word=mik,f=72
@@ -15816,7 +15750,7 @@ word=geïntimideerd,f=72
 word=goudvis,f=72
 word=griek,f=72
 word=lezer,f=72
-word=market,f=72
+word=market,f=26
 word=oostwaarts,f=72
 word=paddenstoelen,f=72
 word=rondhangt,f=72
@@ -15936,7 +15870,6 @@ word=mokkel,f=72
 word=opgeëist,f=72
 word=programmeren,f=72
 word=roet,f=72
-word=rolling,f=72
 word=slapend,f=72
 word=smokkel,f=72
 word=stalkt,f=72
@@ -15958,7 +15891,6 @@ word=bloedvaten,f=72
 word=blokkeerde,f=72
 word=erft,f=72
 word=fundering,f=72
-word=hands,f=72
 word=immigratiedienst,f=72
 word=intenties,f=72
 word=kalmerend,f=72
@@ -16136,7 +16068,6 @@ word=pianist,f=71
 word=player,f=71
 word=poedel,f=71
 word=poel,f=71
-word=public,f=71
 word=renovatie,f=71
 word=sadist,f=71
 word=smokkelaars,f=71
@@ -16396,7 +16327,7 @@ word=Keane,f=71
 word=achtergehouden,f=71
 word=bekaf,f=71
 word=bijgedragen,f=71
-word=dong,f=71
+word=dong,f=26
 word=glitter,f=71
 word=lichaamstaal,f=71
 word=luchtwegen,f=71
@@ -16415,7 +16346,6 @@ word=dynastie,f=71
 word=geprikt,f=71
 word=gistermiddag,f=71
 word=hakte,f=71
-word=heat,f=71
 word=hoofdzakelijk,f=71
 word=krantenkoppen,f=71
 word=lady's,f=71
@@ -16471,7 +16401,6 @@ word=tegenpartij,f=71
 word=vereren,f=71
 word=verga,f=71
 word=vermengd,f=71
-word=view,f=71
 word=wapenhandel,f=71
 word=woestenij,f=71
 word=Londense,f=71
@@ -16500,7 +16429,6 @@ word=blindedarm,f=71
 word=bootje,f=71
 word=dansfeest,f=71
 word=geroosterde,f=71
-word=godfather,f=71
 word=grepen,f=71
 word=jukebox,f=71
 word=katje,f=71
@@ -16510,7 +16438,7 @@ word=omdraait,f=71
 word=ontbonden,f=71
 word=respectabele,f=71
 word=schotten,f=71
-word=spit,f=71
+word=spit,f=26
 word=stommiteit,f=71
 word=trommel,f=71
 word=vergezeld,f=71
@@ -16615,7 +16543,7 @@ word=oppakt,f=70
 word=overhandigd,f=70
 word=pruimen,f=70
 word=rantsoenen,f=70
-word=sake,f=70
+word=sake,f=26
 word=scherper,f=70
 word=tweedejaars,f=70
 word=variabelen,f=70
@@ -16857,7 +16785,7 @@ word=bedreigend,f=70
 word=boomhut,f=70
 word=bruikbaars,f=70
 word=buurten,f=70
-word=dealt,f=70
+word=dealt,f=26
 word=eenling,f=70
 word=fotografen,f=70
 word=helderder,f=70
@@ -16869,7 +16797,7 @@ word=opgezegd,f=69
 word=pannenkoek,f=69
 word=puber,f=69
 word=steward,f=69
-word=talk,f=69
+word=talk,f=26
 word=verheugen,f=69
 word=vloedgolf,f=69
 word=vossen,f=69
@@ -17191,7 +17119,7 @@ word=Mann,f=68
 word=Santo,f=68
 word=afsluit,f=68
 word=barmhartige,f=68
-word=bitches,f=68
+word=bitches,f=26
 word=bonnetjes,f=68
 word=brownie,f=68
 word=gefopt,f=68
@@ -17230,7 +17158,7 @@ word=gekrenkt,f=68
 word=grootbrengen,f=68
 word=korset,f=68
 word=kwast,f=68
-word=lies,f=68
+word=lies,f=26
 word=limoen,f=68
 word=nichtjes,f=68
 word=onderdrukte,f=68
@@ -17291,7 +17219,7 @@ word=mu,f=68
 word=ontslagbrief,f=68
 word=pestkoppen,f=68
 word=pluis,f=68
-word=slow,f=68
+word=slow,f=26
 word=sorteren,f=68
 word=tentakels,f=68
 word=underground,f=68
@@ -17304,7 +17232,6 @@ word=ziekelijke,f=68
 word=Martine,f=68
 word=Rosario,f=68
 word=afzonderlijk,f=68
-word=airport,f=68
 word=blijer,f=68
 word=buitenpost,f=68
 word=chirurgisch,f=68
@@ -17662,7 +17589,7 @@ word=omgeleid,f=67
 word=onbetrouwbare,f=67
 word=opbouw,f=67
 word=schriftelijk,f=67
-word=spat,f=67
+word=spat,f=26
 word=topgeheim,f=67
 word=uitgeleend,f=67
 word=vastgelopen,f=67
@@ -17704,7 +17631,6 @@ word=fronten,f=67
 word=geblesseerd,f=67
 word=geschat,f=67
 word=geschieden,f=67
-word=harmony,f=67
 word=nieuwtje,f=67
 word=oefende,f=67
 word=ontdooien,f=67
@@ -17721,7 +17647,7 @@ word=stichter,f=67
 word=surfer,f=67
 word=tempels,f=67
 word=thuisbasis,f=67
-word=vale,f=67
+word=vale,f=26
 word=verdraaien,f=67
 word=vergaf,f=67
 word=verleidt,f=67
@@ -17948,7 +17874,6 @@ word=verwijdering,f=66
 word=verzachtende,f=66
 word=vuurpeloton,f=66
 word=waakhond,f=66
-word=walk,f=66
 word=watermeloen,f=66
 word=woensdagavond,f=66
 word=zeeziek,f=66
@@ -18002,7 +17927,7 @@ word=schemering,f=66
 word=schikt,f=66
 word=steile,f=66
 word=sterfgeval,f=66
-word=tart,f=66
+word=tart,f=26
 word=toegaan,f=66
 word=uitdroging,f=66
 word=vendetta,f=66
@@ -18030,7 +17955,6 @@ word=onwettige,f=66
 word=paswoord,f=66
 word=slijterij,f=66
 word=slinger,f=66
-word=small,f=66
 word=snellere,f=66
 word=systematisch,f=66
 word=tag,f=66
@@ -18054,7 +17978,7 @@ word=blauwdruk,f=66
 word=bloedzuiger,f=66
 word=encryptie,f=66
 word=engerds,f=66
-word=ever,f=66
+word=ever,f=26
 word=extase,f=66
 word=gezwel,f=66
 word=klank,f=66
@@ -18225,7 +18149,6 @@ word=onuitstaanbaar,f=66
 word=opgevat,f=66
 word=overtrad,f=66
 word=prooien,f=66
-word=raiders,f=66
 word=redactie,f=66
 word=royale,f=66
 word=scherf,f=66
@@ -18491,7 +18414,6 @@ word=aanklaagt,f=65
 word=afvroeg,f=65
 word=asbest,f=65
 word=briesje,f=65
-word=bulls,f=65
 word=conventionele,f=65
 word=garant,f=65
 word=hoertjes,f=65
@@ -18692,7 +18614,7 @@ word=pepperspray,f=65
 word=rakker,f=65
 word=rebellie,f=65
 word=refrein,f=65
-word=root,f=65
+word=root,f=26
 word=speurwerk,f=65
 word=uitviel,f=65
 word=vissersboot,f=65
@@ -18734,7 +18656,7 @@ word=rugpijn,f=65
 word=salto,f=65
 word=thuiswereld,f=65
 word=trigger,f=65
-word=turn,f=65
+word=turn,f=26
 word=uilen,f=65
 word=vergoed,f=65
 word=vrijster,f=65
@@ -19030,7 +18952,6 @@ word=lammetje,f=64
 word=lelijkste,f=64
 word=linkervoet,f=64
 word=mer,f=64
-word=mine,f=64
 word=nagenoeg,f=64
 word=ommekeer,f=64
 word=onderbuik,f=64
@@ -19259,11 +19180,9 @@ word=binnenstormen,f=63
 word=bonden,f=63
 word=deugde,f=63
 word=districten,f=63
-word=emerald,f=63
 word=fictief,f=63
 word=glipt,f=63
 word=heropend,f=63
-word=human,f=63
 word=immigrant,f=63
 word=krengen,f=63
 word=kwets,f=63
@@ -19381,7 +19300,6 @@ word=gladiatoren,f=63
 word=kidnappen,f=63
 word=opblies,f=63
 word=pienter,f=63
-word=posse,f=63
 word=realiseerden,f=63
 word=regelingen,f=63
 word=rijkdommen,f=63
@@ -19406,7 +19324,6 @@ word=Toyota,f=63
 word=adder,f=63
 word=bajonet,f=63
 word=bundel,f=63
-word=coffee,f=63
 word=cottage,f=63
 word=duurzame,f=63
 word=impotent,f=63
@@ -19531,7 +19448,7 @@ word=hertrouwen,f=63
 word=hoofdvak,f=63
 word=hulpmiddel,f=63
 word=internaat,f=63
-word=kinds,f=63
+word=kinds,f=26
 word=knipte,f=63
 word=levensonderhoud,f=63
 word=luchtvaartmaatschappij,f=63
@@ -19566,7 +19483,6 @@ word=allesbehalve,f=63
 word=angstige,f=63
 word=avontuurtje,f=63
 word=buffels,f=63
-word=coming,f=63
 word=correcties,f=63
 word=dijk,f=63
 word=doodlopend,f=63
@@ -19697,7 +19613,7 @@ word=hahaha,f=62
 word=horrorfilm,f=62
 word=huisvrouwen,f=62
 word=kalium,f=62
-word=must,f=62
+word=must,f=26
 word=omkijken,f=62
 word=ongevallen,f=62
 word=onschendbaarheid,f=62
@@ -19732,7 +19648,7 @@ word=betweter,f=62
 word=clans,f=62
 word=dictatuur,f=62
 word=eergevoel,f=62
-word=hark,f=62
+word=hark,f=26
 word=hoofdagent,f=62
 word=inschatting,f=62
 word=kliffen,f=62
@@ -19776,7 +19692,6 @@ word=geneutraliseerd,f=62
 word=gespendeerd,f=62
 word=grammatica,f=62
 word=honorarium,f=62
-word=hunters,f=62
 word=klasgenoot,f=62
 word=komaf,f=62
 word=lakei,f=62
@@ -19803,7 +19718,6 @@ word=tegenin,f=62
 word=uitgelezen,f=62
 word=uitzendingen,f=62
 word=veertiende,f=62
-word=velvet,f=62
 word=verbouwing,f=62
 word=versiert,f=62
 word=voetbalteam,f=62
@@ -19983,7 +19897,6 @@ word=ontneemt,f=62
 word=orchideeën,f=61
 word=overledenen,f=61
 word=steengroeve,f=61
-word=total,f=61
 word=troonopvolger,f=61
 word=verwees,f=61
 word=Antwerpen,f=61
@@ -20054,7 +19967,6 @@ word=maagdelijke,f=61
 word=mammoet,f=61
 word=onbeperkte,f=61
 word=otter,f=61
-word=pace,f=61
 word=pauselijke,f=61
 word=pikant,f=61
 word=robijn,f=61
@@ -20285,7 +20197,6 @@ word=twintigste,f=61
 word=urgent,f=61
 word=verbeter,f=61
 word=visjes,f=61
-word=without,f=61
 word=zier,f=61
 word=Alana,f=61
 word=Carina,f=61
@@ -20317,7 +20228,6 @@ word=omgepraat,f=61
 word=ontweken,f=61
 word=onvergetelijk,f=61
 word=oortje,f=61
-word=opinion,f=61
 word=opofferingen,f=61
 word=provocatie,f=61
 word=rechtshandig,f=61
@@ -20362,7 +20272,6 @@ word=rein,f=61
 word=resetten,f=61
 word=schreeuwende,f=61
 word=spelregels,f=61
-word=systems,f=61
 word=tederheid,f=61
 word=uitlekt,f=61
 word=uitverkorenen,f=61
@@ -20439,7 +20348,6 @@ word=overspelige,f=61
 word=penetratie,f=61
 word=schoonheden,f=61
 word=snaren,f=61
-word=turkey,f=61
 word=versloegen,f=61
 word=voorzijde,f=61
 word=vraagtekens,f=61
@@ -20493,7 +20401,6 @@ word=appelsap,f=61
 word=beminnen,f=61
 word=bode,f=61
 word=boekhandel,f=61
-word=chop,f=61
 word=deftige,f=61
 word=dienstdoende,f=61
 word=dragers,f=61
@@ -20558,7 +20465,6 @@ word=vijgen,f=60
 word=waarborgen,f=60
 word=wagentje,f=60
 word=wegglippen,f=60
-word=yank,f=60
 word=Madsen,f=60
 word=Romeins,f=60
 word=Steiner,f=60
@@ -20708,7 +20614,6 @@ word=krik,f=60
 word=markeer,f=60
 word=melkwegstelsel,f=60
 word=mixer,f=60
-word=motion,f=60
 word=nadacht,f=60
 word=nitroglycerine,f=60
 word=pionier,f=60
@@ -20736,7 +20641,7 @@ word=bezorging,f=60
 word=blondjes,f=60
 word=blootgelegd,f=60
 word=condoleren,f=60
-word=dragons,f=60
+word=dragons,f=26
 word=drijvend,f=60
 word=gevestigde,f=60
 word=hoofdletter,f=60
@@ -20794,7 +20699,6 @@ word=raadsheer,f=60
 word=reset,f=60
 word=samenvatten,f=60
 word=scripts,f=60
-word=sister,f=60
 word=tedere,f=60
 word=telefoonlijn,f=60
 word=tochtje,f=60
@@ -20802,7 +20706,6 @@ word=uitstap,f=60
 word=veranderende,f=60
 word=vernemen,f=60
 word=verwerven,f=60
-word=wide,f=60
 word=wollen,f=60
 word=zegening,f=60
 word=zwemmer,f=60
@@ -20861,7 +20764,7 @@ word=clichés,f=60
 word=drogeren,f=60
 word=energiek,f=60
 word=evenaren,f=60
-word=fret,f=60
+word=fret,f=26
 word=geabsorbeerd,f=60
 word=gedetecteerd,f=60
 word=groeperingen,f=60

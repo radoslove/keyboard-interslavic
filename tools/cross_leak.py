@@ -43,6 +43,10 @@ PAIRS = [
     ("uk", "ru"), ("uk", "be"), ("be", "ru"), ("be", "uk"), ("ru", "uk"),
     # Scandinavian (261211): the da and sv lists came in with test 3.13.143.
     ("da", "nb"), ("da", "sv"), ("sv", "da"), ("sv", "nb"),
+    # English lines in subtitles (261211): English is the "neighbour" of every
+    # list built from OpenSubtitles; the gap alone does not prove a leak there
+    # (homographs, loanwords), so these pairs only feed the review queue.
+    ("nl", "en"), ("fr", "en"), ("it", "en"), ("es", "en"), ("de", "en"),
 ]
 # Frequency units (0-255) by which B must beat A. Calibrated 261118 on the
 # five known leaks from the slawista sample (--check).
@@ -62,6 +66,9 @@ KNOWN_LEAKS = [
     ("da", "sv", "till"),    # 79 / 226, Danish: til
     ("sv", "da", "tager"),   # 93 / 195, Swedish: tar
     ("sv", "nb", "finnes"),  # 63 / 161, Swedish: finns
+    ("nl", "en", "without"), # 61 / 187, Dutch: zonder
+    ("fr", "en", "have"),    # 100 / 228, not French
+    ("it", "en", "know"),    # 98 / 225, not Italian
 ]
 
 SR_LAT2CYR = [
@@ -209,7 +216,8 @@ def main():
         # Negative control the other way: a gate that flags everything also
         # "finds" the leaks. Shared function words must NOT be flagged.
         for a, b, key in [("sk", "cs", "alebo"), ("hr", "sr", "nešto"),
-                         ("da", "sv", "hund"), ("sv", "da", "telefon")]:
+                         ("da", "sv", "hund"), ("sv", "da", "telefon"),
+                         ("nl", "en", "dollar"), ("fr", "en", "comment")]:
             hit = any(r[1] == key for r in found[(a, b)])
             print(f"{'OK  ' if not hit else 'FLAG'} {a}<-{b} {key} (must not be flagged)")
             bad += hit
