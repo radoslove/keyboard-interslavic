@@ -1332,3 +1332,101 @@ ru	straxu	keep		forma w normie: forma w normie	https://gramota.ru/poisk?query=с
 ru	tipu	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=типу	slawista	261211
 ru	poza	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://gramota.ru/poisk?query=поза	slawista	261211
 ru	parku	keep		forma w normie: forma w normie	https://gramota.ru/poisk?query=парку	slawista	261211
+sk	nebo	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: alebo	https://slovnik.juls.savba.sk/?w=nebo	slawista	261211
+sk	taky	remove		forma sąsiedniego standardu, w normie: tiež / aj | Wikisłownik: brak w sk, jest w cs	https://en.wiktionary.org/wiki/taky	slawista+wikt	261211
+sk	celou	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=celou	slawista	261211
+sk	dneska	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: dnes	https://slovnik.juls.savba.sk/?w=dneska	slawista	261211
+sk	nechci	fix	nechcem	forma sąsiedniego standardu, w normie: nechcem | Wikisłownik: brak w sk, jest w cs	https://en.wiktionary.org/wiki/nechci	slawista+wikt	261211
+sk	vždycky	fix	vždy	forma sąsiedniego standardu, w normie: vždy	https://slovnik.juls.savba.sk/?w=vždycky	slawista	261211
+sk	vypadáš	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: vyzeráš	https://slovnik.juls.savba.sk/?w=vypadáš	slawista	261211
+sk	vsadím	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: stavím sa	https://slovnik.juls.savba.sk/?w=vsadím	slawista	261211
+sk	vašeho	fix	vášho	forma sąsiedniego standardu, w normie: vášho | Wikisłownik: brak w sk, jest w cs	https://en.wiktionary.org/wiki/vašeho	slawista+wikt	261211
+sk	dopis	remove		forma sąsiedniego standardu, w normie: list | Wikisłownik: brak w sk, jest w cs	https://en.wiktionary.org/wiki/dopis	slawista+wikt	261211
+sk	nebezpečí	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: nebezpečenstve	https://slovnik.juls.savba.sk/?w=nebezpečí	slawista	261211
+sk	svoji	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: svoju	https://slovnik.juls.savba.sk/?w=svoji	slawista	261211
+sk	jedu	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=jedu	slawista	261211
+sk	pusťte	fix	pustite	forma sąsiedniego standardu, w normie: pustite | Wikisłownik: brak w sk, jest w cs	https://en.wiktionary.org/wiki/pusťte	slawista+wikt	261211
+sk	lety	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=lety	slawista	261211
+sk	vede	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=vede	slawista	261211
+sk	konce	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=konce	slawista	261211
+sk	pošlete	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=pošlete	slawista	261211
+sk	kolena	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: kolená	https://slovnik.juls.savba.sk/?w=kolena	slawista	261211
+sk	okamžik	fix	okamih	forma sąsiedniego standardu, w normie: okamih | Wikisłownik: brak w sk, jest w cs	https://en.wiktionary.org/wiki/okamžik	slawista+wikt	261211
+sk	hotelu	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=hotelu	slawista	261211
+sk	pravidla	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: pravidlá	https://slovnik.juls.savba.sk/?w=pravidla	slawista	261211
+sk	chutná	keep		forma w normie: zwykła forma sk	https://slovnik.juls.savba.sk/?w=chutná	slawista	261211
+sk	horko	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=horko	slawista	261211
+sk	krásnou	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=krásnou	slawista	261211
+sk	zvládnu	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: zvládnem	https://slovnik.juls.savba.sk/?w=zvládnu	slawista	261211
+sk	výsosti	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=výsosti	slawista	261211
+sk	vysokou	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=vysokou	slawista	261211
+sk	cvičení	keep		forma w normie: sk miejscownik od cvičenie	https://slovnik.juls.savba.sk/?w=cvičení	slawista	261211
+sk	správnou	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=správnou	slawista	261211
+sk	ježíš	fix	ježiš	forma sąsiedniego standardu, w normie: ježiš	https://slovnik.juls.savba.sk/?w=ježíš	slawista	261211
+sk	skrze	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: skrz	https://slovnik.juls.savba.sk/?w=skrze	slawista	261211
+sk	obrovskou	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=obrovskou	slawista	261211
+sk	podobného	keep		forma w normie: zwykła forma sk	https://slovnik.juls.savba.sk/?w=podobného	slawista	261211
+sk	done	remove		forma sąsiedniego standardu, w normie: — | Wikisłownik: brak w sk, jest w cs	https://en.wiktionary.org/wiki/done	slawista+wikt	261211
+sk	vrcholu	keep		forma w normie: sk dopełniacz od vrchol	https://slovnik.juls.savba.sk/?w=vrcholu	slawista	261211
+sk	červenou	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://slovnik.juls.savba.sk/?w=červenou	slawista	261211
+sk	bazénu	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: bazéna	https://slovnik.juls.savba.sk/?w=bazénu	slawista	261211
+sk	dívala	keep		forma w normie: sk dívať sa istnieje	https://slovnik.juls.savba.sk/?w=dívala	slawista	261211
+sk	úvahu	keep		forma w normie: sk biernik od úvaha	https://slovnik.juls.savba.sk/?w=úvahu	slawista	261211
+sk	navzdory	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: navzdor / napriek	https://slovnik.juls.savba.sk/?w=navzdory	slawista	261211
+sk	kmene	keep		forma w normie: sk mianownik l.mn. od kmeň	https://slovnik.juls.savba.sk/?w=kmene	slawista	261211
+sk	divného	keep		forma w normie: zwykła forma sk	https://slovnik.juls.savba.sk/?w=divného	slawista	261211
+sk	hraní	keep		forma w normie: sk miejscownik od hranie	https://slovnik.juls.savba.sk/?w=hraní	slawista	261211
+cs	neboli	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://prirucka.ujc.cas.cz/?slovo=neboli	slawista	261211
+cs	otvor	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://prirucka.ujc.cas.cz/?slovo=otvor	slawista	261211
+cs	žene	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://prirucka.ujc.cas.cz/?slovo=žene	slawista	261211
+cs	dome	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: domě	https://prirucka.ujc.cas.cz/?slovo=dome	slawista	261211
+cs	večeru	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://prirucka.ujc.cas.cz/?slovo=večeru	slawista	261211
+cs	spravil	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: udělal / opravil	https://prirucka.ujc.cas.cz/?slovo=spravil	slawista	261211
+cs	nepoznáš	keep		forma w normie: zwykła forma cs	https://prirucka.ujc.cas.cz/?slovo=nepoznáš	slawista	261211
+cs	nepoznám	keep		forma w normie: zwykła forma cs	https://prirucka.ujc.cas.cz/?slovo=nepoznám	slawista	261211
+cs	správy	keep		forma w normie: cs dopełniacz od správa	https://prirucka.ujc.cas.cz/?slovo=správy	slawista	261211
+cs	pulz	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: puls	https://prirucka.ujc.cas.cz/?slovo=pulz	slawista	261211
+cs	spravím	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: opravím	https://prirucka.ujc.cas.cz/?slovo=spravím	slawista	261211
+cs	úlohu	keep		forma w normie: zwykła forma cs	https://prirucka.ujc.cas.cz/?slovo=úlohu	slawista	261211
+cs	kopu	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://prirucka.ujc.cas.cz/?slovo=kopu	slawista	261211
+cs	krajina	keep		forma w normie: zwykłe słowo cs	https://prirucka.ujc.cas.cz/?slovo=krajina	slawista	261211
+cs	roka	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard; w normie częściej: roku	https://prirucka.ujc.cas.cz/?slovo=roka	slawista	261211
+cs	čerta	keep		forma w normie: zwykła forma cs	https://prirucka.ujc.cas.cz/?slovo=čerta	slawista	261211
+cs	správa	keep		forma w normie: zwykłe słowo cs	https://prirucka.ujc.cas.cz/?slovo=správa	slawista	261211
+cs	krajiny	keep		forma w normie: zwykła forma cs	https://prirucka.ujc.cas.cz/?slovo=krajiny	slawista	261211
+cs	potuchy	keep		forma w normie: cs „ani potuchy”	https://prirucka.ujc.cas.cz/?slovo=potuchy	slawista	261211
+cs	krajinu	keep		forma w normie: zwykła forma cs	https://prirucka.ujc.cas.cz/?slovo=krajinu	slawista	261211
+cs	bitka	keep		forma w normie: zwykłe słowo cs	https://prirucka.ujc.cas.cz/?slovo=bitka	slawista	261211
+cs	voláme	keep		forma w normie: zwykła forma cs	https://prirucka.ujc.cas.cz/?slovo=voláme	slawista	261211
+cs	šofér	keep		forma w normie: potoczne rodzime	https://prirucka.ujc.cas.cz/?slovo=šofér	slawista	261211
+sr	kaos	fix	haos	forma sąsiedniego standardu, w normie: haos | Wikisłownik: geo=Croatia dial=neutralne	https://en.wiktionary.org/wiki/kaos	slawista+wikt	261211
+sr	ubojstvu	fix	ubistvu	forma sąsiedniego standardu, w normie: ubistvu | Wikisłownik: geo=Croatia dial=neutralne	https://en.wiktionary.org/wiki/ubojstvu	slawista+wikt	261211
+sr	izravno	fix	direktno	forma sąsiedniego standardu, w normie: direktno	https://en.wiktionary.org/wiki/izravno	slawista	261211
+sr	svijetom	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/svijetom	slawista	261211
+sr	svjetlosti	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/svjetlosti	slawista	261211
+sr	utječe	fix	utiče	forma sąsiedniego standardu, w normie: utiče | Wikisłownik: geo=Croatia dial=neutralne	https://en.wiktionary.org/wiki/utječe	slawista+wikt	261211
+sr	vjera	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/vjera	slawista	261211
+sr	font	demote	26	forma istnieje w normie, częstość podbita przez sąsiedni standard	https://en.wiktionary.org/wiki/font	slawista	261211
+sr	rijeka	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/rijeka	slawista	261211
+sr	svjedoci	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/svjedoci	slawista	261211
+sr	diljem	fix	širom	forma sąsiedniego standardu, w normie: širom	https://en.wiktionary.org/wiki/diljem	slawista	261211
+sr	kontrolira	fix	kontroliše	forma sąsiedniego standardu, w normie: kontroliše	https://en.wiktionary.org/wiki/kontrolira	slawista	261211
+sr	sućut	fix	saučešće	forma sąsiedniego standardu, w normie: saučešće | Wikisłownik: geo=Croatia dial=neutralne	https://en.wiktionary.org/wiki/sućut	slawista+wikt	261211
+sr	sljedećih	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/sljedećih	slawista	261211
+sr	surađivati	fix	sarađivati	forma sąsiedniego standardu, w normie: sarađivati | Wikisłownik: geo=Croatia dial=neutralne	https://en.wiktionary.org/wiki/surađivati	slawista+wikt	261211
+sr	prijenos	fix	prenos	forma sąsiedniego standardu, w normie: prenos	https://en.wiktionary.org/wiki/prijenos	slawista	261211
+sr	obavijestiti	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/obavijestiti	slawista	261211
+sr	odvjetnici	fix	advokati	forma sąsiedniego standardu, w normie: advokati | Wikisłownik: geo=Croatia dial=neutralne	https://en.wiktionary.org/wiki/odvjetnici	slawista+wikt	261211
+sr	osobnu	fix	ličnu	forma sąsiedniego standardu, w normie: ličnu | Wikisłownik: geo=Croatia dial=neutralne	https://en.wiktionary.org/wiki/osobnu	slawista+wikt	261211
+sr	sjeverno	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/sjeverno	slawista	261211
+sr	umiješan	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/umiješan	slawista	261211
+sr	uvjete	fix	uslove	forma sąsiedniego standardu, w normie: uslove | Wikisłownik: geo=Croatia dial=Ijekavian	https://en.wiktionary.org/wiki/uvjete	slawista+wikt	261211
+sr	španjolski	fix	španski	forma sąsiedniego standardu, w normie: španski | Wikisłownik: geo=Croatia dial=neutralne	https://en.wiktionary.org/wiki/španjolski	slawista+wikt	261211
+sr	objesiti	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/objesiti	slawista	261211
+sr	prijetnje	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/prijetnje	slawista	261211
+sr	svećenika	fix	sveštenika	forma sąsiedniego standardu, w normie: sveštenika | Wikisłownik: geo=Bosnia/Croatia dial=neutralne	https://en.wiktionary.org/wiki/svećenika	slawista+wikt	261211
+sr	znanstvenik	fix	naučnik	forma sąsiedniego standardu, w normie: naučnik | Wikisłownik: geo=Croatia dial=neutralne	https://en.wiktionary.org/wiki/znanstvenik	slawista+wikt	261211
+sr	izliječiti	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/izliječiti	slawista	261211
+sr	posljednju	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/posljednju	slawista	261211
+sr	slijepa	keep		forma w normie: poprawna ijekawica	https://en.wiktionary.org/wiki/slijepa	slawista	261211
+sr	vlaku	fix	vozu	forma sąsiedniego standardu, w normie: vozu | Wikisłownik: geo=Croatia dial=neutralne	https://en.wiktionary.org/wiki/vlaku	slawista+wikt	261211

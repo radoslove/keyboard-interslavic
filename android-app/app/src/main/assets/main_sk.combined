@@ -3389,7 +3389,6 @@ word=bolieť,f=112
 word=oddelenia,f=112
 word=zatkli,f=112
 word=infarkt,f=112
-word=taky,f=112
 word=veľkou,f=112
 word=vek,f=112
 word=hostí,f=112
@@ -3459,7 +3458,7 @@ word=neveril,f=112
 word=súťaž,f=112
 word=sekundy,f=112
 word=obľúbený,f=112
-word=nebo,f=112
+word=nebo,f=26
 word=vražde,f=112
 word=podiel,f=112
 word=osoby,f=112
@@ -5190,7 +5189,7 @@ word=záležalo,f=104
 word=zaspal,f=104
 word=päsť,f=104
 word=otočte,f=104
-word=celou,f=104
+word=celou,f=26
 word=dane,f=104
 word=dochádza,f=104
 word=from,f=104
@@ -5696,7 +5695,7 @@ word=myslite,f=102
 word=upírov,f=102
 word=nedokázala,f=102
 word=postavy,f=102
-word=dneska,f=102
+word=dneska,f=26
 word=podlahu,f=102
 word=prekrásna,f=102
 word=papiera,f=102
@@ -6495,7 +6494,6 @@ word=prikázal,f=99
 word=nevinná,f=99
 word=najkrajšie,f=99
 word=škaredé,f=99
-word=nechci,f=99
 word=box,f=99
 word=právnici,f=99
 word=hi,f=99
@@ -7213,7 +7211,6 @@ word=klietky,f=97
 word=obývačke,f=97
 word=činnosť,f=97
 word=nechytaj,f=97
-word=vždycky,f=97
 word=bradu,f=97
 word=generátor,f=97
 word=všetkou,f=97
@@ -8784,7 +8781,7 @@ word=parkovisko,f=92
 word=radím,f=92
 word=privítajte,f=92
 word=prídi,f=92
-word=vypadáš,f=92
+word=vypadáš,f=26
 word=legendy,f=92
 word=nezaslúži,f=92
 word=previesť,f=92
@@ -10056,7 +10053,7 @@ word=hovorilo,f=88
 word=zmeškať,f=88
 word=skutočnosťou,f=88
 word=dohľadu,f=88
-word=vsadím,f=88
+word=vsadím,f=26
 word=mužské,f=88
 word=výkonný,f=88
 word=kondóm,f=88
@@ -10180,7 +10177,6 @@ word=zaneprázdnení,f=87
 word=podvádzať,f=87
 word=ťahu,f=87
 word=sanitka,f=87
-word=vašeho,f=87
 word=spávať,f=87
 word=sťahuje,f=87
 word=vypnuté,f=87
@@ -11019,7 +11015,7 @@ word=nezákonné,f=85
 word=mademoiselle,f=85
 word=územia,f=85
 word=sklapnite,f=85
-word=nebezpečí,f=85
+word=nebezpečí,f=26
 word=špeciálnej,f=85
 word=tešil,f=85
 word=nabitá,f=85
@@ -11083,7 +11079,6 @@ word=pier,f=85
 word=povedomé,f=85
 word=korenie,f=85
 word=aktuálne,f=85
-word=dopis,f=85
 word=zázračné,f=85
 word=odchodu,f=85
 word=žiadajú,f=85
@@ -11465,7 +11460,7 @@ word=akýchkoľvek,f=84
 word=dcérka,f=84
 word=tancuj,f=84
 word=oprávnenie,f=84
-word=jedu,f=84
+word=jedu,f=26
 word=vstupu,f=84
 word=položila,f=84
 word=kryjem,f=84
@@ -11513,7 +11508,6 @@ word=násilné,f=84
 word=stratia,f=84
 word=helmu,f=84
 word=stretáva,f=84
-word=pusťte,f=84
 word=potvora,f=84
 word=hviezdnej,f=84
 word=peknej,f=84
@@ -11521,7 +11515,7 @@ word=vypila,f=84
 word=yardov,f=84
 word=ironické,f=84
 word=mních,f=84
-word=svoji,f=84
+word=svoji,f=26
 word=príslovie,f=84
 word=break,f=84
 word=konečné,f=84
@@ -12716,13 +12710,13 @@ word=zaviazaný,f=80
 word=príchode,f=80
 word=slony,f=80
 word=ubezpečiť,f=80
-word=vede,f=80
+word=vede,f=26
 word=štýlom,f=80
 word=lístkov,f=80
 word=vymyslené,f=80
 word=dvanástich,f=80
 word=naraziť,f=80
-word=lety,f=80
+word=lety,f=26
 word=porote,f=80
 word=deviatich,f=80
 word=game,f=80
@@ -12826,7 +12820,7 @@ word=hrôzy,f=80
 word=opakovane,f=80
 word=všemohúci,f=80
 word=pátrať,f=80
-word=konce,f=80
+word=konce,f=26
 word=neklamala,f=80
 word=kaliber,f=80
 word=peňaženky,f=80
@@ -14585,7 +14579,7 @@ word=usmievaš,f=75
 word=objednávka,f=75
 word=obrázkov,f=75
 word=zbožňujú,f=75
-word=kolena,f=75
+word=kolena,f=26
 word=sledovaní,f=75
 word=postavení,f=75
 word=rozbor,f=75
@@ -14615,7 +14609,7 @@ word=írska,f=75
 word=odporučil,f=75
 word=záhadu,f=75
 word=gemma,f=75
-word=pošlete,f=75
+word=pošlete,f=26
 word=záchranná,f=75
 word=trasy,f=75
 word=kriminálnici,f=75
@@ -15722,7 +15716,6 @@ word=ukradne,f=72
 word=uráža,f=72
 word=vzrušujúci,f=72
 word=šípy,f=72
-word=okamžik,f=72
 word=yankee,f=72
 word=anglická,f=72
 word=protivník,f=72
@@ -15809,7 +15802,7 @@ word=bordelu,f=71
 word=line,f=71
 word=počte,f=71
 word=vnímanie,f=71
-word=pravidla,f=71
+word=pravidla,f=26
 word=zistime,f=71
 word=strojov,f=71
 word=motorky,f=71
@@ -15885,7 +15878,7 @@ word=temného,f=71
 word=titulok,f=71
 word=prace,f=71
 word=éry,f=71
-word=hotelu,f=71
+word=hotelu,f=26
 word=výpomoc,f=71
 word=nadovšetko,f=71
 word=šibnutá,f=71
@@ -16166,7 +16159,7 @@ word=božom,f=71
 word=naplnené,f=71
 word=rozhodujem,f=71
 word=óh,f=70
-word=horko,f=70
+word=horko,f=26
 word=získajú,f=70
 word=bláznom,f=70
 word=spojím,f=70
@@ -16676,7 +16669,7 @@ word=základov,f=69
 word=kvalifikovaný,f=69
 word=spoločenská,f=69
 word=chybný,f=69
-word=krásnou,f=69
+word=krásnou,f=26
 word=zariadené,f=69
 word=vyznelo,f=69
 word=samozrejmosť,f=69
@@ -16910,7 +16903,7 @@ word=tichu,f=68
 word=podviedli,f=68
 word=pamätala,f=68
 word=obchodníkov,f=68
-word=výsosti,f=68
+word=výsosti,f=26
 word=vysvetlili,f=68
 word=zaútočila,f=68
 word=celkový,f=68
@@ -16953,7 +16946,7 @@ word=aktívna,f=68
 word=panenstvo,f=68
 word=učíte,f=68
 word=ponížiť,f=68
-word=zvládnu,f=68
+word=zvládnu,f=26
 word=šunku,f=68
 word=odvez,f=68
 word=apokalypsa,f=68
@@ -17085,7 +17078,7 @@ word=preberáme,f=68
 word=domnievame,f=68
 word=vyhrážky,f=68
 word=dodávateľa,f=68
-word=vysokou,f=68
+word=vysokou,f=26
 word=zavesím,f=68
 word=pestúnku,f=68
 word=niektorého,f=68
@@ -17307,7 +17300,6 @@ word=siréna,f=67
 word=international,f=67
 word=odsúdená,f=67
 word=prehliadli,f=67
-word=ježíš,f=67
 word=detinské,f=67
 word=februára,f=67
 word=novinu,f=67
@@ -17526,7 +17518,7 @@ word=dostupný,f=67
 word=nemožná,f=67
 word=hlúpej,f=67
 word=zaznení,f=67
-word=správnou,f=67
+word=správnou,f=26
 word=mávajú,f=67
 word=knihami,f=67
 word=nesieš,f=67
@@ -18061,7 +18053,7 @@ word=objednaj,f=65
 word=sčasti,f=65
 word=balíčky,f=65
 word=divím,f=65
-word=skrze,f=65
+word=skrze,f=26
 word=vyliečený,f=65
 word=trhni,f=65
 word=suku,f=65
@@ -18185,7 +18177,7 @@ word=zabezpečenia,f=65
 word=domovov,f=65
 word=koktail,f=65
 word=riadia,f=65
-word=obrovskou,f=65
+word=obrovskou,f=26
 word=nastať,f=65
 word=počítačové,f=65
 word=munícia,f=65
@@ -18693,7 +18685,6 @@ word=odpoviete,f=64
 word=šnúru,f=64
 word=doviedla,f=64
 word=ubehlo,f=64
-word=done,f=64
 word=trpezlivosti,f=64
 word=povinné,f=64
 word=dej,f=64
@@ -18714,7 +18705,7 @@ word=povedomá,f=64
 word=utečiem,f=64
 word=trápenia,f=64
 word=opraví,f=64
-word=červenou,f=64
+word=červenou,f=26
 word=priznajte,f=64
 word=baránok,f=64
 word=černosi,f=64
@@ -18958,7 +18949,7 @@ word=kluboch,f=63
 word=kováč,f=63
 word=udeje,f=63
 word=sviečok,f=63
-word=bazénu,f=63
+word=bazénu,f=26
 word=báb,f=63
 word=koňmi,f=63
 word=stretávala,f=63
@@ -19866,7 +19857,7 @@ word=urán,f=61
 word=kritika,f=61
 word=mólo,f=61
 word=osviežujúce,f=61
-word=navzdory,f=61
+word=navzdory,f=26
 word=privolať,f=61
 word=romantickú,f=61
 word=priamu,f=61

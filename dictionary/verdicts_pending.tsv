@@ -555,3 +555,5 @@ be	ru	r7-1	воды	fix	вады	forma sąsiedniego standardu, w normie: вад�
 be	ru	r7-2	мозга	fix	мозгу	forma sąsiedniego standardu, w normie: мозгу		medium
 uk	ru	r7-3	чести	fix	честі	forma sąsiedniego standardu, w normie: честі | Bielik: forma poprawna		high
 uk	ru	r7-4	полотенце	remove		forma sąsiedniego standardu, w normie: рушник | Bielik: forma poprawna		high
+cs	sk	r8-1	zmizni	fix	zmiz	forma sąsiedniego standardu, w normie: zmiz		medium
+sr	hr	r8-2	kutu	fix	uglu	forma sąsiedniego standardu, w normie: uglu		medium
