@@ -30,7 +30,7 @@ val diagnosticsProps = Properties().apply {
 // Two apps are built from this one code (product flavors below), each with its
 // own test number: flavor -> (TEST_BASE, TEST_BUILD, label prefix).
 val TESTS = mapOf(
-    "interslove" to Triple("3.13", 145, "Interslove test"),
+    "interslove" to Triple("3.13", 148, "Interslove test"),
     "isc" to Triple("0.1", 36, "ISC test"),
 )
 
@@ -161,7 +161,11 @@ androidComponents {
         val version = "$base.$build"
         variant.outputs.forEach { it.versionName.set(if (bench) "$version-bench" else "$version-test") }
         val flavor = variant.flavorName ?: "interslove"
-        variant.resValues.put(variant.makeResValueKey("string", "app_name"), ResValue("$prefix $version", null))
+        // The launcher cuts "Interslove test 3.13.145" before the number, so the
+        // Interslove test build is "Interslove 3.13.145" (owner 261211); the
+        // release is plain "Interslove", the number tells them apart.
+        val appLabel = if (flavor == "interslove" && !bench) "Interslove $version" else "$prefix $version"
+        variant.resValues.put(variant.makeResValueKey("string", "app_name"), ResValue(appLabel, null))
         variant.resValues.put(
             variant.makeResValueKey("string", "ime_name"),
             ResValue("${IME_NAMES.getValue(flavor)} $version" + (if (bench) " bench" else ""), null),
