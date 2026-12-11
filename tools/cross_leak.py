@@ -41,6 +41,8 @@ PAIRS = [
     ("bs", "hr"), ("bs", "sr"), ("sl", "hr"), ("sl", "sr"),
     ("mk", "sr"), ("mk", "bg"), ("bg", "mk"), ("bg", "ru"),
     ("uk", "ru"), ("uk", "be"), ("be", "ru"), ("be", "uk"), ("ru", "uk"),
+    # Scandinavian (261211): the da and sv lists came in with test 3.13.143.
+    ("da", "nb"), ("da", "sv"), ("sv", "da"), ("sv", "nb"),
 ]
 # Frequency units (0-255) by which B must beat A. Calibrated 261118 on the
 # five known leaks from the slawista sample (--check).
@@ -55,6 +57,11 @@ KNOWN_LEAKS = [
     ("sr", "hr", "kontrolirati"),
     ("mk", "mk-spelling", "иљади"),
     ("uk", "ru", "красоту"),
+    # Scandinavian seed 261211 (measured: f_own / f_neighbour)
+    ("da", "nb", "etter"),   # 67 / 198, Danish: efter
+    ("da", "sv", "till"),    # 79 / 226, Danish: til
+    ("sv", "da", "tager"),   # 93 / 195, Swedish: tar
+    ("sv", "nb", "finnes"),  # 63 / 161, Swedish: finns
 ]
 
 SR_LAT2CYR = [
@@ -201,7 +208,8 @@ def main():
             bad += not hit
         # Negative control the other way: a gate that flags everything also
         # "finds" the leaks. Shared function words must NOT be flagged.
-        for a, b, key in [("sk", "cs", "alebo"), ("hr", "sr", "nešto")]:
+        for a, b, key in [("sk", "cs", "alebo"), ("hr", "sr", "nešto"),
+                         ("da", "sv", "hund"), ("sv", "da", "telefon")]:
             hit = any(r[1] == key for r in found[(a, b)])
             print(f"{'OK  ' if not hit else 'FLAG'} {a}<-{b} {key} (must not be flagged)")
             bad += hit
