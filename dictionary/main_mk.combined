@@ -794,7 +794,7 @@ word=boli,f=135
 word=ubav,f=135
 word=sedni,f=135
 word=vnimanie,f=135
-word=kakvo,f=135
+word=kakvo,f=26
 word=usluga,f=135
 word=deteto,f=135
 word=ulica,f=135
@@ -5464,7 +5464,7 @@ word=frižiderot,f=103
 word=baravte,f=103
 word=kasper,f=103
 word=prekinam,f=103
-word=budi,f=103
+word=budi,f=26
 word=glavnite,f=103
 word=borci,f=103
 word=profesionalec,f=103
@@ -6482,7 +6482,6 @@ word=kafez,f=100
 word=gubitnici,f=100
 word=taksito,f=100
 word=škola,f=100
-word=dori,f=100
 word=predhodnite,f=100
 word=toplina,f=100
 word=taj,f=100
@@ -6970,7 +6969,7 @@ word=river,f=98
 word=broi,f=98
 word=andrej,f=98
 word=tvrdinata,f=98
-word=kada,f=98
+word=kada,f=26
 word=božjiot,f=98
 word=obrazovanie,f=98
 word=vredni,f=98
@@ -7438,7 +7437,6 @@ word=napuštime,f=97
 word=predal,f=97
 word=krstot,f=97
 word=vrzani,f=97
-word=mnogo,f=97
 word=možda,f=97
 word=gospoǵica,f=97
 word=bek,f=97
@@ -7916,7 +7914,7 @@ word=bravata,f=95
 word=amber,f=95
 word=napolnam,f=95
 word=biznismen,f=95
-word=zatvora,f=95
+word=zatvora,f=26
 word=četvrtiot,f=95
 word=dopri,f=95
 word=spiete,f=95
@@ -8120,7 +8118,6 @@ word=vratile,f=95
 word=teatarot,f=95
 word=pieše,f=95
 word=grižel,f=95
-word=inače,f=95
 word=naterav,f=95
 word=soodvetno,f=95
 word=proglasuvam,f=95
@@ -8133,7 +8130,7 @@ word=ispituvaǌe,f=95
 word=iluzija,f=95
 word=marsel,f=95
 word=daja,f=95
-word=mamka,f=95
+word=mamka,f=26
 word=javuvaj,f=95
 word=dokažeme,f=95
 word=izgasi,f=95
@@ -8149,7 +8146,7 @@ word=očekuvavme,f=95
 word=pokažat,f=95
 word=uapsija,f=95
 word=samošto,f=95
-word=veliki,f=95
+word=veliki,f=26
 word=peški,f=95
 word=mračno,f=95
 word=mnogute,f=95
@@ -8530,7 +8527,6 @@ word=vleguvaǌe,f=93
 word=prifatime,f=93
 word=stignale,f=93
 word=posetime,f=93
-word=verovatno,f=93
 word=nabǉuduvaǌe,f=93
 word=orleans,f=93
 word=kupivme,f=93
@@ -9207,7 +9203,7 @@ word=razmisluvame,f=91
 word=smali,f=91
 word=pomiluvaǌe,f=91
 word=volš,f=91
-word=osoba,f=91
+word=osoba,f=26
 word=demokratija,f=91
 word=nabǉuduva,f=91
 word=olesni,f=91
@@ -9849,7 +9845,7 @@ word=najvažna,f=89
 word=vreḱata,f=89
 word=razmisluvaj,f=89
 word=isčeznala,f=89
-word=ideš,f=89
+word=ideš,f=26
 word=lekarot,f=89
 word=redok,f=89
 word=izgradena,f=89
@@ -10037,7 +10033,7 @@ word=religijata,f=88
 word=vrzam,f=88
 word=namaluvaǌe,f=88
 word=prenesi,f=88
-word=žele,f=88
+word=žele,f=26
 word=ličnite,f=88
 word=rešeno,f=88
 word=soglasiv,f=88
@@ -10311,7 +10307,6 @@ word=idiotot,f=87
 word=bratu,f=87
 word=odbere,f=87
 word=lola,f=87
-word=čičo,f=87
 word=mikael,f=87
 word=proektili,f=87
 word=sateliti,f=87
@@ -12377,7 +12372,7 @@ word=šepa,f=82
 word=modelot,f=82
 word=ogledala,f=82
 word=galaksija,f=82
-word=pomalo,f=82
+word=pomalo,f=26
 word=kidnapiral,f=82
 word=posto,f=82
 word=otkluči,f=82
@@ -12611,7 +12606,6 @@ word=opasnosti,f=81
 word=psiho,f=81
 word=otkrivaǌe,f=81
 word=pišuvate,f=81
-word=namira,f=81
 word=puštaǌe,f=81
 word=namališ,f=81
 word=odmara,f=81
@@ -12687,7 +12681,7 @@ word=depozit,f=81
 word=kolegite,f=81
 word=izmoreni,f=81
 word=perfekten,f=81
-word=voli,f=81
+word=voli,f=26
 word=nesreḱni,f=81
 word=predupredime,f=81
 word=pretsedatelskiot,f=81
@@ -13238,7 +13232,7 @@ word=čuvme,f=79
 word=temel,f=79
 word=siera,f=79
 word=režija,f=79
-word=tiho,f=79
+word=tiho,f=26
 word=ramnotežata,f=79
 word=negativen,f=79
 word=impresionira,f=79
@@ -13315,7 +13309,7 @@ word=obložiš,f=79
 word=nadeži,f=79
 word=popraviv,f=79
 word=sitnica,f=79
-word=velika,f=79
+word=velika,f=26
 word=dopaǵate,f=79
 word=majer,f=79
 word=soboren,f=79
@@ -13375,7 +13369,6 @@ word=rezidencijata,f=79
 word=pretvoriv,f=79
 word=ekonomski,f=79
 word=proektilite,f=79
-word=trag,f=79
 word=moderna,f=79
 word=rakopisot,f=79
 word=somnitelni,f=79
@@ -13761,7 +13754,7 @@ word=prinuden,f=78
 word=pako,f=78
 word=mozočen,f=78
 word=oseḱa,f=78
-word=skini,f=78
+word=skini,f=26
 word=snajperistot,f=78
 word=odbij,f=78
 word=davajḱi,f=78
@@ -14891,7 +14884,7 @@ word=zaebancii,f=75
 word=čovekovoto,f=75
 word=bitie,f=75
 word=mačenik,f=75
-word=rado,f=75
+word=rado,f=26
 word=pogodena,f=75
 word=viver,f=75
 word=posetuvaš,f=75
@@ -15306,7 +15299,6 @@ word=levi,f=74
 word=bunker,f=74
 word=napuštaǌe,f=74
 word=poletuva,f=74
-word=postane,f=74
 word=formalno,f=74
 word=robija,f=74
 word=sodržina,f=74
@@ -15720,7 +15712,7 @@ word=neoficijalno,f=73
 word=očekuvavte,f=73
 word=ǆuǆeto,f=73
 word=plaḱaǌeto,f=73
-word=oluja,f=73
+word=oluja,f=26
 word=puštivme,f=73
 word=alehandro,f=73
 word=nestrpliv,f=73
@@ -15773,7 +15765,6 @@ word=javačot,f=73
 word=počituvana,f=73
 word=intelegencija,f=73
 word=slobodnite,f=73
-word=naprimer,f=73
 word=najvisokata,f=73
 word=higins,f=73
 word=ostavate,f=73
@@ -16945,13 +16936,12 @@ word=neprijatni,f=69
 word=temnicata,f=69
 word=jeni,f=69
 word=vodopadite,f=69
-word=zvezdi,f=69
 word=mačor,f=69
 word=uv,f=69
 word=makata,f=69
 word=tores,f=69
 word=glumeše,f=69
-word=broda,f=69
+word=broda,f=26
 word=iznajmil,f=69
 word=prestrelkata,f=69
 word=citat,f=69
@@ -17332,7 +17322,7 @@ word=okovite,f=68
 word=vizbata,f=68
 word=zastoj,f=68
 word=natprevaruvam,f=68
-word=venčaǌe,f=68
+word=venčaǌe,f=26
 word=komuniciraat,f=68
 word=zaklučil,f=68
 word=faradej,f=68
@@ -17492,7 +17482,6 @@ word=poznavala,f=68
 word=iznesat,f=68
 word=terminator,f=68
 word=starski,f=68
-word=gledat,f=68
 word=fudbaler,f=68
 word=hitno,f=68
 word=neophodni,f=68
@@ -17700,7 +17689,6 @@ word=saemot,f=67
 word=razvede,f=67
 word=vafli,f=67
 word=zavrne,f=67
-word=vlade,f=67
 word=glodari,f=67
 word=jazli,f=67
 word=starcite,f=67
@@ -17846,7 +17834,6 @@ word=pečen,f=67
 word=čudesen,f=67
 word=sonuvaat,f=67
 word=patuvavme,f=67
-word=zaboga,f=67
 word=zlatnoto,f=67
 word=spirs,f=67
 word=ruta,f=67
@@ -17994,7 +17981,7 @@ word=pregledav,f=66
 word=kiki,f=66
 word=estrada,f=66
 word=franklin,f=66
-word=pokret,f=66
+word=pokret,f=26
 word=fajl,f=66
 word=zatvara,f=66
 word=eǆ,f=66
@@ -18172,7 +18159,7 @@ word=hemfri,f=66
 word=snemalo,f=66
 word=medicinskite,f=66
 word=frankenštajn,f=66
-word=načina,f=66
+word=načina,f=26
 word=spot,f=66
 word=zadržuvaš,f=66
 word=arhivite,f=66
@@ -18677,7 +18664,7 @@ word=obnovime,f=65
 word=pčenkata,f=65
 word=piela,f=65
 word=vozrasta,f=65
-word=kuršuma,f=65
+word=kuršuma,f=26
 word=kemp,f=65
 word=počuvstvuvaat,f=65
 word=naluten,f=65
@@ -18860,7 +18847,7 @@ word=počekaat,f=64
 word=duhovna,f=64
 word=flo,f=64
 word=klubov,f=64
-word=grada,f=64
+word=grada,f=26
 word=raskažuvaat,f=64
 word=isporača,f=64
 word=telesni,f=64
@@ -18885,11 +18872,11 @@ word=bard,f=64
 word=svaram,f=64
 word=organiziraše,f=64
 word=pojaviv,f=64
-word=glupačka,f=64
+word=glupačka,f=26
 word=foki,f=64
 word=šepoti,f=64
 word=ingrid,f=64
-word=idete,f=64
+word=idete,f=26
 word=železnicata,f=64
 word=olesnuva,f=64
 word=vrvovite,f=64
@@ -19126,7 +19113,7 @@ word=klientka,f=64
 word=mozocite,f=64
 word=nagradite,f=64
 word=dobroutro,f=64
-word=pošto,f=64
+word=pošto,f=26
 word=naterale,f=64
 word=verona,f=64
 word=talentirani,f=64
@@ -19359,7 +19346,7 @@ word=delovna,f=63
 word=šutna,f=63
 word=postapuva,f=63
 word=broime,f=63
-word=gotovnost,f=63
+word=gotovnost,f=26
 word=losion,f=63
 word=krilca,f=63
 word=torti,f=63
@@ -19493,7 +19480,7 @@ word=zapišan,f=63
 word=šer,f=63
 word=zagriženo,f=63
 word=leki,f=63
-word=tipa,f=63
+word=tipa,f=26
 word=elizabeta,f=63
 word=sun,f=63
 word=izdadena,f=63
@@ -19769,7 +19756,7 @@ word=nahraniš,f=62
 word=evtimov,f=62
 word=borislav,f=62
 word=presekol,f=62
-word=veka,f=62
+word=veka,f=26
 word=sunǵer,f=62
 word=hulio,f=62
 word=posakuvate,f=62
@@ -19942,7 +19929,6 @@ word=kopčiǌata,f=62
 word=stajls,f=62
 word=skenerot,f=62
 word=propuštivte,f=62
-word=sude,f=62
 word=periodi,f=62
 word=potsetuvaat,f=62
 word=držele,f=62
@@ -20176,7 +20162,6 @@ word=nedovršena,f=61
 word=var,f=61
 word=naslednici,f=61
 word=kuni,f=61
-word=zver,f=61
 word=postrašno,f=61
 word=kiborg,f=61
 word=štedi,f=61
@@ -20644,7 +20629,7 @@ word=hernandez,f=60
 word=naselbi,f=60
 word=sekiri,f=60
 word=dosaduva,f=60
-word=vojniče,f=60
+word=vojniče,f=26
 word=odnatre,f=60
 word=predizvikalo,f=60
 word=prvak,f=60
@@ -20789,10 +20774,8 @@ word=erata,f=60
 word=španskata,f=60
 word=turne,f=60
 word=groficata,f=60
-word=postaneš,f=60
 word=zgora,f=60
 word=vremenskite,f=60
-word=zvezdite,f=60
 word=procentot,f=60
 word=frazata,f=60
 word=prikrieno,f=60

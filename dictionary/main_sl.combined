@@ -2726,7 +2726,6 @@ word=najine,f=116
 word=odhod,f=116
 word=bitja,f=116
 word=steklenico,f=116
-word=može,f=116
 word=preverila,f=116
 word=omenila,f=116
 word=črna,f=116
@@ -3387,7 +3386,7 @@ word=zahtevam,f=112
 word=dokazal,f=112
 word=odtisi,f=112
 word=hrani,f=112
-word=dana,f=112
+word=dana,f=26
 word=sojenje,f=112
 word=barvo,f=112
 word=mislita,f=112
@@ -4423,7 +4422,7 @@ word=tal,f=107
 word=kopalnici,f=107
 word=zadeli,f=107
 word=znate,f=107
-word=posle,f=107
+word=posle,f=26
 word=svetovni,f=107
 word=avtomobila,f=107
 word=pripeljalo,f=107
@@ -6137,7 +6136,7 @@ word=škodi,f=101
 word=počakam,f=101
 word=nemški,f=101
 word=problemi,f=101
-word=slučaj,f=101
+word=slučaj,f=26
 word=opravljal,f=101
 word=lepoto,f=101
 word=šefom,f=101
@@ -6320,7 +6319,7 @@ word=zapeljal,f=100
 word=mladega,f=100
 word=naravo,f=100
 word=klica,f=100
-word=molim,f=100
+word=molim,f=26
 word=javni,f=100
 word=streljanja,f=100
 word=torte,f=100
@@ -7348,7 +7347,7 @@ word=profesorja,f=97
 word=pridružiš,f=97
 word=dolarja,f=97
 word=prižgal,f=97
-word=sigurna,f=97
+word=sigurna,f=26
 word=slog,f=97
 word=navadil,f=97
 word=uma,f=97
@@ -8769,7 +8768,7 @@ word=gospodarica,f=92
 word=zamisliti,f=92
 word=vrhunec,f=92
 word=nobenim,f=92
-word=pričati,f=92
+word=pričati,f=26
 word=pridobili,f=92
 word=zalogo,f=92
 word=mori,f=92
@@ -9192,7 +9191,7 @@ word=bojne,f=90
 word=slon,f=90
 word=moralno,f=90
 word=potrt,f=90
-word=stavi,f=90
+word=stavi,f=26
 word=prepričljivo,f=90
 word=namestil,f=90
 word=požrl,f=90
@@ -9525,7 +9524,7 @@ word=osmimi,f=89
 word=motorjem,f=89
 word=prepuščam,f=89
 word=vračal,f=89
-word=dete,f=89
+word=dete,f=26
 word=omenja,f=89
 word=prihajate,f=89
 word=riž,f=89
@@ -9780,7 +9779,7 @@ word=poškoduje,f=89
 word=dopusta,f=89
 word=dolgih,f=89
 word=pripraviš,f=89
-word=jeste,f=89
+word=jeste,f=26
 word=stanja,f=89
 word=kombija,f=89
 word=napadalca,f=89
@@ -9873,7 +9872,7 @@ word=raziskoval,f=88
 word=odkupnino,f=88
 word=pretepal,f=88
 word=firma,f=88
-word=nastavi,f=88
+word=nastavi,f=26
 word=vodilo,f=88
 word=lice,f=88
 word=ulovili,f=88
@@ -10256,7 +10255,7 @@ word=čutili,f=87
 word=lepilo,f=87
 word=šibko,f=87
 word=razpoložen,f=87
-word=žele,f=87
+word=žele,f=26
 word=pokažejo,f=87
 word=posvaril,f=87
 word=padejo,f=87
@@ -10875,7 +10874,7 @@ word=fotografiral,f=86
 word=zavrgel,f=86
 word=podmornice,f=86
 word=dejala,f=86
-word=staviti,f=86
+word=staviti,f=26
 word=črvi,f=86
 word=vojaških,f=86
 word=interese,f=86
@@ -11157,7 +11156,6 @@ word=globalno,f=85
 word=čokoladni,f=85
 word=otročiček,f=85
 word=opazujemo,f=85
-word=večeru,f=85
 word=ocenil,f=85
 word=razumite,f=85
 word=dostaviti,f=85
@@ -11169,7 +11167,7 @@ word=republike,f=85
 word=ropar,f=85
 word=pripravljala,f=85
 word=izpustiš,f=85
-word=nego,f=85
+word=nego,f=26
 word=sediva,f=85
 word=letnika,f=85
 word=bika,f=85
@@ -11178,7 +11176,7 @@ word=pujsek,f=85
 word=znaka,f=85
 word=visel,f=85
 word=kompleks,f=85
-word=kažeš,f=85
+word=kažeš,f=26
 word=mestna,f=85
 word=šunko,f=85
 word=prestavil,f=85
@@ -11496,7 +11494,7 @@ word=čarobne,f=84
 word=diamantov,f=84
 word=izkopal,f=84
 word=partnerka,f=84
-word=šefe,f=84
+word=šefe,f=26
 word=napolniti,f=84
 word=dobile,f=84
 word=toku,f=84
@@ -12213,7 +12211,7 @@ word=lisica,f=82
 word=signale,f=82
 word=barka,f=82
 word=puncam,f=82
-word=pričala,f=82
+word=pričala,f=26
 word=sebično,f=82
 word=padca,f=82
 word=naslednik,f=82
@@ -12579,7 +12577,7 @@ word=umaknem,f=81
 word=udarim,f=81
 word=sel,f=81
 word=muzeja,f=81
-word=poklon,f=81
+word=poklon,f=26
 word=ravnajo,f=81
 word=prodaš,f=81
 word=zastrupitev,f=81
@@ -13180,7 +13178,7 @@ word=sovražite,f=79
 word=izkopali,f=79
 word=zmedel,f=79
 word=izstreli,f=79
-word=rado,f=79
+word=rado,f=26
 word=prihranili,f=79
 word=sprostil,f=79
 word=posadki,f=79
@@ -13195,7 +13193,7 @@ word=nastale,f=79
 word=suhe,f=79
 word=prikaži,f=79
 word=mestnega,f=79
-word=kosa,f=79
+word=kosa,f=26
 word=uslužbenci,f=79
 word=vdal,f=79
 word=vstanem,f=79
@@ -13452,7 +13450,7 @@ word=pospremila,f=78
 word=ignoriraj,f=78
 word=kristjani,f=78
 word=rastlin,f=78
-word=nastavite,f=78
+word=nastavite,f=26
 word=zavarovana,f=78
 word=rečeva,f=78
 word=treniram,f=78
@@ -13917,7 +13915,7 @@ word=razumevanja,f=77
 word=naslikal,f=77
 word=peljeva,f=77
 word=zamujava,f=77
-word=deda,f=77
+word=deda,f=26
 word=študente,f=77
 word=razlagal,f=77
 word=proslavimo,f=77
@@ -14087,7 +14085,6 @@ word=počitnic,f=77
 word=listo,f=77
 word=spoštuj,f=77
 word=lahke,f=77
-word=budalo,f=77
 word=kaosa,f=77
 word=februar,f=77
 word=preprogi,f=77
@@ -14324,7 +14321,7 @@ word=cipo,f=76
 word=mokre,f=76
 word=mladič,f=76
 word=podstrešje,f=76
-word=nastaviti,f=76
+word=nastaviti,f=26
 word=metlo,f=76
 word=preklicati,f=76
 word=demokracijo,f=76
@@ -14348,7 +14345,6 @@ word=pustolovščino,f=76
 word=jasne,f=76
 word=aktovko,f=76
 word=usojena,f=76
-word=upravo,f=76
 word=bendu,f=76
 word=tira,f=76
 word=slovesnost,f=76
@@ -14373,7 +14369,7 @@ word=nagrad,f=76
 word=poizkušal,f=76
 word=tepka,f=76
 word=znanjem,f=76
-word=stavite,f=76
+word=stavite,f=26
 word=leni,f=76
 word=depresivno,f=76
 word=pritiskaj,f=76
@@ -14442,7 +14438,7 @@ word=osredotočite,f=76
 word=kamerami,f=76
 word=tradicije,f=76
 word=maščuje,f=76
-word=kažem,f=76
+word=kažem,f=26
 word=spovedi,f=76
 word=nekod,f=76
 word=potezi,f=76
@@ -14578,7 +14574,7 @@ word=vrteti,f=75
 word=sredstvi,f=75
 word=jahati,f=75
 word=poljuba,f=75
-word=sigurni,f=75
+word=sigurni,f=26
 word=trgovci,f=75
 word=doktorju,f=75
 word=prenesejo,f=75
@@ -15004,7 +15000,7 @@ word=ustrezajo,f=74
 word=vohunka,f=74
 word=obrazce,f=74
 word=obupati,f=74
-word=vremena,f=74
+word=vremena,f=26
 word=zdravica,f=74
 word=talente,f=74
 word=virusom,f=74
@@ -15021,7 +15017,7 @@ word=izvoljen,f=74
 word=imunski,f=74
 word=vlomilec,f=74
 word=poljubljal,f=74
-word=poslednji,f=74
+word=poslednji,f=26
 word=komisije,f=74
 word=strmi,f=74
 word=bruha,f=74
@@ -15059,7 +15055,6 @@ word=posameznika,f=74
 word=vampirski,f=74
 word=dovoljuje,f=74
 word=srebrno,f=74
-word=iznenada,f=74
 word=ugibanje,f=74
 word=najstarejša,f=74
 word=izplačalo,f=74
@@ -15218,7 +15213,7 @@ word=karanteni,f=74
 word=podkupiti,f=74
 word=maraton,f=74
 word=zakonski,f=73
-word=menja,f=73
+word=menja,f=26
 word=jajčeca,f=73
 word=pokvarjenec,f=73
 word=svetnica,f=73
@@ -15260,7 +15255,7 @@ word=poslovanje,f=73
 word=dosjeji,f=73
 word=ekran,f=73
 word=korenček,f=73
-word=krivica,f=73
+word=krivica,f=26
 word=amater,f=73
 word=ponižno,f=73
 word=ducate,f=73
@@ -15348,7 +15343,7 @@ word=odškodnino,f=73
 word=perilu,f=73
 word=dajanje,f=73
 word=oživljanje,f=73
-word=stavili,f=73
+word=stavili,f=26
 word=lakoto,f=73
 word=rojstnem,f=73
 word=odpadkov,f=73
@@ -15387,7 +15382,7 @@ word=zamoti,f=73
 word=vojnih,f=73
 word=obrambno,f=73
 word=zasleduješ,f=73
-word=potez,f=73
+word=potez,f=26
 word=partijo,f=73
 word=dlako,f=73
 word=počakava,f=73
@@ -15985,7 +15980,7 @@ word=družabnik,f=71
 word=vrtnica,f=71
 word=označili,f=71
 word=zakonih,f=71
-word=sklonite,f=71
+word=sklonite,f=26
 word=dinozaver,f=71
 word=ropom,f=71
 word=kisline,f=71
@@ -16207,7 +16202,6 @@ word=odobrila,f=71
 word=parada,f=71
 word=hčerjo,f=71
 word=postavljajo,f=71
-word=kapetana,f=71
 word=boleča,f=71
 word=pravičnost,f=71
 word=pametnejšega,f=71
@@ -16349,7 +16343,7 @@ word=restavracij,f=70
 word=rito,f=70
 word=perspektive,f=70
 word=grško,f=70
-word=opusti,f=70
+word=opusti,f=26
 word=pokra,f=70
 word=odmev,f=70
 word=nakupovalnem,f=70
@@ -16508,7 +16502,7 @@ word=kvadratnih,f=70
 word=delovnega,f=70
 word=poznana,f=70
 word=zmenjeni,f=70
-word=slučaju,f=70
+word=slučaju,f=26
 word=toaletni,f=70
 word=tunelu,f=70
 word=predujem,f=70
@@ -16714,7 +16708,7 @@ word=lučmi,f=69
 word=violino,f=69
 word=zveznih,f=69
 word=jezike,f=69
-word=pričali,f=69
+word=pričali,f=26
 word=puškami,f=69
 word=katolik,f=69
 word=omleto,f=69
@@ -16803,7 +16797,7 @@ word=pralnici,f=69
 word=kratkega,f=69
 word=palic,f=69
 word=prijetne,f=69
-word=nedelje,f=69
+word=nedelje,f=26
 word=potekalo,f=69
 word=specialna,f=69
 word=frizerju,f=69
@@ -16846,7 +16840,7 @@ word=sedežih,f=69
 word=kolonijo,f=69
 word=sodnega,f=69
 word=dnevnika,f=69
-word=govore,f=69
+word=govore,f=26
 word=lažnim,f=69
 word=čednega,f=69
 word=ocenili,f=69
@@ -17057,7 +17051,7 @@ word=manjšega,f=68
 word=pivom,f=68
 word=tašča,f=68
 word=standardni,f=68
-word=ugodno,f=68
+word=ugodno,f=26
 word=igrica,f=68
 word=neposredni,f=68
 word=izključena,f=68
@@ -17253,7 +17247,6 @@ word=delale,f=68
 word=tiran,f=68
 word=nagnali,f=68
 word=golazen,f=68
-word=kakav,f=68
 word=neumnica,f=68
 word=vljudna,f=68
 word=počasni,f=68
@@ -17319,7 +17312,7 @@ word=radarju,f=67
 word=pornič,f=67
 word=mišljenja,f=67
 word=zabojev,f=67
-word=boje,f=67
+word=boje,f=26
 word=premog,f=67
 word=hrošča,f=67
 word=komik,f=67
@@ -17453,7 +17446,7 @@ word=vikenda,f=67
 word=nekdanjega,f=67
 word=travmo,f=67
 word=smetana,f=67
-word=bobi,f=67
+word=bobi,f=26
 word=rdečimi,f=67
 word=popravit,f=67
 word=žrtvovanja,f=67
@@ -17498,7 +17491,7 @@ word=predate,f=67
 word=sporazuma,f=67
 word=delodajalec,f=67
 word=zobni,f=67
-word=stoje,f=67
+word=stoje,f=26
 word=kupa,f=67
 word=sladkorjem,f=67
 word=urjenja,f=67
@@ -17750,7 +17743,6 @@ word=igračami,f=66
 word=skal,f=66
 word=odprtega,f=66
 word=nožev,f=66
-word=kome,f=66
 word=pipa,f=66
 word=požgali,f=66
 word=utegneš,f=66
@@ -17787,7 +17779,7 @@ word=nakazal,f=66
 word=razdelite,f=66
 word=prilega,f=66
 word=poizkusiti,f=66
-word=prestati,f=66
+word=prestati,f=26
 word=goljufaš,f=66
 word=pritoževala,f=66
 word=pilotov,f=66
@@ -17912,7 +17904,7 @@ word=svečenik,f=66
 word=koncih,f=66
 word=sprehodila,f=66
 word=čolni,f=66
-word=stana,f=66
+word=stana,f=26
 word=ogroziti,f=66
 word=izredna,f=66
 word=metulja,f=66
@@ -17992,7 +17984,7 @@ word=obojega,f=66
 word=pokadil,f=66
 word=presoji,f=66
 word=enačbe,f=66
-word=pomeri,f=66
+word=pomeri,f=26
 word=vklopiti,f=66
 word=ugrizne,f=66
 word=cmera,f=66
@@ -18233,7 +18225,7 @@ word=nosilec,f=65
 word=nasilnega,f=65
 word=okras,f=65
 word=molčite,f=65
-word=meta,f=65
+word=meta,f=26
 word=sprostim,f=65
 word=rebro,f=65
 word=financira,f=65
@@ -18434,7 +18426,7 @@ word=obsojaj,f=65
 word=vstopam,f=65
 word=veselimo,f=65
 word=oproščen,f=65
-word=razgovoru,f=65
+word=razgovoru,f=26
 word=potisniti,f=65
 word=hranite,f=65
 word=povprašal,f=65
@@ -18797,7 +18789,7 @@ word=navdušenja,f=64
 word=psihologije,f=64
 word=rotila,f=64
 word=liker,f=64
-word=kaži,f=64
+word=kaži,f=26
 word=dokončali,f=64
 word=vajeni,f=64
 word=županom,f=64
@@ -18896,7 +18888,7 @@ word=izdelala,f=64
 word=solzah,f=64
 word=ozdravljen,f=64
 word=poškodujte,f=63
-word=smatra,f=63
+word=smatra,f=26
 word=bolnih,f=63
 word=pridobimo,f=63
 word=ljubeča,f=63
@@ -18906,7 +18898,7 @@ word=obljubljeno,f=63
 word=obreda,f=63
 word=goljufija,f=63
 word=ilegalno,f=63
-word=pobegli,f=63
+word=pobegli,f=26
 word=zapravljamo,f=63
 word=izboljša,f=63
 word=pripadnik,f=63
@@ -18932,7 +18924,7 @@ word=kakršnakoli,f=63
 word=omogočajo,f=63
 word=osupel,f=63
 word=ustreči,f=63
-word=čeka,f=63
+word=čeka,f=26
 word=oddolžiti,f=63
 word=obsedel,f=63
 word=potrkati,f=63
@@ -19161,7 +19153,7 @@ word=zagledam,f=63
 word=odpisal,f=63
 word=mednožje,f=63
 word=kategorije,f=63
-word=slučajnost,f=63
+word=slučajnost,f=26
 word=županja,f=63
 word=goni,f=63
 word=odigrati,f=63
@@ -19403,7 +19395,7 @@ word=prizora,f=62
 word=snemanjem,f=62
 word=kovin,f=62
 word=reži,f=62
-word=računala,f=62
+word=računala,f=26
 word=terena,f=62
 word=obtoženega,f=62
 word=srebrne,f=62
@@ -19750,7 +19742,7 @@ word=reševalne,f=61
 word=nagnala,f=61
 word=mačje,f=61
 word=kanadski,f=61
-word=stanu,f=61
+word=stanu,f=26
 word=zmanjšuje,f=61
 word=obsedlo,f=61
 word=zaklal,f=61
@@ -20052,7 +20044,7 @@ word=sramuješ,f=61
 word=transfuzijo,f=61
 word=spuščal,f=61
 word=sorodna,f=61
-word=pokazat,f=61
+word=pokazat,f=26
 word=odrastejo,f=61
 word=važič,f=61
 word=reber,f=61
@@ -20301,7 +20293,7 @@ word=jajčka,f=60
 word=človečnost,f=60
 word=mumija,f=60
 word=približam,f=60
-word=poslednja,f=60
+word=poslednja,f=26
 word=sedmem,f=60
 word=premagan,f=60
 word=pusta,f=60

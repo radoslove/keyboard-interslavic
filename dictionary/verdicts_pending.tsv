@@ -535,3 +535,18 @@ nb	sv		ska	keep		forma potoczna, rodzima (skrót od skal), poza normą; częsta 
 nb	sv		tvungen	demote	26	forma bokmålu, częstość podniesiona przez tekst szwedzki: przymiotnik tvungen istnieje; częstość podnosi szwedzkie „zmuszony”	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
 nb	sv		aning	keep		rodzimy rzeczownik (ingen aning)	Bokmålsordboka API (ord.uib.no), CC BY 4.0	medium
 bs	sr	r4-6	zapamtiću	remove		forma sąsiedniego standardu, w normie: zapamtit ću		medium
+sl	sr	r5-1	tetka	remove		forma sąsiedniego standardu, w normie: teta		medium
+sl	hr	r5-2	veza	remove		forma sąsiedniego standardu, w normie: zveza		medium
+mk	sr	r5-3	мени	fix	мене	forma sąsiedniego standardu, w normie: мене		medium
+mk	sr	r5-4	овај	fix	овој	forma sąsiedniego standardu, w normie: овој		high
+mk	sr	r5-5	извините	fix	извинете	forma sąsiedniego standardu, w normie: извинете		high
+mk	bg	r5-6	имат	fix	имаат	forma sąsiedniego standardu, w normie: имаат		high
+mk	bg	r5-7	пиша	fix	пишам	forma sąsiedniego standardu, w normie: пишам		high
+mk	sr	r5-8	побогу	remove		forma sąsiedniego standardu, w normie: за бога		medium
+mk	sr	r5-9	баци	remove		forma sąsiedniego standardu, w normie: фрли		medium
+mk	bg	r5-10	известен	fix	извесен	forma sąsiedniego standardu, w normie: извесен		high
+mk	sr	r5-11	хитно	fix	итно	forma sąsiedniego standardu, w normie: итно		high
+mk	bg	r5-12	дават	fix	даваат	forma sąsiedniego standardu, w normie: даваат		high
+mk	sr	r5-13	претвара	fix	претвора	forma sąsiedniego standardu, w normie: претвора		medium
+mk	sr	r5-14	терет	remove		forma sąsiedniego standardu, w normie: товар		medium
+mk	sr	r5-15	картица	fix	картичка	forma sąsiedniego standardu, w normie: картичка		medium
