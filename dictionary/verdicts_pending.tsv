@@ -550,3 +550,4 @@ mk	bg	r5-12	дават	fix	даваат	forma sąsiedniego standardu, w normie: 
 mk	sr	r5-13	претвара	fix	претвора	forma sąsiedniego standardu, w normie: претвора		medium
 mk	sr	r5-14	терет	remove		forma sąsiedniego standardu, w normie: товар		medium
 mk	sr	r5-15	картица	fix	картичка	forma sąsiedniego standardu, w normie: картичка		medium
+bg	ru	r6-1	убийца	remove		forma sąsiedniego standardu, w normie: убиец | Wikisłownik: jest w bg		high
