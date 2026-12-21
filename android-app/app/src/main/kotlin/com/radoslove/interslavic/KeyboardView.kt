@@ -422,7 +422,6 @@ class KeyboardView(
     private val W_LETTER = 0.55       // weight: every letter wants a pivot near it
     private val W_PIVOT = 0.30        // weight: every pivot wants a letter near it
     // Adaptive-ranking weights: how hard one prior use lifts a word.
-    private val USAGE_W_SUGGEST = 8000       // in freq*64 units (max freq term ~16k)
     // px-equivalent of the shape score, times ln(1 + uses). Fitted 261129 on
     // the owner's 214 labelled Polish glides of the day: 20 -> 90.2 % picked
     // the wanted word (linear 8/use: 87.9 %, 8 * ln: 84.6 %, none: 63.1 %),
@@ -3452,8 +3451,10 @@ class KeyboardView(
         // `＋` chip and the undo chip take theirs, the rest is filled
         // (owner 261221: "propozycji jak najwięcej").
         val room = SLOTS - first - (if (canSave) 1 else 0)
-        val preds = Dictionary.suggest(lower, room) { w ->
-            Usage.count(context, w) * USAGE_W_SUGGEST
+        // Variant B (owner 261221): popular and shorter first, so the strip
+        // is easy to scroll; how often the user wrote a word only breaks a tie.
+        val preds = Dictionary.suggest(lower, room, habit = false) { w ->
+            Usage.count(context, w).coerceAtMost(63)
         }
         // Follow the case of what is ALREADY typed. The dictionary is lowercase,
         // so a word begun with a deliberate capital was offered back in lower

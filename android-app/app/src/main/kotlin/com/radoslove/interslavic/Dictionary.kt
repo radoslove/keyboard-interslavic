@@ -187,7 +187,15 @@ object Dictionary {
      * ranking really sees every candidate and the ordering - frequency, then the
      * user's own usage through [boost] - decides what shows.
      */
-    fun suggest(prefix: String, n: Int, boost: (String) -> Int = { 0 }): List<String> {
+    /**
+     * [habit] false (the strip while typing, owner 261221 variant B): the
+     * list's own frequency first, then the shorter word, and [boost] only
+     * settles a tie - the caller keeps it below 64. `doszło` (153) stays ahead
+     * of `doszlifować` (76) at `dosz` even after the longer word was used, and
+     * the longer one leads by itself at `doszlif`. With [habit] true the
+     * words tapped on the strip ([Picked]) and [boost] lift words as before.
+     */
+    fun suggest(prefix: String, n: Int, habit: Boolean = true, boost: (String) -> Int = { 0 }): List<String> {
         if (!ready || prefix.isEmpty()) return emptyList()
         val arr = entries
         val topWords = arrayOfNulls<String>(n)
@@ -218,10 +226,14 @@ object Dictionary {
                 // common present-tense forms are shorter than the aorist/imperfect
                 // ones. (64 > any word length, so frequency still wins outright.)
                 // + adaptive usage: words the user actually uses climb the ranking.
-                val f = if (raised.isEmpty()) e.freq else raised[e.word] ?: e.freq
-                var score = f * 64 - e.word.length + boost(e.word)
-                if (score > topScore[n - 1] && isArchaicPast(e.word)) score -= ARCHAIC_PENALTY
-                if (!exact) score -= UMLAUT_SUGGEST_PENALTY
+                val f = if (!habit || raised.isEmpty()) e.freq else raised[e.word] ?: e.freq
+                // Without habit: frequency, then length, then the capped boost
+                // (each step 64 times the next one, so none can jump a step).
+                var score = if (habit) f * 64 - e.word.length + boost(e.word)
+                    else (f * 64 - e.word.length) * 64 + boost(e.word).coerceIn(0, 63)
+                val scale = if (habit) 1 else 64
+                if (score > topScore[n - 1] && isArchaicPast(e.word)) score -= ARCHAIC_PENALTY * scale
+                if (!exact) score -= UMLAUT_SUGGEST_PENALTY * scale
                 if (score > topScore[n - 1]) {
                     var j = n - 1
                     while (j > 0 && topScore[j - 1] < score) {
