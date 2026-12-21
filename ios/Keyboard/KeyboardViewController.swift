@@ -44,7 +44,15 @@ final class KeyboardViewController: UIInputViewController {
     private var selected = 0
 
     private var swipeInput: SwipeInput!
-    private var suggestionBar: UIStackView!
+    private var suggestionBar: UIScrollView!
+    /// ↶ ↷ and the two ways the bar is pinned on its left: after them, or at
+    /// the keyboard's edge while they step aside for words.
+    private var undoButton: UIButton?
+    private var redoButton: UIButton?
+    private var barAfterUndo: NSLayoutConstraint?
+    private var barAtEdge: NSLayoutConstraint?
+    /// The bar's scroll position when a touch came down, for `barKeepsTouch`.
+    private var barScrollAtTouch: CGFloat = 0
     private var suggestionButtons: [UIButton] = []
     private weak var titloButton: UIButton?
     /// What the last swipe put in, so tapping another suggestion knows how much
@@ -97,8 +105,16 @@ final class KeyboardViewController: UIInputViewController {
     /// and offers the guesses.
     private var trimAfterWipe: (stem: String, guesses: [String])?
     private var wipedSuffix = ""
-    /// No space after these: `(jedino`, `„dobro`.
-    private static let openers: Set<Character> = ["(", "[", "{", "„", "‚", "«", "‹", "¿", "¡", "\n"]
+    /// Whether the next word is owed a space, from the text before the caret
+    /// (`Spacing`, owner 261209, Android 3.13.125): none at the field or line
+    /// start, none after an opening bracket or quote. A field that reports no
+    /// text before the caret although it holds some falls back to the space
+    /// owed by the last word.
+    private var owesSpace: Bool {
+        let before = contextBefore ?? ""
+        if before.isEmpty { return doc.hasText && pendingSpace }
+        return Spacing.leadSpace(before)
+    }
 
     private var insideWipeWindow: Bool {
         Date().timeIntervalSince(swipeCommittedAt) <= Self.wipeWindow
@@ -170,6 +186,7 @@ final class KeyboardViewController: UIInputViewController {
         guard Field.read(textDocumentProxy) else { return }
         // A new field: what it already holds is not the word typed now.
         wordFloor = contextBefore ?? ""
+        if shift == .off { shiftByHand = false }
         Emails.flush()
         if Field.digits {
             if !showingSettings, !showingNumeric || showingEmoji {
@@ -264,6 +281,9 @@ final class KeyboardViewController: UIInputViewController {
         if lastSwipedWord == nil, let t = tappedWord,
            Script.toLatin(trailingWord(contextBefore ?? "")).hasSuffix(t) { return }
         caretByHand = true
+        // A caret moved by hand lands wherever it lands, so a capital taken
+        // away by hand means nothing here and the text decides again.
+        if shift == .off { shiftByHand = false; rearmShiftIfSentenceStart() }
         lastCandidates = []
         lastSwipedWord = nil
         swipeSuffix = ""
@@ -369,14 +389,19 @@ final class KeyboardViewController: UIInputViewController {
     }
 
     /// The keyboard's height (Android 3.12.58, ⚙ `↕`): max is the height it
-    /// always had; med and min make the key rows 90 % and 80 % of it. One
+    /// always had; med and min make the key rows 85 % and 70 % of it, and a
+    /// fresh install starts at med (owner 261210, Android 3.13.135). One
     /// constraint for the floor and one that pins the smaller sizes, both
     /// kept and updated - not added again on every rebuild.
-    static let sizes: [(pct: Int, name: String)] = [(100, "max"), (90, "med"), (80, "min")]
+    static let sizes: [(pct: Int, name: String)] = [(100, "max"), (85, "med"), (70, "min")]
     static var size: Int {
         get {
-            let s = Shared.store.integer(forKey: "kb_size")
-            return sizes.contains { $0.pct == s } ? s : 100
+            // Stored before 261210 as 90 / 80: the same rung, new height.
+            switch Shared.store.integer(forKey: "kb_size") {
+            case 100: return 100
+            case 80, 70: return 70
+            default: return 85
+            }
         }
         set { Shared.store.set(newValue, forKey: "kb_size") }
     }
@@ -695,7 +720,8 @@ final class KeyboardViewController: UIInputViewController {
     private func styledKey(_ title: String) -> UIButton {
         let b = UIButton(type: .system)
         b.setTitle(title, for: .normal)
-        b.titleLabel?.font = .systemFont(ofSize: 22)
+        // The smallest keyboard has a smaller label too (Android: 17 against 20).
+        b.titleLabel?.font = .systemFont(ofSize: Self.size <= 70 ? 19 : 22)
         // A key may carry two Glagolitic letters (Polish y = ⱏⰹ, ś = ⱄⱐ):
         // shrink to fit instead of cutting them to "…".
         b.titleLabel?.adjustsFontSizeToFitWidth = true
@@ -919,6 +945,7 @@ final class KeyboardViewController: UIInputViewController {
     /// and `contextAfter` read U+2002 back as " ", one character for one, so
     /// counts for deleteBackward stay right.
     private func put(_ s: String) {
+        capitalDeclinedSpent()
         doc.insertText(Script.rewritesWord
             ? s.replacingOccurrences(of: " ", with: Script.wideSpace) : s)
     }
@@ -980,6 +1007,13 @@ final class KeyboardViewController: UIInputViewController {
         return all.isEmpty ? nil : (all, Set(old + plain))
     }
 
+    /// The finger's way while a letter's hold strip is up, in the keyboard's
+    /// coordinates, and whether it has left the strip sideways.
+    private var holdPath: [CGPoint] = []
+    private var holdTimes: [Double] = []
+    private var holdStarted: CFTimeInterval = 0
+    private var holdOut = false
+
     @objc private func holdKey(_ g: UILongPressGestureRecognizer) {
         guard let key = g.view as? UIButton,
               let id = key.accessibilityIdentifier, let ch = id.first,
@@ -992,14 +1026,40 @@ final class KeyboardViewController: UIInputViewController {
             showPopup(over: key, variants: variants, rawItems: held.raw)
             selected = 0
             highlightSelection()
+            holdPath = [g.location(in: view)]
+            holdTimes = [0]
+            holdStarted = CACurrentMediaTime()
+            holdOut = false
         case .changed:
             // Slide the finger along the popup to choose. Anything above or
             // below the strip still tracks horizontally, so the gesture does
             // not need to be precise vertically.
             let x = g.location(in: popupStrip ?? view).x
             selected = indexOfVariant(atX: x, count: variants.count)
+            // A letter's strip: a finger that runs past either end by half a
+            // cell picks nothing - it is a glide that began with a rest on
+            // the key (owner 261211, variant 1: `skal` after a hold on `s`
+            // typed `ß`; Android 3.13.143 `popupOut`).
+            if !showingNumeric, ch.isLetter, let strip = popupStrip, strip.bounds.width > 0 {
+                let cell = strip.bounds.width / CGFloat(variants.count)
+                holdOut = x < -cell / 2 || x > strip.bounds.width + cell / 2
+                if holdOut { selected = -1 }
+                holdPath.append(g.location(in: view))
+                holdTimes.append((CACurrentMediaTime() - holdStarted) * 1000)
+            }
             highlightSelection()
         case .ended:
+            if holdOut, selected < 0 {
+                // Past the strip's end and over two keys away: the whole way
+                // from the key goes to the decoder as a glide.
+                let path = holdPath, times = holdTimes
+                holdOut = false
+                dismissPopup()
+                var length: CGFloat = 0
+                for i in 1..<path.count { length += hypot(path[i].x - path[i - 1].x, path[i].y - path[i - 1].y) }
+                if path.count >= 3, length > swipeKeyCentres.1 * 2 { swipeInput.decodeHeld(path, times: times) }
+                return
+            }
             if variants.indices.contains(selected) {
                 let item = variants[selected]
                 if held.raw.contains(item) { insert(item, shown: item, literal: Script.runes != nil) }
@@ -1015,17 +1075,31 @@ final class KeyboardViewController: UIInputViewController {
         }
     }
 
+    /// The capital the text offered was taken away by hand (shift off,
+    /// `shiftByHand` still set): once something is written, the hand has had
+    /// its way and the text may arm shift again (Android `consumeOneShotShift`).
+    private func capitalDeclinedSpent() {
+        if shift == .off { shiftByHand = false }
+    }
+
     /// One press: the next letter capital. Two: Caps Lock. Three: off.
     /// With text selected it changes THAT text instead: small -> Capital ->
     /// CAPS -> small, as on the system keyboard.
     @objc private func tapShift() {
         if cycleCase() { return }
+        // A shift the TEXT armed (after `. `, at the start) goes off with one
+        // tap, as on every system keyboard (owner 261221, Android 3.13.149):
+        // it used to turn into Caps Lock. A shift armed by hand keeps the
+        // cycle: one-shot -> Caps Lock -> off.
+        let armedByText = shift == .on && !shiftByHand
         switch shift {
         case .off: shift = .on
-        case .on: shift = .locked
+        case .on: shift = armedByText ? .off : .locked
         case .locked: shift = .off
         }
-        shiftByHand = shift != .off
+        // Taking the text's capital away is a hand's decision too, or the
+        // next look at the text would arm it again at once.
+        shiftByHand = shift != .off || armedByText
         #if DEBUG
         GestureFile.note("shiftKey", ["state": "\(shift)"])
         #endif
@@ -1218,19 +1292,22 @@ final class KeyboardViewController: UIInputViewController {
     @objc private func slideSpace(_ g: UIPanGestureRecognizer) {
         guard g.state == .ended else { return }
         let dx = g.translation(in: view).x
-        let on = Layout.enabled
+        // By code, alphabetically, as the list under space and in ⚙ (owner
+        // 261211); a slide to the LEFT is the next language, to the right the
+        // one before (owner 261221, Android 3.14.153).
+        let on = Layout.enabled.sorted()
         guard abs(dx) >= 30, on.count > 1, let i = on.firstIndex(of: Layout.language) else {
             insert(" ")
             return
         }
-        switchLanguage(to: on[(i + (dx > 0 ? 1 : on.count - 1)) % on.count])
+        switchLanguage(to: on[(i + (dx < 0 ? 1 : on.count - 1)) % on.count])
     }
 
     /// Hold space: the ticked languages in a list, slide onto one and lift;
     /// the last row, ⚙, opens the keyboard's settings.
     @objc private func holdSpace(_ g: UILongPressGestureRecognizer) {
         guard let key = g.view as? UIButton else { return }
-        let on = Layout.enabled + [Self.settingsRow]
+        let on = Layout.enabled.sorted() + [Self.settingsRow]
         switch g.state {
         case .began:
             showLanguageList(over: key, langs: on)
@@ -1255,7 +1332,7 @@ final class KeyboardViewController: UIInputViewController {
     /// one it hands over to the next keyboard of the system, as Apple requires
     /// of this key - and the first language is the one waiting on the way back.
     @objc private func tapNextKeyboard() {
-        let on = Layout.enabled
+        let on = Layout.enabled.sorted()
         if let i = on.firstIndex(of: Layout.language), i + 1 < on.count {
             logEvent("globe", "next")
             switchLanguage(to: on[i + 1])
@@ -1681,7 +1758,7 @@ final class KeyboardViewController: UIInputViewController {
     private func pickEmoji(_ e: String) {
         UIImpactFeedbackGenerator(style: .light).impactOccurred()
         // After a swipe the owed space comes first: `pisem 😀`, not `pisem😀`.
-        if pendingSpace { insert(" ") }
+        if pendingSpace, owesSpace { insert(" ") }
         insert(e)
         Emoji.used(e)
     }
@@ -1698,6 +1775,7 @@ final class KeyboardViewController: UIInputViewController {
     /// letter, a held letter or digraph (`dž`), a mark, space or return.
     /// `shown`: what goes into the field when it is not `Script.out(latin)`.
     private func insert(_ latin: String, shown: String? = nil, literal: Bool = false) {
+        capitalDeclinedSpent()
         // Interslavic Glagolitic: the soft yer after l or n is the j of lj/nj,
         // so the wordlist and the glide see plain Interslavic - but the field
         // keeps ⱐ (konj = ⰽⱁⱀⱐ): a lone j would be written ⰹ. ⱐ reads back
@@ -1739,7 +1817,7 @@ final class KeyboardViewController: UIInputViewController {
             // A letter right after a swipe extends that word (`pisem` + `s`);
             // a letter later starts the next word and gets the owed space.
             // Space and punctuation simply cancel it.
-            if ch.isLetter && !extendsSwipe && !elidedBefore { put(" ") }
+            if ch.isLetter && !extendsSwipe && !elidedBefore && owesSpace { put(" ") }
             pendingSpace = false
         }
         // Track a word typed letter by letter: that is the sign a swipe did
@@ -1827,7 +1905,7 @@ final class KeyboardViewController: UIInputViewController {
         // again with the new letter, halves filled in (read BEFORE the letter
         // goes in - some apps report the text before the cursor late).
         if mark == Titlo.close, let run = Titlo.openRun(before: contextBefore ?? "") {
-            if pendingSpace { put(" "); pendingSpace = false }
+            if pendingSpace { if owesSpace { put(" ") }; pendingSpace = false }
             if let kept = lastSwipedWord { swipeInput.learn(from: Script.toLatin(kept)) }
             let bare = Titlo.strip(run)
             let letters = Script.rewritesWord
@@ -2005,13 +2083,15 @@ final class KeyboardViewController: UIInputViewController {
         }
         completingPrefix = typedShown
         let tapped = tappedWord
-        swipeInput.complete(typed) { [weak self] words, known, rare in
+        // As many completions as the bar has slots (owner 261221: as many
+        // proposals as possible); the `＋` chip takes the first one.
+        swipeInput.complete(typed, limit: Self.slots) { [weak self] words, known, rare in
             guard let self, self.barToken == token, self.completingPrefix == typedShown else { return }
             let upper = typed.first?.isUppercase == true
             var shown = words.map { upper ? $0.prefix(1).uppercased() + $0.dropFirst() : $0 }
             if !known || (rare && tapped == typed),
                let save = Self.saveForm(typed, after: String(before.dropLast(typedShown.count))) {
-                shown = [Self.savePrefix + save] + shown.prefix(2)
+                shown = [Self.savePrefix + save] + shown.prefix(Self.slots - 1)
             }
             self.showSuggestions(shown, current: nil)
         }
@@ -2020,7 +2100,11 @@ final class KeyboardViewController: UIInputViewController {
     private var barToken = 0
     /// What each bar slot holds, in Latin (`＋ ` marks a save chip); the
     /// buttons show it in the chosen script.
-    fileprivate var slotWords: [String?] = [nil, nil, nil]
+    fileprivate var slotWords: [String?] = Array(repeating: nil, count: KeyboardViewController.slots)
+    /// Android `SLOTS` (3.13.149): `＋` and up to 11 words while typing; the
+    /// bar scrolls. A slot is as wide as on Android (112 dp).
+    static let slots = 12
+    static let slotWidth: CGFloat = 112
     /// The bar holds e-mail addresses, not words: shown and written as they are.
     fileprivate var barShowsEmails = false
     fileprivate static let savePrefix = "＋ "
@@ -2081,7 +2165,11 @@ final class KeyboardViewController: UIInputViewController {
         let gap = (before.last.map { $0 == " " || $0.isNewline } ?? false)
             || (stopAfterGlide && before.last.map { ".!?".contains($0) } == true)
         // Settings: the capital at the start of a sentence can be turned off.
-        let wanted: ShiftState = (atStart || (afterStop && gap)) && Shared.flag("auto_cap") && !Field.noCaps
+        // An abbreviation of the language (`np.`, `e.g.`) is not the end of a
+        // sentence (owner 261221) - unless a new line followed it.
+        let newLine = before.reversed().drop { $0 == " " || $0 == "\t" }.first?.isNewline ?? false
+        let abbrev = !newLine && Abbrev.endsWithAbbrev(lines, lang: Layout.language)
+        let wanted: ShiftState = (atStart || (afterStop && gap && !abbrev)) && Shared.flag("auto_cap") && !Field.noCaps
             && Layout.hasCase ? .on : .off
         if wanted != shift {
             #if DEBUG
@@ -2330,14 +2418,40 @@ extension KeyboardViewController: SwipeHost {
     /// longpress popup: a keyboard extension may grow downward into its own
     /// height, it may not draw upward over the host app.
     fileprivate func buildSuggestionBar() {
-        let stack = UIStackView()
-        stack.axis = .horizontal
-        stack.distribution = .fillEqually
-        stack.spacing = 1
+        // A row of fixed-width slots inside a scroll view (Android 3.13.149):
+        // the words past the screen's edge are reached by dragging the bar.
+        let row = UIStackView()
+        row.axis = .horizontal
+        row.spacing = 2
+        row.translatesAutoresizingMaskIntoConstraints = false
+        let stack = BarScroll()
+        stack.showsHorizontalScrollIndicator = false
+        stack.showsVerticalScrollIndicator = false
+        stack.alwaysBounceHorizontal = false
+        stack.delaysContentTouches = false
+        // iOS 26 blurs and fades what a scroll view shows near its edges; the
+        // whole bar is one such edge, and the words came out as a smudge.
+        if #available(iOS 26.0, *) {
+            stack.topEdgeEffect.isHidden = true
+            stack.bottomEdgeEffect.isHidden = true
+            stack.leftEdgeEffect.isHidden = true
+            stack.rightEdgeEffect.isHidden = true
+        }
+        stack.contentInsetAdjustmentBehavior = .never
         stack.translatesAutoresizingMaskIntoConstraints = false
+        stack.addSubview(row)
+        NSLayoutConstraint.activate([
+            row.leadingAnchor.constraint(equalTo: stack.contentLayoutGuide.leadingAnchor),
+            row.trailingAnchor.constraint(equalTo: stack.contentLayoutGuide.trailingAnchor),
+            row.topAnchor.constraint(equalTo: stack.contentLayoutGuide.topAnchor),
+            row.bottomAnchor.constraint(equalTo: stack.contentLayoutGuide.bottomAnchor),
+            row.heightAnchor.constraint(equalTo: stack.frameLayoutGuide.heightAnchor),
+        ])
 
-        suggestionButtons = (0..<3).map { _ in
+        suggestionButtons = (0..<Self.slots).map { _ in
             let b = UIButton(type: .system)
+            b.isHidden = true
+            b.widthAnchor.constraint(equalToConstant: Self.slotWidth).isActive = true
             b.titleLabel?.font = .systemFont(ofSize: 17)
             b.titleLabel?.adjustsFontSizeToFitWidth = true
             b.titleLabel?.minimumScaleFactor = 0.7
@@ -2353,7 +2467,7 @@ extension KeyboardViewController: SwipeHost {
                     swipeLog.notice("isv-bar: \(name, privacy: .public) slot \(i, privacy: .public) word \(i >= 0 ? (self.slotWords[i] ?? "-") : "?", privacy: .public) enabled \(b.isEnabled, privacy: .public) decoding \(self.decoding, privacy: .public) swiped \(self.lastSwipedWord ?? "-", privacy: .public) prefix \(self.completingPrefix ?? "-", privacy: .public)")
                 }, for: ev)
             }
-            stack.addArrangedSubview(b)
+            row.addArrangedSubview(b)
             return b
         }
 
@@ -2400,12 +2514,15 @@ extension KeyboardViewController: SwipeHost {
             self.completingPrefix = nil
             self.refreshCompletions()
         }, for: .touchUpInside)
-        Doc.onJournal = { [weak undo, weak redo] in
+        Doc.onJournal = { [weak self, weak undo, weak redo] in
             undo?.isEnabled = !Doc.journal.isEmpty
             redo?.isEnabled = !Doc.redoStack.isEmpty
+            self?.fitUndoToBar()
         }
         view.addSubview(undo)
         view.addSubview(redo)
+        undoButton = undo
+        redoButton = redo
         // Titlo over the selection, or without one over the word at the
         // caret (owner 261124: selecting on a phone is awkward). A word that
         // has a titlo already loses it. Glagolitic only.
@@ -2443,11 +2560,43 @@ extension KeyboardViewController: SwipeHost {
             titlo.centerYAnchor.constraint(equalTo: stack.centerYAnchor),
             titlo.widthAnchor.constraint(equalToConstant: 40),
             titlo.heightAnchor.constraint(equalToConstant: Self.suggestionBarHeight),
-            stack.leadingAnchor.constraint(equalTo: redo.trailingAnchor, constant: 2),
             stack.trailingAnchor.constraint(equalTo: titlo.leadingAnchor, constant: -2),
             stack.topAnchor.constraint(equalTo: view.topAnchor, constant: 2),
             stack.heightAnchor.constraint(equalToConstant: Self.suggestionBarHeight),
         ])
+        barAfterUndo = stack.leadingAnchor.constraint(equalTo: redo.trailingAnchor, constant: 2)
+        barAtEdge = stack.leadingAnchor.constraint(equalTo: view.leadingAnchor, constant: 3)
+        barAfterUndo?.isActive = true
+    }
+
+    /// ↶ ↷ step aside while the bar shows words (owner 261221, variant A,
+    /// Android 3.14.155): with them the bar had room for `＋ dosz` and one
+    /// word. On an empty bar they come back. Only on a change.
+    private func fitUndoToBar() {
+        // They stay while there is a step to take back or to redo, at the
+        // cost of one word on the bar: after ↶ of an Enter the caret stands
+        // behind a word, the bar fills, and the second ↶ was out of reach.
+        let words = slotWords.contains { $0 != nil }
+            && Doc.journal.isEmpty && Doc.redoStack.isEmpty
+        guard let undo = undoButton, undo.isHidden != words else { return }
+        undo.isHidden = words
+        redoButton?.isHidden = words
+        // Off before on: both at once would pin the bar's edge twice.
+        if words { barAfterUndo?.isActive = false; barAtEdge?.isActive = true }
+        else { barAtEdge?.isActive = false; barAfterUndo?.isActive = true }
+    }
+
+    /// A touch that began on the lower edge of the bar is the bar's own once
+    /// the bar has scrolled under it; when it comes down into the letters
+    /// first, it is a glide and the bar is put back (Android `bandDispatch`).
+    func barKeepsTouch(from start: CGPoint) -> Bool {
+        guard let bar = suggestionBar, let top = topLetterRowView else { return false }
+        guard start.y < top.convert(top.bounds, to: view).minY else { return false }
+        if abs(bar.contentOffset.x - barScrollAtTouch) > 1 { return true }
+        // The glide takes the finger: the bar's own drag ends here.
+        bar.panGestureRecognizer.isEnabled = false
+        bar.panGestureRecognizer.isEnabled = true
+        return false
     }
 
     /// `current` is the index of the word now in the text, marked bold; nil
@@ -2459,6 +2608,14 @@ extension KeyboardViewController: SwipeHost {
         slotWords = suggestionButtons.indices.map { i in
             i < words.count && !words[i].isEmpty ? words[i] : nil
         }
+        // New words start at the left edge (Android 3.13.141): the bar kept
+        // the scroll of the last pick and looked empty. Not while a finger
+        // rests on a word, which would slide it away.
+        if let bar = suggestionBar, bar.contentOffset.x != 0,
+           !suggestionButtons.contains(where: \.isTracking) {
+            bar.setContentOffset(.zero, animated: false)
+        }
+        fitUndoToBar()
         for (i, b) in suggestionButtons.enumerated() {
             let word = slotWords[i].map { w in
                 emails ? w
@@ -2468,6 +2625,7 @@ extension KeyboardViewController: SwipeHost {
             }
             b.setTitle(word, for: .normal)
             b.isEnabled = word != nil
+            b.isHidden = word == nil
             b.setTitleColor(i == current ? .label : .secondaryLabel, for: .normal)
             b.titleLabel?.font = .systemFont(ofSize: 17, weight: i == current ? .semibold : .regular)
         }
@@ -2584,8 +2742,7 @@ extension KeyboardViewController: SwipeHost {
         let after = contextAfter ?? ""
         // Thai writes its words without a space between them.
         let spaced = Layout.spacedWords
-        let lead = spaced && !elidedBefore && (pendingSpace
-            || (before.last.map { !$0.isWhitespace && !Self.openers.contains($0) } ?? false))
+        let lead = spaced && !elidedBefore && owesSpace
         // Swiped into the middle of text, right before a word: bring the space
         // after it too, or it glues on (`Dobramožlivost`).
         let trail = spaced && (after.first.map { $0.isLetter || $0.isNumber } ?? false)
@@ -2695,6 +2852,7 @@ extension KeyboardViewController: SwipeHost {
            point.y < top.convert(top.bounds, to: view).minY - Self.glideAboveLetters {
             return false
         }
+        barScrollAtTouch = suggestionBar?.contentOffset.x ?? 0
         return point.y < bottom.convert(bottom.bounds, to: view).minY - 3
     }
 
@@ -2858,4 +3016,11 @@ final class SmileyIcon: UIView {
         mouth.lineCapStyle = .round
         mouth.stroke()
     }
+}
+
+/// The bar's scroll view. Its words are buttons, and a plain scroll view
+/// never takes a touch back from a control: a drag that began on a word
+/// did not scroll the bar.
+final class BarScroll: UIScrollView {
+    override func touchesShouldCancel(in view: UIView) -> Bool { true }
 }

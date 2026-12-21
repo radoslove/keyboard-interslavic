@@ -22,6 +22,8 @@ protocol SwipeHost: AnyObject {
     /// layer without letters.
     var swipeCanBegin: Bool { get }
     func swipeCanStart(at point: CGPoint) -> Bool
+    /// A touch begun on the bar's lower edge that the bar has scrolled under.
+    func barKeepsTouch(from start: CGPoint) -> Bool
     /// The finger lifted and decoding started; keys pressed from now until
     /// `swipeDidFinish` must wait, or they land BEFORE the word.
     func swipeWillDecode()
@@ -418,6 +420,13 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
 
         switch g.state {
         case .began:
+            // Begun on the bar's lower edge and the bar scrolled under the
+            // finger: the bar keeps the touch (Android `bandStrip`).
+            if let start = g.points.first, host.barKeepsTouch(from: start) {
+                g.isEnabled = false
+                g.isEnabled = true
+                return
+            }
             swipeLog.notice("isv-swipe: gesture began")
             // Rebuilding the key rows puts their layers above ours, so the
             // trail is re-raised at the start of every gesture rather than
@@ -438,6 +447,13 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
         default:
             break
         }
+    }
+
+    /// A glide that began as a hold on a letter and left its strip sideways
+    /// (Android 3.13.143, variant 1): decoded like any other.
+    func decodeHeld(_ path: [CGPoint], times: [Double]) {
+        guard let host, host.swipeCanBegin else { return }
+        decode(path, times: times)
     }
 
     private func decode(_ path: [CGPoint], times: [Double]) {
@@ -475,13 +491,14 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
             decoder.polishGlag = polishGlag
             // German `ü ö ä` and Spanish `ñ`: keys of their own, also reached
             // over the plain letter (Android `BASE_ROUTE`).
-            decoder.umlautKeys = lang == "de" || lang == "es"
-            decoder.umlautPairs = lang == "es" ? SwipeDecoder.spanishPairs : SwipeDecoder.germanPairs
+            decoder.umlautKeys = lang == "de" || lang == "es" || lang == "sv"
+            decoder.umlautPairs = lang == "es" ? SwipeDecoder.spanishPairs
+                : lang == "sv" ? SwipeDecoder.swedishPairs : SwipeDecoder.germanPairs
             decoder.ueRoute = lang == "de"
             let started = CFAbsoluteTimeGetCurrent()
             let found = decoder.decode(path: path, times: times)
             let decodeMs = (CFAbsoluteTimeGetCurrent() - started) * 1000
-            let words = Self.strip(found, dictionary, hidden: hidden)
+            let words = Self.strip(found, dictionary, size: 6, hidden: hidden)
             swipeLog.notice("isv-swipe: \(path.count, privacy: .public) points -> \(words.joined(separator: " "), privacy: .public)")
             let row: [String: Any] = [
                 "t": Date().timeIntervalSince1970,
@@ -682,7 +699,6 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
         let exact = lower != folded
         let mine = userWords
         let hidden = Vulgar.filter(mine: mine)
-        let habit = pickedFreqs()
         queue.async {
             var out: [String] = []
             // `rare`: in the list but ranked below the user's own words
@@ -700,23 +716,17 @@ final class SwipeInput: NSObject, UIGestureRecognizerDelegate {
             let german = Layout.language == "de"
             // `manana` also offers `mañana` (Spanish `ñ` like a German umlaut).
             var hits = dictionary.completions(prefix: keys, limit: limit,
-                                              umlautBlind: german || Layout.language == "es")
+                                              umlautBlind: german || ["es", "sv"].contains(Layout.language))
             if german, lower.contains("ue") || lower.contains("oe") || lower.contains("ae"),
                let ue = SwipeDictionary.keys(of: lower.replacingOccurrences(of: "ue", with: "ü")
                     .replacingOccurrences(of: "oe", with: "ö").replacingOccurrences(of: "ae", with: "ä")) {
                 hits += dictionary.completions(prefix: ue, limit: limit, umlautBlind: true,
                                                penalty: SwipeDictionary.umlautSuggestPenalty)
-                hits.sort { $0.freq > $1.freq }
+                hits.sort { $0.freq != $1.freq ? $0.freq > $1.freq : $0.word.count < $1.word.count }
             }
-            // Words picked on the bar before stand by their raised frequency.
-            if !habit.isEmpty {
-                var ranked = hits.map { (freq: habit[$0.word.lowercased()] ?? Double($0.freq), word: $0.word) }
-                for (w, f) in habit where w.hasPrefix(lower) && !ranked.contains(where: { $0.word.lowercased() == w }) {
-                    ranked.append((f, w))
-                }
-                ranked.sort { $0.freq != $1.freq ? $0.freq > $1.freq : $0.word < $1.word }
-                hits = ranked.map { (Int($0.freq), $0.word) }
-            }
+            // While typing, a word picked on the bar before gets no lift
+            // (owner 261221, variant B, Android 3.13.150): the list's
+            // frequency, then the shorter word. The lift still ranks a glide.
             for hit in hits {
                 let w = hit.word
                 if exact && !w.lowercased().hasPrefix(lower) { continue }

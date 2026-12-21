@@ -146,19 +146,28 @@ if LANG == "en":
     # Plain a-z: a form with any other letter (`café`) cannot be swiped and
     # is left out, as on Android.
     FOLD = {}
-if LANG in ("nb", "isc"):
+if LANG in ("nb", "isc", "da"):
     # Norwegian: æ ø å are KEYS (rows of 11, as on Android 3.5.8), so they
     # are key indices 26-28, not folded. Held accents fold to their base;
     # the Swedish/Danish ä ö held on æ ø fold to those keys.
+    # Danish (Android 3.13): the same letters and holds, only `æ ø` swap
+    # places on the keys - the file stores letters, not positions.
     FOLD = {"é": "e", "è": "e", "ê": "e", "ó": "o", "ò": "o", "ô": "o",
             "à": "a", "ä": "æ", "ö": "ø"}
+if LANG == "sv":
+    # Swedish (Android 3.13, Layout.svOwn): å ö ä are KEYS, key indices 26-28.
+    # Held accents fold to their base, `ü` (müsli) to u; the Norwegian and
+    # Danish æ ø held on ä ö fold to those keys.
+    FOLD = {"é": "e", "è": "e", "ê": "e", "ó": "o", "ò": "o", "ô": "o",
+            "à": "a", "ü": "u", "æ": "ä", "ø": "ö"}
 if LANG == "de":
     # German: ü ö ä are KEYS (rows of 11, Android 3.9.18+), key indices 26-28;
     # `ß` is held on `s`. Loanword accents (Café, Señor) fold to their base
     # through NFD below. Case is kept in the display form: nouns stay capital.
     FOLD = {"ß": "s"}
 ALPHA = "abcdefghijklmnopqrstuvwxyz" + (
-    "åøæ" if LANG in ("nb", "isc") else "üöä" if LANG == "de"
+    "åøæ" if LANG in ("nb", "isc", "da") else "åöä" if LANG == "sv"
+    else "üöä" if LANG == "de"
     else "ñ" if LANG == "es" else "")
 
 # ЙЦУКЕН (261201, Android 3.12.80), the national grid of ru uk be next to the

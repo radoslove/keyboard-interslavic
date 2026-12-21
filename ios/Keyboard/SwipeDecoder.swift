@@ -105,6 +105,8 @@ struct SwipeDecoder {
     var ueRoute = true
     static let germanPairs: [UInt8: UInt8] = [26: 20, 27: 14, 28: 0]
     static let spanishPairs: [UInt8: UInt8] = [26: 13]
+    /// Swedish `å ö ä` (26-28) -> `a o a` (Android 3.13.144, owner 261211).
+    static let swedishPairs: [UInt8: UInt8] = [26: 0, 27: 14, 28: 0]
 
     /// The plain route and the `ue oe ae` route, nil when the word has no own key.
     static func umlautRoutes(_ keys: UnsafeBufferPointer<UInt8>,
@@ -276,13 +278,14 @@ struct SwipeDecoder {
         if umlautKeys {
             // A glide over `u o a` may be a word filed under `ü ö ä`, and one
             // ending on `e` may be the `ue` route of a word ending in an umlaut.
-            var partner: [Int: Int] = [:]
-            for (own, base) in umlautPairs { partner[Int(base)] = Int(own) }
-            for k in firstKeys { if let p = partner[k] { firstKeys.append(p) } }
+            // Swedish `a` has two partners, `å` and `ä`.
+            var partner: [Int: [Int]] = [:]
+            for (own, base) in umlautPairs { partner[Int(base), default: []].append(Int(own)) }
+            for k in firstKeys { firstKeys += partner[k] ?? [] }
             for k in lastKeys {
                 let pen = softLast[k]
                 var add: [Int] = []
-                if let p = partner[k] { add.append(p) }
+                add += partner[k] ?? []
                 if ueRoute, k == Int(Self.keyE) { add += umlautPairs.keys.map { Int($0) } }
                 for p in add where !lastKeys.contains(p) {
                     lastKeys.append(p)

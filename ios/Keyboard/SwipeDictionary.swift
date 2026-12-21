@@ -106,7 +106,13 @@ final class SwipeDictionary {
         func plain(_ k: Int) -> Int { umlautBlind ? (pairs[k] ?? k) : k }
         var firsts = [first]
         if umlautBlind { for (u, p) in pairs where p == first { firsts.append(u) } }
-        var best: [(freq: Int, offset: Int, length: Int)] = []
+        // Ranked by the list's frequency, then the SHORTER word (Android
+        // `Dictionary.suggest(habit = false)`, owner 261221 variant B): a
+        // paradigm shares one frequency, and the everyday form is the short one.
+        var best: [(freq: Int, letters: Int, offset: Int, length: Int)] = []
+        func ahead(_ a: (freq: Int, letters: Int), _ b: (freq: Int, letters: Int)) -> Bool {
+            a.freq != b.freq ? a.freq > b.freq : a.letters < b.letters
+        }
         for f in firsts {
             for last in 0..<keyCount {
                 forEachEntry(first: f, last: last) { e in
@@ -117,9 +123,11 @@ final class SwipeDictionary {
                         blind = true
                     }
                     let score = Int(e.freq) - penalty - (blind ? Self.umlautSuggestPenalty : 0)
-                    if best.count >= limit * 4, let worst = best.last, score <= worst.freq { return }
-                    best.append((score, e.wordOffset, e.wordLength))
-                    best.sort { $0.freq > $1.freq }
+                    let n = e.keys.count
+                    if best.count >= limit * 4, let worst = best.last,
+                       !ahead((score, n), (worst.freq, worst.letters)) { return }
+                    best.append((score, n, e.wordOffset, e.wordLength))
+                    best.sort { ahead(($0.freq, $0.letters), ($1.freq, $1.letters)) }
                     if best.count > limit * 4 { best.removeLast() }
                 }
             }
@@ -130,7 +138,9 @@ final class SwipeDictionary {
     /// Own key indices -> their plain letter: German `ü ö ä` -> `u o a`,
     /// Spanish `ñ` -> `n` (Android `plainUmlaut`).
     static var plainUmlaut: [Int: Int] {
-        Layout.language == "es" ? [26: 13] : [26: 20, 27: 14, 28: 0]
+        // Swedish `å ö ä` -> `a o a` (Android 3.13.144).
+        Layout.language == "es" ? [26: 13] : Layout.language == "sv" ? [26: 0, 27: 14, 28: 0]
+            : [26: 20, 27: 14, 28: 0]
     }
     /// Android `UMLAUT_SUGGEST_PENALTY`: 30 frequency points.
     static let umlautSuggestPenalty = 30
@@ -182,6 +192,8 @@ final class SwipeDictionary {
             var base = byHand[ch]
                 ?? String(ch).folding(options: .diacriticInsensitive, locale: nil)
             if Layout.swipeIndex("æ") != nil { base = ch == "ä" ? "æ" : ch == "ö" ? "ø" : base }
+            // Swedish: the neighbours' æ ø are held on ä ö (Android foldBase).
+            if Layout.language == "sv" { base = ch == "æ" ? "ä" : ch == "ø" ? "ö" : base }
             guard base.count == 1, let b = base.first, let k = Layout.swipeIndex(b) else { return nil }
             keys.append(k)
         }

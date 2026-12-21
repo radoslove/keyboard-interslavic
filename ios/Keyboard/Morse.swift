@@ -130,7 +130,7 @@ enum Morse {
             "bs": plus(latin, serboCroatianLatin),
             "sr": plus(latin, serboCroatianLatin),
             "de": plus(latin, german),
-            "en": latin, "it": latin, "es": latin, "fr": latin, "nl": latin, "ro": latin, "nb": latin,
+            "en": latin, "it": latin, "es": latin, "fr": latin, "nl": latin, "ro": latin, "nb": latin, "da": latin, "sv": latin,
             "ru": plus(plus(russian, punct), digits),
             "uk": plus(plus(ukrainian, punct), digits),
             "bg": plus(plus(bulgarian, punct), digits),

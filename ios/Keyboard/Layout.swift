@@ -25,6 +25,8 @@ enum Layout {
         ("es", "španjsky"), ("fr", "francuzsky"), ("nl", "holandsky"), ("ro", "rumunjsky"),
         // Thai, a trial (owner 261202): the Kedmanee base layer, tapping only.
         ("th", "thaj"),
+        // Danish and Swedish (Android 3.13, `Ui.kt` names).
+        ("da", "dansky"), ("sv", "švedsky"),
     ]
 
     static func name(_ code: String) -> String { all.first { $0.code == code }?.name ?? code }
@@ -36,6 +38,8 @@ enum Layout {
         switch code {
         case "pl": return "Polski"
         case "nb": return "Norsk"
+        case "da": return "Dansk"
+        case "sv": return "Svenska"
         case "en": return "English"
         case "de": return "Deutsch"
         case "it": return "Italiano"
@@ -191,7 +195,14 @@ enum Layout {
         case "ro":
             // Android `Layout.roOwn`: ă before â on a (505 028 vs 85 826 forms).
             return ["a": ["ă", "â"], "i": ["î"], "s": ["ș"], "t": ["ț"]]
-        case "nb":
+        case "sv":
+            // Android `Layout.svOwn` (3.13): `å ä ö` are keys; held, the
+            // analogous letters of the neighbours (`æ` on ä, `ø` on ö).
+            return ["e": ["é", "è", "ê"], "o": ["ó", "ò", "ô"], "a": ["à"],
+                    "u": ["ü"], "ä": ["æ"], "ö": ["ø"]]
+        case "nb", "da":
+            // Danish uses the Norwegian table: the same letters, only `æ ø`
+            // swap places on the keys.
             // Android `Layout.nbOwn` (3.5.8): æ ø å have keys of their own;
             // held, they give the Swedish/Danish neighbours.
             return ["e": ["é", "è", "ê"], "o": ["ó", "ò", "ô"], "a": ["à"],
@@ -337,6 +348,14 @@ enum Layout {
         if language == "th" { return thaiRows }
         if language == "nb" {
             return [Array("qwertyuiopå"), Array("asdfghjkløæ"), Array("zxcvbnm")]  // Android `nbRows`
+        }
+        // Danish: the middle row ends `æ ø` (Norwegian: `ø æ`). Android `daRows`.
+        if language == "da" {
+            return [Array("qwertyuiopå"), Array("asdfghjklæø"), Array("zxcvbnm")]
+        }
+        // Swedish: `å` ends the top row, `ö ä` the middle row. Android `svRows`.
+        if language == "sv" {
+            return [Array("qwertyuiopå"), Array("asdfghjklöä"), Array("zxcvbnm")]
         }
         // German (Android `deQwertzRows` / `deQwertyRows`): `ü ö ä` are keys of
         // their own where every German keyboard has them, rows of 11.
@@ -607,7 +626,7 @@ enum Layout {
     /// Not for Norwegian (rows of 11) nor Macedonian, which is Cyrillic only
     /// and has its own grid (Android `KeyRows.offered`).
     /// Russian, Ukrainian and Belarusian have the choice again since ЙЦУКЕН.
-    static var qwertzOffered: Bool { !["nb", "mk", "bg", "sla", "es"].contains(language) }
+    static var qwertzOffered: Bool { !["nb", "da", "sv", "mk", "bg", "sla", "es"].contains(language) }
 
     /// Languages whose keys each write ONE letter, so the Interslavic digraph
     /// routes (`lj` `nj` over `q` `w`) must stay off.
@@ -632,7 +651,7 @@ enum Layout {
     /// How many key widths a letter row spans. Fixed by the LATIN top row, so
     /// shift and backspace grow instead of the letters when a script drops keys.
     static var rowUnits: Int {
-        language == "th" ? 12 : ["nb", "de"].contains(language) || jcuken ? 11 : 10
+        language == "th" ? 12 : ["nb", "da", "sv", "de"].contains(language) || jcuken ? 11 : 10
     }
 
     /// The keys a swipe can cross, in the order of the wordlist's key indices:
@@ -640,7 +659,7 @@ enum Layout {
     static var swipeKeys: [Character] {
         if jcuken, let g = jcukenGrid { return g.keys }
         if language == "th" { return thaiKeys }
-        return language == "nb" ? nbKeys : language == "de" ? deKeys : language == "es" ? esKeys : latinKeys
+        return ownKeys[language] ?? latinKeys
     }
     private static let latinKeys = Array("abcdefghijklmnopqrstuvwxyz")
     private static let nbKeys = latinKeys + Array("åøæ")
@@ -648,6 +667,15 @@ enum Layout {
     private static let deKeys = latinKeys + Array("üöä")
     /// Spanish: `ñ` is key index 26 (`build_swipe_dictionary.py es`).
     private static let esKeys = latinKeys + Array("ñ")
+    /// Swedish: `å ö ä` are key indices 26-28 (`build_swipe_dictionary.py sv`).
+    private static let svKeys = latinKeys + Array("åöä")
+    /// Danish shares the Norwegian indices: the file stores letters, not places.
+    private static let ownKeys: [String: [Character]] =
+        ["nb": nbKeys, "da": nbKeys, "sv": svKeys, "de": deKeys, "es": esKeys]
+    private static let ownIndex: [String: [Character: Int]] =
+        ["nb": nbIndex, "da": nbIndex, "sv": svIndex, "de": deIndex, "es": esIndex]
+    private static let svIndex: [Character: Int] =
+        Dictionary(uniqueKeysWithValues: svKeys.enumerated().map { ($1, $0) })
 
     /// Index of a key letter in `swipeKeys`, nil for anything else.
     static func swipeIndex(_ ch: Character) -> Int? {
@@ -655,7 +683,7 @@ enum Layout {
         // on г, so even a plain `g` folds), the rest falls through to nil.
         if jcuken, let g = jcukenGrid { return g.index[ch] }
         if language == "th" { return thaiIndex[ch] }
-        return (language == "nb" ? nbIndex : language == "de" ? deIndex : language == "es" ? esIndex : latinIndex)[ch]
+        return (ownIndex[language] ?? latinIndex)[ch]
     }
     private static let latinIndex: [Character: Int] =
         Dictionary(uniqueKeysWithValues: latinKeys.enumerated().map { ($1, $0) })
@@ -762,7 +790,10 @@ enum Layout {
             let isvOnPl: [Character: String] = ["c": "č", "s": "š", "z": "ž", "e": "ě"]
             let foreign = (foreignAccents[lower] ?? [])
                 + (language == "pl" ? isvOnPl[lower].map { [$0] } ?? [] : [])
-            for f in foreign where !all.contains(f) { all.append(f) }
+            // No `ß` in Danish or Norwegian (owner 261211): it opened under a
+            // thumb resting on `s` and was typed instead of the glide.
+            let noSharpS = ["da", "nb"].contains(language)
+            for f in foreign where !all.contains(f) && !(noSharpS && f == "ß") { all.append(f) }
         }
         if !all.isEmpty { return all.map { cased($0, uppercase) } }
         if key == "." { return periodLetterHold }
