@@ -7498,8 +7498,7 @@ word=uprzejmy,f=136
 word=odchodzisz,f=136
 word=adresu,f=136
 word=skutki,f=136
-word=hunter,f=136
-word=Hunter,f=135
+word=Hunter,f=136
 word=sumienie,f=136
 word=istota,f=136
 word=rozbił,f=136
@@ -12497,6 +12496,7 @@ word=kłótnie,f=128
 word=wykończyć,f=128
 word=Chucka,f=128
 word=end,f=128
+word=End,f=127
 word=kombinujesz,f=128
 word=lutego,f=128
 word=wesołego,f=128
@@ -12938,7 +12938,6 @@ word=przeżycia,f=128
 word=terrorystą,f=128
 word=mroczna,f=128
 word=pace,f=128
-word=Pace,f=127
 word=cygaro,f=128
 word=opowiedziała,f=128
 word=odrażające,f=128
@@ -14324,7 +14323,6 @@ word=potwierdzone,f=126
 word=przybędą,f=126
 word=przypuszczać,f=126
 word=raja,f=126
-word=Raja,f=125
 word=szpiku,f=126
 word=radny,f=126
 word=prototyp,f=126
@@ -16575,7 +16573,8 @@ word=pracownikami,f=124
 word=gonił,f=124
 word=śladem,f=124
 word=cudnie,f=124
-word=Afryka,f=124
+word=afryka,f=124
+word=Afryka,f=123
 word=rozpacz,f=124
 word=którąś,f=124
 word=przestaniemy,f=124
@@ -17602,6 +17601,7 @@ word=mamusię,f=123
 word=uchu,f=123
 word=Skye,f=123
 word=smoków,f=123
+word=Smoków,f=122
 word=charleston,f=123
 word=Charleston,f=122
 word=głosowa,f=123
@@ -25514,7 +25514,6 @@ word=rysunku,f=117
 word=satelitarny,f=117
 word=reprezentujesz,f=117
 word=ren,f=117
-word=Ren,f=116
 word=szybu,f=117
 word=genitalia,f=117
 word=oblał,f=117
@@ -29317,7 +29316,6 @@ word=śmigłowca,f=115
 word=kręcili,f=115
 word=skrzyżowania,f=115
 word=mar,f=115
-word=Mar,f=114
 word=podając,f=115
 word=stawów,f=115
 word=grupowe,f=115
@@ -35406,7 +35404,6 @@ word=referat,f=112
 word=ponoszę,f=112
 word=zważaj,f=112
 word=bora,f=112
-word=Bora,f=111
 word=naćpać,f=112
 word=kompromisu,f=112
 word=tag,f=112
@@ -36372,7 +36369,6 @@ word=Luizjany,f=111
 word=Kellogg,f=111
 word=liże,f=111
 word=basie,f=111
-word=Basie,f=110
 word=zamazane,f=111
 word=odprowadził,f=111
 word=inwestora,f=111
@@ -38627,7 +38623,6 @@ word=zarodku,f=110
 word=alert,f=110
 word=wydobycie,f=110
 word=kąty,f=110
-word=Kąty,f=109
 word=zaprojektowano,f=110
 word=Odyn,f=110
 word=kopciuszka,f=110
@@ -42145,7 +42140,6 @@ word=dowodzie,f=108
 word=root,f=108
 word=włamywaczem,f=108
 word=manie,f=108
-word=Manie,f=107
 word=szeregowiec,f=108
 word=książeczka,f=108
 word=opóźnia,f=108
@@ -42689,7 +42683,6 @@ word=wesprzyj,f=108
 word=ministrowie,f=108
 word=przyrodnim,f=108
 word=medina,f=108
-word=Medina,f=107
 word=wagonów,f=108
 word=naruszona,f=108
 word=zarąbiste,f=108
@@ -44313,8 +44306,7 @@ word=zapewnisz,f=107
 word=Bacon,f=107
 word=odpłynęła,f=107
 word=ujawniono,f=107
-word=web,f=107
-word=Web,f=106
+word=Web,f=107
 word=olbrzymich,f=107
 word=apetycznie,f=107
 word=turecki,f=107
@@ -47619,7 +47611,6 @@ word=zwierzęcych,f=106
 word=straszliwej,f=106
 word=drwić,f=106
 word=boya,f=106
-word=Boya,f=105
 word=wskazanie,f=106
 word=przebieranki,f=106
 word=działajcie,f=106
@@ -48527,7 +48518,8 @@ word=podgląda,f=105
 word=odsłoń,f=105
 word=klif,f=105
 word=wkurzał,f=105
-word=Alpy,f=105
+word=alpy,f=105
+word=Alpy,f=104
 word=nagrodzić,f=105
 word=posłusznym,f=105
 word=pływające,f=105
@@ -53811,7 +53803,6 @@ word=serotoniny,f=103
 word=owsiane,f=103
 word=plotkarze,f=103
 word=kamienna,f=103
-word=Kamienna,f=102
 word=auli,f=103
 word=ugotujesz,f=103
 word=odpuszczać,f=103
@@ -60767,7 +60758,8 @@ word=kieliszkiem,f=101
 word=rozmieszczenia,f=101
 word=wyrządziła,f=101
 word=ławnika,f=101
-word=Curie,f=101
+word=curie,f=101
+word=Curie,f=100
 word=zakwitnie,f=101
 word=bułeczek,f=101
 word=najgroźniejszy,f=101
@@ -66164,7 +66156,6 @@ word=wykupienie,f=99
 word=pochodząca,f=99
 word=poderżnie,f=99
 word=grota,f=99
-word=Grota,f=98
 word=gumką,f=99
 word=towarzyszyły,f=99
 word=toście,f=99
@@ -85691,7 +85682,6 @@ word=zaokrąglone,f=93
 word=potworki,f=93
 word=konnym,f=93
 word=gąsienicy,f=93
-word=Gąsienicy,f=92
 word=sennym,f=93
 word=bebechach,f=93
 word=świrowi,f=93
@@ -94243,7 +94233,6 @@ word=wypasionym,f=90
 word=castingi,f=90
 word=zjadliwe,f=90
 word=jabłoń,f=90
-word=Jabłoń,f=89
 word=Williamsie,f=90
 word=szmacianą,f=90
 word=spektaklem,f=90
@@ -104597,7 +104586,6 @@ word=witalności,f=87
 word=wepchniesz,f=87
 word=lniane,f=87
 word=nitek,f=87
-word=Nitek,f=86
 word=Tomuś,f=87
 word=bluzgi,f=87
 word=akwarele,f=87
@@ -113552,7 +113540,8 @@ word=szarfy,f=84
 word=afazja,f=84
 word=Fundlandii,f=84
 word=wytryskiem,f=84
-word=Majdan,f=84
+word=majdan,f=84
+word=Majdan,f=83
 word=szykownego,f=84
 word=marmolady,f=84
 word=tłumikami,f=84
@@ -163999,7 +163988,8 @@ word=zbombardowanym,f=70
 word=czajcie,f=70
 word=agregaty,f=70
 word=okręgami,f=70
-word=Zdrój,f=70
+word=zdrój,f=70
+word=Zdrój,f=69
 word=dusili,f=70
 word=zamiatarka,f=70
 word=zastosowany,f=70
@@ -168712,6 +168702,7 @@ word=czworgiem,f=69
 word=horoskopów,f=69
 word=przeciwgazowa,f=69
 word=polsko,f=69
+word=Polsko,f=68
 word=topograficznych,f=69
 word=odczuwaniu,f=69
 word=kijowsku,f=69
@@ -173175,7 +173166,6 @@ word=odbywanie,f=67
 word=przechodzącymi,f=67
 word=Japończykach,f=67
 word=maybacha,f=67
-word=Maybacha,f=66
 word=szperała,f=67
 word=debatowania,f=67
 word=świętszy,f=67
@@ -176515,6 +176505,7 @@ word=transcendentny,f=66
 word=obwąchujesz,f=66
 word=parang,f=66
 word=praskiej,f=66
+word=Praskiej,f=65
 word=schizy,f=66
 word=zapijaczona,f=66
 word=szczekacz,f=66
@@ -180468,7 +180459,6 @@ word=restauracyjne,f=66
 word=piękniutki,f=66
 word=przyczepiono,f=66
 word=dębina,f=66
-word=Dębina,f=65
 word=przyszłościowa,f=66
 word=przeszczepili,f=66
 word=rozchodziło,f=66
@@ -187445,7 +187435,6 @@ word=wielokrotnej,f=64
 word=lisią,f=64
 word=obijesz,f=64
 word=maybach,f=64
-word=Maybach,f=63
 word=bochenkiem,f=64
 word=łzawego,f=64
 word=wysiadajmy,f=64
@@ -189174,7 +189163,6 @@ word=przewietrzysz,f=63
 word=ponaddźwiękowy,f=63
 word=wytrenowała,f=63
 word=dziedzice,f=63
-word=Dziedzice,f=62
 word=napoleońskich,f=63
 word=geniuszach,f=63
 word=plecione,f=63
@@ -191943,7 +191931,6 @@ word=rozniecił,f=63
 word=zaworach,f=63
 word=chrystianie,f=63
 word=barwinek,f=63
-word=Barwinek,f=62
 word=dredach,f=63
 word=opisywani,f=63
 word=Heloiza,f=63
@@ -225854,7 +225841,6 @@ word=szturchaniec,f=55
 word=wypędzicie,f=55
 word=poplątała,f=55
 word=gwineą,f=55
-word=Gwineą,f=54
 word=relaksujących,f=55
 word=kwestionowano,f=55
 word=azotynu,f=55
@@ -312961,7 +312947,7 @@ word=zbluzga,f=35
 word=uzdolnionemu,f=35
 word=ziemnowodny,f=35
 word=potrząsające,f=35
-word=Koźla,f=35
+word=koźla,f=35
 word=karmiku,f=35
 word=Szewczuka,f=35
 word=piegowatych,f=35
@@ -352002,7 +351988,6 @@ word=rozpieprzeniem,f=26
 word=obostrzeniami,f=26
 word=szpileczką,f=26
 word=śmigłego,f=26
-word=Śmigłego,f=25
 word=tensorowego,f=26
 word=Wołodyjowskim,f=26
 word=dendrologiem,f=26
@@ -381171,7 +381156,6 @@ word=zajaranych,f=23
 word=suwakowa,f=23
 word=apetytom,f=23
 word=dziedzicach,f=23
-word=Dziedzicach,f=22
 word=podwyższania,f=23
 word=oprotestowują,f=23
 word=Malewicza,f=23
@@ -549875,13 +549859,11 @@ word=Bayernu,f=64
 word=Chorzowa,f=64
 word=Czeladzi,f=64
 word=Dąbrowskiego,f=64
-word=Elbląg,f=64
 word=Glapińskiego,f=64
 word=Grudziądz,f=64
 word=Iławie,f=64
 word=Jarosławem,f=64
 word=Jaśle,f=64
-word=Lewandowskim,f=64
 word=Macierewicza,f=64
 word=Mysłowicach,f=64
 word=Rakowem,f=64
@@ -549893,7 +549875,6 @@ word=Szczecinka,f=64
 word=Widzewem,f=64
 word=Woronicza,f=64
 word=Zamość,f=64
-word=Świdnik,f=64
 word=Białorusinka,f=63
 word=Cracovią,f=63
 word=Garrosa,f=63
@@ -549976,14 +549957,5 @@ word=Podlasiu,f=58
 word=Przemysława,f=58
 word=Hołowni,f=55
 word=Chorzowie,f=52
-word=Pomorskiem,f=51
-word=Bielsko,f=50
-word=Kosiniak,f=50
-word=Skłodowskiej,f=50
 word=Orlenu,f=48
-word=Kamysz,f=46
-word=Kosiniaka,f=46
-word=Kamysza,f=41
-word=Kloska,f=41
-word=Kornhauser,f=38
 word=Wileńskiemu,f=35

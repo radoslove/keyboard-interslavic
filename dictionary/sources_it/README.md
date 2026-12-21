@@ -36,7 +36,7 @@ unreachable; recipe and the "restore from git first" rule as in
 `dictionary/sources_nb/README.md`). The parquet shard
 `20231101.it/train-00002-of-00010.parquet` was turned into
 `dictionary/sources_it/ita_wikipedia_hf_20231101/` (sentences + word counts) on a
-Linux box. 3.5 M sentences: 0 capitalised, 59 twins (`angelo`/`Angelo`), 1 277
+Linux box. 3.5 M sentences: 18 capital-first twins (`Paolo`/`paolo`), 1 258
 names restored (`Roma` 114, `Italia` 113, `Milano` 105) — the list had no names,
 so their frequency comes from ordinary words equally common in the corpus minus
 14 (what that overshoots names by, measured on Polish) minus 20. Days and months

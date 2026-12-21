@@ -38,8 +38,9 @@ Leipzig-style folder on a Linux box:
     python tools/apply_verdicts.py
 
 4.0 M sentences (thresholds scale x4 from the 1M-sentence Polish corpus): 33
-capitalised, 303 twins (lowercase first: `finn`/`Finn`, `gud`/`Gud`, `time`/`Time`),
-1 959 names restored (`Norge`, `Oslo`, `Bergen`, `Danmark` f 90). Gate:
+capitalised, 18 twins, 65 capital-first twins (`Karl`/`karl`, `England`/`england`;
+lowercase one lower, because hunspell knows it too), 1 894 names restored (`Norge`,
+`Oslo`, `Bergen`, `Danmark` f 90). Ordinary words get no capital twin (`finn`, `time`). Gate:
 `tools/test_proper_names.py`.
 
 

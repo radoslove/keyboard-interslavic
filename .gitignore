@@ -82,3 +82,5 @@ trash/
 /ios/build/
 /dictionary/sources_wikt/*
 !/dictionary/sources_wikt/README.md
+# Case-preserving corpora for proper names (tools/proper_case.py), any language: large, downloaded
+/dictionary/sources_*/*_wikipedia_hf_*/

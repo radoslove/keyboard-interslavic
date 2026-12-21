@@ -4,7 +4,7 @@
 Checks the SHIPPED lists (android-app assets, the artifact, not the source), one
 table row per language. English has its own gate (`test_en_names.py`); the other
 languages join this table as their lists get the capital step
-(`tools/proper_case.py <lang>`: pl, nb, it).
+(`tools/proper_case.py <lang>`: pl, nb, it, cs).
 
 Per language:
 * `cap`   - must be in the list with the capital (country, city, name);
@@ -29,7 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "android-app" / "app" / "src" / "main" / "assets"
 # the lists as committed before the capital step (3.14.159)
-BEFORE = {"pl": "5c64a1a", "nb": "5c64a1a", "it": "5c64a1a"}
+BEFORE = {"pl": "5c64a1a", "nb": "5c64a1a", "it": "5c64a1a", "cs": "5c64a1a"}
 
 TABLE = {
     "pl": {
@@ -41,21 +41,30 @@ TABLE = {
         "twins": ["polska", "łódź", "górze", "puszczę"],
     },
     # Bokmål writes days and months lowercase; `finn` (find) and `time` (hour)
-    # are ordinary words that also name people/papers.
+    # are ordinary words that also name people/papers: no capital twin.
     "nb": {
         "cap": ["Norge", "Norges", "Oslo", "Bergen", "Trondheim", "Sverige", "Danmark",
-                "Europa", "Stockholm", "Olav", "Gud"],
-        "lower": ["hus", "mandag", "januar", "finn", "gud", "time", "tom", "norsk"],
-        "no_cap": ["hus", "mandag", "januar", "norsk"],
-        "twins": ["finn", "gud", "time"],
+                "Europa", "Stockholm", "Olav"],
+        "lower": ["hus", "mandag", "januar", "finn", "gud", "time", "tom", "norsk", "odd"],
+        "no_cap": ["hus", "mandag", "januar", "norsk", "finn", "time"],
+        "twins": [],
     },
-    # Italian writes days and months lowercase; `angelo` (angel) is also a name.
+    # Italian writes days and months lowercase; `angelo` (angel) stays a word.
     "it": {
         "cap": ["Roma", "Italia", "Milano", "Napoli", "Francia", "Germania", "Europa",
                 "Maria", "Giovanni", "Polonia"],
         "lower": ["lunedì", "gennaio", "angelo", "casa", "dio", "natale"],
-        "no_cap": ["lunedì", "gennaio", "casa"],
-        "twins": ["angelo"],
+        "no_cap": ["lunedì", "gennaio", "casa", "angelo"],
+        "twins": [],
+    },
+    # Czech writes days and months lowercase; `škoda` (pity), `no` (well) and
+    # `dej` (give) are ordinary words even where Wikipedia writes Škoda.
+    "cs": {
+        "cap": ["Praha", "Praze", "Brno", "Brně", "Česko", "Česku", "Evropa", "Evropy",
+                "Německo", "Německu", "Prahy", "Josef", "Jan", "Petr"],
+        "lower": ["škoda", "no", "dej", "hele", "pondělí", "leden", "dům", "opatrný", "peru"],
+        "no_cap": ["škoda", "no", "dej", "hele", "pondělí", "leden", "dům", "opatrný"],
+        "twins": [],
     },
 }
 

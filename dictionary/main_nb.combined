@@ -253,7 +253,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=tatt,f=174
  word=hver,f=174
  word=gud,f=174
- word=Gud,f=173
  word=venn,f=174
  word=annet,f=174
  word=hos,f=174
@@ -484,7 +483,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=dreper,f=160
  word=sent,f=160
  word=tom,f=160
- word=Tom,f=159
  word=fins,f=160
  word=nede,f=160
  word=oppe,f=160
@@ -579,7 +577,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=mente,f=156
  word=telefonen,f=156
  word=time,f=156
- word=Time,f=155
  word=tide,f=156
  word=passer,f=156
  word=hendene,f=156
@@ -602,7 +599,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=ventet,f=155
  word=sendte,f=155
  word=finn,f=155
- word=Finn,f=154
  word=lager,f=155
  word=altså,f=155
  word=fengsel,f=155
@@ -877,8 +873,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=kroppen,f=147
  word=Guds,f=147
  word=interessert,f=147
- word=harry,f=147
- word=Harry,f=146
+ word=Harry,f=147
+ word=harry,f=146
  word=midt,f=147
  word=ni,f=147
  word=ligge,f=147
@@ -1060,8 +1056,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=tegn,f=142
  word=hunden,f=142
  word=trist,f=142
- word=henry,f=142
- word=Henry,f=141
+ word=Henry,f=142
+ word=henry,f=141
  word=gave,f=142
  word=trygt,f=142
  word=ungene,f=142
@@ -1117,7 +1113,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=bok,f=141
  word=konge,f=141
  word=o,f=141
- word=O,f=140
  word=nummeret,f=141
  word=max,f=141
  word=nødvendig,f=141
@@ -1333,7 +1328,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=valgt,f=137
  word=sen,f=137
  word=herren,f=137
- word=Herren,f=136
  word=føre,f=137
  word=armen,f=137
  word=kaldt,f=137
@@ -1350,7 +1344,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=gulvet,f=137
  word=skape,f=137
  word=karen,f=137
- word=Karen,f=136
  word=brenner,f=137
  word=våpnene,f=137
  word=eksempel,f=137
@@ -1359,7 +1352,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=gale,f=137
  word=direkte,f=137
  word=anna,f=137
- word=Anna,f=136
  word=løper,f=137
  word=enhver,f=137
  word=stein,f=137
@@ -1375,10 +1367,9 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=hesten,f=137
  word=major,f=137
  word=city,f=137
- word=City,f=136
  word=ifra,f=137
- word=bobby,f=137
- word=Bobby,f=136
+ word=Bobby,f=137
+ word=bobby,f=136
  word=rent,f=137
  word=stengt,f=137
  word=ender,f=137
@@ -1477,8 +1468,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=nærmer,f=135
  word=oppdraget,f=135
  word=butikken,f=135
- word=san,f=135
- word=San,f=134
+ word=San,f=135
+ word=san,f=134
  word=havnet,f=135
  word=senga,f=135
  word=sjel,f=135
@@ -1538,8 +1529,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=overfor,f=134
  word=fjerne,f=134
  word=fienden,f=134
- word=england,f=134
- word=England,f=133
+ word=England,f=134
+ word=england,f=133
  word=morgenen,f=134
  word=meningen,f=134
  word=overlever,f=134
@@ -1582,8 +1573,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=omkring,f=134
  word=stolte,f=134
  word=firmaet,f=134
- word=adam,f=134
- word=Adam,f=133
+ word=Adam,f=134
+ word=adam,f=133
  word=tanke,f=134
  word=luft,f=134
  word=ulovlig,f=134
@@ -1649,7 +1640,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=drakk,f=133
  word=skaper,f=133
  word=e,f=133
- word=E,f=132
  word=baren,f=133
  word=stasjonen,f=133
  word=foreslår,f=133
@@ -1731,8 +1721,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=presentere,f=132
  word=måter,f=132
  word=advokaten,f=132
- word=texas,f=132
- word=Texas,f=131
+ word=Texas,f=132
+ word=texas,f=131
  word=fantes,f=132
  word=nyhetene,f=132
  word=flykte,f=132
@@ -1752,7 +1742,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=synger,f=131
  word=bein,f=131
  word=don,f=131
- word=Don,f=130
  word=hatet,f=131
  word=skremte,f=131
  word=amerikansk,f=131
@@ -1823,7 +1812,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=kurs,f=131
  word=meste,f=131
  word=los,f=131
- word=Los,f=130
  word=førte,f=131
  word=tenner,f=131
  word=forsvare,f=131
@@ -1861,8 +1849,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=regner,f=130
  word=levde,f=130
  word=fungere,f=130
- word=søren,f=130
- word=Søren,f=129
+ word=Søren,f=130
+ word=søren,f=129
  word=forsvunnet,f=130
  word=ensom,f=130
  word=skam,f=130
@@ -1894,15 +1882,15 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=liste,f=130
  word=pike,f=130
  word=lykkes,f=130
- word=linda,f=130
- word=Linda,f=129
+ word=Linda,f=130
+ word=linda,f=129
  word=rar,f=130
  word=data,f=130
  word=kysset,f=130
  word=forbanna,f=130
  word=blind,f=130
- word=lisa,f=130
- word=Lisa,f=129
+ word=Lisa,f=130
+ word=lisa,f=129
  word=smak,f=130
  word=helvetes,f=130
  word=bygget,f=130
@@ -2043,8 +2031,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=angriper,f=128
  word=slappe,f=128
  word=voksne,f=128
- word=tim,f=128
- word=Tim,f=127
+ word=Tim,f=128
+ word=tim,f=127
  word=nytte,f=128
  word=forstyrrer,f=128
  word=langs,f=128
@@ -2089,7 +2077,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=elva,f=128
  word=bringer,f=128
  word=hagen,f=128
- word=Hagen,f=127
  word=plikt,f=128
  word=skilt,f=128
  word=brent,f=128
@@ -2240,7 +2227,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=levd,f=126
  word=nærmeste,f=126
  word=river,f=126
- word=River,f=125
  word=sanne,f=126
  word=forbudt,f=126
  word=grønne,f=126
@@ -2351,8 +2337,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=æren,f=125
  word=viss,f=125
  word=gjemte,f=125
- word=miller,f=125
- word=Miller,f=124
+ word=Miller,f=125
+ word=miller,f=124
  word=spesielle,f=125
  word=avgjørelse,f=125
  word=mistenkt,f=125
@@ -2430,10 +2416,10 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=smake,f=124
  word=antakelig,f=124
  word=kriger,f=124
- word=west,f=124
- word=West,f=123
- word=eva,f=124
- word=Eva,f=123
+ word=West,f=124
+ word=west,f=123
+ word=Eva,f=124
+ word=eva,f=123
  word=fjellet,f=124
  word=drømte,f=124
  word=kode,f=124
@@ -2485,7 +2471,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=skuespiller,f=124
  word=hvil,f=124
  word=bjørn,f=124
- word=Bjørn,f=123
  word=pusten,f=124
  word=innsiden,f=124
  word=unnskylde,f=124
@@ -2546,7 +2531,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=skjære,f=123
  word=tirsdag,f=123
  word=sola,f=123
- word=Sola,f=122
  word=beholder,f=123
  word=navnene,f=123
  word=stenger,f=123
@@ -2573,8 +2557,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=vitnet,f=123
  word=ombord,f=123
  word=begravelsen,f=123
- word=helen,f=123
- word=Helen,f=122
+ word=Helen,f=123
+ word=helen,f=122
  word=kontanter,f=123
  word=signalet,f=123
  word=hengt,f=123
@@ -2591,8 +2575,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=fremtid,f=123
  word=lønn,f=123
  word=ideen,f=123
- word=karl,f=123
- word=Karl,f=122
+ word=Karl,f=123
+ word=karl,f=122
  word=hørtes,f=123
  word=farlige,f=123
  word=sjokk,f=123
@@ -2618,7 +2602,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=snur,f=123
  word=ledig,f=123
  word=star,f=122
- word=Star,f=121
  word=dyrt,f=122
  word=trynet,f=122
  word=bestille,f=122
@@ -2638,7 +2621,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=byens,f=122
  word=kino,f=122
  word=stig,f=122
- word=Stig,f=121
  word=videoen,f=122
  word=rykter,f=122
  word=ånd,f=122
@@ -2729,7 +2711,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=fingeren,f=122
  word=siktet,f=122
  word=green,f=122
- word=Green,f=121
  word=kart,f=122
  word=berømt,f=122
  word=forsikre,f=122
@@ -2755,8 +2736,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=universet,f=121
  word=oppi,f=121
  word=bekrefte,f=121
- word=boston,f=121
- word=Boston,f=120
+ word=Boston,f=121
+ word=boston,f=120
  word=helsike,f=121
  word=avsluttet,f=121
  word=kraften,f=121
@@ -3010,7 +2991,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=lukte,f=120
  word=fester,f=120
  word=times,f=119
- word=Times,f=118
  word=mordet,f=119
  word=framover,f=119
  word=ambulanse,f=119
@@ -3080,7 +3060,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=oppleve,f=119
  word=forklar,f=119
  word=stranda,f=119
- word=Stranda,f=118
  word=skrik,f=119
  word=sprer,f=119
  word=katastrofe,f=119
@@ -3142,7 +3121,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=apropos,f=119
  word=forlovet,f=119
  word=lake,f=119
- word=Lake,f=118
  word=oppførsel,f=119
  word=spøkelse,f=119
  word=dusin,f=119
@@ -3161,10 +3139,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=trykket,f=118
  word=befinner,f=118
  word=satan,f=118
- word=Satan,f=117
  word=august,f=118
  word=house,f=118
- word=House,f=117
  word=fornuft,f=118
  word=risiko,f=118
  word=graven,f=118
@@ -3226,8 +3202,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=reparere,f=118
  word=teknologi,f=118
  word=godkjent,f=118
- word=kurt,f=118
- word=Kurt,f=117
+ word=Kurt,f=118
+ word=kurt,f=117
  word=grand,f=118
  word=forgiftet,f=118
  word=doktoren,f=118
@@ -3296,8 +3272,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=bakover,f=117
  word=slave,f=117
  word=identifisere,f=117
- word=benjamin,f=117
- word=Benjamin,f=116
+ word=Benjamin,f=117
+ word=benjamin,f=116
  word=eldste,f=117
  word=kreves,f=117
  word=styr,f=117
@@ -3341,7 +3317,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=senk,f=117
  word=lån,f=117
  word=vesten,f=117
- word=Vesten,f=116
  word=dyrene,f=117
  word=omgås,f=117
  word=klippe,f=117
@@ -3352,7 +3327,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=guvernør,f=117
  word=steinen,f=117
  word=dale,f=117
- word=Dale,f=116
  word=helter,f=117
  word=telefoner,f=117
  word=stillhet,f=117
@@ -3457,8 +3431,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=fjeset,f=116
  word=hurra,f=116
  word=kundene,f=116
- word=jersey,f=116
- word=Jersey,f=115
+ word=Jersey,f=116
+ word=jersey,f=115
  word=helten,f=116
  word=misforståelse,f=116
  word=anta,f=116
@@ -3471,8 +3445,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=gangs,f=116
  word=betydning,f=116
  word=kilde,f=116
- word=rita,f=116
- word=Rita,f=115
+ word=Rita,f=116
+ word=rita,f=115
  word=rørte,f=116
  word=ens,f=116
  word=penn,f=116
@@ -3653,7 +3627,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=rapportere,f=115
  word=ånden,f=115
  word=las,f=115
- word=Las,f=114
  word=oppgaven,f=115
  word=ødelegg,f=115
  word=misliker,f=115
@@ -3970,7 +3943,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=rotter,f=113
  word=hete,f=113
  word=ford,f=113
- word=Ford,f=112
  word=identifisert,f=113
  word=keen,f=113
  word=korte,f=113
@@ -4249,13 +4221,12 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=krigere,f=111
  word=klør,f=111
  word=foreslo,f=111
- word=nora,f=111
- word=Nora,f=110
+ word=Nora,f=111
+ word=nora,f=110
  word=bommet,f=111
  word=slettet,f=111
  word=cola,f=111
  word=lena,f=111
- word=Lena,f=110
  word=studert,f=111
  word=snarere,f=111
  word=vane,f=111
@@ -4296,7 +4267,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=cox,f=111
  word=januar,f=111
  word=barbie,f=111
- word=Barbie,f=110
  word=smør,f=111
  word=sy,f=111
  word=øvelse,f=111
@@ -4408,8 +4378,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=liter,f=110
  word=krone,f=110
  word=kommunikasjon,f=110
- word=jan,f=110
- word=Jan,f=109
+ word=Jan,f=110
+ word=jan,f=109
  word=oftere,f=110
  word=mynt,f=110
  word=affære,f=110
@@ -4537,11 +4507,9 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=sunt,f=110
  word=bevist,f=110
  word=he,f=110
- word=He,f=109
  word=kane,f=110
  word=diskuterer,f=110
  word=helga,f=110
- word=Helga,f=109
  word=kunsten,f=110
  word=stengte,f=110
  word=forskjellig,f=110
@@ -4683,8 +4651,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=politimenn,f=109
  word=advart,f=109
  word=fedre,f=109
- word=nelson,f=109
- word=Nelson,f=108
+ word=Nelson,f=109
+ word=nelson,f=108
  word=permanent,f=109
  word=dokumenter,f=109
  word=forretning,f=109
@@ -4709,8 +4677,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=kuppelen,f=109
  word=droppet,f=109
  word=filmene,f=109
- word=jens,f=109
- word=Jens,f=108
+ word=Jens,f=109
+ word=jens,f=108
  word=puls,f=109
  word=barnebarnet,f=109
  word=sesong,f=109
@@ -5008,8 +4976,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=vekten,f=107
  word=sirkus,f=107
  word=real,f=107
- word=arne,f=107
- word=Arne,f=106
+ word=Arne,f=107
+ word=arne,f=106
  word=skyldfølelse,f=107
  word=ambassadør,f=107
  word=østover,f=107
@@ -5108,13 +5076,11 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=sårbar,f=107
  word=ombestemt,f=107
  word=fe,f=107
- word=Fe,f=106
  word=ungdommer,f=107
  word=sidene,f=107
  word=hora,f=107
  word=frivillige,f=107
  word=hope,f=107
- word=Hope,f=106
  word=ludder,f=107
  word=hm,f=107
  word=mysterium,f=107
@@ -5167,7 +5133,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=dj,f=107
  word=brun,f=107
  word=røyken,f=107
- word=Røyken,f=106
  word=begravde,f=107
  word=politistasjonen,f=107
  word=studenter,f=107
@@ -5302,7 +5267,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=raser,f=106
  word=saksøke,f=106
  word=port,f=106
- word=Port,f=105
  word=vanvidd,f=106
  word=felten,f=106
  word=fiendens,f=106
@@ -5373,7 +5337,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=lappen,f=106
  word=venninnen,f=106
  word=strand,f=106
- word=Strand,f=105
  word=nifst,f=106
  word=ristet,f=106
  word=tørk,f=106
@@ -5411,7 +5374,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=kampene,f=105
  word=mormor,f=105
  word=irene,f=105
- word=Irene,f=104
  word=dansk,f=105
  word=klemmer,f=105
  word=stater,f=105
@@ -5436,7 +5398,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=intelligens,f=105
  word=horn,f=105
  word=ho,f=105
- word=Ho,f=104
  word=rolige,f=105
  word=bryt,f=105
  word=opprettholde,f=105
@@ -5570,7 +5531,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=operere,f=105
  word=dose,f=105
  word=ra,f=105
- word=Ra,f=104
  word=skog,f=105
  word=snudd,f=105
  word=snuten,f=105
@@ -5604,13 +5564,12 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=klatret,f=104
  word=myndigheter,f=104
  word=business,f=104
- word=Business,f=103
  word=ambulansen,f=104
  word=gravd,f=104
  word=summer,f=104
  word=bonus,f=104
- word=bush,f=104
- word=Bush,f=103
+ word=Bush,f=104
+ word=bush,f=103
  word=lad,f=26
  word=likhuset,f=104
  word=effektiv,f=104
@@ -5844,8 +5803,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=irritert,f=103
  word=høsten,f=103
  word=anstendig,f=103
- word=axel,f=103
- word=Axel,f=102
+ word=Axel,f=103
+ word=axel,f=102
  word=tynne,f=103
  word=viktigst,f=103
  word=uff,f=103
@@ -5954,8 +5913,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=visjon,f=103
  word=staben,f=103
  word=ledelse,f=103
- word=lise,f=103
- word=Lise,f=102
+ word=Lise,f=103
+ word=lise,f=102
  word=drosjen,f=103
  word=rester,f=103
  word=bønder,f=103
@@ -5993,7 +5952,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=rosen,f=103
  word=sykdommer,f=103
  word=helle,f=103
- word=Helle,f=102
  word=oppmerksom,f=103
  word=skåle,f=103
  word=overbetjent,f=103
@@ -6068,7 +6026,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=skatter,f=103
  word=bryst,f=103
  word=mo,f=103
- word=Mo,f=102
  word=overtalte,f=103
  word=mirakler,f=103
  word=selveste,f=103
@@ -6134,7 +6091,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=stuen,f=102
  word=parfyme,f=102
  word=polen,f=102
- word=Polen,f=101
  word=home,f=102
  word=overtid,f=102
  word=kropper,f=102
@@ -6174,7 +6130,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=sopp,f=102
  word=nabolag,f=102
  word=berg,f=102
- word=Berg,f=101
  word=gruppa,f=102
  word=parkere,f=102
  word=flat,f=102
@@ -6209,7 +6164,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=presang,f=102
  word=avslutt,f=102
  word=apollo,f=102
- word=Apollo,f=101
  word=puben,f=102
  word=kuk,f=102
  word=ava,f=102
@@ -6241,8 +6195,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=varmere,f=102
  word=hedre,f=102
  word=utenlands,f=102
- word=ole,f=102
- word=Ole,f=101
+ word=Ole,f=102
+ word=ole,f=101
  word=søsken,f=102
  word=museet,f=102
  word=latin,f=102
@@ -6364,7 +6318,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=likhet,f=101
  word=kledde,f=101
  word=satans,f=101
- word=Satans,f=100
  word=mishandlet,f=101
  word=klanen,f=101
  word=babord,f=101
@@ -6397,14 +6350,13 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=motellet,f=101
  word=uenige,f=101
  word=apen,f=101
- word=jensen,f=101
- word=Jensen,f=100
+ word=Jensen,f=101
+ word=jensen,f=100
  word=spillere,f=101
  word=gravide,f=101
  word=dusje,f=101
  word=bånn,f=101
  word=borg,f=101
- word=Borg,f=100
  word=lignet,f=101
  word=skummel,f=101
  word=miljøet,f=101
@@ -6511,7 +6463,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=vognene,f=101
  word=kompisene,f=101
  word=pentagon,f=101
- word=Pentagon,f=100
  word=nederst,f=101
  word=skrekk,f=101
  word=systemer,f=101
@@ -6544,7 +6495,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=rettighetene,f=101
  word=bagasje,f=101
  word=supermann,f=101
- word=Supermann,f=100
  word=rompa,f=101
  word=misunner,f=101
  word=stigen,f=101
@@ -6623,8 +6573,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=suspendert,f=101
  word=utenfra,f=101
  word=skytter,f=101
- word=pedro,f=101
- word=Pedro,f=100
+ word=Pedro,f=101
+ word=pedro,f=100
  word=rist,f=101
  word=frakte,f=101
  word=rovdyr,f=101
@@ -6764,7 +6714,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=arme,f=100
  word=letter,f=100
  word=google,f=100
- word=Google,f=99
  word=smertene,f=100
  word=alias,f=100
  word=varmer,f=100
@@ -6780,8 +6729,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=rykk,f=100
  word=trollmannen,f=100
  word=dukken,f=100
- word=ida,f=100
- word=Ida,f=99
+ word=Ida,f=100
+ word=ida,f=99
  word=tilkalle,f=100
  word=utgifter,f=100
  word=manipulere,f=100
@@ -6834,7 +6783,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=vidunderlige,f=100
  word=brått,f=100
  word=ess,f=100
- word=Ess,f=99
  word=åttende,f=100
  word=potensial,f=100
  word=ledende,f=100
@@ -6979,7 +6927,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=telefonnummeret,f=99
  word=dristig,f=99
  word=helene,f=99
- word=Helene,f=98
  word=hvisker,f=99
  word=ungdommene,f=99
  word=villa,f=99
@@ -7118,7 +7065,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=realistisk,f=99
  word=puttet,f=99
  word=våge,f=99
- word=Våge,f=98
  word=pusset,f=99
  word=underlige,f=99
  word=irrelevant,f=99
@@ -7210,7 +7156,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=illusjon,f=98
  word=stoppes,f=98
  word=ass,f=98
- word=Ass,f=97
  word=fiendtlige,f=98
  word=sherry,f=98
  word=burger,f=98
@@ -7242,7 +7187,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=gruven,f=98
  word=klippen,f=98
  word=ølen,f=98
- word=Ølen,f=97
  word=produktet,f=98
  word=flekk,f=98
  word=undersøkelser,f=98
@@ -7369,7 +7313,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=stakkar,f=98
  word=hurpa,f=98
  word=lund,f=98
- word=Lund,f=97
  word=medskyldig,f=98
  word=hilst,f=98
  word=inderlig,f=98
@@ -7489,7 +7432,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=putt,f=98
  word=kryr,f=98
  word=dodge,f=98
- word=Dodge,f=97
  word=feiginger,f=98
  word=suite,f=98
  word=hakk,f=98
@@ -7499,7 +7441,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=beruset,f=97
  word=formelt,f=97
  word=mercedes,f=97
- word=Mercedes,f=96
  word=undertegnet,f=97
  word=passert,f=97
  word=avlyser,f=97
@@ -7562,8 +7503,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=bedrift,f=97
  word=svett,f=97
  word=juks,f=97
- word=yale,f=97
- word=Yale,f=96
+ word=Yale,f=97
+ word=yale,f=96
  word=hvorvidt,f=97
  word=røpe,f=97
  word=fornavn,f=97
@@ -7643,7 +7584,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=eventyret,f=97
  word=lengste,f=97
  word=line,f=97
- word=Line,f=96
  word=oddsene,f=97
  word=terapeut,f=97
  word=mødrene,f=97
@@ -8025,7 +7965,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=kukken,f=96
  word=ydmyk,f=96
  word=talbot,f=96
- word=Talbot,f=95
  word=østkysten,f=96
  word=velkomne,f=96
  word=bladene,f=96
@@ -8075,8 +8014,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=vrir,f=96
  word=samleie,f=96
  word=selvstendig,f=96
- word=rasmus,f=96
- word=Rasmus,f=95
+ word=Rasmus,f=96
+ word=rasmus,f=95
  word=uoffisielt,f=96
  word=arabisk,f=96
  word=bakveien,f=96
@@ -8167,7 +8106,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=ledetråder,f=95
  word=allianse,f=95
  word=signe,f=95
- word=Signe,f=94
  word=dekkene,f=95
  word=talentet,f=95
  word=sprenges,f=95
@@ -8233,7 +8171,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=kommunist,f=95
  word=alliansen,f=95
  word=gro,f=95
- word=Gro,f=94
  word=slaveri,f=95
  word=halvdel,f=95
  word=forhekset,f=95
@@ -8307,7 +8244,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=opereres,f=95
  word=front,f=95
  word=bent,f=95
- word=Bent,f=94
  word=verten,f=95
  word=verne,f=95
  word=slikker,f=95
@@ -8369,7 +8305,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=tråkker,f=95
  word=interesserte,f=95
  word=li,f=95
- word=Li,f=94
  word=gis,f=95
  word=avledning,f=95
  word=romservice,f=95
@@ -8589,8 +8524,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=diabetes,f=94
  word=oppholde,f=94
  word=holt,f=94
- word=morten,f=94
- word=Morten,f=93
+ word=Morten,f=94
+ word=morten,f=93
  word=redskap,f=94
  word=hansken,f=94
  word=holden,f=94
@@ -8656,7 +8591,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=koder,f=94
  word=perler,f=94
  word=charleston,f=94
- word=Charleston,f=93
  word=sivilisert,f=94
  word=åpenbaring,f=94
  word=kjerringer,f=94
@@ -8730,7 +8664,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=peanøtter,f=94
  word=kjennelse,f=94
  word=kapp,f=94
- word=Kapp,f=93
  word=eksperimenter,f=94
  word=tigger,f=94
  word=enerom,f=94
@@ -8818,7 +8751,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=kanonen,f=93
  word=kompliserte,f=93
  word=newton,f=93
- word=Newton,f=92
  word=perverse,f=93
  word=angi,f=93
  word=batteriene,f=93
@@ -8862,7 +8794,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=parkerte,f=93
  word=overreagerer,f=93
  word=nova,f=93
- word=Nova,f=92
  word=frakk,f=93
  word=slakte,f=93
  word=utfordringer,f=93
@@ -8890,8 +8821,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=identifiserte,f=93
  word=volden,f=93
  word=erfaringer,f=93
- word=ferrari,f=93
- word=Ferrari,f=92
+ word=Ferrari,f=93
+ word=ferrari,f=92
  word=etterretningen,f=93
  word=varg,f=93
  word=leting,f=93
@@ -8946,7 +8877,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=bestilling,f=93
  word=rekkefølge,f=93
  word=bø,f=93
- word=Bø,f=92
  word=toast,f=93
  word=reaktoren,f=93
  word=hjelpsom,f=93
@@ -9022,7 +8952,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=konsentrerer,f=93
  word=mett,f=93
  word=end,f=26
- word=End,f=25
  word=skytes,f=93
  word=beviste,f=93
  word=kjøpet,f=93
@@ -9049,11 +8978,10 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=stenges,f=93
  word=ringene,f=93
  word=voks,f=93
- word=cape,f=93
- word=Cape,f=92
+ word=Cape,f=93
+ word=cape,f=92
  word=anmelder,f=93
  word=flå,f=93
- word=Flå,f=92
  word=uforsiktig,f=93
  word=innover,f=93
  word=måltidet,f=93
@@ -9103,7 +9031,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=horene,f=92
  word=bedritne,f=92
  word=askepott,f=92
- word=Askepott,f=91
  word=innblanding,f=92
  word=tallerkenen,f=92
  word=dømte,f=92
@@ -9113,7 +9040,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=sunket,f=92
  word=syndebukk,f=92
  word=judas,f=92
- word=Judas,f=91
  word=ordtak,f=92
  word=dumming,f=92
  word=nevene,f=92
@@ -9146,7 +9072,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=beskrivelsen,f=92
  word=granske,f=92
  word=hamlet,f=92
- word=Hamlet,f=91
  word=skrives,f=92
  word=statlig,f=92
  word=inntrenger,f=92
@@ -9522,7 +9447,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=oppgjør,f=91
  word=drikking,f=91
  word=lene,f=91
- word=Lene,f=90
  word=arenaen,f=91
  word=annonsen,f=91
  word=innvendinger,f=91
@@ -9626,7 +9550,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=dimensjon,f=91
  word=seere,f=91
  word=nordpolen,f=91
- word=Nordpolen,f=90
  word=palm,f=91
  word=narkomane,f=91
  word=skuespillet,f=91
@@ -9669,7 +9592,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=redaktøren,f=91
  word=forkledning,f=91
  word=stad,f=91
- word=Stad,f=90
  word=gjesterommet,f=91
  word=grevinne,f=91
  word=utgave,f=91
@@ -9687,8 +9609,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=bakke,f=91
  word=gjestfrihet,f=91
  word=anholde,f=91
- word=moe,f=91
- word=Moe,f=90
+ word=Moe,f=91
+ word=moe,f=90
  word=immun,f=91
  word=premiere,f=91
  word=fotografere,f=91
@@ -9718,7 +9640,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=topper,f=91
  word=terapeuten,f=91
  word=jeans,f=91
- word=Jeans,f=90
  word=oppringt,f=91
  word=svulst,f=91
  word=crazy,f=91
@@ -9761,7 +9682,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=lastebiler,f=91
  word=barnepike,f=91
  word=sten,f=91
- word=Sten,f=90
  word=rakker,f=91
  word=syndere,f=91
  word=raseriet,f=91
@@ -9801,16 +9721,16 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=rekkefølgen,f=90
  word=overtalt,f=90
  word=krigerne,f=90
- word=sierra,f=90
- word=Sierra,f=89
+ word=Sierra,f=90
+ word=sierra,f=89
  word=institusjon,f=90
  word=adrenalin,f=90
  word=lommelykt,f=90
  word=snitt,f=90
  word=løslate,f=90
  word=høvdingen,f=90
- word=knut,f=90
- word=Knut,f=89
+ word=Knut,f=90
+ word=knut,f=89
  word=sleng,f=90
  word=bonjour,f=90
  word=uvitenhet,f=90
@@ -9888,7 +9808,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=vennlighet,f=90
  word=diskresjon,f=90
  word=kinn,f=90
- word=Kinn,f=89
  word=søvnig,f=90
  word=omvei,f=90
  word=hallen,f=90
@@ -9964,8 +9883,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=sitere,f=90
  word=rekorden,f=90
  word=krydder,f=90
- word=porsche,f=90
- word=Porsche,f=89
+ word=Porsche,f=90
+ word=porsche,f=89
  word=ignorerte,f=90
  word=lysten,f=90
  word=pro,f=90
@@ -10008,7 +9927,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=nazist,f=90
  word=småkaker,f=90
  word=vik,f=90
- word=Vik,f=89
  word=kompensasjon,f=90
  word=konseptet,f=90
  word=vanære,f=90
@@ -10036,7 +9954,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=motbydelige,f=90
  word=knuses,f=90
  word=sankt,f=90
- word=Sankt,f=89
  word=opplyst,f=90
  word=strategisk,f=90
  word=kontaktene,f=90
@@ -10081,7 +9998,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=lærling,f=90
  word=framtidige,f=90
  word=messias,f=90
- word=Messias,f=89
  word=individer,f=90
  word=aktivere,f=90
  word=tufs,f=90
@@ -10213,7 +10129,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=setene,f=89
  word=likeglad,f=89
  word=rune,f=89
- word=Rune,f=88
  word=søten,f=89
  word=knele,f=89
  word=hersens,f=89
@@ -10402,8 +10317,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=nærhet,f=89
  word=adresser,f=89
  word=flår,f=89
- word=tore,f=89
- word=Tore,f=88
+ word=Tore,f=89
+ word=tore,f=88
  word=skuta,f=89
  word=forgårs,f=89
  word=dane,f=89
@@ -10476,7 +10391,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=score,f=89
  word=sydde,f=89
  word=berge,f=89
- word=Berge,f=88
  word=overkjørt,f=89
  word=vrien,f=89
  word=driften,f=89
@@ -10488,7 +10402,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=cheng,f=89
  word=forfulgte,f=89
  word=even,f=89
- word=Even,f=88
  word=skjerfet,f=89
  word=hjernene,f=89
  word=svelger,f=89
@@ -10514,7 +10427,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=forbløffet,f=89
  word=vrangforestillinger,f=89
  word=viking,f=89
- word=Viking,f=88
  word=gardens,f=89
  word=fellen,f=89
  word=hamburgere,f=89
@@ -10563,7 +10475,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=bananer,f=88
  word=gringo,f=88
  word=råde,f=88
- word=Råde,f=87
  word=suppa,f=88
  word=ugyldig,f=88
  word=krampe,f=88
@@ -10585,7 +10496,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=trådene,f=88
  word=bones,f=88
  word=fr,f=88
- word=Fr,f=87
  word=pisk,f=88
  word=befaling,f=88
  word=eksorsisme,f=88
@@ -10617,7 +10527,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=romanen,f=88
  word=byrådet,f=88
  word=toms,f=88
- word=Toms,f=87
  word=bekjente,f=88
  word=fellesskap,f=88
  word=lunger,f=88
@@ -10855,8 +10764,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=fastlandet,f=88
  word=gruve,f=88
  word=skalv,f=88
- word=helge,f=88
- word=Helge,f=87
+ word=Helge,f=88
+ word=helge,f=87
  word=uværet,f=88
  word=skjevt,f=88
  word=lukkes,f=88
@@ -10953,8 +10862,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=medaljongen,f=88
  word=dolls,f=88
  word=parkering,f=88
- word=argentina,f=88
- word=Argentina,f=87
+ word=Argentina,f=88
+ word=argentina,f=87
  word=følges,f=88
  word=dyra,f=88
  word=nu,f=88
@@ -10964,7 +10873,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=fortryllende,f=88
  word=klan,f=88
  word=pascal,f=88
- word=Pascal,f=87
  word=materialer,f=88
  word=oppfinnelse,f=88
  word=stappet,f=88
@@ -11134,7 +11042,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=fordervet,f=87
  word=grunnlagt,f=87
  word=lu,f=87
- word=Lu,f=86
  word=tittet,f=87
  word=motsi,f=87
  word=hektisk,f=87
@@ -11161,7 +11068,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=protester,f=87
  word=bevitne,f=87
  word=picasso,f=87
- word=Picasso,f=86
  word=stabilitet,f=87
  word=smører,f=87
  word=bakpå,f=87
@@ -11301,7 +11207,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=uttales,f=87
  word=anerkjennelse,f=87
  word=ulla,f=87
- word=Ulla,f=86
  word=bing,f=87
  word=potetgull,f=87
  word=elementer,f=87
@@ -11386,7 +11291,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=nyttige,f=87
  word=konas,f=87
  word=grande,f=87
- word=Grande,f=86
  word=båre,f=87
  word=overbeviser,f=87
  word=spøken,f=87
@@ -11652,7 +11556,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=beboerne,f=86
  word=tabben,f=86
  word=omega,f=86
- word=Omega,f=85
  word=festning,f=86
  word=maskerte,f=86
  word=computeren,f=86
@@ -11716,7 +11619,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=sleper,f=86
  word=sild,f=86
  word=buddha,f=86
- word=Buddha,f=85
  word=vaginaen,f=86
  word=skjulet,f=86
  word=sukkertøy,f=86
@@ -11748,8 +11650,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=spissen,f=86
  word=håndleddene,f=86
  word=livredde,f=86
- word=ola,f=86
- word=Ola,f=85
+ word=Ola,f=86
+ word=ola,f=85
  word=muslimske,f=86
  word=hygger,f=86
  word=flipper,f=86
@@ -11810,7 +11712,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=rifler,f=85
  word=rebellene,f=85
  word=bye,f=85
- word=Bye,f=84
  word=tilbakefall,f=85
  word=galninger,f=85
  word=lojaliteten,f=85
@@ -11826,7 +11727,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=omgir,f=85
  word=bearbeide,f=85
  word=lucia,f=85
- word=Lucia,f=84
  word=millimeter,f=85
  word=øyer,f=85
  word=orgie,f=85
@@ -11902,7 +11802,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=sprøyten,f=85
  word=utenriksministeren,f=85
  word=hvaler,f=85
- word=Hvaler,f=84
  word=overlot,f=85
  word=poster,f=85
  word=inviter,f=85
@@ -12063,7 +11962,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=varsom,f=85
  word=fontenen,f=85
  word=akilles,f=85
- word=Akilles,f=84
  word=lasagne,f=85
  word=handikappet,f=85
  word=ubestemt,f=85
@@ -12161,7 +12059,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=bataljonen,f=85
  word=etterlysning,f=85
  word=co,f=85
- word=Co,f=84
  word=påske,f=85
  word=foretrakk,f=85
  word=raid,f=85
@@ -12311,7 +12208,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=diktator,f=84
  word=republikaner,f=84
  word=hå,f=84
- word=Hå,f=83
  word=symbolene,f=84
  word=teip,f=84
  word=arkivene,f=84
@@ -12342,7 +12238,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=unionen,f=84
  word=foreldreretten,f=84
  word=gamlebyen,f=84
- word=Gamlebyen,f=83
  word=driten,f=84
  word=lekeplassen,f=84
  word=vitenskapsmenn,f=84
@@ -12364,7 +12259,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=merle,f=84
  word=seglet,f=84
  word=tel,f=84
- word=Tel,f=83
  word=buen,f=84
  word=plagsom,f=84
  word=foregå,f=84
@@ -12578,7 +12472,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=sekker,f=84
  word=hektar,f=84
  word=rouge,f=84
- word=Rouge,f=83
  word=bærbare,f=84
  word=døper,f=84
  word=uærlig,f=84
@@ -12675,7 +12568,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=utveien,f=84
  word=boligen,f=84
  word=mikkel,f=84
- word=Mikkel,f=83
  word=rettens,f=84
  word=besøksforbud,f=84
  word=kansleren,f=84
@@ -12700,7 +12592,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=indisier,f=84
  word=kretsen,f=84
  word=trine,f=84
- word=Trine,f=83
  word=babyene,f=84
  word=bæsje,f=84
  word=kloss,f=84
@@ -12915,7 +12806,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=telling,f=83
  word=studenten,f=83
  word=flo,f=83
- word=Flo,f=82
  word=forutsatt,f=83
  word=brikker,f=83
  word=staters,f=83
@@ -13056,7 +12946,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=liga,f=83
  word=jojo,f=83
  word=os,f=83
- word=Os,f=82
  word=motstanden,f=83
  word=overordnet,f=83
  word=intellektuelle,f=83
@@ -13067,8 +12956,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=spot,f=83
  word=misbrukte,f=83
  word=depositum,f=83
- word=volvo,f=83
- word=Volvo,f=82
+ word=Volvo,f=83
+ word=volvo,f=82
  word=frels,f=83
  word=bæsjer,f=83
  word=skanning,f=83
@@ -13173,7 +13062,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=øyenbrynene,f=83
  word=faktor,f=83
  word=dokka,f=83
- word=Dokka,f=82
  word=essensen,f=83
  word=fosteret,f=83
  word=dramaet,f=83
@@ -13204,8 +13092,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=tjuefem,f=82
  word=frelseren,f=82
  word=rekka,f=82
- word=kongo,f=82
- word=Kongo,f=81
+ word=Kongo,f=82
+ word=kongo,f=81
  word=forstyrres,f=82
  word=leppestiften,f=82
  word=dvergen,f=82
@@ -13221,7 +13109,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=negre,f=82
  word=forfalskning,f=82
  word=rygge,f=82
- word=Rygge,f=81
  word=strendene,f=82
  word=smarting,f=82
  word=generalene,f=82
@@ -13390,8 +13277,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=ufødte,f=82
  word=stuper,f=82
  word=aktet,f=82
- word=puerto,f=82
- word=Puerto,f=81
+ word=Puerto,f=82
+ word=puerto,f=81
  word=pensjonist,f=82
  word=tekstene,f=82
  word=urørt,f=82
@@ -13401,7 +13288,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=jordiske,f=82
  word=krabber,f=82
  word=iver,f=82
- word=Iver,f=81
  word=mentalsykehus,f=82
  word=rødhåret,f=82
  word=henging,f=82
@@ -13480,7 +13366,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=knyttes,f=82
  word=lårene,f=82
  word=tron,f=82
- word=Tron,f=81
  word=syte,f=82
  word=sos,f=82
  word=disketten,f=82
@@ -13614,7 +13499,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=svakeste,f=82
  word=bekk,f=82
  word=koranen,f=82
- word=Koranen,f=81
  word=koloni,f=82
  word=avreise,f=82
  word=vale,f=82
@@ -13721,7 +13605,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=snittet,f=81
  word=ferdighetene,f=81
  word=gran,f=81
- word=Gran,f=80
  word=hisser,f=81
  word=katastrofer,f=81
  word=attentat,f=81
@@ -13845,7 +13728,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=oppfinnelsen,f=81
  word=harmløst,f=81
  word=røst,f=81
- word=Røst,f=80
  word=hovedinngangen,f=81
  word=himmels,f=81
  word=embete,f=81
@@ -13932,7 +13814,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=bakdør,f=81
  word=uprofesjonelt,f=81
  word=berger,f=81
- word=Berger,f=80
  word=storbyen,f=81
  word=vitneforklaring,f=81
  word=svindle,f=81
@@ -14103,7 +13984,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=sårende,f=81
  word=låsene,f=81
  word=alpene,f=81
- word=Alpene,f=80
  word=brygga,f=81
  word=dunk,f=81
  word=ramlet,f=81
@@ -14243,7 +14123,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=kvist,f=80
  word=grusomheter,f=80
  word=aksel,f=80
- word=Aksel,f=79
  word=plyndrer,f=80
  word=bøddelen,f=80
  word=blankt,f=80
@@ -15132,7 +15011,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=pelsene,f=79
  word=såpen,f=79
  word=mari,f=79
- word=Mari,f=78
  word=religiøst,f=79
  word=partikler,f=79
  word=annonsere,f=79
@@ -15192,7 +15070,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=dyrebart,f=78
  word=tryllestaven,f=78
  word=lea,f=78
- word=Lea,f=77
  word=observerer,f=78
  word=kapell,f=78
  word=tordenvær,f=78
@@ -15273,7 +15150,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=farse,f=78
  word=barbar,f=78
  word=palme,f=78
- word=Palme,f=77
  word=veteraner,f=78
  word=følgesvenn,f=78
  word=gymsalen,f=78
@@ -15396,15 +15272,14 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=pakten,f=78
  word=hamster,f=78
  word=teatret,f=78
- word=svein,f=78
- word=Svein,f=77
+ word=Svein,f=78
+ word=svein,f=77
  word=kanne,f=78
  word=smøret,f=78
  word=kondolere,f=78
  word=okkulte,f=78
  word=sofistikerte,f=78
  word=lima,f=78
- word=Lima,f=77
  word=tisper,f=78
  word=trøye,f=78
  word=sole,f=78
@@ -15640,7 +15515,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=tolvte,f=77
  word=teppene,f=77
  word=fantomet,f=77
- word=Fantomet,f=76
  word=konfiskert,f=77
  word=foret,f=77
  word=etterligne,f=77
@@ -15653,7 +15527,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=kobber,f=77
  word=sømmer,f=77
  word=rudi,f=77
- word=Rudi,f=76
  word=ramler,f=77
  word=halliken,f=77
  word=beltene,f=77
@@ -15706,7 +15579,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=fenomenet,f=77
  word=skrubbe,f=77
  word=cicero,f=77
- word=Cicero,f=76
  word=sprek,f=77
  word=transaksjoner,f=77
  word=utryddelse,f=77
@@ -15803,7 +15675,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=presedens,f=77
  word=burrito,f=77
  word=sioux,f=77
- word=Sioux,f=76
  word=tjen,f=77
  word=nitroglyserin,f=77
  word=veltalende,f=77
@@ -15895,7 +15766,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=forsvarsløse,f=77
  word=fullkommen,f=77
  word=gry,f=77
- word=Gry,f=76
  word=viljestyrke,f=77
  word=talefot,f=77
  word=singleton,f=77
@@ -16054,7 +15924,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=veisperring,f=77
  word=kvartermester,f=77
  word=amor,f=77
- word=Amor,f=76
  word=bortføring,f=77
  word=skytebanen,f=77
  word=soppen,f=77
@@ -16169,7 +16038,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=kineseren,f=77
  word=ransaker,f=77
  word=elling,f=77
- word=Elling,f=76
  word=skrifter,f=77
  word=snøt,f=77
  word=innringer,f=77
@@ -16230,7 +16098,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=tyranni,f=76
  word=nedtur,f=76
  word=guinea,f=76
- word=Guinea,f=75
  word=rår,f=76
  word=harken,f=76
  word=iscenesatt,f=76
@@ -16385,8 +16252,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=nissens,f=76
  word=brunette,f=76
  word=marsjerte,f=76
- word=geir,f=76
- word=Geir,f=75
+ word=Geir,f=76
+ word=geir,f=75
  word=katakombene,f=76
  word=dokumentert,f=76
  word=spenna,f=76
@@ -16420,7 +16287,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=robust,f=76
  word=juvelen,f=76
  word=bordeaux,f=76
- word=Bordeaux,f=75
  word=romstasjonen,f=76
  word=omdømmet,f=76
  word=campingvognen,f=76
@@ -16542,7 +16408,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=sultende,f=76
  word=pasning,f=76
  word=ap,f=76
- word=Ap,f=75
  word=premisser,f=76
  word=småprate,f=76
  word=leses,f=76
@@ -16797,7 +16662,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=overfalle,f=75
  word=glitrer,f=75
  word=tove,f=75
- word=Tove,f=74
  word=skylte,f=75
  word=realitet,f=75
  word=tidsplanen,f=75
@@ -16953,7 +16817,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=note,f=75
  word=forplikte,f=75
  word=aura,f=75
- word=Aura,f=74
  word=enkemann,f=75
  word=regnskapsføreren,f=75
  word=etterlyser,f=75
@@ -17197,7 +17060,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=sauen,f=75
  word=svensker,f=75
  word=ål,f=75
- word=Ål,f=74
  word=besatte,f=75
  word=kolesterol,f=75
  word=voldtekten,f=75
@@ -17284,7 +17146,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=chihuahua,f=75
  word=gjennomskuer,f=75
  word=toyota,f=75
- word=Toyota,f=74
  word=utrydder,f=75
  word=dåre,f=75
  word=strip,f=75
@@ -17486,7 +17347,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=hjerteproblemer,f=74
  word=skattejakt,f=74
  word=mosebok,f=74
- word=Mosebok,f=73
  word=gringoen,f=74
  word=keiserlige,f=74
  word=aksjoner,f=74
@@ -17498,7 +17358,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=smuglere,f=74
  word=onanerer,f=74
  word=lønning,f=74
- word=Lønning,f=73
  word=selvmordsforsøk,f=74
  word=dengang,f=74
  word=julekort,f=74
@@ -17613,8 +17472,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=kunngjort,f=74
  word=brite,f=74
  word=teknikker,f=74
- word=hilde,f=74
- word=Hilde,f=73
+ word=Hilde,f=74
+ word=hilde,f=73
  word=energisk,f=74
  word=ruster,f=74
  word=menneskekjenner,f=74
@@ -17764,7 +17623,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=stønn,f=74
  word=mobbing,f=74
  word=ås,f=74
- word=Ås,f=73
  word=slokke,f=74
  word=skjermer,f=74
  word=sløst,f=74
@@ -17778,7 +17636,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=duen,f=74
  word=juksemaker,f=74
  word=økokrim,f=74
- word=Økokrim,f=73
  word=smågutter,f=74
  word=sinnstilstand,f=74
  word=stær,f=74
@@ -17988,7 +17845,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=gladiator,f=73
  word=flygeren,f=73
  word=hole,f=73
- word=Hole,f=72
  word=flokker,f=73
  word=porselen,f=73
  word=fliser,f=73
@@ -17996,7 +17852,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=ballerina,f=73
  word=derifra,f=73
  word=finansdepartementet,f=73
- word=Finansdepartementet,f=72
  word=bekvem,f=73
  word=sparepenger,f=73
  word=tilba,f=73
@@ -18038,7 +17893,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=beslaglegge,f=73
  word=medgjørlig,f=73
  word=derby,f=73
- word=Derby,f=72
  word=lommelykta,f=73
  word=demo,f=73
  word=øvet,f=73
@@ -18070,7 +17924,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=tålt,f=73
  word=dill,f=73
  word=steine,f=73
- word=Steine,f=72
  word=verks,f=73
  word=pæra,f=73
  word=avskjær,f=73
@@ -18239,7 +18092,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=polere,f=73
  word=relasjon,f=73
  word=folketinget,f=73
- word=Folketinget,f=72
  word=rasjonelle,f=73
  word=kritikken,f=73
  word=justert,f=73
@@ -18353,7 +18205,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=etterskudd,f=73
  word=redaksjonen,f=73
  word=tornerose,f=73
- word=Tornerose,f=72
  word=kodeks,f=73
  word=sidesprang,f=73
  word=fremkalle,f=73
@@ -18449,7 +18300,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=julien,f=73
  word=skarpskyttere,f=73
  word=loss,f=73
- word=Loss,f=72
  word=tilskuer,f=73
  word=klux,f=73
  word=rødhårete,f=73
@@ -18589,7 +18439,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=visuelt,f=72
  word=forespørselen,f=72
  word=juster,f=72
- word=Juster,f=71
  word=avsette,f=72
  word=oppfatte,f=72
  word=løvet,f=72
@@ -18610,8 +18459,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=gullsmeden,f=72
  word=overbringe,f=72
  word=knipse,f=72
- word=rana,f=72
- word=Rana,f=71
+ word=Rana,f=72
+ word=rana,f=71
  word=løken,f=72
  word=kameramann,f=72
  word=neivel,f=72
@@ -18706,7 +18555,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=torn,f=72
  word=tiåring,f=72
  word=sander,f=72
- word=Sander,f=71
  word=granatene,f=72
  word=ekornet,f=72
  word=pleiet,f=72
@@ -18807,7 +18655,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=loppe,f=72
  word=baug,f=72
  word=siam,f=72
- word=Siam,f=71
  word=frafalt,f=72
  word=gjemmesteder,f=72
  word=røntgenbildene,f=72
@@ -18841,8 +18688,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=innebygd,f=72
  word=jordekorn,f=72
  word=organiske,f=72
- word=bonn,f=72
- word=Bonn,f=71
+ word=Bonn,f=72
+ word=bonn,f=71
  word=smertefri,f=72
  word=spranget,f=72
  word=svimmelhet,f=72
@@ -19522,7 +19369,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=opplysende,f=71
  word=konk,f=71
  word=honda,f=71
- word=Honda,f=70
  word=oppheves,f=71
  word=pærer,f=71
  word=hunger,f=71
@@ -19736,7 +19582,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=garnison,f=71
  word=adelige,f=71
  word=cognac,f=71
- word=Cognac,f=70
  word=hysteriske,f=71
  word=flystyrt,f=71
  word=ungenes,f=71
@@ -19857,7 +19702,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=materialene,f=70
  word=hands,f=70
  word=krim,f=70
- word=Krim,f=69
  word=australske,f=70
  word=kardinalens,f=70
  word=barsk,f=70
@@ -20214,8 +20058,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=underlegne,f=70
  word=demning,f=70
  word=inhalatoren,f=70
- word=frelsesarmeen,f=70
- word=Frelsesarmeen,f=69
+ word=Frelsesarmeen,f=70
+ word=frelsesarmeen,f=69
  word=spådommen,f=70
  word=kids,f=70
  word=heiet,f=70
@@ -20415,7 +20259,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=innkjørselen,f=70
  word=fingertuppene,f=70
  word=hedda,f=70
- word=Hedda,f=69
  word=argumentene,f=70
  word=fullbooket,f=70
  word=skjerme,f=70
@@ -20469,8 +20312,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=uoppklarte,f=70
  word=påstod,f=70
  word=kostbart,f=70
- word=malta,f=70
- word=Malta,f=69
+ word=Malta,f=70
+ word=malta,f=69
  word=fuktige,f=70
  word=stritt,f=70
  word=spedalske,f=70
@@ -20724,7 +20567,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=flette,f=69
  word=nedstigningen,f=69
  word=haram,f=69
- word=Haram,f=68
  word=ungdommelig,f=69
  word=nenne,f=69
  word=konkurrerte,f=69
@@ -21045,7 +20887,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=tjuefire,f=69
  word=pisspratet,f=69
  word=børsa,f=69
- word=Børsa,f=68
  word=kolliderer,f=69
  word=galle,f=69
  word=fastspent,f=69
@@ -21186,7 +21027,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=resepter,f=68
  word=uskikket,f=68
  word=vestbredden,f=68
- word=Vestbredden,f=67
  word=utlån,f=68
  word=pladask,f=68
  word=slanker,f=68
@@ -21576,7 +21416,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=intervensjon,f=68
  word=konspirasjonen,f=68
  word=guineas,f=68
- word=Guineas,f=67
  word=pos,f=68
  word=spartanere,f=68
  word=alzheimer,f=68
@@ -21757,7 +21596,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=brudepikene,f=68
  word=skamløse,f=68
  word=lian,f=68
- word=Lian,f=67
  word=ildgivning,f=68
  word=hveten,f=68
  word=yndlingsfargen,f=68
@@ -22050,7 +21888,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=iranske,f=67
  word=skjelvet,f=67
  word=maura,f=67
- word=Maura,f=66
  word=terrorhandling,f=67
  word=grammatikk,f=67
  word=hvetebrødsdagene,f=67
@@ -22215,7 +22052,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=palestinske,f=67
  word=gasskammeret,f=67
  word=inga,f=26
- word=Inga,f=25
  word=særing,f=67
  word=spøkelseshistorier,f=67
  word=lurere,f=67
@@ -22376,7 +22212,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=forræderne,f=67
  word=snipp,f=67
  word=tinn,f=67
- word=Tinn,f=66
  word=saler,f=67
  word=kupé,f=67
  word=komponenter,f=67
@@ -22415,7 +22250,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=søppelsekker,f=67
  word=knekter,f=67
  word=amin,f=67
- word=Amin,f=66
  word=håndflatene,f=67
  word=jovisst,f=67
  word=kostholdet,f=67
@@ -22486,7 +22320,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=anslå,f=67
  word=weekend,f=67
  word=chevrolet,f=67
- word=Chevrolet,f=66
  word=autoriteten,f=67
  word=betydningsfullt,f=67
  word=jolene,f=67
@@ -22616,7 +22449,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=trenes,f=66
  word=pigge,f=66
  word=sogn,f=66
- word=Sogn,f=65
  word=bygningens,f=66
  word=skrupler,f=66
  word=ustoppelige,f=66
@@ -22813,7 +22645,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=improvisasjon,f=66
  word=svigermoren,f=66
  word=sodoma,f=66
- word=Sodoma,f=65
  word=pionerer,f=66
  word=fakler,f=66
  word=suste,f=66
@@ -22836,7 +22667,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=dynen,f=66
  word=vestibylen,f=66
  word=jaguar,f=66
- word=Jaguar,f=65
  word=æres,f=66
  word=kalkuner,f=66
  word=etterlys,f=66
@@ -23333,8 +23163,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=nattverd,f=66
  word=partiklene,f=66
  word=hollandsk,f=66
- word=valle,f=66
- word=Valle,f=65
+ word=Valle,f=66
+ word=valle,f=65
  word=luftig,f=66
  word=derpå,f=66
  word=avbestille,f=66
@@ -23360,7 +23190,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=godene,f=66
  word=kannibalisme,f=66
  word=jar,f=66
- word=Jar,f=65
  word=padler,f=65
  word=boksekamp,f=65
  word=kongers,f=65
@@ -23374,11 +23203,9 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=dødsskyggens,f=65
  word=danke,f=65
  word=porto,f=65
- word=Porto,f=64
  word=parallelle,f=65
  word=temmes,f=65
  word=labrador,f=65
- word=Labrador,f=64
  word=viral,f=65
  word=utelater,f=65
  word=steinbrudd,f=65
@@ -23630,7 +23457,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=bonds,f=65
  word=fenomener,f=65
  word=adonis,f=65
- word=Adonis,f=64
  word=arbeidstillatelse,f=65
  word=budene,f=65
  word=optisk,f=65
@@ -23729,8 +23555,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=frikveld,f=65
  word=nier,f=65
  word=dørklokka,f=65
- word=odd,f=65
- word=Odd,f=64
+ word=Odd,f=65
+ word=odd,f=64
  word=golfbane,f=65
  word=upopulær,f=65
  word=nøyere,f=65
@@ -24163,7 +23989,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=vannhullet,f=64
  word=innfrir,f=64
  word=kåre,f=64
- word=Kåre,f=63
  word=etterforskninger,f=64
  word=dydig,f=64
  word=faglig,f=64
@@ -24203,7 +24028,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=trojanske,f=64
  word=fangetransport,f=64
  word=rye,f=64
- word=Rye,f=63
  word=ringere,f=64
  word=magenta,f=64
  word=gråsone,f=64
@@ -24267,7 +24091,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=bebodd,f=64
  word=trykkeriet,f=64
  word=blom,f=64
- word=Blom,f=63
  word=kontaktlinser,f=64
  word=feminint,f=64
  word=fysioterapi,f=64
@@ -24284,7 +24107,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=ledetrådene,f=64
  word=landsbyens,f=64
  word=mons,f=64
- word=Mons,f=63
  word=skissene,f=64
  word=talentløs,f=64
  word=innsikten,f=64
@@ -24417,7 +24239,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=mikse,f=64
  word=ubevisste,f=64
  word=minsk,f=64
- word=Minsk,f=63
  word=ettertraktede,f=64
  word=bruksanvisningen,f=64
  word=klarerte,f=64
@@ -24511,8 +24332,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=høringer,f=64
  word=bestemødre,f=64
  word=resultere,f=64
- word=volkswagen,f=64
- word=Volkswagen,f=63
+ word=Volkswagen,f=64
+ word=volkswagen,f=63
  word=kalver,f=64
  word=benektelse,f=64
  word=stripa,f=64
@@ -24528,8 +24349,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=flankene,f=64
  word=tildekket,f=64
  word=hundrings,f=64
- word=voss,f=64
- word=Voss,f=63
+ word=Voss,f=64
+ word=voss,f=63
  word=snøball,f=64
  word=kneblet,f=64
  word=professorens,f=64
@@ -24976,7 +24797,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=humanitære,f=63
  word=smaragden,f=63
  word=orienten,f=63
- word=Orienten,f=62
  word=armbrøsten,f=63
  word=dekanen,f=63
  word=separere,f=63
@@ -25880,7 +25700,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=flipp,f=62
  word=brysk,f=62
  word=søndre,f=62
- word=Søndre,f=61
  word=ekleste,f=62
  word=stjeling,f=62
  word=livstegnene,f=62
@@ -26077,11 +25896,9 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=sadistiske,f=62
  word=bjelkene,f=62
  word=fortuna,f=62
- word=Fortuna,f=61
  word=fredskorpset,f=62
  word=bevegelig,f=62
  word=arbeiderpartiet,f=62
- word=Arbeiderpartiet,f=61
  word=hodeskaller,f=62
  word=annethvert,f=62
  word=ustø,f=62
@@ -26098,7 +25915,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=ektemake,f=62
  word=pidestall,f=62
  word=peking,f=62
- word=Peking,f=61
  word=vredens,f=62
  word=vaginaer,f=62
  word=penetrering,f=62
@@ -26142,8 +25958,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=leende,f=62
  word=gjenoppliver,f=62
  word=anrope,f=62
- word=audi,f=62
- word=Audi,f=61
+ word=Audi,f=62
+ word=audi,f=61
  word=sekretærene,f=62
  word=malmen,f=62
  word=bursdagsgaven,f=62
@@ -26222,7 +26038,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=meningsmålinger,f=62
  word=yndlingsretten,f=62
  word=nome,f=62
- word=Nome,f=61
  word=stoppa,f=26
  word=guvernører,f=62
  word=endestasjonen,f=62
@@ -26268,8 +26083,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=strålene,f=62
  word=feteste,f=62
  word=gliser,f=62
- word=drammen,f=62
- word=Drammen,f=61
+ word=Drammen,f=62
+ word=drammen,f=61
  word=kjøkkenbenken,f=62
  word=sikkerhetsgrunner,f=62
  word=menneskeskapt,f=62
@@ -26296,7 +26111,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=standhaftig,f=62
  word=juniors,f=62
  word=penthouse,f=62
- word=Penthouse,f=61
  word=sømmene,f=62
  word=tryllekunstnere,f=62
  word=kjernekar,f=62
@@ -26369,7 +26183,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=knutene,f=62
  word=sveise,f=62
  word=suzuki,f=62
- word=Suzuki,f=61
  word=kjølerommet,f=62
  word=rape,f=62
  word=tsjetsjenske,f=62
@@ -26634,7 +26447,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=utløper,f=61
  word=patronen,f=61
  word=jesusbarnet,f=61
- word=Jesusbarnet,f=60
  word=fortgang,f=61
  word=brannfarlig,f=61
  word=immigrasjon,f=61
@@ -26649,7 +26461,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=arbeidsforhold,f=61
  word=gagn,f=61
  word=skår,f=61
- word=Skår,f=60
  word=veddeløp,f=61
  word=narkotikahandel,f=61
  word=lavvann,f=61
@@ -26915,7 +26726,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=virvler,f=61
  word=druide,f=61
  word=egge,f=61
- word=Egge,f=60
  word=overskride,f=61
  word=utrede,f=61
  word=læren,f=61
@@ -26952,7 +26762,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=telefonlinje,f=61
  word=nedlagte,f=61
  word=superior,f=61
- word=Superior,f=60
  word=dysset,f=61
  word=etterfølge,f=61
  word=ordboken,f=61
@@ -27024,7 +26833,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=levemåte,f=61
  word=auraen,f=61
  word=murmansk,f=61
- word=Murmansk,f=60
  word=ugudelige,f=61
  word=utvid,f=61
  word=hoppeslott,f=61
@@ -27226,7 +27034,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=vulkansk,f=61
  word=venterom,f=61
  word=vang,f=61
- word=Vang,f=60
  word=cubanere,f=61
  word=framskynde,f=61
  word=stetoskopet,f=61
@@ -28150,7 +27957,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=bankingen,f=60
  word=krokete,f=60
  word=tonga,f=60
- word=Tonga,f=59
  word=fattigfolk,f=60
  word=kokong,f=60
  word=holdeplass,f=60
@@ -28587,7 +28393,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=rosenkål,f=59
  word=forløpet,f=59
  word=renault,f=59
- word=Renault,f=58
  word=dimittert,f=59
  word=draper,f=59
  word=gg,f=59
@@ -28856,10 +28661,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=overvåkingskamera,f=59
  word=kunstskolen,f=59
  word=saab,f=59
- word=Saab,f=58
  word=bysten,f=59
  word=røra,f=59
- word=Røra,f=58
  word=kugalskap,f=59
  word=kunsthistorie,f=59
  word=donoren,f=59
@@ -29966,7 +29769,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=språkene,f=58
  word=oppsett,f=58
  word=sydpolen,f=58
- word=Sydpolen,f=57
  word=løkringer,f=58
  word=arrestasjonene,f=58
  word=genmodifisert,f=58
@@ -30020,8 +29822,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=hors,f=58
  word=flod,f=58
  word=brannstigen,f=58
- word=aker,f=58
- word=Aker,f=57
+ word=Aker,f=58
+ word=aker,f=57
  word=harve,f=58
  word=tjuver,f=58
  word=maskinpistoler,f=58
@@ -30053,7 +29855,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=universitets,f=58
  word=kontorarbeid,f=58
  word=stokke,f=58
- word=Stokke,f=57
  word=antakelsen,f=58
  word=finlandshette,f=58
  word=storken,f=58
@@ -30315,7 +30116,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=erfarer,f=57
  word=arkitekturen,f=57
  word=stortinget,f=57
- word=Stortinget,f=56
  word=morsmelkerstatning,f=57
  word=opptrapping,f=57
  word=iakttok,f=57
@@ -30470,7 +30270,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=detektivarbeid,f=57
  word=trace,f=57
  word=borre,f=57
- word=Borre,f=56
  word=mekker,f=57
  word=disiplinerte,f=57
  word=skravlet,f=57
@@ -30744,8 +30543,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=venstrehånden,f=57
  word=forgylte,f=57
  word=finpusse,f=56
- word=arild,f=56
- word=Arild,f=55
+ word=Arild,f=56
+ word=arild,f=55
  word=fotballbane,f=56
  word=knipset,f=56
  word=sytingen,f=56
@@ -30996,7 +30795,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=hinds,f=56
  word=meglere,f=56
  word=curie,f=56
- word=Curie,f=55
  word=helspenn,f=56
  word=puh,f=56
  word=funklende,f=56
@@ -31005,7 +30803,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=snikmord,f=56
  word=dyrelivet,f=56
  word=isla,f=56
- word=Isla,f=55
  word=tiltakene,f=56
  word=dameklær,f=56
  word=kjempemoro,f=56
@@ -31122,7 +30919,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=feilfrie,f=56
  word=rorer,f=56
  word=ila,f=56
- word=Ila,f=55
  word=sentrer,f=56
  word=smultringen,f=56
  word=utilfredsstillende,f=56
@@ -31261,7 +31057,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=sniken,f=56
  word=utkant,f=56
  word=fiat,f=56
- word=Fiat,f=55
  word=nøkkelringen,f=56
  word=kalesjen,f=56
  word=diktat,f=56
@@ -31602,7 +31397,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=lobbyister,f=56
  word=navigerer,f=56
  word=lier,f=56
- word=Lier,f=55
  word=epsilon,f=56
  word=graderte,f=56
  word=koraller,f=56
@@ -32123,7 +31917,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=ekspansjon,f=56
  word=sørvestre,f=56
  word=madeira,f=56
- word=Madeira,f=55
  word=proteinet,f=56
  word=forsterk,f=56
  word=oversetteren,f=56
@@ -32169,7 +31962,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=sodavann,f=55
  word=grusomheten,f=55
  word=tofte,f=55
- word=Tofte,f=54
  word=tilpasses,f=55
  word=kvisten,f=55
  word=åkrer,f=55
@@ -32298,7 +32090,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=sørøstlige,f=55
  word=ildstedet,f=55
  word=ag,f=55
- word=Ag,f=54
  word=skuet,f=55
  word=begynnelser,f=55
  word=slaktehuset,f=55
@@ -32370,7 +32161,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=romfart,f=55
  word=resonans,f=55
  word=moa,f=55
- word=Moa,f=54
  word=herrenes,f=55
  word=skreiv,f=55
  word=debutant,f=55
@@ -32614,7 +32404,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=fiket,f=55
  word=katatonisk,f=55
  word=pers,f=55
- word=Pers,f=54
  word=takst,f=55
  word=krigsherrene,f=55
  word=tollerne,f=55
@@ -33153,7 +32942,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=polise,f=54
  word=sovetablett,f=54
  word=gisle,f=54
- word=Gisle,f=53
  word=handlingens,f=54
  word=eikenøtter,f=54
  word=tankekraft,f=54
@@ -33274,7 +33062,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=koalisjonen,f=54
  word=opprydning,f=54
  word=grue,f=54
- word=Grue,f=53
  word=fingra,f=54
  word=strupehodet,f=54
  word=flakse,f=54
@@ -33349,7 +33136,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=placebo,f=54
  word=lynsjing,f=54
  word=mazda,f=54
- word=Mazda,f=53
  word=velstelt,f=54
  word=venstrearmen,f=54
  word=tidsrammen,f=54
@@ -33820,7 +33606,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=vaksinere,f=53
  word=gullhår,f=53
  word=sundt,f=53
- word=Sundt,f=52
  word=krigs,f=53
  word=grinda,f=53
  word=tjuveri,f=53
@@ -34710,7 +34495,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=romeren,f=53
  word=smatt,f=53
  word=lakes,f=53
- word=Lakes,f=52
  word=motes,f=53
  word=skriblerier,f=53
  word=landlige,f=53
@@ -34805,7 +34589,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=kulehullene,f=53
  word=antropolog,f=53
  word=loppa,f=53
- word=Loppa,f=52
  word=krasjen,f=53
  word=vannledning,f=53
  word=fallskjermjeger,f=53
@@ -34893,7 +34676,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=friidrett,f=53
  word=sprengtes,f=53
  word=nissan,f=53
- word=Nissan,f=52
  word=prege,f=53
  word=inngås,f=53
  word=emiren,f=53
@@ -35868,7 +35650,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=hushjelper,f=52
  word=slampen,f=52
  word=tiller,f=52
- word=Tiller,f=51
  word=kjøkkentjeneste,f=52
  word=opphavsretten,f=52
  word=frykteligste,f=52
@@ -35900,8 +35681,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=innstilte,f=52
  word=monogram,f=52
  word=rettshjelp,f=52
- word=kanariøyene,f=52
- word=Kanariøyene,f=51
+ word=Kanariøyene,f=52
+ word=kanariøyene,f=51
  word=tømming,f=52
  word=lineær,f=52
  word=stupid,f=52
@@ -36080,7 +35861,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=omsatt,f=52
  word=utfordres,f=52
  word=sørpolen,f=52
- word=Sørpolen,f=51
  word=bedømmes,f=52
  word=sanitetsmann,f=52
  word=svulmende,f=52
@@ -36525,7 +36305,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Anita,f=80
  word=Arvid,f=80
  word=Atle,f=80
- word=Aurskog,f=80
  word=Bagdad,f=80
  word=Bahia,f=80
  word=Baltimore,f=80
@@ -36589,7 +36368,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Santos,f=80
  word=Sara,f=80
  word=Saturn,f=80
- word=Saudi,f=80
  word=Scandinavian,f=80
  word=Seattle,f=80
  word=Senja,f=80
@@ -36620,10 +36398,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Andøya,f=74
  word=Anfield,f=74
  word=Bachs,f=74
- word=Bengal,f=74
  word=Bente,f=74
  word=Bergensbanen,f=74
- word=Bjørnar,f=74
  word=Bjørvika,f=74
  word=Blindern,f=74
  word=Børge,f=74
@@ -36646,7 +36422,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Hamarøy,f=74
  word=Helland,f=74
  word=Hetland,f=74
- word=Høland,f=74
  word=Jacksons,f=74
  word=Jordal,f=74
  word=Karlsson,f=74
@@ -36682,7 +36457,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Sørlandsbanen,f=74
  word=Verdal,f=74
  word=Viborg,f=74
- word=Vichy,f=74
  word=Wold,f=74
  word=Ådal,f=74
  word=Årdal,f=74
@@ -36887,7 +36661,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Mongolia,f=72
  word=Montenegro,f=72
  word=Moore,f=72
- word=Moritz,f=72
  word=Muhammed,f=72
  word=Munch,f=72
  word=Müller,f=72
@@ -36904,12 +36677,14 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Notodden,f=72
  word=Nürnberg,f=72
  word=Odin,f=72
+ word=Office,f=72
  word=Oklahoma,f=72
  word=Orknøyene,f=72
  word=Oskar,f=72
  word=Oslofjorden,f=72
  word=Oslos,f=72
  word=Palestina,f=72
+ word=Pan,f=72
  word=Paulus,f=72
  word=Persia,f=72
  word=Peru,f=72
@@ -36928,6 +36703,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Rikard,f=72
  word=Roald,f=72
  word=Roberts,f=72
+ word=Robin,f=72
  word=Romeo,f=72
  word=Ronald,f=72
  word=Roosevelt,f=72
@@ -36935,7 +36711,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Sande,f=72
  word=Santiago,f=72
  word=Sarah,f=72
- word=Schleswig,f=72
  word=Sebastian,f=72
  word=Senterpartiet,f=72
  word=Shakespeare,f=72
@@ -37012,7 +36787,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Egypts,f=68
  word=Fauske,f=68
  word=Fossum,f=68
- word=Fron,f=68
  word=Giske,f=68
  word=Götalands,f=68
  word=Hege,f=68
@@ -37055,7 +36829,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Århus,f=68
  word=Aamodt,f=66
  word=Andesfjellene,f=66
- word=Austrått,f=66
  word=Breim,f=66
  word=Eidskog,f=66
  word=Evenes,f=66
@@ -37065,28 +36838,20 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Gjøvikbanen,f=66
  word=Hamsuns,f=66
  word=Jølster,f=66
- word=Karlstad,f=66
  word=Lausanne,f=66
  word=Liverpools,f=66
  word=Luleå,f=66
  word=Luxemburg,f=66
- word=Meyers,f=66
- word=Myrdal,f=66
  word=Olavsson,f=66
- word=Powers,f=66
- word=Rolfsen,f=66
  word=Sinatra,f=66
  word=Sirdal,f=66
- word=Skjervøy,f=66
  word=Stovner,f=66
  word=Uralfjellene,f=66
- word=Zeitung,f=66
  word=Åfjord,f=66
  word=Ada,f=65
  word=Amund,f=65
  word=Andorra,f=65
  word=Argos,f=65
- word=Armand,f=65
  word=Auckland,f=65
  word=Aukrust,f=65
  word=Austevoll,f=65
@@ -37109,7 +36874,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Buckingham,f=65
  word=Bygdøy,f=65
  word=Bærums,f=65
- word=Calais,f=65
  word=Cannes,f=65
  word=Claudia,f=65
  word=Coventry,f=65
@@ -37145,10 +36909,8 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Groruddalen,f=65
  word=Göran,f=65
  word=Habsburg,f=65
- word=Hahn,f=65
  word=Harlem,f=65
  word=Hedvig,f=65
- word=Hilton,f=65
  word=Hol,f=65
  word=Holberg,f=65
  word=Hovin,f=65
@@ -37195,7 +36957,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Nordhordland,f=65
  word=Nordmarka,f=65
  word=Oakland,f=65
- word=Odal,f=65
  word=Olivier,f=65
  word=Osen,f=65
  word=Perth,f=65
@@ -37216,7 +36977,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Sandnessjøen,f=65
  word=Sandvik,f=65
  word=Sandviken,f=65
- word=Selmer,f=65
  word=Severin,f=65
  word=Sigdal,f=65
  word=Silje,f=65
@@ -37225,7 +36985,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Solli,f=65
  word=Solum,f=65
  word=Spartacus,f=65
- word=Stasi,f=65
  word=Stryn,f=65
  word=Susanne,f=65
  word=Svend,f=65
@@ -37237,7 +36996,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Tomas,f=65
  word=Torgersen,f=65
  word=Transvaal,f=65
- word=Trondheims,f=65
  word=Trondheimsfjorden,f=65
  word=Turkmenistan,f=65
  word=Tyrifjorden,f=65
@@ -37247,7 +37005,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Versaillestraktaten,f=65
  word=Vigeland,f=65
  word=Vikersund,f=65
- word=Vikna,f=65
  word=Vladivostok,f=65
  word=Voltaire,f=65
  word=Vågå,f=65
@@ -37279,9 +37036,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Aslak,f=62
  word=Assyria,f=62
  word=Athens,f=62
- word=Atlanteren,f=62
  word=Audun,f=62
- word=Aurdal,f=62
  word=Aviv,f=62
  word=Bangkok,f=62
  word=Bangladesh,f=62
@@ -37299,7 +37054,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Bretagne,f=62
  word=Brevik,f=62
  word=Britt,f=62
- word=Bundesliga,f=62
  word=Bureau,f=62
  word=Bysants,f=62
  word=Bård,f=62
@@ -37325,7 +37079,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Egon,f=62
  word=Einstein,f=62
  word=Endresen,f=62
- word=Erichsen,f=62
  word=Ericsson,f=62
  word=Eriksson,f=62
  word=Erlend,f=62
@@ -37389,7 +37142,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Kjersti,f=62
  word=Kolbotn,f=62
  word=Kolstad,f=62
- word=Koreas,f=62
  word=Kristensen,f=62
  word=Krohn,f=62
  word=Kvam,f=62
@@ -37402,9 +37154,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Lesja,f=62
  word=Lilleasia,f=62
  word=Lindesnes,f=62
- word=Loire,f=62
  word=Longyearbyen,f=62
- word=Lorentz,f=62
  word=Lorentzen,f=62
  word=Ludvigsen,f=62
  word=Luster,f=62
@@ -37537,7 +37287,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Øivind,f=62
  word=Ørland,f=62
  word=Øygarden,f=62
- word=Bayreuth,f=61
  word=Borneo,f=61
  word=Frogn,f=61
  word=Namdalen,f=61
@@ -37561,7 +37310,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Richter,f=60
  word=Rypdal,f=60
  word=Springsteen,f=60
- word=Stenberg,f=60
  word=Svolvær,f=60
  word=Syvertsen,f=60
  word=Sørum,f=60
@@ -37715,7 +37463,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Tynset,f=59
  word=Ullevål,f=59
  word=Utah,f=59
- word=Varanger,f=59
  word=Vidkun,f=59
  word=Vietnamkrigen,f=59
  word=Vogt,f=59
@@ -37728,7 +37475,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Winston,f=59
  word=Yorks,f=59
  word=Alberta,f=57
- word=Allah,f=57
  word=Alsace,f=57
  word=Alvdal,f=57
  word=Arkhangelsk,f=57
@@ -37742,14 +37488,10 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Bjerkreim,f=57
  word=Blekinge,f=57
  word=Bornholm,f=57
- word=Borten,f=57
  word=Bringsværd,f=57
  word=Bronx,f=57
  word=Brønnøysund,f=57
- word=Bøe,f=57
- word=Caledonia,f=57
  word=Clifford,f=57
- word=Coca,f=57
  word=Dombås,f=57
  word=Dubai,f=57
  word=Dylans,f=57
@@ -37759,27 +37501,22 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Ellingsen,f=57
  word=Essen,f=57
  word=Everest,f=57
- word=Falck,f=57
  word=Falklandsøyene,f=57
  word=Falun,f=57
  word=Felipe,f=57
  word=Fosse,f=57
  word=Frederiksberg,f=57
  word=Freud,f=57
- word=Frigg,f=57
  word=Frosta,f=57
  word=Fyn,f=57
  word=Fyresdal,f=57
  word=Gaular,f=57
- word=Geiranger,f=57
  word=Gent,f=57
  word=Gorbatsjov,f=57
  word=Grane,f=57
  word=Grefsen,f=57
- word=Göteborgs,f=57
  word=Haaland,f=57
  word=Hades,f=57
- word=Hansens,f=57
  word=Haralds,f=57
  word=Hardråde,f=57
  word=Hartvig,f=57
@@ -37790,11 +37527,9 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Hovden,f=57
  word=Hviterussland,f=57
  word=Irans,f=57
- word=Irgens,f=57
  word=Irskesjøen,f=57
  word=Jaffa,f=57
  word=Jagger,f=57
- word=Janson,f=57
  word=Johannesen,f=57
  word=Karelen,f=57
  word=Karpatene,f=57
@@ -37809,7 +37544,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Kyrkjebø,f=57
  word=Levin,f=57
  word=Lilly,f=57
- word=Linz,f=57
  word=Lions,f=57
  word=Lyngen,f=57
  word=Lysaker,f=57
@@ -37820,7 +37554,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Mannheim,f=57
  word=Mauritius,f=57
  word=Memphis,f=57
- word=Milorg,f=57
  word=Minerva,f=57
  word=Mowinckel,f=57
  word=Mumbai,f=57
@@ -37828,27 +37561,19 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Nansens,f=57
  word=Nicaragua,f=57
  word=Niedersachsen,f=57
- word=Nietzsche,f=57
  word=Nore,f=57
  word=Norskehavet,f=57
- word=Nygård,f=57
  word=Oman,f=57
  word=Omar,f=57
- word=Onstad,f=57
  word=Opel,f=57
- word=Osaka,f=57
  word=Oseania,f=57
  word=Ottawa,f=57
- word=Ottesen,f=57
  word=Polynesia,f=57
  word=Porsanger,f=57
  word=Pyongyang,f=57
  word=Pytagoras,f=57
  word=Rakkestad,f=57
- word=Rena,f=57
  word=Rhode,f=57
- word=Rhodesia,f=57
- word=Rhône,f=57
  word=Riise,f=57
  word=Riksteatret,f=57
  word=Ringebu,f=57
@@ -37865,7 +37590,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Sigurdsson,f=57
  word=Simen,f=57
  word=Snåsa,f=57
- word=Sotra,f=57
  word=Stavern,f=57
  word=Stiklestad,f=57
  word=Studentersamfundet,f=57
@@ -37875,19 +37599,16 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Taipei,f=57
  word=Tarjei,f=57
  word=Tasmania,f=57
- word=Tenerife,f=57
  word=Thaulow,f=57
  word=Tingvoll,f=57
  word=Tobago,f=57
  word=Tolga,f=57
  word=Transilvania,f=57
- word=Treholt,f=57
  word=Tripoli,f=57
  word=Tveit,f=57
  word=Ullmann,f=57
  word=Uniteds,f=57
  word=Uppland,f=57
- word=Ural,f=57
  word=Vaksdal,f=57
  word=Verdun,f=57
  word=Vermont,f=57
@@ -37930,7 +37651,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Trinidad,f=49
  word=Truls,f=49
  word=Tsjad,f=49
- word=Unni,f=49
  word=Vestindia,f=49
  word=Ørsta,f=49
  word=Abdul,f=48
@@ -37960,7 +37680,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Fornebu,f=48
  word=Gaia,f=48
  word=Grini,f=48
- word=Grøndahl,f=48
  word=Guinness,f=48
  word=Gulbrandsen,f=48
  word=Gutenberg,f=48
@@ -37976,7 +37695,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Karoline,f=48
  word=Kingston,f=48
  word=Kuwait,f=48
- word=Laurent,f=48
  word=Lindgren,f=48
  word=Louvre,f=48
  word=Lydia,f=48
@@ -37986,9 +37704,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Marienlyst,f=48
  word=Michelle,f=48
  word=Middlesbrough,f=48
- word=Mont,f=48
  word=Märtha,f=48
- word=Nilssen,f=48
  word=Nittedal,f=48
  word=Nydalen,f=48
  word=Olsson,f=48
@@ -38002,7 +37718,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Qatar,f=48
  word=Quebec,f=48
  word=Quislings,f=48
- word=Rolv,f=48
  word=Saba,f=48
  word=Samos,f=48
  word=Sapporo,f=48

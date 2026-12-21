@@ -1521,7 +1521,6 @@ word=colore,f=124
 word=basso,f=124
 word=uso,f=124
 word=don,f=124
-word=Don,f=123
 word=anzi,f=124
 word=storie,f=124
 word=digli,f=124
@@ -1814,7 +1813,6 @@ word=preoccupi,f=121
 word=mentendo,f=121
 word=ubriaco,f=121
 word=angelo,f=121
-word=Angelo,f=120
 word=tradurre,f=121
 word=luci,f=121
 word=popolo,f=121
@@ -1909,8 +1907,8 @@ word=metta,f=120
 word=fece,f=120
 word=ascoltate,f=120
 word=distanza,f=120
-word=alice,f=120
-word=Alice,f=119
+word=Alice,f=120
+word=alice,f=119
 word=maledetto,f=120
 word=chiamarmi,f=120
 word=magnifico,f=120
@@ -2706,7 +2704,6 @@ word=dicessi,f=115
 word=conosceva,f=115
 word=sufficiente,f=115
 word=oscar,f=115
-word=Oscar,f=114
 word=farete,f=114
 word=calci,f=114
 word=egli,f=114
@@ -5006,7 +5003,6 @@ word=scienziato,f=103
 word=finiscono,f=103
 word=vaso,f=103
 word=cesare,f=103
-word=Cesare,f=102
 word=fagioli,f=103
 word=azzardo,f=103
 word=articoli,f=103
@@ -5418,7 +5414,6 @@ word=quadri,f=101
 word=codici,f=101
 word=muoverci,f=101
 word=satana,f=101
-word=Satana,f=100
 word=cercata,f=101
 word=esagerando,f=101
 word=nessun',f=101
@@ -5540,8 +5535,8 @@ word=rischiato,f=101
 word=solitudine,f=101
 word=mento,f=101
 word=istruzione,f=101
-word=paolo,f=101
-word=Paolo,f=100
+word=Paolo,f=101
+word=paolo,f=100
 word=avvelenato,f=101
 word=gentilmente,f=101
 word=successivo,f=101
@@ -6468,7 +6463,6 @@ word=lite,f=98
 word=furba,f=98
 word=ometto,f=98
 word=svizzera,f=98
-word=Svizzera,f=97
 word=riuniti,f=98
 word=muso,f=98
 word=approvato,f=98
@@ -6529,8 +6523,8 @@ word=sasso,f=98
 word=iscritto,f=98
 word=sottomarino,f=98
 word=umile,f=98
-word=cuba,f=98
-word=Cuba,f=97
+word=Cuba,f=98
+word=cuba,f=97
 word=vescovo,f=98
 word=stufato,f=98
 word=disperatamente,f=98
@@ -6635,8 +6629,8 @@ word=paranoico,f=97
 word=completato,f=97
 word=vomitato,f=97
 word=sorso,f=97
-word=simone,f=97
-word=Simone,f=96
+word=Simone,f=97
+word=simone,f=96
 word=frontiera,f=97
 word=defunto,f=97
 word=profitti,f=97
@@ -7542,7 +7536,6 @@ word=uragano,f=94
 word=dirvelo,f=94
 word=rovescia,f=94
 word=sonia,f=94
-word=Sonia,f=93
 word=temporanea,f=94
 word=sacrificare,f=94
 word=industriale,f=94
@@ -8533,7 +8526,6 @@ word=sbrighiamoci,f=90
 word=scendiamo,f=90
 word=annunciato,f=90
 word=venere,f=90
-word=Venere,f=89
 word=nasconderlo,f=90
 word=mozione,f=90
 word=eco,f=90
@@ -8638,8 +8630,8 @@ word=sottoterra,f=90
 word=macello,f=90
 word=rispondono,f=90
 word=trasmesso,f=90
-word=giacomo,f=90
-word=Giacomo,f=89
+word=Giacomo,f=90
+word=giacomo,f=89
 word=urina,f=90
 word=piacermi,f=90
 word=indicato,f=90
@@ -8809,7 +8801,6 @@ word=liquore,f=89
 word=esausta,f=89
 word=regime,f=89
 word=giuda,f=89
-word=Giuda,f=88
 word=aiuteremo,f=89
 word=umiliazione,f=89
 word=cartelli,f=89
@@ -8852,8 +8843,8 @@ word=efficiente,f=89
 word=separare,f=89
 word=indovinato,f=89
 word=limonata,f=89
-word=pamela,f=89
-word=Pamela,f=88
+word=Pamela,f=89
+word=pamela,f=88
 word=sbornia,f=89
 word=modificare,f=89
 word=arrenderti,f=89
@@ -9274,8 +9265,8 @@ word=atomica,f=88
 word=lasciarsi,f=88
 word=sfuggita,f=88
 word=lavoreremo,f=88
-word=napoleone,f=88
-word=Napoleone,f=87
+word=Napoleone,f=88
+word=napoleone,f=87
 word=guidatore,f=88
 word=condannati,f=88
 word=figure,f=88
@@ -9907,8 +9898,8 @@ word=negarlo,f=86
 word=solida,f=86
 word=sintomo,f=86
 word=brivido,f=86
-word=orlando,f=86
-word=Orlando,f=85
+word=Orlando,f=86
+word=orlando,f=85
 word=satelliti,f=86
 word=ambizioso,f=86
 word=sudare,f=86
@@ -10156,7 +10147,6 @@ word=difensiva,f=85
 word=trovarono,f=85
 word=distratta,f=85
 word=lucifero,f=85
-word=Lucifero,f=84
 word=mirtilli,f=85
 word=minacciare,f=85
 word=favole,f=85
@@ -10747,7 +10737,6 @@ word=sguardi,f=83
 word=evaso,f=83
 word=giace,f=83
 word=argentina,f=83
-word=Argentina,f=82
 word=agguato,f=83
 word=governante,f=83
 word=indipendentemente,f=83
@@ -10764,7 +10753,6 @@ word=esclusivo,f=83
 word=stamane,f=83
 word=muffa,f=83
 word=margherita,f=83
-word=Margherita,f=82
 word=freddi,f=83
 word=monaci,f=83
 word=allontanarti,f=83
@@ -11633,8 +11621,8 @@ word=conflitti,f=80
 word=bruto,f=80
 word=beccano,f=80
 word=noiose,f=80
-word=gianni,f=80
-word=Gianni,f=79
+word=Gianni,f=80
+word=gianni,f=79
 word=ridete,f=80
 word=potuti,f=80
 word=squallido,f=80
@@ -11947,8 +11935,8 @@ word=venditori,f=79
 word=titolare,f=79
 word=sugo,f=79
 word=chiuderla,f=79
-word=cecilia,f=79
-word=Cecilia,f=78
+word=Cecilia,f=79
+word=cecilia,f=78
 word=affascinanti,f=79
 word=trasmette,f=79
 word=datore,f=79
@@ -13124,7 +13112,6 @@ word=ricreare,f=76
 word=gestita,f=76
 word=ubriacato,f=76
 word=moira,f=76
-word=Moira,f=75
 word=oceani,f=76
 word=farmacista,f=76
 word=baccano,f=76
@@ -13298,7 +13285,6 @@ word=mostriamo,f=76
 word=vigore,f=76
 word=idiozie,f=76
 word=acri,f=75
-word=Acri,f=74
 word=pone,f=75
 word=giacche,f=75
 word=cape,f=75
@@ -13722,8 +13708,8 @@ word=ventimila,f=74
 word=esisto,f=74
 word=invadere,f=74
 word=conobbi,f=74
-word=ercole,f=74
-word=Ercole,f=73
+word=Ercole,f=74
+word=ercole,f=73
 word=puntati,f=74
 word=decima,f=74
 word=pretendo,f=74
@@ -14112,7 +14098,6 @@ word=distrugga,f=73
 word=misera,f=73
 word=estenuante,f=73
 word=casanova,f=73
-word=Casanova,f=72
 word=solennemente,f=73
 word=cancellate,f=73
 word=pastiglie,f=73
@@ -14490,7 +14475,6 @@ word=acquisire,f=72
 word=fidanzate,f=72
 word=inspira,f=72
 word=pascal,f=72
-word=Pascal,f=71
 word=cubano,f=72
 word=venivamo,f=72
 word=coreana,f=72
@@ -14576,7 +14560,6 @@ word=zoccoli,f=71
 word=deviato,f=71
 word=telefonino,f=71
 word=armando,f=71
-word=Armando,f=70
 word=spiegati,f=71
 word=primitivo,f=71
 word=ceretta,f=71
@@ -14675,7 +14658,6 @@ word=ritornano,f=71
 word=divideremo,f=71
 word=alziamo,f=71
 word=saturno,f=71
-word=Saturno,f=70
 word=comunismo,f=71
 word=difettoso,f=71
 word=distruggeremo,f=71
@@ -15706,8 +15688,8 @@ word=barboni,f=68
 word=sconvolti,f=68
 word=estreme,f=68
 word=spiacenti,f=68
-word=carmine,f=68
-word=Carmine,f=67
+word=Carmine,f=68
+word=carmine,f=67
 word=contaminazione,f=68
 word=salpare,f=68
 word=banner,f=68
@@ -15811,7 +15793,6 @@ word=lasso,f=68
 word=alcolico,f=68
 word=energetico,f=68
 word=augusto,f=68
-word=Augusto,f=67
 word=temperamento,f=68
 word=brama,f=68
 word=faccina,f=68
@@ -16164,7 +16145,6 @@ word=sentimentali,f=67
 word=maniaca,f=67
 word=magnifiche,f=67
 word=bermuda,f=67
-word=Bermuda,f=66
 word=negoziati,f=67
 word=disoccupati,f=67
 word=bevevo,f=67
@@ -17144,7 +17124,6 @@ word=misteriosamente,f=64
 word=toga,f=64
 word=semplicissimo,f=64
 word=audi,f=64
-word=Audi,f=63
 word=averglielo,f=64
 word=viti,f=64
 word=storielle,f=64
@@ -18346,7 +18325,6 @@ word=consegniamo,f=61
 word=scoprilo,f=61
 word=realizzata,f=61
 word=cassio,f=61
-word=Cassio,f=60
 word=ambiguo,f=61
 word=virgolette,f=61
 word=contavo,f=61
@@ -18899,8 +18877,8 @@ word=applicato,f=59
 word=comprarci,f=59
 word=bambinone,f=59
 word=ingoia,f=59
-word=libano,f=59
-word=Libano,f=58
+word=Libano,f=59
+word=libano,f=58
 word=votiamo,f=59
 word=usavamo,f=59
 word=scagnozzo,f=59
@@ -19000,7 +18978,6 @@ word=domandare,f=59
 word=guardandomi,f=59
 word=spoglie,f=59
 word=candido,f=59
-word=Candido,f=58
 word=provocata,f=59
 word=cristianesimo,f=59
 word=sgarbato,f=59
@@ -19483,7 +19460,6 @@ word=impedirà,f=58
 word=espandendo,f=58
 word=cavità,f=58
 word=omero,f=58
-word=Omero,f=57
 word=marciapiedi,f=58
 word=incolpi,f=58
 word=favoreggiamento,f=58
@@ -20155,7 +20131,6 @@ word=pagarli,f=56
 word=necrologio,f=56
 word=rifaccio,f=56
 word=augusta,f=56
-word=Augusta,f=55
 word=manganello,f=56
 word=stuprare,f=56
 word=isterico,f=56
@@ -20284,7 +20259,6 @@ word=ottocento,f=56
 word=calzamaglia,f=56
 word=paletti,f=56
 word=sansone,f=56
-word=Sansone,f=55
 word=degenerato,f=56
 word=stime,f=56
 word=bufala,f=56
@@ -21306,7 +21280,6 @@ word=imprecare,f=53
 word=violentare,f=53
 word=toglimelo,f=53
 word=giordano,f=53
-word=Giordano,f=52
 word=singole,f=53
 word=pupe,f=53
 word=carovana,f=53
@@ -21754,7 +21727,6 @@ word=fibbia,f=52
 word=richiederebbe,f=52
 word=asparagi,f=52
 word=plutone,f=52
-word=Plutone,f=51
 word=ghiacciaio,f=52
 word=attuare,f=52
 word=patogeno,f=52
@@ -22555,7 +22527,6 @@ word=boccale,f=50
 word=vedertela,f=50
 word=sfoghi,f=50
 word=galileo,f=50
-word=Galileo,f=49
 word=reca,f=50
 word=gallese,f=50
 word=insalate,f=50
@@ -22651,7 +22622,6 @@ word=lucertole,f=50
 word=carrelli,f=50
 word=figliol,f=50
 word=albino,f=50
-word=Albino,f=49
 word=acrobazie,f=50
 word=office,f=50
 word=sperate,f=50
@@ -23717,7 +23687,6 @@ word=suture,f=48
 word=moschetto,f=48
 word=frequentavamo,f=48
 word=toscana,f=48
-word=Toscana,f=47
 word=ambiziosi,f=48
 word=armature,f=48
 word=riconoscerebbe,f=48
@@ -23794,8 +23763,8 @@ word=sessant',f=47
 word=metastasi,f=47
 word=succhiamelo,f=47
 word=leggesse,f=47
-word=nietzsche,f=47
-word=Nietzsche,f=46
+word=Nietzsche,f=47
+word=nietzsche,f=46
 word=maltrattata,f=47
 word=duecentomila,f=47
 word=mettemmo,f=47
@@ -24877,8 +24846,8 @@ word=disegnati,f=45
 word=rispettivi,f=45
 word=risolvete,f=45
 word=cadenti,f=45
-word=sparta,f=45
-word=Sparta,f=44
+word=Sparta,f=45
+word=sparta,f=44
 word=pezzenti,f=45
 word=riconoscerla,f=45
 word=tifare,f=45
@@ -26037,7 +26006,6 @@ word=ridurti,f=42
 word=superfici,f=42
 word=spasmo,f=42
 word=agata,f=42
-word=Agata,f=41
 word=quantitativo,f=42
 word=ambrosia,f=42
 word=mixer,f=42
@@ -27083,7 +27051,6 @@ word=approssimativo,f=40
 word=riprovato,f=40
 word=indispensabili,f=40
 word=giuliana,f=40
-word=Giuliana,f=39
 word=vietate,f=40
 word=credette,f=40
 word=appendi,f=40
@@ -27676,7 +27643,6 @@ word=rotante,f=38
 word=coprirà,f=38
 word=nuoti,f=38
 word=leopardi,f=38
-word=Leopardi,f=37
 word=improbabili,f=38
 word=amministratrice,f=38
 word=sfruttarla,f=38
@@ -28483,8 +28449,8 @@ word=malo,f=35
 word=stimolato,f=35
 word=vernici,f=35
 word=abbandoneremo,f=35
-word=minerva,f=35
-word=Minerva,f=34
+word=Minerva,f=35
+word=minerva,f=34
 word=preistorico,f=35
 word=forniremo,f=35
 word=remote,f=35
@@ -29304,7 +29270,6 @@ word=antiquario,f=33
 word=inceppato,f=33
 word=zag,f=33
 word=ganimede,f=33
-word=Ganimede,f=32
 word=tardato,f=33
 word=rafforzato,f=33
 word=controllavano,f=33
@@ -29719,7 +29684,6 @@ word=rimetterli,f=32
 word=mangiasse,f=32
 word=rettale,f=32
 word=cicerone,f=32
-word=Cicerone,f=31
 word=referenza,f=32
 word=organizzarsi,f=32
 word=intravedere,f=32
@@ -29813,7 +29777,6 @@ word=lampeggia,f=32
 word=rivederli,f=32
 word=globali,f=32
 word=alessia,f=32
-word=Alessia,f=31
 word=sfiora,f=32
 word=terminati,f=32
 word=fumavo,f=32
@@ -30622,7 +30585,6 @@ word=appartenete,f=29
 word=dive,f=29
 word=cutaneo,f=29
 word=pegaso,f=29
-word=Pegaso,f=28
 word=strutturali,f=29
 word=stampella,f=29
 word=scenografie,f=29
@@ -31466,7 +31428,6 @@ word=nuovissima,f=26
 word=navighiamo,f=26
 word=cauzioni,f=26
 word=egeo,f=26
-word=Egeo,f=25
 word=fragore,f=26
 word=enfisema,f=26
 word=spuntoni,f=26
@@ -33299,8 +33260,8 @@ word=boccioli,f=26
 word=illesa,f=26
 word=accorda,f=26
 word=musichetta,f=26
-word=lecco,f=26
-word=Lecco,f=25
+word=Lecco,f=26
+word=lecco,f=25
 word=accompagnala,f=26
 word=lagne,f=26
 word=pullover,f=26
@@ -34323,7 +34284,6 @@ word=assolvo,f=26
 word=trattandosi,f=26
 word=adorerete,f=26
 word=eugenia,f=26
-word=Eugenia,f=25
 word=abrasione,f=26
 word=daremmo,f=26
 word=strapparle,f=26
@@ -35555,7 +35515,6 @@ word=egoisticamente,f=20
 word=catturarmi,f=20
 word=condurrai,f=20
 word=emiliano,f=20
-word=Emiliano,f=19
 word=intrufolarci,f=20
 word=girovita,f=20
 word=appaio,f=20
@@ -35683,8 +35642,8 @@ word=gruzzoletto,f=19
 word=paradisiaco,f=19
 word=addolorati,f=19
 word=allineatevi,f=19
-word=mauro,f=19
-word=Mauro,f=18
+word=Mauro,f=19
+word=mauro,f=18
 word=risultate,f=19
 word=palpabile,f=19
 word=fotterci,f=19
@@ -37540,7 +37499,6 @@ word=Siria,f=61
 word=Treviso,f=61
 word=Venezuela,f=61
 word=Vito,f=61
-word=Ancona,f=60
 word=Fernando,f=60
 word=Manuel,f=60
 word=Ruggero,f=60
@@ -37577,6 +37535,7 @@ word=Mercedes,f=58
 word=Monza,f=58
 word=Taranto,f=58
 word=Abruzzo,f=57
+word=Claudia,f=57
 word=Hong,f=57
 word=Assia,f=56
 word=Jessica,f=56
@@ -37786,6 +37745,7 @@ word=Pippo,f=48
 word=Pirandello,f=48
 word=Plinio,f=48
 word=Rebecca,f=48
+word=Siro,f=48
 word=Slesia,f=48
 word=Slovacchia,f=48
 word=Sri,f=48
@@ -37818,7 +37778,6 @@ word=Sudan,f=47
 word=Tina,f=47
 word=Transilvania,f=47
 word=Viareggio,f=47
-word=Mello,f=46
 word=Nevada,f=46
 word=Stoccarda,f=46
 word=Adda,f=45
@@ -38301,7 +38260,6 @@ word=Cartesio,f=31
 word=Castelfranco,f=31
 word=Civita,f=31
 word=Correggio,f=31
-word=Edipo,f=31
 word=Eulero,f=31
 word=Furio,f=31
 word=Giotto,f=31
@@ -38377,7 +38335,6 @@ word=Zola,f=30
 word=Bhutan,f=29
 word=Campobasso,f=29
 word=Giuditta,f=29
-word=Iseo,f=29
 word=Lario,f=29
 word=Lourdes,f=29
 word=Marcellino,f=29
@@ -38429,7 +38386,6 @@ word=Irina,f=27
 word=Iside,f=27
 word=Isotta,f=27
 word=Kuwait,f=27
-word=Lea,f=27
 word=Leandro,f=27
 word=Lucania,f=27
 word=Lutero,f=27
@@ -38443,15 +38399,11 @@ word=Nazareth,f=27
 word=Nicosia,f=27
 word=Ognissanti,f=27
 word=Olbia,f=27
-word=Ossola,f=27
 word=Ottawa,f=27
 word=Palau,f=27
 word=Pamplona,f=27
-word=Patton,f=27
 word=Pirro,f=27
-word=Procopio,f=27
 word=Quito,f=27
-word=Saronno,f=27
 word=Schumann,f=27
 word=Senigallia,f=27
 word=Sinai,f=27
@@ -38462,10 +38414,8 @@ word=Ubaldo,f=27
 word=Villanova,f=27
 word=Vilnius,f=27
 word=Wanda,f=27
-word=Abdul,f=26
 word=Adamello,f=26
 word=Addis,f=26
-word=Adria,f=26
 word=Agrippa,f=26
 word=Andalusia,f=26
 word=Angelina,f=26
@@ -38477,12 +38427,10 @@ word=Badoglio,f=26
 word=Bahamas,f=26
 word=Betlemme,f=26
 word=Bilbao,f=26
-word=Bissau,f=26
 word=Borboni,f=26
 word=Bramante,f=26
 word=Brecht,f=26
 word=Burgos,f=26
-word=Caltagirone,f=26
 word=Ciampi,f=26
 word=Cilento,f=26
 word=Cinisello,f=26
@@ -38490,11 +38438,9 @@ word=Cirenaica,f=26
 word=Cisgiordania,f=26
 word=Corfù,f=26
 word=Corleone,f=26
-word=Dakar,f=26
 word=Danzica,f=26
 word=Demetra,f=26
 word=Ercolano,f=26
-word=Fiumicino,f=26
 word=Gargnano,f=26
 word=Giustina,f=26
 word=Grottaferrata,f=26
@@ -38505,7 +38451,6 @@ word=Licata,f=26
 word=Magellano,f=26
 word=Manciuria,f=26
 word=Merano,f=26
-word=Mondovì,f=26
 word=Monfalcone,f=26
 word=Morgana,f=26
 word=Mugello,f=26
@@ -38516,7 +38461,6 @@ word=Pescia,f=26
 word=Posillipo,f=26
 word=Pozzuoli,f=26
 word=Quebec,f=26
-word=Quirino,f=26
 word=Rapallo,f=26
 word=Ratisbona,f=26
 word=Romualdo,f=26
@@ -38540,18 +38484,15 @@ word=Togliatti,f=26
 word=Tolstoj,f=26
 word=Valentiniano,f=26
 word=Valsugana,f=26
-word=Altamura,f=25
 word=Amiens,f=25
 word=Argentario,f=25
 word=Ariccia,f=25
 word=Azzorre,f=25
 word=Baleari,f=25
-word=Chioggia,f=25
 word=Ciccio,f=25
 word=Eliseo,f=25
 word=Giolitti,f=25
 word=Haifa,f=25
-word=Manila,f=25
 word=Marzano,f=25
 word=Montecristo,f=25
 word=Oman,f=25
@@ -38568,4 +38509,3 @@ word=Carpazi,f=24
 word=Gandolfo,f=24
 word=Scrivia,f=24
 word=Tobago,f=24
-word=Tolomei,f=24

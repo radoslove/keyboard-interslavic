@@ -55,7 +55,7 @@ DICT = ROOT / "dictionary"
 ISO3 = {"pl": "pol", "nb": "nob", "it": "ita", "cs": "ces", "sk": "slk", "sl": "slv",
         "hr": "hrv", "sr": "srp", "bs": "bos", "sv": "swe", "da": "dan", "ro": "ron",
         "fr": "fra"}
-HUNSPELL = {"nb": "sources_nb/nb_NO", "it": "sources_it/it_IT"}
+HUNSPELL = {"nb": "sources_nb/nb_NO", "it": "sources_it/it_IT", "cs": "sources_cs/cs_CZ"}
 
 REPLACE_SHARE = 0.95
 REPLACE_MIN = 20
@@ -63,6 +63,8 @@ TWIN_SHARE = 0.5
 TWIN_MIN = 5
 RESTORE_MIN = 50
 RESTORED_NAME_PENALTY = 20
+LEAD_SHARE = 0.99
+LEAD_MIN = 100
 NAME_REFS_MIN = 30
 NAME_OFFSET = 14
 # English words that hunspell knows as parts of names (`New` York, `South` Wales):
@@ -75,7 +77,7 @@ ENGLISH_PARTS = {"new", "south", "north", "east", "west", "old", "great", "unite
                  "hill", "fort", "club", "the", "of", "and", "national", "state", "states",
                  "university", "college", "school", "hall", "house", "world", "star", "wars"}
 
-TOK = re.compile(r"[.!?:\"„”“»«(]|[^\W\d_]+")
+TOK = re.compile(r"[.!?:\"„”“»«(]|[^\W\d_]+(?:-[^\W\d_]+)*")
 LINE = re.compile(r"^(\s*)word=([^,]+),f=(\d+)(.*)$")
 
 
@@ -196,7 +198,7 @@ def decide(lines, mid, caps, tot, common=lambda w: False, scale=1.0):
         m = LINE.match(l)
         if m:
             have.setdefault(m.group(2), i)
-    replace, twins = {}, {}
+    replace, twins, lead = {}, {}, {}
     for w, i in have.items():
         if w != w.lower() or cap(w) in have or cap(w) not in caps:
             continue
@@ -206,7 +208,14 @@ def decide(lines, mid, caps, tot, common=lambda w: False, scale=1.0):
         share = b / (a + b)
         if share >= REPLACE_SHARE and b >= REPLACE_MIN * scale and not common(w):
             replace[w] = (a, b)
-        elif share >= TWIN_SHARE or share >= REPLACE_SHARE:
+        elif share >= LEAD_SHARE and b >= LEAD_MIN * scale and common(w):
+            # hunspell also knows the lowercase (`peru` = to the pen, nb `odd`),
+            # but the text writes the name: capital first, lowercase one lower
+            lead[w] = (a, b)
+        elif (share >= TWIN_SHARE or share >= REPLACE_SHARE) and not common(w):
+            # an ordinary word gets no capital twin either: Wikipedia has
+            # little everyday text, so `dej`, `škoda`, `no` (cs) and `finn` (nb)
+            # read as names there. Polish decides by PoliMorf (common = never).
             twins[w] = (a, b)
     # frequency of a restored name: NAMES already in the list (capitalised, or
     # capitalised now) equally common in the corpus. Ordinary words gave
@@ -236,7 +245,7 @@ def decide(lines, mid, caps, tot, common=lambda w: False, scale=1.0):
             # few names that common (nb `Norge`): the 7 closest on a log scale
             near = [f for _, f in sorted(by_count, key=lambda r: abs(math.log(r[0] / n)))[:7]] or [60]
         restore[c] = max(1, int(statistics.median(near)) - offset - RESTORED_NAME_PENALTY)
-    return have, replace, twins, restore
+    return have, replace, twins, lead, restore
 
 
 def main():
@@ -253,7 +262,7 @@ def main():
     # thresholds were set on a 1M-sentence corpus (pl); a bigger corpus scales them
     with sent.open(encoding="utf-8") as f:
         scale = max(1.0, sum(1 for _ in f) / 1_000_000)
-    have, replace, twins, restore = decide(lines, mid, oracle(lang), corpus_totals(words),
+    have, replace, twins, lead, restore = decide(lines, mid, oracle(lang), corpus_totals(words),
                                            common_word(lang), scale)
     out = []
     for l in lines:
@@ -264,6 +273,9 @@ def main():
         pad, w, f, tail = m.groups()
         if w in replace:
             out.append(f"{pad}word={cap(w)},f={f}{tail}")
+        elif w in lead:
+            out.append(f"{pad}word={cap(w)},f={f}{tail}")
+            out.append(f"{pad}word={w},f={max(1, int(f) - 1)}{tail}")
         else:
             out.append(l)
             if w in twins:
@@ -275,6 +287,7 @@ def main():
     pad = max(set(pads), key=pads.count) if pads else ""
     out += [f"{pad}word={w},f={f}" for w, f in sorted(restore.items(), key=lambda x: (-x[1], x[0]))]
     print(f"{lang} (corpus x{scale:.1f}) proper names: {len(replace):,} capitalised, {len(twins):,} twins, "
+          f"{len(lead):,} capital-first twins, "
           f"{len(restore):,} restored")
     if dry:
         for name, d in (("replace", replace), ("twins", twins)):
