@@ -488,6 +488,10 @@ class KeyboardView(
 
     init {
         orientation = VERTICAL
+        // A keyboard is a physical layout, not text: with the phone in Arabic
+        // or Hebrew the rows came out mirrored (`p o i u y t r e w q`, shift
+        // and backspace swapped; F-Droid tester, 3.3). Left to right always.
+        layoutDirection = LAYOUT_DIRECTION_LTR
         setBackgroundColor(cBoard)
         setPadding(dp(3), dp(6), dp(3), dp(6))
         setWillNotDraw(false)        // a ViewGroup must be told to draw
@@ -1044,7 +1048,7 @@ class KeyboardView(
         val pts = ArrayList(netPts)
         val centers = computeCenters()
         if (pts.size < 9 || trailLength(pts) <= keyWidth(centers) * MIN_GLIDE_KEYS) return
-        if (GestureLog.seq != netLog || inputSeq != netInput || decodeSeq != netDecode) return
+        if (GestureLog.gestureSeq != netLog || inputSeq != netInput || decodeSeq != netDecode) return
         val why = (if (e.actionMasked == MotionEvent.ACTION_CANCEL) "lost_cancel" else "lost_up") + state
         GestureLog.committed(pts, centers, emptyList(), "", -1,
             Lang.current(context), Script.mode(context).name.lowercase())
@@ -1062,7 +1066,7 @@ class KeyboardView(
                 (!netNoKey || (e.y >= lettersTop() - dp(24) && e.y <= lettersBottom()))
             netT0 = e.eventTime
             netPts.clear()
-            netLog = GestureLog.seq
+            netLog = GestureLog.gestureSeq
             netInput = inputSeq
             netDecode = decodeSeq
             if (netOn) netAdd(e)
@@ -1987,10 +1991,12 @@ class KeyboardView(
                         listed -> if (pick != null && pick != now) switchLanguage(pick)
                         abs(dx) >= dp(30) && on.size > 1 -> {
                             // Alphabetically by code, like the list on the
-                            // hold and the panel (owner 261211).
+                            // hold and the panel (owner 261211). A slide to
+                            // the LEFT goes forward, as a page is turned
+                            // (owner 261221: the other way read as backwards).
                             val order = on.sorted()
                             val i = order.indexOf(now).coerceAtLeast(0)
-                            switchLanguage(order[(i + if (dx > 0) 1 else order.size - 1) % order.size])
+                            switchLanguage(order[(i + if (dx < 0) 1 else order.size - 1) % order.size])
                         }
                         else -> commit(" ")
                     }

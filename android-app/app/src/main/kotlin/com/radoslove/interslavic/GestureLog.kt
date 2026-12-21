@@ -101,6 +101,12 @@ object GestureLog {
     @Volatile var seq = 0
         private set
 
+    /** Gesture lines only ([committed]); the lost-touch net counts these, not
+     *  every line - a strip or field event written during the touch hid a
+     *  lost glide (`does`, 3.14.151, 261221). */
+    @Volatile var gestureSeq = 0
+        private set
+
     private fun appendLine(line: String) {
         val ctx = appContext ?: return
         if (!fileOn(ctx)) return
@@ -157,6 +163,7 @@ object GestureLog {
         if (Field.private) return   // password / PIN / incognito field (Field)
         val toFile = appContext?.let { fileOn(it) } == true
         if (!enabled && !toFile) return
+        gestureSeq++
         flush("kept", null)
         val trail = StringBuilder("[")
         var i = 0
