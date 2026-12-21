@@ -1,0 +1,5 @@
+Danish and Swedish, more suggestions while typing, undo for new lines.
+
+- Keyboard: Danish and Swedish, with Swedish å ä ö also reachable by gliding over the a and o keys. Suggestions fill the whole strip while typing, common and short words first. Undo now covers Enter. One tap on shift removes an automatic capital, which no longer follows abbreviations like "e.g." English now suggests language names.
+- Learning and writing: Danish and Swedish word sets and glosses.
+- Size: medium by default.
