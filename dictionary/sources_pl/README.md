@@ -9,6 +9,11 @@ The downloads are not committed (57 MB). To rebuild:
     python3 tools/build_pl_wordlist.py
     python3 tools/build_pl_aglutynanty.py   # past-personal + conditional (needs PoliMorf)
     python3 tools/build_pl_names.py         # PESEL first names and surnames
+    curl -sSLfo dictionary/sources_pl/pol_news_2023_1M.tar.gz \
+      https://downloads.wortschatz-leipzig.de/corpora/pol_news_2023_1M.tar.gz
+    tar -xzf dictionary/sources_pl/pol_news_2023_1M.tar.gz -C dictionary/sources_pl
+    python3 tools/proper_case.py pl         # proper names with their capital (Leipzig)
+    python3 tools/apply_verdicts.py         # reviewed overlay
     python3 build_swipe_dictionary.py pl
 
 ⚠ The three steps after `build_pl_wordlist.py` APPEND to the list, so running them
@@ -18,6 +23,7 @@ twice on the same file duplicates lines. Rebuild from `build_pl_wordlist.py` fir
 |---|---|---|
 | [FrequencyWords](https://github.com/hermitdave/FrequencyWords) 2018 `pl_full` (OpenSubtitles) | word frequencies | CC BY-SA 4.0 |
 | [PoliMorf](https://zil.ipipan.waw.pl/PoliMorf) 0.6.7 (SGJP + Morfologik) | which forms exist, their spelling | BSD 2-Clause |
+| [Leipzig Corpora Collection](https://wortschatz.uni-leipzig.de/en/download) `pol_news_2023_1M`, Universität Leipzig | which spelling a name takes inside a sentence (`Warszawa`, `Polska` / `polska`) and names the subtitles lack (`Katowicach`) — `tools/proper_case.py pl` | CC BY 4.0 |
 
 The resulting wordlist and binary are a derivative of FrequencyWords and are
 therefore distributed under **CC BY-SA 4.0**, not MIT.

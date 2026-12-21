@@ -1,0 +1,107 @@
+#!/usr/bin/env python3
+"""Gate: proper names keep their capital, ordinary words stay lowercase (owner 261221).
+
+Checks the SHIPPED lists (android-app assets, the artifact, not the source), one
+table row per language. English has its own gate (`test_en_names.py`); the other
+languages join this table as their lists get the capital step
+(`tools/proper_case.py <lang>`: pl, nb).
+
+Per language:
+* `cap`   - must be in the list with the capital (country, city, name);
+* `lower` - ordinary words that share a spelling with a place or a name: must
+            stay in the list lowercase;
+* `no_cap` - of those, the ones that must NOT get a capitalised twin either
+             (`dobra` -> village Dobra, `domu` -> Dom);
+* `twins` - both spellings present, the lowercase first (news over-represents
+            names, so the capital never outranks a word people type).
+
+Negative control, run every time: the same checks on the list as committed
+BEFORE the capital step (git, `BEFORE` below) must fail, and a copy of the
+shipped list with one capital lowercased again must fail.
+
+    python tools/test_proper_names.py
+"""
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+ASSETS = ROOT / "android-app" / "app" / "src" / "main" / "assets"
+# the lists as committed before the capital step (3.14.159)
+BEFORE = {"pl": "5c64a1a", "nb": "5c64a1a"}
+
+TABLE = {
+    "pl": {
+        "cap": ["Polska", "Polsce", "Warszawa", "Warszawie", "Niemcy", "Ukraina", "Berlin",
+                "Kraków", "Europa", "Łódź", "Katowicach", "Rzeszowie", "Afryki", "Jan", "Anna"],
+        "lower": ["dobra", "domu", "góry", "górze", "pan", "koło", "puszczę", "polska", "łódź",
+                  "las", "wola"],
+        "no_cap": ["dobra", "domu", "koło", "pan", "las", "góry"],
+        "twins": ["polska", "łódź", "górze", "puszczę"],
+    },
+    # Bokmål writes days and months lowercase; `finn` (find) and `time` (hour)
+    # are ordinary words that also name people/papers.
+    "nb": {
+        "cap": ["Norge", "Norges", "Oslo", "Bergen", "Trondheim", "Sverige", "Danmark",
+                "Europa", "Stockholm", "Olav", "Gud"],
+        "lower": ["hus", "mandag", "januar", "finn", "gud", "time", "tom", "norsk"],
+        "no_cap": ["hus", "mandag", "januar", "norsk"],
+        "twins": ["finn", "gud", "time"],
+    },
+}
+
+
+def freqs(text):
+    f = {}
+    for m in re.finditer(r"^\s*word=([^,]+),f=(\d+)", text, re.M):
+        f.setdefault(m.group(1), int(m.group(2)))
+    return f
+
+
+def cap(w):
+    return w[:1].upper() + w[1:]
+
+
+def check(lang, f):
+    t = TABLE[lang]
+    bad = [f"{lang}: no capital: {w}" for w in t["cap"] if w not in f]
+    bad += [f"{lang}: lowercase word lost: {w}" for w in t["lower"] if w not in f]
+    bad += [f"{lang}: capital twin of an ordinary word: {cap(w)}" for w in t["no_cap"] if cap(w) in f]
+    for w in t["twins"]:
+        if w not in f or cap(w) not in f:
+            bad.append(f"{lang}: twin missing: {w}/{cap(w)}")
+        elif f[cap(w)] >= f[w]:
+            bad.append(f"{lang}: capital outranks the word people type: {cap(w)} {f[cap(w)]} >= {w} {f[w]}")
+    return bad
+
+
+def main():
+    failed = 0
+    for lang in TABLE:
+        text = (ASSETS / f"main_{lang}.combined").read_text(encoding="utf-8")
+        bad = check(lang, freqs(text))
+        for b in bad:
+            print("FAIL", b)
+        print(f"{lang}: {'PASS' if not bad else 'FAIL'} ({sum(len(v) for v in TABLE[lang].values())} checks)")
+        failed += bool(bad)
+        # negative control 1: the list before the capital step
+        if lang in BEFORE:
+            old = subprocess.run(["git", "-C", str(ROOT), "show",
+                                  f"{BEFORE[lang]}:dictionary/main_{lang}.combined"],
+                                 capture_output=True, text=True, encoding="utf-8").stdout
+            n = len(check(lang, freqs(old)))
+            print(f"{lang}: control (list before the step) {'FAILS as it must' if n else 'PASSES - gate is dead'} ({n})")
+            failed += not n
+        # negative control 2: one capital lowercased again
+        w = TABLE[lang]["cap"][0]
+        broken = re.sub(rf"^(\s*)word={re.escape(w)},", rf"\1word={w.lower()},", text, flags=re.M)
+        n = len(check(lang, freqs(broken)))
+        print(f"{lang}: control ({w} lowercased) {'FAILS as it must' if n else 'PASSES - gate is dead'}")
+        failed += not n
+    print("proper names:", "PASS" if not failed else f"FAIL ({failed})")
+    sys.exit(1 if failed else 0)
+
+
+if __name__ == "__main__":
+    main()
