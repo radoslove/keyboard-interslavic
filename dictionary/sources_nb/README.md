@@ -39,7 +39,7 @@ Leipzig-style folder on a Linux box:
 
 4.0 M sentences (thresholds scale x4 from the 1M-sentence Polish corpus): 33
 capitalised, 303 twins (lowercase first: `finn`/`Finn`, `gud`/`Gud`, `time`/`Time`),
-1 970 names restored (`Norge`, `Oslo`, `Bergen`, `Danmark` f 90). Gate:
+1 959 names restored (`Norge`, `Oslo`, `Bergen`, `Danmark` f 90). Gate:
 `tools/test_proper_names.py`.
 
 

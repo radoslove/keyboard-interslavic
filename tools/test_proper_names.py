@@ -4,7 +4,7 @@
 Checks the SHIPPED lists (android-app assets, the artifact, not the source), one
 table row per language. English has its own gate (`test_en_names.py`); the other
 languages join this table as their lists get the capital step
-(`tools/proper_case.py <lang>`: pl, nb).
+(`tools/proper_case.py <lang>`: pl, nb, it).
 
 Per language:
 * `cap`   - must be in the list with the capital (country, city, name);
@@ -29,7 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "android-app" / "app" / "src" / "main" / "assets"
 # the lists as committed before the capital step (3.14.159)
-BEFORE = {"pl": "5c64a1a", "nb": "5c64a1a"}
+BEFORE = {"pl": "5c64a1a", "nb": "5c64a1a", "it": "5c64a1a"}
 
 TABLE = {
     "pl": {
@@ -48,6 +48,14 @@ TABLE = {
         "lower": ["hus", "mandag", "januar", "finn", "gud", "time", "tom", "norsk"],
         "no_cap": ["hus", "mandag", "januar", "norsk"],
         "twins": ["finn", "gud", "time"],
+    },
+    # Italian writes days and months lowercase; `angelo` (angel) is also a name.
+    "it": {
+        "cap": ["Roma", "Italia", "Milano", "Napoli", "Francia", "Germania", "Europa",
+                "Maria", "Giovanni", "Polonia"],
+        "lower": ["lunedì", "gennaio", "angelo", "casa", "dio", "natale"],
+        "no_cap": ["lunedì", "gennaio", "casa"],
+        "twins": ["angelo"],
     },
 }
 

@@ -1517,8 +1517,7 @@ word=decyzję,f=157
 word=iż,f=157
 word=powinni,f=157
 word=wrócisz,f=157
-word=will,f=157
-word=Will,f=156
+word=Will,f=157
 word=udział,f=157
 word=ognia,f=157
 word=szukamy,f=157
@@ -5281,8 +5280,7 @@ word=brzegu,f=140
 word=wzór,f=140
 word=oddawaj,f=140
 word=koni,f=140
-word=star,f=140
-word=Star,f=139
+word=Star,f=140
 word=wyrzuć,f=140
 word=raporty,f=140
 word=kopie,f=140
@@ -16577,8 +16575,7 @@ word=pracownikami,f=124
 word=gonił,f=124
 word=śladem,f=124
 word=cudnie,f=124
-word=afryka,f=124
-word=Afryka,f=123
+word=Afryka,f=124
 word=rozpacz,f=124
 word=którąś,f=124
 word=przestaniemy,f=124
@@ -25818,7 +25815,6 @@ word=poprzednią,f=117
 word=zarzucić,f=117
 word=ukradnę,f=117
 word=kali,f=117
-word=Kali,f=116
 word=przeglądać,f=117
 word=zatrudni,f=117
 word=snajperzy,f=117
@@ -32801,7 +32797,6 @@ word=posmak,f=113
 word=lornetkę,f=113
 word=antybiotyk,f=113
 word=paw,f=113
-word=Paw,f=112
 word=okrągła,f=113
 word=nadęty,f=113
 word=zagłosuję,f=113
@@ -40465,7 +40460,6 @@ word=czerpię,f=109
 word=fantastycznego,f=109
 word=prowokuje,f=109
 word=rom,f=109
-word=Rom,f=108
 word=złóżmy,f=109
 word=wieszak,f=109
 word=publikę,f=109
@@ -50608,7 +50602,6 @@ word=silniej,f=105
 word=diablica,f=105
 word=rozwiązało,f=105
 word=miko,f=105
-word=Miko,f=104
 word=kontynuowania,f=105
 word=Kostaryce,f=105
 word=urazie,f=105
@@ -83870,7 +83863,7 @@ word=spleć,f=93
 word=atleci,f=93
 word=Zelig,f=93
 word=powiększę,f=93
-word=Micha,f=93
+word=micha,f=93
 word=nuci,f=93
 word=brano,f=93
 word=staczasz,f=93
@@ -177428,7 +177421,6 @@ word=wyniszczająca,f=66
 word=kriogenicznych,f=66
 word=skubiąc,f=66
 word=suwa,f=66
-word=Suwa,f=65
 word=przetwarzana,f=66
 word=nawiedzania,f=66
 word=płuczki,f=66
@@ -242406,7 +242398,6 @@ word=lamią,f=51
 word=samokrytykę,f=51
 word=planistką,f=51
 word=wilczyce,f=51
-word=Wilczyce,f=50
 word=osadnikach,f=51
 word=rozsiądźmy,f=51
 word=ożywionymi,f=51
@@ -309156,7 +309147,6 @@ word=kurwiszczu,f=36
 word=pomylonemu,f=36
 word=rozpędzenie,f=36
 word=europ,f=36
-word=Europ,f=35
 word=odgonisz,f=36
 word=upowszechnił,f=36
 word=chałowo,f=36
@@ -549738,8 +549728,8 @@ word=Częstochowie,f=75
 word=Gorzów,f=75
 word=Toruniu,f=75
 word=Tychach,f=75
-word=Ostrowie,f=73
-word=Suwałki,f=73
+word=Ostrowie,f=74
+word=Suwałki,f=74
 word=Bielsku,f=72
 word=Bochni,f=72
 word=Bydgoszcz,f=72
@@ -549806,6 +549796,7 @@ word=Wieniawa,f=70
 word=Zawierciu,f=70
 word=Łódzkiem,f=70
 word=Błaszczaka,f=69
+word=Grudziądza,f=69
 word=Kaufland,f=69
 word=Lechią,f=69
 word=Olkusza,f=69
@@ -549818,7 +549809,7 @@ word=Zgorzelski,f=69
 word=Łęcznej,f=69
 word=Beskidach,f=68
 word=Dębica,f=68
-word=Grudziądza,f=68
+word=Gawkowski,f=68
 word=Inowrocławiu,f=68
 word=Jaworznie,f=68
 word=Kukiz,f=68
@@ -549839,7 +549830,6 @@ word=Wileńszczyźnie,f=68
 word=Zamościu,f=68
 word=Białowieży,f=67
 word=Dudę,f=67
-word=Gawkowski,f=67
 word=Głogowie,f=67
 word=Jasła,f=67
 word=Kilińskiego,f=67
@@ -549856,30 +549846,31 @@ word=Zamościa,f=67
 word=Świnoujściu,f=67
 word=Żorach,f=67
 word=Bełchatów,f=66
+word=Bydgoszczą,f=66
 word=Głogów,f=66
 word=Kijowowi,f=66
 word=Mielcu,f=66
 word=Piaseckiego,f=66
+word=Reymonta,f=66
+word=Sosnowca,f=66
 word=Wołyniu,f=66
 word=Włocławka,f=66
-word=Bydgoszczą,f=65
+word=Łęczna,f=66
 word=Bytomiu,f=65
 word=Dąbrowie,f=65
 word=Lubelszczyzny,f=65
 word=Macierewicz,f=65
 word=Medyce,f=65
+word=Müller,f=65
 word=Niepołomice,f=65
 word=Opolszczyźnie,f=65
 word=Pabianicach,f=65
 word=Piotrkowie,f=65
 word=Polsatu,f=65
-word=Reymonta,f=65
-word=Sosnowca,f=65
 word=Sącza,f=65
 word=Tarnobrzegu,f=65
 word=Zaporożu,f=65
 word=Zgierzu,f=65
-word=Łęczna,f=65
 word=Bayernu,f=64
 word=Chorzowa,f=64
 word=Czeladzi,f=64
@@ -549995,6 +549986,4 @@ word=Kosiniaka,f=46
 word=Kamysza,f=41
 word=Kloska,f=41
 word=Kornhauser,f=38
-word=Ukrain,f=38
 word=Wileńskiemu,f=35
-word=Müller,f=61

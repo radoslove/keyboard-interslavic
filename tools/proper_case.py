@@ -55,7 +55,7 @@ DICT = ROOT / "dictionary"
 ISO3 = {"pl": "pol", "nb": "nob", "it": "ita", "cs": "ces", "sk": "slk", "sl": "slv",
         "hr": "hrv", "sr": "srp", "bs": "bos", "sv": "swe", "da": "dan", "ro": "ron",
         "fr": "fra"}
-HUNSPELL = {"nb": "sources_nb/nb_NO"}
+HUNSPELL = {"nb": "sources_nb/nb_NO", "it": "sources_it/it_IT"}
 
 REPLACE_SHARE = 0.95
 REPLACE_MIN = 20
@@ -63,6 +63,17 @@ TWIN_SHARE = 0.5
 TWIN_MIN = 5
 RESTORE_MIN = 50
 RESTORED_NAME_PENALTY = 20
+NAME_REFS_MIN = 30
+NAME_OFFSET = 14
+# English words that hunspell knows as parts of names (`New` York, `South` Wales):
+# never restored on their own. A list, not the English wordlist: that one has
+# `maria` lowercase too (it 261221 lost `Maria` to it).
+ENGLISH_PARTS = {"new", "south", "north", "east", "west", "old", "great", "united", "royal",
+                 "city", "saint", "upper", "lower", "little", "big", "red", "black", "white",
+                 "green", "blue", "king", "queen", "prince", "princess", "lord", "lady", "sir",
+                 "street", "park", "river", "lake", "mount", "island", "bay", "beach", "valley",
+                 "hill", "fort", "club", "the", "of", "and", "national", "state", "states",
+                 "university", "college", "school", "hall", "house", "world", "star", "wars"}
 
 TOK = re.compile(r"[.!?:\"„”“»«(]|[^\W\d_]+")
 LINE = re.compile(r"^(\s*)word=([^,]+),f=(\d+)(.*)$")
@@ -203,17 +214,28 @@ def decide(lines, mid, caps, tot, common=lambda w: False, scale=1.0):
     by_count = sorted((tot[w.lower()], int(LINE.match(lines[i]).group(3)))
                       for w, i in have.items()
                       if (w != w.lower() or w in replace) and tot.get(w.lower(), 0) > 0)
+    offset = 0
+    if len(by_count) < NAME_REFS_MIN:
+        # a list with (almost) no names yet (it: 0): ordinary words equally
+        # common in the corpus, minus what they overshoot names by
+        # (median 14 on 16 785 Polish names already in the list, 261221)
+        by_count = sorted((tot[w], int(LINE.match(lines[i]).group(3)))
+                          for w, i in have.items() if w == w.lower() and tot.get(w, 0) > 0)
+        offset = NAME_OFFSET
+    english = ENGLISH_PARTS
     restore = {}
     for low, (a, b) in mid.items():
         c = cap(low)
         if low in have or c in have or b < RESTORE_MIN * scale or b / (a + b) < REPLACE_SHARE or c not in caps:
             continue
+        if low in english:
+            continue   # `New`, `South` from "New York", "South Wales": English words
         n = tot.get(low, b)
         near = [f for t, f in by_count if 0.9 * n <= t <= 1.1 * n]
         if len(near) < 3:
             # few names that common (nb `Norge`): the 7 closest on a log scale
             near = [f for _, f in sorted(by_count, key=lambda r: abs(math.log(r[0] / n)))[:7]] or [60]
-        restore[c] = max(1, int(statistics.median(near)) - RESTORED_NAME_PENALTY)
+        restore[c] = max(1, int(statistics.median(near)) - offset - RESTORED_NAME_PENALTY)
     return have, replace, twins, restore
 
 

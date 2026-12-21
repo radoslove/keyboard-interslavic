@@ -36167,7 +36167,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=India,f=90
  word=International,f=90
  word=Irland,f=90
- word=Island,f=90
  word=Israel,f=90
  word=Italia,f=90
  word=J,f=90
@@ -36195,9 +36194,7 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Michael,f=90
  word=Middelhavet,f=90
  word=Midtøsten,f=90
- word=National,f=90
  word=Nederland,f=90
- word=New,f=90
  word=Nordland,f=90
  word=Norge,f=90
  word=Norges,f=90
@@ -36230,7 +36227,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Trøndelag,f=90
  word=Tyskland,f=90
  word=Ungarn,f=90
- word=United,f=90
  word=Venezia,f=90
  word=William,f=90
  word=York,f=90
@@ -36261,7 +36257,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Atlanterhavet,f=88
  word=Bach,f=88
  word=Barcelona,f=88
- word=Bay,f=88
  word=Bayern,f=88
  word=Beatles,f=88
  word=Beijing,f=88
@@ -36391,7 +36386,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Nilsen,f=88
  word=Nordsjøen,f=88
  word=Normandie,f=88
- word=North,f=88
  word=Norwegian,f=88
  word=Ohio,f=88
  word=Olaf,f=88
@@ -36416,7 +36410,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Roy,f=88
  word=Rudolf,f=88
  word=Russlands,f=88
- word=Saint,f=88
  word=Samuel,f=88
  word=Sandefjord,f=88
  word=Santa,f=88
@@ -36477,7 +36470,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Arendal,f=85
  word=Bill,f=85
  word=Daniel,f=85
- word=East,f=85
  word=Elisabeth,f=85
  word=Elizabeth,f=85
  word=Erling,f=85
@@ -36513,7 +36505,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Scott,f=85
  word=Sigurd,f=85
  word=Simon,f=85
- word=South,f=85
  word=Svalbard,f=85
  word=Sverre,f=85
  word=Terje,f=85
@@ -36721,7 +36712,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Baden,f=72
  word=Balkan,f=72
  word=Barbara,f=72
- word=Beach,f=72
  word=Beck,f=72
  word=Belarus,f=72
  word=Beograd,f=72
@@ -36898,7 +36888,6 @@ dictionary=main:nb,locale=nb,description=Norsk bokmal (FrequencyWords CC BY-SA 4
  word=Montenegro,f=72
  word=Moore,f=72
  word=Moritz,f=72
- word=Mount,f=72
  word=Muhammed,f=72
  word=Munch,f=72
  word=Müller,f=72
