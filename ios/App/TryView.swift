@@ -520,7 +520,8 @@ struct TryView: View {
         let tFrom = Gloss.table(from)
         let src = from == thai ? cutThai(src, tFrom) : src
         let pieces: [(String, Bool)] = direct ? Gloss.pieces(tFrom, src, from: from, to: to)
-            : Self.words(src).flatMap { w, isWord -> [(String, Bool)] in
+            : Gloss.tokens(src, lang: from, known: { $0.count > 1 && Gloss.through(from, $0, to: to) != nil })
+                .flatMap { w, isWord -> [(String, Bool)] in
                 // Word by word, so the TYPED word is at hand: when the Polish
                 // entry has no word in [to], the typed word stays - before, the
                 // Polish gloss stayed in its place (`a` typed in English came
@@ -531,7 +532,10 @@ struct TryView: View {
                 return [(g, true)]
             }
         var found: [String: String] = [:]
-        for w in src.components(separatedBy: CharacterSet.letters.inverted) where !w.isEmpty {
+        let knows: (String) -> Bool = { w in
+            direct ? Gloss.word(tFrom, w, from: from, to: to) != nil : w.count > 1 && Gloss.through(from, w, to: to) != nil
+        }
+        for (w, isWord) in Gloss.tokens(src, lang: from, known: knows) where isWord {
             let g: String?
             if direct { g = Gloss.word(tFrom, w, from: from, to: to) }
             else { g = w.count > 1 ? Gloss.through(from, w, to: to) : nil }
@@ -557,8 +561,8 @@ struct TryView: View {
             plain = Script.back(Script.back(plain, .glagolitic), .cyrillic)
         }
         var seen = Set<String>(), out: [String] = []
-        for w in plain.components(separatedBy: CharacterSet.letters.inverted)
-        where w.count > 1 && seen.insert(w.lowercased()).inserted { out.append(w) }
+        for (w, isWord) in Gloss.tokens(plain, lang: lang, known: { _ in false })
+        where isWord && w.count > 1 && seen.insert(w.lowercased()).inserted { out.append(w) }
         return Array(out.suffix(12))
     }
 

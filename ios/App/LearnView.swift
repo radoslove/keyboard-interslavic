@@ -11,7 +11,9 @@ enum AppLangs {
                       // names as the keyboard's own list (`Keyboard/Layout.swift`)
                       ("de", "němečsky"), ("it", "italijanjsky"),
                       ("es", "španjsky"), ("fr", "francuzsky"), ("nl", "holandsky"), ("ro", "rumunjsky"),
-                      ("nb", "norvežsky"), ("en", "English")]
+                      ("nb", "norvežsky"), ("en", "English"),
+                      // Danish and Swedish (Android 3.13)
+                      ("da", "dansky"), ("sv", "švedsky")]
     static var codes: [String] { all.map(\.0) }
     static func name(_ code: String) -> String { all.first { $0.0 == code }?.1 ?? code.uppercased() }
 
@@ -834,7 +836,10 @@ struct LearnView: View {
                 } else {
                 Section {
                     // The how-to only while there is nothing yet.
-                    if words.isEmpty { small(Ui.body("learn_body")) }
+                    // Only while there is no word card in any language (Android
+                    // 3.12.112): shown per language, it came and went above the
+                    // wheels as they turned and the screen jumped.
+                    if !allCards.contains(where: { !Self.isAlphabet($0) }) { small(Ui.body("learn_body")) }
                     modeRow
                     if active { wordWheels } else { Color.clear.frame(height: 180) }
                 }

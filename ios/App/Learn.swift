@@ -157,7 +157,15 @@ enum Learn {
     }
 
     static func card(_ lang: String, _ word: String) -> Card {
-        load()[key(lang, word)] ?? Card(lang: lang, word: word)
+        let all = load()
+        if let c = all[key(lang, word)] { return c }
+        // `м’ясо` finds the card made as `м'ясо` (owner 261210): one card, kept
+        // under the spelling it was made with.
+        if word.contains(where: { "'\u{2019}\u{02BC}".contains($0) }) {
+            let k = Gloss.key(word)
+            if let c = all.values.first(where: { $0.lang == lang && Gloss.key($0.word) == k }) { return c }
+        }
+        return Card(lang: lang, word: word)
     }
 
     /// Put [word] among the cards; a card met before keeps its history.

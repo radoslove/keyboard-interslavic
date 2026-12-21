@@ -35,6 +35,7 @@ enum Speak {
         "th": "th-TH", "pl": "pl-PL", "en": "en-GB", "de": "de-DE", "es": "es-ES", "fr": "fr-FR",
         "it": "it-IT", "nl": "nl-NL", "ro": "ro-RO", "cs": "cs-CZ", "sk": "sk-SK", "hr": "hr-HR",
         "ru": "ru-RU", "uk": "uk-UA", "bg": "bg-BG", "nb": "nb-NO", "sl": "sl-SI",
+        "da": "da-DK", "sv": "sv-SE",
     ]
     private static var voices: [String: AVSpeechSynthesisVoice?] = [:]
 

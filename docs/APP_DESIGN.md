@@ -118,3 +118,18 @@ only one does yet, `PLATFORM_PARITY.md` says so. Newest first.
 - **The privacy policy opens on the project's own domain, in the language of the
   screen** (`?lang=`). The site's Serbian codes are the other way round (`sr` is
   Cyrillic there), so the link swaps them.
+- **No section about writing Polish in Glagolitic in the settings.** Alphabets
+  are described on the website, not in the app. The row that picks the script
+  stays.
+
+## Languages and matching
+
+- **Danish and Swedish are app languages for writing and learning** wherever
+  Norwegian is: translation targets, the wheels, alphabets, held letters,
+  system voices. The screen language list does not have them.
+- **The three apostrophes (`'`, `’`, `ʼ`) are one sign when a word is looked
+  up or a card is found**, and what was typed is shown as typed. In Ukrainian
+  and Belarusian a word with an apostrophe is one word. Elsewhere it is one
+  word only when the dictionary knows it whole.
+- **The how-to above the learning wheels shows only while there is no word card
+  in any language**, so it does not come and go as the wheels turn.

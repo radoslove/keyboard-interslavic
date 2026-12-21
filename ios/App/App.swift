@@ -271,6 +271,9 @@ struct SetupView: View {
         "be": [("е", "ё")],
         "bg": [("с", "ш щ"), ("ц", "ч"), ("у", "ю"), ("и", "ѝ")],
         "nb": [("e", "é è ê"), ("o", "ó ò ô"), ("a", "à")],
+        // As the keyboard's own table (`Keyboard/Layout.swift`, `accents`).
+        "da": [("e", "é è ê"), ("o", "ó ò ô"), ("a", "à")],
+        "sv": [("e", "é è ê"), ("o", "ó ò ô"), ("a", "à"), ("u", "ü")],
         "de": [("s", "ß")],
         "it": [("a", "à"), ("e", "è é"), ("i", "ì"), ("o", "ò")],
         "es": [("a", "á"), ("e", "é"), ("i", "í"), ("u", "ú ü")],
@@ -328,9 +331,9 @@ struct SetupView: View {
                 // for the day the list has a place of its own.
                 // Polish in Glagolitic (layout v04): Polish only,
                 // shown when the app screen is Polish.
-                if Ui.current == "pl" {
-                    Section(Ui.head("glag_pl_head")) { note("glag_pl_body") }
-                }
+                // (The section "Polish in Glagolitic" stood here; the alphabets
+                // are described on the website, not in the app: owner 261210,
+                // Android 3.13.132.)
                 // The app's own language first: the screen everything else is read in.
                 Section {
                     // The alphabets of the language typed NOW, not always

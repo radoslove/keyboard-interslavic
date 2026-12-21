@@ -54,6 +54,8 @@ enum Alphabets {
         "sr": "a b c č ć d dž đ e f g h i j k l lj m n nj o p r s š t u v z ž",
         "en": "a b c d e f g h i j k l m n o p q r s t u v w x y z",
         "nb": "a b c d e f g h i j k l m n o p q r s t u v w x y z æ ø å",
+        "da": "a b c d e f g h i j k l m n o p q r s t u v w x y z æ ø å",
+        "sv": "a b c d e f g h i j k l m n o p q r s t u v w x y z å ä ö",
         "de": "a ä b c d e f g h i j k l m n o ö p q r s ß t u ü v w x y z",
         "es": "a b c d e f g h i j k l m n ñ o p q r s t u v w x y z",
         "it": "a b c d e f g h i l m n o p q r s t u v z",

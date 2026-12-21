@@ -20,6 +20,57 @@ enum Gloss {
 
     static func has(_ lang: String) -> Bool { url(lang) != nil }
 
+    /// The three apostrophes as ONE sign when matching (owner 261210, variant
+    /// C; Android `Gloss.key`): `'`, the typographic `’` and the modifier
+    /// letter `ʼ`. Only the KEY is folded: what was typed and what the data
+    /// says are shown as they are.
+    static func key(_ s: String) -> String {
+        s.contains("\u{2019}") || s.contains("\u{02BC}")
+            ? s.replacingOccurrences(of: "\u{2019}", with: "'").replacingOccurrences(of: "\u{02BC}", with: "'") : s
+    }
+    private static let apostrophes: Set<Character> = ["'", "\u{2019}", "\u{02BC}"]
+    /// Languages whose apostrophe is a letter of the word (`з'ява`), never a cut.
+    private static let inWord: Set<String> = ["uk", "be"]
+
+    /// [text] cut into words and what stands between them: (piece, is a word).
+    /// Letters joined by an apostrophe are one word (`м’ясо`, not `м` + `ясо`)
+    /// in Ukrainian and Belarusian, and elsewhere when [known] knows the whole
+    /// (`don't` stays `don` + `t` otherwise, as before). Android `Gloss.words`.
+    static func tokens(_ text: String, lang: String, known: (String) -> Bool) -> [(String, Bool)] {
+        var out: [(String, Bool)] = [], word = "", gap = ""
+        func gapAdd(_ s: String) { gap += s }
+        func flush() {
+            guard !word.isEmpty else { return }
+            if !gap.isEmpty { out.append((gap, false)); gap = "" }
+            if !word.contains(where: { apostrophes.contains($0) }) || inWord.contains(lang) || known(word) {
+                out.append((word, true))
+            } else {
+                var run = ""
+                for ch in word {
+                    if ch.isLetter { run.append(ch) }
+                    else { if !run.isEmpty { out.append((run, true)); run = "" }; out.append((String(ch), false)) }
+                }
+                if !run.isEmpty { out.append((run, true)) }
+            }
+            word = ""
+        }
+        let chars = Array(text)
+        for (i, ch) in chars.enumerated() {
+            if ch.isLetter { word.append(ch) }
+            else if apostrophes.contains(ch), !word.isEmpty, word.last!.isLetter,
+                    i + 1 < chars.count, chars[i + 1].isLetter { word.append(ch) }
+            else { flush(); gapAdd(String(ch)) }
+        }
+        flush()
+        if !gap.isEmpty { out.append((gap, false)) }
+        // Neighbouring gaps (a cut apostrophe beside a space) as one piece.
+        var merged: [(String, Bool)] = []
+        for p in out {
+            if !p.1, let last = merged.last, !last.1 { merged[merged.count - 1].0 += p.0 } else { merged.append(p) }
+        }
+        return merged
+    }
+
     /// Every form -> its line's gloss; the first line wins. Slow the first time
     /// (hundreds of thousands of forms): call it off the main thread.
     static func table(_ lang: String) -> [String: String] {
@@ -39,7 +90,7 @@ enum Gloss {
             text.enumerateLines { line, _ in
                 guard let tab = line.firstIndex(of: "\t"), tab != line.startIndex else { return }
                 let v = String(line[line.index(after: tab)...])
-                let forms = line[..<tab].split(separator: " ").map(String.init)
+                let forms = line[..<tab].split(separator: " ").map { key(String($0)) }
                 for k in forms where !k.isEmpty {
                     // Polish: a form under several entries keeps all their translations.
                     if let old = m[k] {
@@ -67,7 +118,7 @@ enum Gloss {
     static func through(_ from: String, _ w: String, to: String) -> String? {
         let tFrom = table(from), tPl = table("pl")
         guard let first = word(tFrom, w, from: from, to: "pl") else { return nil }
-        lock.lock(); let rest = more[from]?[w.lowercased()] ?? []; lock.unlock()
+        lock.lock(); let rest = more[from]?[key(w.lowercased())] ?? []; lock.unlock()
         for pl in [first] + rest {
             let ps = pieces(tPl, pl, from: "pl", to: to)
             if !ps.contains(where: { !$0.1 && $0.0.contains { $0.isLetter } }) { return ps.map(\.0).joined() }
@@ -97,8 +148,8 @@ enum Gloss {
     static func targets(_ from: String, enabled: [String]) -> [String] {
         guard has(from) else { return [] }
         guard from == "pl" else { return ["pl"] }
-        return ["be", "bg", "bs", "cs", "de", "en", "es", "fr", "hr", "it", "mk", "nb", "nl", "ro",
-                "ru", "sk", "sl", "sr", "th", "uk"].filter(has)
+        return ["be", "bg", "bs", "cs", "da", "de", "en", "es", "fr", "hr", "it", "mk", "nb", "nl", "ro",
+                "ru", "sk", "sl", "sr", "sv", "th", "uk"].filter(has)
     }
 
     /// The keyboard's ticked languages (the keyboard writes them to the group).
@@ -140,6 +191,7 @@ enum Gloss {
     private static func cap(_ s: String) -> String { s.prefix(1).uppercased() + s.dropFirst() }
 
     private static func find(_ t: [String: String], _ word: String, _ from: String) -> String? {
+        let word = key(word)
         let low = word.lowercased()
         if from == "de" {
             for k in [word, cap(low), low, fold(word)] { if let v = t[k] { return v } }
@@ -182,9 +234,7 @@ enum Gloss {
     /// as typed and are shown greyed, so nothing pretends to be a translation.
     static func pieces(_ t: [String: String], _ text: String, from: String, to: String) -> [(String, Bool)] {
         var out: [(String, Bool)] = []
-        var word = "", gap = ""
-        func flushWord() {
-            guard !word.isEmpty else { return }
+        func flushWord(_ word: String) {
             let before = out.map(\.0).joined().trimmingCharacters(in: .whitespaces)
             if var g = Self.word(t, word, from: from, to: to) {
                 let starts = before.isEmpty || ".!?\n".contains(before.last!)
@@ -195,19 +245,10 @@ enum Gloss {
             } else {
                 out.append((word, false))
             }
-            word = ""
         }
-        for ch in text {
-            if ch.isLetter {
-                if !gap.isEmpty { out.append((gap, true)); gap = "" }
-                word.append(ch)
-            } else {
-                flushWord()
-                gap.append(ch)
-            }
+        for (p, isWord) in tokens(text, lang: from, known: { Self.word(t, $0, from: from, to: to) != nil }) {
+            if isWord { flushWord(p) } else { out.append((p, true)) }
         }
-        flushWord()
-        if !gap.isEmpty { out.append((gap, true)) }
         return out
     }
 }
