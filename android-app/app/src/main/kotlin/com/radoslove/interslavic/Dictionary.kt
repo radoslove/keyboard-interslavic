@@ -146,11 +146,10 @@ object Dictionary {
             }.distinct().sorted()
             arr = if (extra.isEmpty()) base else mergeSorted(base, extra)
             tUser = android.os.SystemClock.elapsedRealtime()
-            startIndexFor(arr)   // here, off the UI thread, not on the first glide
-            val tEnd = android.os.SystemClock.elapsedRealtime()
+            val tEnd = tUser
             android.util.Log.i("dict-load", "$lang ${arr.size} words (${if (fromCache) "cache" else "asset"}): " +
                 "read ${tRead - t0} ms, sort ${tSort - tRead} ms, user words ${tUser - tSort} ms, " +
-                "start index ${tEnd - tUser} ms, total ${tEnd - t0} ms")
+                "total ${tEnd - t0} ms to ready")
         } catch (_: Throwable) {
             // A missing/broken asset just means no predictions — never crash typing.
         }
@@ -163,6 +162,13 @@ object Dictionary {
         }
         synchronized(readyLock) { readyLock.notifyAll() }
         if (arr != null && current == lang) raised = Picked.freqs(context, lang)
+        // The index after the list is out: until it is built a glide walks
+        // the list (scanCandidates, same words), instead of waiting for it.
+        if (arr != null) {
+            val t1 = android.os.SystemClock.elapsedRealtime()
+            if (indexing.add(arr)) try { startIndexFor(arr) } finally { indexing.remove(arr) }
+            android.util.Log.i("dict-load", "$lang start index ${android.os.SystemClock.elapsedRealtime() - t1} ms (after ready)")
+        }
     }
 
     /**
@@ -647,6 +653,86 @@ object Dictionary {
      *  with the space bar never rebuilds; built on the load thread. */
     private val startIndexes = java.util.Collections.synchronizedMap(HashMap<Array<Entry>, StartIndex>())
 
+    /** The keys [w] is filed under: every first key a glide may start it on
+     *  into [firsts], every key the end gate (decodeSwipeGeo.endPen) may accept
+     *  into [lasts]. Returns (number of firsts shl 8) or number of lasts. One
+     *  function for the index and for [scanCandidates], so the two cannot
+     *  disagree about which words a glide reaches. */
+    private fun entryKeys(w: String, umlauts: Boolean, lang: String, firsts: CharArray, lasts: CharArray): Int {
+        var nf = 0
+        val a = foldFirst(w)
+        firsts[nf++] = a
+        val b = foldBase(w.first())
+        if (b != a) firsts[nf++] = b
+        if (umlauts) {
+            val u = plainUmlaut(a)
+            if (u != a && u != b) firsts[nf++] = u
+        }
+        var nl = 0
+        val x = foldLast(w)
+        lasts[nl++] = x
+        val y = foldBase(w.last())
+        if (y != x) lasts[nl++] = y
+        if (umlauts) {
+            val u = plainUmlaut(x)
+            if (u != x && u != y) lasts[nl++] = u
+            if (lang == Lang.DE && u != x && x != 'e' && y != 'e') lasts[nl++] = 'e'
+        }
+        return (nf shl 8) or nl
+    }
+
+    /** The index for [arr] if it is built and still valid for the keyboard in
+     *  force, else null. */
+    private fun readyIndex(arr: Array<Entry>): StartIndex? {
+        val have = startIndexes[arr] ?: return null
+        return if (have.digraphs == digraphKeys && have.ja == jaKey && have.own == ownKeys &&
+            have.lang == current) have else null
+    }
+
+    /** Lists whose index is being built off the decode thread. */
+    private val indexing = java.util.Collections.synchronizedSet(HashSet<Array<Entry>>())
+
+    /** Off the decode thread: a glide must not wait for the index (261221 -
+     *  the first glide after a cold start waited ~0.75 s for it on the a26). */
+    private fun buildIndexInBackground(arr: Array<Entry>) {
+        if (!indexing.add(arr)) return
+        Thread({ try { startIndexFor(arr) } finally { indexing.remove(arr) } }, "dict-index")
+            .apply { isDaemon = true; start() }
+    }
+
+    /** Unit tests: build the index of the active list now, on this thread. */
+    internal fun buildIndexForTest() { startIndexFor(entries) }
+
+    /** Unit test hook: decode without the index, as before it is built. */
+    @Volatile internal var forceScan = false
+
+    /** What [candidatesFor] returns from the index, computed by walking the
+     *  list once with [entryKeys]: same entries, ascending, no repeats. */
+    private fun scanCandidates(arr: Array<Entry>, keys: Set<Char>, ends: Set<Char>): IntArray {
+        val firsts = CharArray(3)
+        val lasts = CharArray(4)
+        val umlauts = current in BASE_ROUTE
+        val lang = current
+        val byEnd = ends.isNotEmpty() && usePairIndex
+        val out = IntArrayList()
+        for (i in arr.indices) {
+            val w = arr[i].word
+            if (w.isEmpty()) continue
+            val counts = entryKeys(w, umlauts, lang, firsts, lasts)
+            val nf = counts shr 8
+            val nl = counts and 0xff
+            var hit = false
+            for (fi in 0 until nf) {
+                if (firsts[fi] !in keys) continue
+                if (!byEnd) { hit = true; break }
+                for (li in 0 until nl) if (lasts[li] in ends) { hit = true; break }
+                if (hit) break
+            }
+            if (hit) out.add(i)
+        }
+        return out.toArray()
+    }
+
     private fun startIndexFor(arr: Array<Entry>): StartIndex {
         val have = startIndexes[arr]
         val lang = current
@@ -660,27 +746,10 @@ object Dictionary {
         for (i in arr.indices) {
             val w = arr[i].word
             if (w.isEmpty()) continue
-            var nf = 0
-            val a = foldFirst(w)
-            firsts[nf++] = a
-            tmp.getOrPut(a) { IntArrayList() }.add(i)
-            val b = foldBase(w.first())
-            if (b != a) { firsts[nf++] = b; tmp.getOrPut(b) { IntArrayList() }.add(i) }
-            if (umlauts) {
-                val u = plainUmlaut(a)
-                if (u != a && u != b) { firsts[nf++] = u; tmp.getOrPut(u) { IntArrayList() }.add(i) }
-            }
-            // Every key the end gate (decodeSwipeGeo.endPen) may accept.
-            var nl = 0
-            val x = foldLast(w)
-            lasts[nl++] = x
-            val y = foldBase(w.last())
-            if (y != x) lasts[nl++] = y
-            if (umlauts) {
-                val u = plainUmlaut(x)
-                if (u != x && u != y) lasts[nl++] = u
-                if (lang == Lang.DE && u != x && x != 'e' && y != 'e') lasts[nl++] = 'e'
-            }
+            val counts = entryKeys(w, umlauts, lang, firsts, lasts)
+            val nf = counts shr 8
+            val nl = counts and 0xff
+            for (fi in 0 until nf) tmp.getOrPut(firsts[fi]) { IntArrayList() }.add(i)
             for (fi in 0 until nf) for (li in 0 until nl) {
                 var dup = false
                 for (lj in 0 until li) if (lasts[lj] == lasts[li]) dup = true
@@ -715,7 +784,11 @@ object Dictionary {
     /** Indices of every entry starting on one of [keys] and (when [ends] is not
      *  empty) ending on one of [ends], ascending, without repeats. */
     private fun candidatesFor(arr: Array<Entry>, keys: Set<Char>, ends: Set<Char> = emptySet()): IntArray {
-        val idx = startIndexFor(arr)
+        val idx = if (forceScan) null else readyIndex(arr)
+        if (idx == null) {
+            if (!forceScan) buildIndexInBackground(arr)
+            return scanCandidates(arr, keys, ends)
+        }
         val parts = if (ends.isEmpty() || !usePairIndex) keys.mapNotNull { idx.byKey[it] }
             else keys.flatMap { f -> ends.mapNotNull { l -> idx.byPair[pairOf(f, l)] } }
         if (parts.isEmpty()) return IntArray(0)

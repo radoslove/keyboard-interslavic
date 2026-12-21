@@ -21,6 +21,15 @@ import android.widget.TextView
  *  a translation keeps its greyed untranslated words. */
 internal var tryKeptText: CharSequence? = null
 
+/** The box gets the cursor and the keyboard back after a rebuild even when it
+ *  is empty: the keyboard switched language with the space bar and must stay
+ *  open under the finger (261221, a26: it closed and the next slide missed). */
+internal var tryRefocus = false
+/** Where the cursor stood when the keyboard switched language. */
+internal var tryKeptSel = -1
+/** The screen language the try tab was built in. */
+internal var tryBuiltUi: String? = null
+
 /** Reads the try box; set when the tab is built. */
 internal var tryText: () -> String = { "" }
 
@@ -174,16 +183,19 @@ internal fun SetupActivity.buildTryTab(root: LinearLayout) {
     })
     addScriptRow(root, tryBox, root.indexOfChild(frame))
 
-    tryKeptText?.takeIf { it.isNotEmpty() }?.let {
-        tryBox.setText(it)
-        tryBox.setSelection(tryBox.text?.length ?: 0)
+    val kept = tryKeptText?.takeIf { it.isNotEmpty() }
+    if (kept != null || tryRefocus) {
+        if (kept != null) tryBox.setText(kept)
+        val n = tryBox.text?.length ?: 0
+        tryBox.setSelection(if (tryKeptSel in 0..n) tryKeptSel else n)
         tryBox.requestFocus()
-        tryBox.postDelayed({
-            (getSystemService(android.content.Context.INPUT_METHOD_SERVICE) as android.view.inputmethod.InputMethodManager)
-                .showSoftInput(tryBox, 0)
-        }, 250)
+        val imm = getSystemService(android.content.Context.INPUT_METHOD_SERVICE) as android.view.inputmethod.InputMethodManager
+        tryBox.post { imm.showSoftInput(tryBox, 0) }
+        tryBox.postDelayed({ if (tryBox.hasFocus()) imm.showSoftInput(tryBox, 0) }, 250)
     }
     tryKeptText = null
+    tryRefocus = false
+    tryKeptSel = -1
     // A change larger than one letter (a chip, ✕, a translation) puts the
     // state before it on the stack.
     tryBox.addTextChangedListener(object : android.text.TextWatcher {
@@ -206,6 +218,7 @@ internal fun SetupActivity.buildTryTab(root: LinearLayout) {
     corners()
     tryText = { tryBox.text?.toString().orEmpty() }
     tryBuiltSig = trySig()
+    tryBuiltUi = Ui.current(this)
     trySwitching = false
     // The gloss tables load once, in the background, before the first tap.
     Thread { if (Gloss.has(this, lang)) Gloss.table(this, lang); Gloss.table(this, Lang.PL) }.start()
@@ -424,7 +437,15 @@ internal fun SetupActivity.addLanguageRow(root: LinearLayout, box: android.widge
         }
         tryTurn = null; tryWritten = null; tryPron = null; tryIpaBefore = null
         tryKeptText = text
-        recreate()
+        tryRefocus = box.hasFocus()
+        tryKeptSel = if (text == box.text?.toString()) box.selectionStart else -1
+        // The screen keeps its language: only this tab is built again, and the
+        // new box takes the focus at once, so the keyboard never closes. A new
+        // screen language needs the whole screen rebuilt (texts of every tab).
+        if (Ui.current(this) == tryBuiltUi) {
+            root.removeAllViews()
+            buildTryTab(root)
+        } else recreate()
     }
     tryGo = { go(it) }
     /** Long press: off the keyboard; not the language written in, not the last one. */

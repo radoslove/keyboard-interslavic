@@ -35,6 +35,7 @@ class PairIndexTest {
     private fun check(lang: String, digraphs: Boolean = false, rounds: Int = 300) {
         Dictionary.useForTest(lang, load(lang))
         Dictionary.digraphKeys = digraphs
+        Dictionary.buildIndexForTest()
         val letters = "abcdefghijklmnopqrstuvwxyz" + when (lang) {
             "de" -> "äöü"; else -> ""
         }
@@ -50,8 +51,9 @@ class PairIndexTest {
             val last = if (round >= rounds) setOf('e') else if (round % 10 == 0) emptySet() else pick(1 + rnd.nextInt(3))
             val soft = if (round >= rounds || round % 2 == 0) emptySet() else pick(1 + rnd.nextInt(4))
             val maxLen = if (round >= rounds) 20 else 4 + rnd.nextInt(14)
-            fun run(pairs: Boolean): Pair<List<String>, List<Double>> {
+            fun run(pairs: Boolean, scan: Boolean = false): Pair<List<String>, List<Double>> {
                 Dictionary.usePairIndex = pairs
+                Dictionary.forceScan = scan
                 val scores = ArrayList<Double>()
                 val words = Dictionary.decodeSwipeGeo(first, last, maxLen, 6,
                     coarse = { if (round >= rounds && it.last() in "äöü") 0.0 else score(it, 1) },
@@ -62,6 +64,11 @@ class PairIndexTest {
             val old = run(false)
             val new = run(true)
             assertEquals("$lang first=$first last=$last soft=$soft maxLen=$maxLen", old, new)
+            // 261221: before the index is built (cold start) the list is walked
+            // instead; it has to give the very same words and scores.
+            val scanned = run(true, scan = true)
+            Dictionary.forceScan = false
+            assertEquals("scan $lang first=$first last=$last soft=$soft maxLen=$maxLen", new, scanned)
             if (old.first.isNotEmpty()) compared++
         }
         Dictionary.usePairIndex = true

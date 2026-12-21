@@ -2650,6 +2650,17 @@ class KeyboardView(
         redoBtn?.let { it.isEnabled = redoStack.isNotEmpty(); it.alpha = if (it.isEnabled) 1f else 0.3f }
     }
 
+    /** ↶ ↷ step aside while the strip shows words (owner 261221, variant A):
+     *  at `dosz` they and ⌄ left room for `＋ dosz` and ONE word. With the
+     *  strip empty they come back. Only on a change, so a glide's live
+     *  preview does not re-layout the row on every frame. */
+    private fun fitUndoToStrip() {
+        val words = suggestionViews.any { !it.text.isNullOrEmpty() }
+        val want = if (words) GONE else VISIBLE
+        undoBtn?.let { if (it.visibility != want) it.visibility = want }
+        redoBtn?.let { if (it.visibility != want) it.visibility = want }
+    }
+
     /** Records what goes through it; everything else passes untouched. */
     private inner class Journal(target: InputConnection) : InputConnectionWrapper(target, false) {
         override fun commitText(text: CharSequence?, newCursorPosition: Int): Boolean {
@@ -2883,12 +2894,14 @@ class KeyboardView(
      */
     fun onInputStarted(info: android.view.inputmethod.EditorInfo? = null, restarting: Boolean = true) {
         dropJournal()
+        // Where the caret is, from the field, also on a RESTART: an app that
+        // empties its field (setText("") behind the ⊗ of the writing tab)
+        // restarts input, and the old caret (20) with no text before it read
+        // as "not sure the field is empty" - no capital at its start (261221).
+        val at = info?.initialSelEnd ?: -1
+        if (at >= 0) { selStart = info?.initialSelStart ?: at; selEnd = at }
         // A new field session: text already in the field is not the word typed now.
-        if (!restarting) {
-            val at = info?.initialSelEnd ?: -1
-            if (at >= 0) { selStart = info?.initialSelStart ?: at; selEnd = at }
-            wordFloor = if (at >= 0) at else -1
-        }
+        if (!restarting) wordFloor = if (at >= 0) at else -1
         // Numbers, phone, date: open on the `123` page; back to letters for
         // the next ordinary field if it was this that opened it (Field).
         if (Field.digits) {
@@ -3562,6 +3575,7 @@ class KeyboardView(
         tv.text = if (undoMore) "↶ $undoWord …" else "↶ $undoWord"
         tv.setTextColor(cUndoText)
         tv.setBackgroundColor(cUndoBg)
+        fitUndoToStrip()
     }
 
     private fun setSlot(i: Int, display: String, word: String, save: Boolean) {
@@ -3575,6 +3589,7 @@ class KeyboardView(
         tv.text = display
         tv.setTextColor(if (save) cSaveText else cText)
         tv.setBackgroundColor(if (save) cSaveBg else Color.TRANSPARENT)
+        fitUndoToStrip()
     }
 
     private fun clearSlots() {
@@ -3591,6 +3606,7 @@ class KeyboardView(
             suggestionViews[i].text = ""
             suggestionViews[i].setBackgroundColor(Color.TRANSPARENT)
         }
+        fitUndoToStrip()
     }
 
     private fun onSlotTap(i: Int) {
@@ -4211,6 +4227,7 @@ class KeyboardView(
                 if (on && w != null) cChipOn else Color.TRANSPARENT
             )
         }
+        fitUndoToStrip()
     }
 
     private fun decodeSwipe(rawPts: List<Float>) {
@@ -4600,6 +4617,7 @@ class KeyboardView(
                 if (i == highlight) cChipOn else Color.TRANSPARENT
             )
         }
+        fitUndoToStrip()
     }
 
     /** Replace the word the swipe just committed with a chosen alternative. If
