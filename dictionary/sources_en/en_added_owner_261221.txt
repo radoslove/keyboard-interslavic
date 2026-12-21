@@ -1,0 +1,49 @@
+# Words added by hand to the English list (owner 261221): names of languages, nations
+# and scripts that en_50k.txt (OpenSubtitles) does not carry at all, so no filter
+# exception can bring them back. One word per line, optionally followed by a subtitle-
+# style count; the default count is 1000 (f = 103), below `norwegian` (2191, f = 114),
+# so none of them outranks a word the frequency list really has.
+afrikaans
+amharic
+azerbaijani
+azeri
+bangladeshi
+belarusian
+circassian
+cyrillic
+esperanto
+faroese
+frisian
+futhark
+futhorc
+galician
+glagolitic
+greenlandic
+interslavic
+kashubian
+kazakh
+kyrgyz
+lusatian
+luxembourgish
+moldovan
+montenegrin
+nepali
+occitan
+ogham
+romani
+romansh
+runic
+rusyn
+ruthenian
+silesian
+slavonic
+slovene
+slovenian
+sorbian
+tagalog
+tajik
+tatar
+turkmen
+uyghur
+uzbek
+walloon

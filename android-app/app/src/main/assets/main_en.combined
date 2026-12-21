@@ -1,4 +1,4 @@
-dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),date=1794485129,version=54
+dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),date=1797860595,version=54
  word=you,f=255
  word=i,f=254
  word=the,f=252
@@ -8633,6 +8633,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=blasted,f=118
  word=blouse,f=118
  word=boiled,f=118
+ word=brazilian,f=118
  word=breaths,f=118
  word=broker,f=118
  word=bronze,f=118
@@ -9053,6 +9054,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=hazard,f=117
  word=hazel,f=117
  word=heavier,f=117
+ word=hebrew,f=117
  word=heroine,f=117
  word=hitch,f=117
  word=homecoming,f=117
@@ -9074,6 +9076,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=introducing,f=117
  word=intuition,f=117
  word=invade,f=117
+ word=israeli,f=117
  word=kilometres,f=117
  word=lace,f=117
  word=lantern,f=117
@@ -9393,6 +9396,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=hookers,f=116
  word=hound,f=116
  word=hugging,f=116
+ word=hungarian,f=116
  word=iced,f=116
  word=idiotic,f=116
  word=ignition,f=116
@@ -10100,6 +10104,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=nicked,f=114
  word=niggers,f=114
  word=nonetheless,f=114
+ word=norwegian,f=114
  word=offender,f=114
  word=offspring,f=114
  word=oneself,f=114
@@ -10321,7 +10326,9 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=contemporary,f=113
  word=contestant,f=113
  word=cooperative,f=113
+ word=czech,f=113
  word=dandy,f=113
+ word=dane,f=113
  word=decorations,f=113
  word=decree,f=113
  word=derby,f=113
@@ -10397,6 +10404,8 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=hesitation,f=113
  word=hicks,f=113
  word=hiking,f=113
+ word=hindi,f=113
+ word=hindu,f=113
  word=hippie,f=113
  word=hisses,f=113
  word=holder,f=113
@@ -10804,6 +10813,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=handshake,f=112
  word=harp,f=112
  word=havoc,f=112
+ word=hawaiian,f=112
  word=headphones,f=112
  word=heater,f=112
  word=hiccup,f=112
@@ -11058,12 +11068,14 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=aria,f=111
  word=assess,f=111
  word=aura,f=111
+ word=austrian,f=111
  word=awaken,f=111
  word=backseat,f=111
  word=bathrooms,f=111
  word=batting,f=111
  word=battling,f=111
  word=beauties,f=111
+ word=belgian,f=111
  word=biblical,f=111
  word=blossoms,f=111
  word=bolts,f=111
@@ -11247,6 +11259,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=pavement,f=111
  word=peeing,f=111
  word=perpetrator,f=111
+ word=persian,f=111
  word=pharmaceutical,f=111
  word=picky,f=111
  word=pillar,f=111
@@ -11728,6 +11741,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=rut,f=110
  word=rye,f=110
  word=sahib,f=110
+ word=saudi,f=110
  word=saviour,f=110
  word=schemes,f=110
  word=scoot,f=110
@@ -12025,6 +12039,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=intruders,f=109
  word=invalid,f=109
  word=investing,f=109
+ word=iraqi,f=109
  word=ironically,f=109
  word=jacked,f=109
  word=jag,f=109
@@ -12219,6 +12234,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=swears,f=109
  word=swimmer,f=109
  word=tally,f=109
+ word=tamil,f=109
  word=teammates,f=109
  word=testifying,f=109
  word=thankfully,f=109
@@ -12340,6 +12356,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=caramel,f=108
  word=carcass,f=108
  word=carefree,f=108
+ word=caucasian,f=108
  word=ceremonies,f=108
  word=checkmate,f=108
  word=checkpoint,f=108
@@ -12493,6 +12510,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=keg,f=108
  word=kingdoms,f=108
  word=lama,f=108
+ word=lao,f=108
  word=latch,f=108
  word=leagues,f=108
  word=lending,f=108
@@ -12553,6 +12571,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=overrated,f=108
  word=overthrow,f=108
  word=pacey,f=108
+ word=pakistani,f=108
  word=paramedic,f=108
  word=parental,f=108
  word=participating,f=108
@@ -12620,6 +12639,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=sardines,f=108
  word=scallops,f=108
  word=schmuck,f=108
+ word=scots,f=108
  word=scoundrels,f=108
  word=scripts,f=108
  word=searches,f=108
@@ -12630,6 +12650,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=senators,f=108
  word=senile,f=108
  word=separating,f=108
+ word=serbian,f=108
  word=sesame,f=108
  word=sewers,f=108
  word=shatter,f=108
@@ -13075,6 +13096,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=righteousness,f=107
  word=rink,f=107
  word=roadblock,f=107
+ word=romanian,f=107
  word=rotate,f=107
  word=rowan,f=107
  word=rowdy,f=107
@@ -13398,6 +13420,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=intoxicated,f=106
  word=intruding,f=106
  word=invaluable,f=106
+ word=iranian,f=106
  word=ironing,f=106
  word=jerky,f=106
  word=journals,f=106
@@ -13617,6 +13640,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=tumble,f=106
  word=twig,f=106
  word=typed,f=106
+ word=ukrainian,f=106
  word=ulcer,f=106
  word=undergo,f=106
  word=unfamiliar,f=106
@@ -13672,6 +13696,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=ancients,f=105
  word=animated,f=105
  word=anus,f=105
+ word=armenian,f=105
  word=aroma,f=105
  word=assisting,f=105
  word=atheist,f=105
@@ -13733,6 +13758,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=cleansing,f=105
  word=clipped,f=105
  word=collections,f=105
+ word=colombian,f=105
  word=comforts,f=105
  word=commandments,f=105
  word=commend,f=105
@@ -13813,6 +13839,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=fearsome,f=105
  word=featuring,f=105
  word=fictional,f=105
+ word=finnish,f=105
  word=firefighter,f=105
  word=firsthand,f=105
  word=flack,f=105
@@ -13928,6 +13955,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=overweight,f=105
  word=packets,f=105
  word=painfully,f=105
+ word=palestinian,f=105
  word=parlour,f=105
  word=participants,f=105
  word=participated,f=105
@@ -14001,6 +14029,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=ruptured,f=105
  word=salaam,f=105
  word=sassy,f=105
+ word=saxon,f=105
  word=scapegoat,f=105
  word=scheming,f=105
  word=schizophrenic,f=105
@@ -14576,10 +14605,13 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=adopting,f=103
  word=adversary,f=103
  word=aeroplane,f=103
+ word=afrikaans,f=103
  word=airs,f=103
  word=airway,f=103
+ word=albanian,f=103
  word=aligned,f=103
  word=alumni,f=103
+ word=amharic,f=103
  word=analogy,f=103
  word=anesthetic,f=103
  word=apprehend,f=103
@@ -14589,18 +14621,22 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=attentive,f=103
  word=attitudes,f=103
  word=auditioning,f=103
+ word=azerbaijani,f=103
+ word=azeri,f=103
  word=baboon,f=103
  word=bagels,f=103
  word=bagged,f=103
  word=baht,f=103
  word=baldy,f=103
  word=baloney,f=103
+ word=bangladeshi,f=103
  word=bangles,f=103
  word=banter,f=103
  word=barging,f=103
  word=bearings,f=103
  word=beetles,f=103
  word=beige,f=103
+ word=belarusian,f=103
  word=bellies,f=103
  word=benevolent,f=103
  word=benign,f=103
@@ -14628,6 +14664,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=campfire,f=103
  word=canine,f=103
  word=canopy,f=103
+ word=cantonese,f=103
  word=captions,f=103
  word=cashed,f=103
  word=chameleon,f=103
@@ -14640,6 +14677,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=chilli,f=103
  word=chokes,f=103
  word=cinematography,f=103
+ word=circassian,f=103
  word=clicked,f=103
  word=clones,f=103
  word=cobbler,f=103
@@ -14671,6 +14709,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=cranberry,f=103
  word=crucify,f=103
  word=curator,f=103
+ word=cyrillic,f=103
  word=daffy,f=103
  word=damnation,f=103
  word=dangling,f=103
@@ -14714,6 +14753,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=enrolled,f=103
  word=equity,f=103
  word=erect,f=103
+ word=esperanto,f=103
  word=estimates,f=103
  word=ether,f=103
  word=exclude,f=103
@@ -14723,6 +14763,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=extradition,f=103
  word=eyebrow,f=103
  word=faggots,f=103
+ word=faroese,f=103
  word=fates,f=103
  word=fatter,f=103
  word=ferret,f=103
@@ -14734,16 +14775,22 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=forthcoming,f=103
  word=franks,f=103
  word=freezes,f=103
+ word=frisian,f=103
  word=fundamentally,f=103
  word=funnel,f=103
+ word=futhark,f=103
+ word=futhorc,f=103
+ word=galician,f=103
  word=garret,f=103
  word=ghostly,f=103
  word=gigolo,f=103
+ word=glagolitic,f=103
  word=gnome,f=103
  word=goof,f=103
  word=governess,f=103
  word=graduates,f=103
  word=grapefruit,f=103
+ word=greenlandic,f=103
  word=grooming,f=103
  word=guerrilla,f=103
  word=guitars,f=103
@@ -14783,6 +14830,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=insolence,f=103
  word=integrated,f=103
  word=interrogating,f=103
+ word=interslavic,f=103
  word=inventing,f=103
  word=ion,f=103
  word=isles,f=103
@@ -14792,7 +14840,10 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=journeys,f=103
  word=judgmental,f=103
  word=juggling,f=103
+ word=kashubian,f=103
+ word=kazakh,f=103
  word=kerosene,f=103
+ word=kyrgyz,f=103
  word=laddie,f=103
  word=lag,f=103
  word=lanterns,f=103
@@ -14808,6 +14859,8 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=lockers,f=103
  word=looting,f=103
  word=lug,f=103
+ word=lusatian,f=103
+ word=luxembourgish,f=103
  word=madhouse,f=103
  word=mammal,f=103
  word=mandate,f=103
@@ -14828,6 +14881,8 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=mildly,f=103
  word=milkshake,f=103
  word=minions,f=103
+ word=moldovan,f=103
+ word=montenegrin,f=103
  word=munitions,f=103
  word=musketeers,f=103
  word=mutually,f=103
@@ -14836,6 +14891,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=nearing,f=103
  word=negatives,f=103
  word=neighboring,f=103
+ word=nepali,f=103
  word=nephews,f=103
  word=nests,f=103
  word=neurological,f=103
@@ -14851,6 +14907,8 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=nutcase,f=103
  word=oaks,f=103
  word=oats,f=103
+ word=occitan,f=103
+ word=ogham,f=103
  word=operators,f=103
  word=optical,f=103
  word=orbiting,f=103
@@ -14921,7 +14979,12 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=ringer,f=103
  word=roadside,f=103
  word=rodent,f=103
+ word=romani,f=103
+ word=romansh,f=103
+ word=runic,f=103
  word=rushes,f=103
+ word=rusyn,f=103
+ word=ruthenian,f=103
  word=salaries,f=103
  word=salts,f=103
  word=scenarios,f=103
@@ -14945,16 +15008,21 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=shootings,f=103
  word=shrewd,f=103
  word=sightseeing,f=103
+ word=silesian,f=103
  word=sipping,f=103
+ word=slavonic,f=103
  word=sledge,f=103
  word=slid,f=103
  word=slop,f=103
+ word=slovene,f=103
+ word=slovenian,f=103
  word=slums,f=103
  word=smokey,f=103
  word=smugglers,f=103
  word=snickering,f=103
  word=snort,f=103
  word=soaring,f=103
+ word=sorbian,f=103
  word=spatter,f=103
  word=spawn,f=103
  word=spirited,f=103
@@ -14986,8 +15054,11 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=swells,f=103
  word=swiped,f=103
  word=synchronized,f=103
+ word=tagalog,f=103
+ word=tajik,f=103
  word=talkative,f=103
  word=tallest,f=103
+ word=tatar,f=103
  word=taxis,f=103
  word=teased,f=103
  word=teleport,f=103
@@ -15011,6 +15082,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=tulip,f=103
  word=tumour,f=103
  word=turkeys,f=103
+ word=turkmen,f=103
  word=tut,f=103
  word=tutoring,f=103
  word=twain,f=103
@@ -15025,6 +15097,8 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=untouchable,f=103
  word=unwilling,f=103
  word=uphill,f=103
+ word=uyghur,f=103
+ word=uzbek,f=103
  word=variation,f=103
  word=vat,f=103
  word=veto,f=103
@@ -15037,6 +15111,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=volumes,f=103
  word=wad,f=103
  word=wallets,f=103
+ word=walloon,f=103
  word=wartime,f=103
  word=wasteland,f=103
  word=wharf,f=103
@@ -15049,6 +15124,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=wrinkled,f=103
  word=writ,f=103
  word=yanks,f=103
+ word=zulu,f=103
  word=abundant,f=102
  word=accompanying,f=102
  word=acquisition,f=102
@@ -15106,6 +15182,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=carp,f=102
  word=casts,f=102
  word=caterer,f=102
+ word=celtic,f=102
  word=chases,f=102
  word=checkbook,f=102
  word=cheered,f=102
@@ -15247,6 +15324,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=gloss,f=102
  word=goalie,f=102
  word=goner,f=102
+ word=gothic,f=102
  word=gowns,f=102
  word=grinning,f=102
  word=gs,f=102
@@ -15445,6 +15523,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=rounding,f=102
  word=rupture,f=102
  word=salads,f=102
+ word=sami,f=102
  word=sapphire,f=102
  word=scariest,f=102
  word=scrabble,f=102
@@ -15577,6 +15656,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=appalled,f=101
  word=appealed,f=101
  word=aqua,f=101
+ word=arabian,f=101
  word=archangel,f=101
  word=arises,f=101
  word=arose,f=101
@@ -15616,6 +15696,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=brooding,f=101
  word=bub,f=101
  word=buggers,f=101
+ word=bulgarian,f=101
  word=bureaucracy,f=101
  word=butchers,f=101
  word=cabins,f=101
@@ -15780,6 +15861,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=highways,f=101
  word=hijack,f=101
  word=hires,f=101
+ word=hispanic,f=101
  word=historians,f=101
  word=histories,f=101
  word=hither,f=101
@@ -15812,6 +15894,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=introductions,f=101
  word=invoke,f=101
  word=irritate,f=101
+ word=jamaican,f=101
  word=java,f=101
  word=jazzy,f=101
  word=jest,f=101
@@ -16002,6 +16085,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=showering,f=101
  word=shrinks,f=101
  word=shuddering,f=101
+ word=sicilian,f=101
  word=sidelines,f=101
  word=sitcom,f=101
  word=slicing,f=101
@@ -16036,6 +16120,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=sympathies,f=101
  word=synagogue,f=101
  word=synced,f=101
+ word=syrian,f=101
  word=tau,f=101
  word=taunting,f=101
  word=teammate,f=101
@@ -16045,6 +16130,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=themes,f=101
  word=therapeutic,f=101
  word=thriller,f=101
+ word=tibetan,f=101
  word=tickled,f=101
  word=timeless,f=101
  word=tingling,f=101
@@ -16261,6 +16347,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=feces,f=100
  word=felonies,f=100
  word=festivals,f=100
+ word=filipino,f=100
  word=filmmakers,f=100
  word=financed,f=100
  word=finesse,f=100
@@ -16372,6 +16459,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=modifications,f=100
  word=mongrel,f=100
  word=moped,f=100
+ word=moroccan,f=100
  word=motherhood,f=100
  word=motivate,f=100
  word=mower,f=100
@@ -16433,6 +16521,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=psi,f=100
  word=pug,f=100
  word=pulses,f=100
+ word=punjabi,f=100
  word=purchases,f=100
  word=purest,f=100
  word=qualifies,f=100
@@ -17022,6 +17111,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=shim,f=99
  word=shogunate,f=99
  word=shudders,f=99
+ word=siamese,f=99
  word=sideshow,f=99
  word=silo,f=99
  word=similarity,f=99
@@ -17078,6 +17168,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=technicality,f=99
  word=techs,f=99
  word=telepathic,f=99
+ word=telugu,f=99
  word=thundering,f=99
  word=thyself,f=99
  word=ticked,f=99
@@ -17122,6 +17213,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=vaults,f=99
  word=veggie,f=99
  word=vendors,f=99
+ word=venetian,f=99
  word=vengeful,f=99
  word=vibrate,f=99
  word=vices,f=99
@@ -17174,6 +17266,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=arbitrary,f=98
  word=archery,f=98
  word=arches,f=98
+ word=argentine,f=98
  word=aristocracy,f=98
  word=aristocrats,f=98
  word=armada,f=98
@@ -17190,6 +17283,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=autobiography,f=98
  word=axes,f=98
  word=bachelors,f=98
+ word=baltic,f=98
  word=banning,f=98
  word=barman,f=98
  word=barons,f=98
@@ -17198,6 +17292,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=basque,f=98
  word=bathrobe,f=98
  word=bedrock,f=98
+ word=bengali,f=98
  word=betrayer,f=98
  word=binder,f=98
  word=bitcoin,f=98
@@ -17682,6 +17777,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=woodland,f=98
  word=woodwork,f=98
  word=yanked,f=98
+ word=yiddish,f=98
  word=yon,f=98
  word=yuk,f=98
  word=zing,f=98
@@ -17750,6 +17846,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=chatted,f=97
  word=checklist,f=97
  word=checkout,f=97
+ word=chilean,f=97
  word=chink,f=97
  word=circumcised,f=97
  word=cleanliness,f=97
@@ -17884,6 +17981,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=garnet,f=97
  word=gazelle,f=97
  word=geologists,f=97
+ word=georgian,f=97
  word=ghoul,f=97
  word=giver,f=97
  word=glimmer,f=97
@@ -17966,6 +18064,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=lawman,f=97
  word=leaflets,f=97
  word=leaky,f=97
+ word=lebanese,f=97
  word=lengthy,f=97
  word=leprosy,f=97
  word=licks,f=97
@@ -18649,6 +18748,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=privates,f=96
  word=protectors,f=96
  word=proverbial,f=96
+ word=prussian,f=96
  word=psychologists,f=96
  word=pumpkins,f=96
  word=pus,f=96
@@ -19050,6 +19150,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=fryer,f=95
  word=fundraising,f=95
  word=furnish,f=95
+ word=gaelic,f=95
  word=gangsta,f=95
  word=gangway,f=95
  word=garter,f=95
@@ -19115,6 +19216,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=incarceration,f=95
  word=inclination,f=95
  word=indiscreet,f=95
+ word=indonesian,f=95
  word=induction,f=95
  word=industrialist,f=95
  word=infallible,f=95
@@ -19183,6 +19285,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=mobster,f=95
  word=moderation,f=95
  word=modification,f=95
+ word=mongolian,f=95
  word=mongols,f=95
  word=monstrosity,f=95
  word=montage,f=95
@@ -19210,6 +19313,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=nix,f=95
  word=nomad,f=95
  word=nomads,f=95
+ word=norse,f=95
  word=northwestern,f=95
  word=octave,f=95
  word=offends,f=95
@@ -19241,6 +19345,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=pensions,f=95
  word=perfumes,f=95
  word=periscope,f=95
+ word=peruvian,f=95
  word=pestilence,f=95
  word=pests,f=95
  word=pheromones,f=95
@@ -19384,6 +19489,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=swindled,f=95
  word=swish,f=95
  word=systematic,f=95
+ word=taiwanese,f=95
  word=tanned,f=95
  word=tantrums,f=95
  word=tarmac,f=95
@@ -19461,6 +19567,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=ailing,f=94
  word=ailment,f=94
  word=airstrip,f=94
+ word=algerian,f=94
  word=alight,f=94
  word=alleviate,f=94
  word=alluring,f=94
@@ -19528,6 +19635,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=brunt,f=94
  word=bulky,f=94
  word=bureaucrat,f=94
+ word=burmese,f=94
  word=burritos,f=94
  word=buttered,f=94
  word=buzzard,f=94
@@ -19589,6 +19697,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=converge,f=94
  word=coon,f=94
  word=cooperated,f=94
+ word=cornish,f=94
  word=corresponds,f=94
  word=coughed,f=94
  word=counters,f=94
@@ -19732,6 +19841,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=hp,f=94
  word=huffs,f=94
  word=husky,f=94
+ word=icelandic,f=94
  word=icons,f=94
  word=idling,f=94
  word=illuminated,f=94
@@ -19933,10 +20043,12 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=rustles,f=94
  word=salutations,f=94
  word=sandbox,f=94
+ word=sanskrit,f=94
  word=sarcastically,f=94
  word=saturated,f=94
  word=scaffold,f=94
  word=scamp,f=94
+ word=scandinavian,f=94
  word=scoops,f=94
  word=scrappy,f=94
  word=screened,f=94
@@ -20168,6 +20280,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=bloomed,f=93
  word=blueberries,f=93
  word=boathouse,f=93
+ word=bosnian,f=93
  word=brainy,f=93
  word=breeder,f=93
  word=breezy,f=93
@@ -20498,6 +20611,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=nautilus,f=93
  word=nefarious,f=93
  word=neighbouring,f=93
+ word=nigerian,f=93
  word=nominations,f=93
  word=nous,f=93
  word=nudist,f=93
@@ -20635,6 +20749,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=shotguns,f=93
  word=shoveling,f=93
  word=shunned,f=93
+ word=siberian,f=93
  word=sided,f=93
  word=sideline,f=93
  word=signaling,f=93
@@ -20681,6 +20796,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=surfboard,f=93
  word=surly,f=93
  word=swabs,f=93
+ word=swahili,f=93
  word=systolic,f=93
  word=tanked,f=93
  word=tartar,f=93
@@ -20799,6 +20915,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=bankroll,f=92
  word=basing,f=92
  word=battalions,f=92
+ word=bavarian,f=92
  word=beaks,f=92
  word=bedbugs,f=92
  word=befriended,f=92
@@ -20893,6 +21010,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=craves,f=92
  word=crayon,f=92
  word=crepe,f=92
+ word=croatian,f=92
  word=crowding,f=92
  word=crumbled,f=92
  word=cupboards,f=92
@@ -20963,6 +21081,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=ester,f=92
  word=estimation,f=92
  word=estrogen,f=92
+ word=ethiopian,f=92
  word=evaluations,f=92
  word=evaporate,f=92
  word=everglades,f=92
@@ -20988,6 +21107,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=flabby,f=92
  word=flamenco,f=92
  word=flashbacks,f=92
+ word=flemish,f=92
  word=flocks,f=92
  word=flogging,f=92
  word=flourishing,f=92
@@ -21097,6 +21217,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=madder,f=92
  word=maimed,f=92
  word=makings,f=92
+ word=maltese,f=92
  word=manifests,f=92
  word=manuals,f=92
  word=mares,f=92
@@ -21138,6 +21259,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=newsstand,f=92
  word=node,f=92
  word=noggin,f=92
+ word=nordic,f=92
  word=nothings,f=92
  word=nutcracker,f=92
  word=nymph,f=92
@@ -21596,6 +21718,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=eyeliner,f=91
  word=falsified,f=91
  word=fantasizing,f=91
+ word=farsi,f=91
  word=fascinates,f=91
  word=fatherly,f=91
  word=fattening,f=91
@@ -21873,6 +21996,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=searing,f=91
  word=securely,f=91
  word=senna,f=91
+ word=serb,f=91
  word=serviced,f=91
  word=sevens,f=91
  word=shakedown,f=91
@@ -22059,6 +22183,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=bleached,f=90
  word=bloodstains,f=90
  word=blowjobs,f=90
+ word=bolivian,f=90
  word=boogeyman,f=90
  word=bookkeeping,f=90
  word=booklet,f=90
@@ -22088,6 +22213,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=ceasefire,f=90
  word=centigrade,f=90
  word=chariots,f=90
+ word=chechen,f=90
  word=checkered,f=90
  word=cheerfully,f=90
  word=chemists,f=90
@@ -22263,6 +22389,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=haggard,f=90
  word=haggle,f=90
  word=haired,f=90
+ word=haitian,f=90
  word=hajji,f=90
  word=handbags,f=90
  word=handkerchiefs,f=90
@@ -22333,6 +22460,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=lifespan,f=90
  word=limiting,f=90
  word=lino,f=90
+ word=lithuanian,f=90
  word=livers,f=90
  word=loveless,f=90
  word=lowlifes,f=90
@@ -22343,6 +22471,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=magnate,f=90
  word=mains,f=90
  word=makeups,f=90
+ word=malaysian,f=90
  word=maneuvering,f=90
  word=mantel,f=90
  word=marquee,f=90
@@ -22523,6 +22652,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=snooty,f=90
  word=socializing,f=90
  word=soiree,f=90
+ word=somali,f=90
  word=soups,f=90
  word=southbound,f=90
  word=sowing,f=90
@@ -22616,6 +22746,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=untrained,f=90
  word=unzip,f=90
  word=upheaval,f=90
+ word=urdu,f=90
  word=usefulness,f=90
  word=vacated,f=90
  word=vaccination,f=90
@@ -22685,6 +22816,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=backlash,f=89
  word=badlands,f=89
  word=bales,f=89
+ word=balkan,f=89
  word=barometer,f=89
  word=basking,f=89
  word=battleships,f=89
@@ -22723,6 +22855,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=carnation,f=89
  word=carrion,f=89
  word=cassettes,f=89
+ word=catalan,f=89
  word=categorically,f=89
  word=censored,f=89
  word=centimeter,f=89
@@ -22920,6 +23053,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=keystone,f=89
  word=kilometre,f=89
  word=knighthood,f=89
+ word=kurdish,f=89
  word=labelled,f=89
  word=labors,f=89
  word=labourers,f=89
@@ -23238,6 +23372,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=veils,f=89
  word=ventricle,f=89
  word=vexed,f=89
+ word=viennese,f=89
  word=wading,f=89
  word=waived,f=89
  word=wares,f=89
@@ -23605,6 +23740,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=magi,f=88
  word=magnanimous,f=88
  word=magnify,f=88
+ word=malay,f=88
  word=malware,f=88
  word=mammoths,f=88
  word=manifested,f=88
@@ -23809,6 +23945,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=skinheads,f=88
  word=skirmish,f=88
  word=sleaze,f=88
+ word=slovak,f=88
  word=slugged,f=88
  word=smokescreen,f=88
  word=smoldering,f=88
@@ -24007,6 +24144,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=boyish,f=87
  word=brackets,f=87
  word=breakfasts,f=87
+ word=breton,f=87
  word=brine,f=87
  word=broadcaster,f=87
  word=brokerage,f=87
@@ -24135,6 +24273,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=eroded,f=87
  word=erupting,f=87
  word=erupts,f=87
+ word=estonian,f=87
  word=evermore,f=87
  word=excesses,f=87
  word=excommunicated,f=87
@@ -24184,6 +24323,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=gaunt,f=87
  word=gelatin,f=87
  word=gentile,f=87
+ word=germanic,f=87
  word=girlish,f=87
  word=glade,f=87
  word=glimpses,f=87
@@ -24248,6 +24388,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=leek,f=87
  word=leery,f=87
  word=legwork,f=87
+ word=libyan,f=87
  word=lifeblood,f=87
  word=limber,f=87
  word=limes,f=87
@@ -24487,6 +24628,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=subterfuge,f=87
  word=sugary,f=87
  word=sulfuric,f=87
+ word=sumerian,f=87
  word=summed,f=87
  word=sustaining,f=87
  word=sways,f=87
@@ -24659,6 +24801,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=cagey,f=86
  word=caliphate,f=86
  word=calliope,f=86
+ word=cambodian,f=86
  word=caped,f=86
  word=capitalize,f=86
  word=carat,f=86
@@ -24949,6 +25092,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=maize,f=86
  word=manifestations,f=86
  word=mantelpiece,f=86
+ word=maori,f=86
  word=marauder,f=86
  word=mariner,f=86
  word=marvels,f=86
@@ -25248,6 +25392,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=vehicular,f=86
  word=veneer,f=86
  word=venereal,f=86
+ word=venezuelan,f=86
  word=vermilion,f=86
  word=vetting,f=86
  word=videotapes,f=86
@@ -25769,6 +25914,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=skilful,f=85
  word=skimpy,f=85
  word=slabs,f=85
+ word=slavic,f=85
  word=slaw,f=85
  word=slinky,f=85
  word=slits,f=85
@@ -25922,6 +26068,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=authoritative,f=84
  word=avarice,f=84
  word=awash,f=84
+ word=babylonian,f=84
  word=baccarat,f=84
  word=bailiffs,f=84
  word=balconies,f=84
@@ -26440,6 +26587,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=subpoenas,f=84
  word=subsided,f=84
  word=substitutes,f=84
+ word=sudanese,f=84
  word=sugarcoat,f=84
  word=suitably,f=84
  word=sunstroke,f=84
@@ -26550,6 +26698,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=anguished,f=83
  word=appendectomy,f=83
  word=archdiocese,f=83
+ word=argentinian,f=83
  word=aromatic,f=83
  word=arrears,f=83
  word=artful,f=83
@@ -26903,11 +27052,13 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=kaleidoscope,f=83
  word=kennels,f=83
  word=khakis,f=83
+ word=khmer,f=83
  word=kindle,f=83
  word=krill,f=83
  word=labours,f=83
  word=lakeside,f=83
  word=lanky,f=83
+ word=latvian,f=83
  word=lawlessness,f=83
  word=lees,f=83
  word=legalized,f=83
@@ -27025,6 +27176,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=plaques,f=83
  word=plundering,f=83
  word=pocketed,f=83
+ word=polynesian,f=83
  word=portraying,f=83
  word=positives,f=83
  word=postpartum,f=83
@@ -27330,6 +27482,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=barbarism,f=82
  word=batsman,f=82
  word=bedchamber,f=82
+ word=belarus,f=82
  word=benefactors,f=82
  word=blindside,f=82
  word=blinker,f=82
@@ -27407,6 +27560,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=conversational,f=82
  word=corks,f=82
  word=corroded,f=82
+ word=corsican,f=82
  word=cravat,f=82
  word=credo,f=82
  word=crier,f=82
@@ -27669,6 +27823,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=newscast,f=82
  word=normalcy,f=82
  word=novices,f=82
+ word=nubian,f=82
  word=nuclei,f=82
  word=ocular,f=82
  word=orbs,f=82
@@ -27881,6 +28036,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=tumbler,f=82
  word=tungsten,f=82
  word=turncoat,f=82
+ word=tuscan,f=82
  word=tutored,f=82
  word=tweaks,f=82
  word=twerk,f=82
@@ -28576,6 +28732,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=trill,f=81
  word=troth,f=81
  word=tucks,f=81
+ word=tunisian,f=81
  word=tuxedos,f=81
  word=twats,f=81
  word=uncomfortably,f=81
@@ -28905,6 +29062,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=gristle,f=80
  word=grouped,f=80
  word=grower,f=80
+ word=guatemalan,f=80
  word=gutting,f=80
  word=guvnor,f=80
  word=habitation,f=80
@@ -28988,6 +29146,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=loiter,f=80
  word=lowlands,f=80
  word=luster,f=80
+ word=macedonian,f=80
  word=macro,f=80
  word=mafioso,f=80
  word=mailboxes,f=80
@@ -29069,6 +29228,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=papacy,f=80
  word=paraplegic,f=80
  word=partnering,f=80
+ word=pashto,f=80
  word=passerby,f=80
  word=pastel,f=80
  word=pasts,f=80
@@ -29354,6 +29514,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=adulation,f=79
  word=advocated,f=79
  word=aesthetically,f=79
+ word=afghani,f=79
  word=aftertaste,f=79
  word=afterthought,f=79
  word=aggrieved,f=79
@@ -29913,6 +30074,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=slanderous,f=79
  word=slapper,f=79
  word=slated,f=79
+ word=slav,f=79
  word=slaver,f=79
  word=sleazebag,f=79
  word=sleepwalk,f=79
@@ -30090,6 +30252,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=answerphone,f=78
  word=aphids,f=78
  word=appeased,f=78
+ word=aramaic,f=78
  word=archdeacon,f=78
  word=arsonists,f=78
  word=articulated,f=78
@@ -30593,6 +30756,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=rumblings,f=78
  word=rungs,f=78
  word=rusting,f=78
+ word=samoan,f=78
  word=sanctify,f=78
  word=sandwiched,f=78
  word=saran,f=78
@@ -30810,6 +30974,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=ambushes,f=77
  word=amnesiac,f=77
  word=analogue,f=77
+ word=anglo,f=77
  word=animus,f=77
  word=annexed,f=77
  word=annuity,f=77
@@ -31257,6 +31422,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=pertain,f=77
  word=perverting,f=77
  word=philosophically,f=77
+ word=phoenician,f=77
  word=phrased,f=77
  word=pigskin,f=77
  word=pilaf,f=77
@@ -31506,6 +31672,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=yarmulke,f=77
  word=yeshiva,f=77
  word=yesterdays,f=77
+ word=yugoslavian,f=77
  word=zany,f=77
  word=zloty,f=77
  word=zoological,f=77
@@ -31841,6 +32008,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=joyriding,f=76
  word=jubilation,f=76
  word=kabbalah,f=76
+ word=kenyan,f=76
  word=kindled,f=76
  word=laborious,f=76
  word=landslides,f=76
@@ -32293,6 +32461,7 @@ dictionary=main:en,locale=en,description=English (FrequencyWords CC BY-SA 4.0),d
  word=grays,f=75
  word=greaser,f=75
  word=grossing,f=75
+ word=gujarati,f=75
  word=gypsum,f=75
  word=hairpiece,f=75
  word=headstones,f=75

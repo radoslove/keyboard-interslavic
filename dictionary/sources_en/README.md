@@ -10,6 +10,9 @@ The downloads are not committed. To rebuild:
     pip install spylls; npm pack dictionary-en@4.0.0 dictionary-en-gb@3.0.0   # untar both
     python tools/build_en_filter.py <dictionary-en/package> <dictionary-en-gb/package>
     python tools/build_freq_wordlist.py en
+    # language and nation names: en_restore_names.txt keeps them despite the
+    # reject list, en_added_owner_261221.txt adds the ones en_50k lacks
+    # (owner 261221); gate: python tools/test_en_names.py
     python tools/build_freq_wordlist.py nb
 
 | Source | What it gives | License |

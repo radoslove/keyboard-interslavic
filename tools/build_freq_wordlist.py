@@ -197,7 +197,30 @@ def rejected_en():
     if not os.path.exists(path):
         return set()
     with open(path, encoding="utf-8") as f:
-        return {line.strip() for line in f if line.strip()}
+        bad = {line.strip() for line in f if line.strip()}
+    return bad - set(en_list("en_restore_names.txt"))
+
+
+def en_list(name):
+    """Words of dictionary/sources_en/<name>: one per line, `#` comments,
+    an optional count after the word (owner 261221, language names)."""
+    out = {}
+    path = os.path.join(DICT, "sources_en", name)
+    if not os.path.exists(path):
+        return out
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            line = line.strip()
+            if not line or line.startswith("#"):
+                continue
+            parts = line.split()
+            out[parts[0].lower()] = int(parts[1]) if len(parts) > 1 else EN_ADDED_COUNT
+    return out
+
+
+# A word added by hand counts as if the subtitles had it 1000 times (f = 103),
+# below `norwegian` (2191, f = 114): none of them outranks a word the list has.
+EN_ADDED_COUNT = 1000
 
 
 def german_case():
@@ -238,6 +261,11 @@ def main(lang):
                 if w is None:
                     continue
             counts.append((w, int(n)))
+    if lang == "en":
+        have = {w for w, _ in counts}
+        added = [(w, n) for w, n in en_list("en_added_owner_261221.txt").items() if w not in have]
+        counts.extend(added)
+        print(f"en_added_owner_261221.txt: {len(added)} words by hand")
     top = math.log(counts[0][1])
     freq = {}
     for w, n in counts:

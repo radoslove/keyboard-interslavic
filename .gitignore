@@ -28,6 +28,8 @@ keystore.properties
 !/dictionary/sources_pl/README.md
 # Downloaded inputs of the English and Norwegian wordlists (see dictionary/sources_en/README.md)
 /dictionary/sources_en/*
+!/dictionary/sources_en/en_restore_names.txt
+!/dictionary/sources_en/en_added_owner_261221.txt
 !/dictionary/sources_en/README.md
 /dictionary/sources_nb/*
 !/dictionary/sources_nb/README.md

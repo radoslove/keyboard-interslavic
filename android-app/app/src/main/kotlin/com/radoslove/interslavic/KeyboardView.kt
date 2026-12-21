@@ -148,7 +148,11 @@ class KeyboardView(
      *  array that describes them - when these drifted apart (6 views, 3-slot
      *  arrays) the keyboard threw out of bounds on every refresh, which the
      *  system shows as the keyboard switching itself off after each word. */
-    private val SLOTS = 6
+    // Twelve chips, not six (owner 261221): while a word is being typed the
+    // strip offers as many completions as it can hold, best first, and
+    // scrolls. Six left room for two words after `＋`, so a longer word
+    // (`doszlifować` at `dosz`) only surfaced after several more letters.
+    private val SLOTS = 12
     private val slotWord = arrayOfNulls<String>(SLOTS)
     private val slotIsSave = BooleanArray(SLOTS)
     private val slotIsSwipeAlt = BooleanArray(SLOTS)
@@ -391,7 +395,12 @@ class KeyboardView(
     // Resolution of the cheap first pass. Eight points is enough to throw out
     // the thousands of words whose route goes nowhere near the finger.
     private val COARSE_RESAMPLE = 8
-    private val SWIPE_CANDIDATES = SLOTS   // the strip scrolls, so every candidate is reachable
+    // Six, as before SLOTS grew: the decoder's own budget, not the strip's.
+    private val SWIPE_CANDIDATES = 6
+    // A touch that moved with at least this many samples is logged even when
+    // it is typed as a letter (`tap_moved`, owner 261221). trailPts is flat
+    // x, y, t, so `tap_short` (pts.size >= 9) already covers three samples.
+    private val TAP_MOVED_SAMPLES = 2
     /** Soft end gate (mirrors swipe_eval END_SOFT / END_SOFT_REACH, 2026-11-12). */
     private val END_SOFT = 20.0
     private val END_SOFT_REACH = 1.8f
@@ -1144,14 +1153,22 @@ class KeyboardView(
         // With text selected (or right after this key re-cased something) the key
         // changes THAT text instead of arming the next letter - iOS 0.4.2.
         if (cycleCase()) return
+        // A shift the TEXT armed (after `. `, at the start) goes off with one
+        // tap, as on every system keyboard (owner 261221): it used to turn
+        // into Caps Lock, and taking the capital away needed two taps. A shift
+        // armed by hand keeps the old cycle: one-shot -> Caps Lock -> off.
+        val armedByText = shift && !capsLocked && !shiftByHand
         when {
             capsLocked -> { capsLocked = false; shift = false }
+            armedByText -> shift = false
             shift -> capsLocked = true      // stays true; shift is already on
             else -> shift = true
         }
         // Whatever the text says, a shift set by hand wins until it is spent:
-        // [rearmShift] keeps out of the way while this is true.
-        shiftByHand = shift
+        // [rearmShift] keeps out of the way while this is true. Taking the
+        // text's capital away is a hand's decision too, or the next caret
+        // report would arm it again at once.
+        shiftByHand = shift || armedByText
         lastShiftTapMs = now
         refreshShift()
     }
@@ -2968,7 +2985,12 @@ class KeyboardView(
         // (`Bis Morgen. guten`, 2026-11-15). The owed space counts as the gap.
         val gap = before.lastOrNull().let { it == ' ' || it == '\n' } ||
             (pendingSpace && lines.length == before.length)
-        val afterStop = (lines.lastOrNull() in listOf('.', '!', '?')) && gap
+        // An abbreviation of the language (`np.`, `e.g.`) is not the end of a
+        // sentence (owner 261221) - unless a new line followed it: a line
+        // ended on `itd.` still starts the next one with a capital.
+        val newLine = before.trimEnd(' ', '\t').endsWith('\n')
+        val abbrev = !newLine && Abbrev.endsWithAbbrev(lines, Lang.current(context))
+        val afterStop = (lines.lastOrNull() in listOf('.', '!', '?')) && gap && !abbrev
         // Settings: the capital at the start of a sentence can be turned off.
         val wanted = (atStart || afterStop) && prefOn("auto_cap") && !Field.noCaps &&
             Layout.hasCase(Lang.current(context))
@@ -3426,7 +3448,11 @@ class KeyboardView(
         val saved = saveForm(word, before.dropLast(word.length))
         val canSave = saved != null
 
-        val preds = Dictionary.suggest(lower, if (canSave) 2 else 3) { w ->
+        // As many completions as the strip has chips left, best first: the
+        // `＋` chip and the undo chip take theirs, the rest is filled
+        // (owner 261221: "propozycji jak najwięcej").
+        val room = SLOTS - first - (if (canSave) 1 else 0)
+        val preds = Dictionary.suggest(lower, room) { w ->
             Usage.count(context, w) * USAGE_W_SUGGEST
         }
         // Follow the case of what is ALREADY typed. The dictionary is lowercase,
@@ -3647,10 +3673,6 @@ class KeyboardView(
         pendingSpace = false
         lastSwipeWord = ""
         clearUndo()
-        // What Enter does is the editor's business — a newline, or sending the
-        // message. Either way the position it leaves is not ours to predict, so
-        // let the next report resync rather than guess and be wrong.
-        expectedCursors.clear()
         // The field's own action (Search, Go, Next, Send, Done) when it asks
         // for one, as every system keyboard does; a field with several lines
         // says NO_ENTER_ACTION and gets its new line (standard, owner 261201).
@@ -3660,6 +3682,21 @@ class KeyboardView(
         if (!noAction && action != android.view.inputmethod.EditorInfo.IME_ACTION_NONE &&
             action != android.view.inputmethod.EditorInfo.IME_ACTION_UNSPECIFIED &&
             ic.performEditorAction(action)) return
+        // A field with several lines gets its new line as TEXT, through the
+        // journal, so ↶ takes it back like any other thing typed (owner
+        // 261221: on a new line ↶ was grey - the key event went past the
+        // journal and its caret report, read as someone else's edit, dropped
+        // the whole journal). AOSP LatinIME writes the new line the same way.
+        val type = service.currentInputEditorInfo?.inputType ?: 0
+        if (type and android.text.InputType.TYPE_TEXT_FLAG_MULTI_LINE != 0) {
+            ic.commitText("\n", 1)
+            afterSelfEdit(1)
+            refreshSuggestions()
+            return
+        }
+        // A one-line field: what Enter does is the editor's business (sending,
+        // submitting), so the key goes as a key and the next report resyncs.
+        expectedCursors.clear()
         ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_DOWN, KeyEvent.KEYCODE_ENTER))
         ic.sendKeyEvent(KeyEvent(KeyEvent.ACTION_UP, KeyEvent.KEYCODE_ENTER))
     }
@@ -3924,6 +3961,16 @@ class KeyboardView(
                         GestureLog.committed(pts, computeCenters(), emptyList(), cased, -1,
                             Lang.current(context), Script.mode(context).name.lowercase())
                         GestureLog.resolve("tap_short", null)
+                    } else if (pts.size >= TAP_MOVED_SAMPLES * 3) {
+                        // A shorter drift (two samples; `tap_short` starts at
+                        // three - trailPts is flat x, y, t) was typed as a letter
+                        // and left no trace, so a failed `za` glide that
+                        // typed only `z` could be neither confirmed nor ruled
+                        // out (owner 261221). Logged as `tap_moved`: its path,
+                        // keys on the way, and the letter it typed.
+                        GestureLog.committed(pts, computeCenters(), emptyList(), cased, -1,
+                            Lang.current(context), Script.mode(context).name.lowercase())
+                        GestureLog.resolve("tap_moved", null)
                     }
                     commit(Script.out(context, cased), cased)
                 } else if (pts.size >= 9) {
