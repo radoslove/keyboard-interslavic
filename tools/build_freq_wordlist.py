@@ -198,7 +198,7 @@ def rejected_en():
         return set()
     with open(path, encoding="utf-8") as f:
         bad = {line.strip() for line in f if line.strip()}
-    return bad - set(en_list("en_restore_names.txt"))
+    return bad - set(en_list("en_restore_names.txt")) - en_proper("restore")
 
 
 def en_list(name):
@@ -216,6 +216,62 @@ def en_list(name):
             parts = line.split()
             out[parts[0].lower()] = int(parts[1]) if len(parts) > 1 else EN_ADDED_COUNT
     return out
+
+
+RESTORED_NAME_PENALTY = 20
+
+
+def en_proper(kind=None):
+    """Forms of en_proper_names_261221.txt (`cap` or `restore`, see its header)."""
+    out = set()
+    path = os.path.join(DICT, "sources_en", "en_proper_names_261221.txt")
+    if not os.path.exists(path):
+        return out
+    with open(path, encoding="utf-8") as f:
+        for line in f:
+            parts = line.split()
+            if len(parts) == 2 and not parts[0].startswith("#") and (kind is None or parts[1] == kind):
+                out.add(parts[0])
+    return out
+
+
+def capitalise_en(freq):
+    """Names of languages, nations and peoples with their capital (owner 261221).
+    Every word of en_restore_names.txt, en_added_owner_261221.txt and
+    en_capitalise_owner_261221.txt; a word marked `both` keeps its lowercase
+    twin as well (polish, swede, gothic, bohemian)."""
+    names = set(en_list("en_restore_names.txt")) | set(en_list("en_added_owner_261221.txt")) | en_proper()
+    both = set()
+    path = os.path.join(DICT, "sources_en", "en_capitalise_owner_261221.txt")
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            for line in f:
+                parts = line.split()
+                if not parts or parts[0].startswith("#"):
+                    continue
+                names.add(parts[0].lower())
+                if len(parts) > 1 and parts[1] == "both":
+                    both.add(parts[0].lower())
+    done = 0
+    back = en_proper("restore")
+    for w in sorted(names):
+        if w not in freq:
+            continue
+        cap = w[:1].upper() + w[1:]
+        # A name the reject list had dropped comes back below the words the
+        # list kept: it wins only a glide drawn clearly for it (top-3 fell
+        # from 97.3 to 93.5 % with them at full weight, 261221).
+        if w in back:
+            freq[w] = max(1, freq[w] - RESTORED_NAME_PENALTY)
+        if w in both:
+            # The capital first on a tie: one point less for the lowercase twin.
+            freq[cap] = freq[w]
+            freq[w] = max(1, freq[w] - 1)
+        else:
+            freq[cap] = freq.pop(w)
+        done += 1
+    print(f"en: {done} names with a capital ({len(both)} kept lowercase too)")
+    return freq
 
 
 # A word added by hand counts as if the subtitles had it 1000 times (f = 103),
@@ -272,6 +328,8 @@ def main(lang):
         freq[w] = max(freq.get(w, 0), max(1, round(255 * math.log(n) / top)))
     if lang == "de":
         freq = extend_de(freq, case)
+    if lang == "en":
+        freq = capitalise_en(freq)
     out = os.path.join(DICT, f"main_{lang}.combined")
     with open(out, "w", encoding="utf-8", newline="\n") as f:
         f.write(f"dictionary=main:{lang},locale={lang},description={name} "

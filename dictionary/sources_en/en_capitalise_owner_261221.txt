@@ -1,0 +1,45 @@
+# English writes names of languages, nations and peoples with a capital (owner 261221:
+# "Norwegian" glided mid-sentence came out as "norwegian"). build_freq_wordlist.py writes
+# every word of this file, of en_restore_names.txt and of en_added_owner_261221.txt into
+# main_en.combined with a capital. A word that is ALSO an everyday lowercase word is marked
+# `both` and stays in the list in both spellings (polish = to polish, swede = a turnip,
+# gothic = a style, bohemian = a way of life).
+american
+arab
+arabic
+australian
+basque
+british
+canadian
+chinese
+cuban
+danish
+dutch
+egyptian
+english
+finn
+french
+german
+greek
+indian
+irish
+italian
+japanese
+korean
+latin
+mexican
+portuguese
+russian
+scottish
+spanish
+swedish
+swiss
+thai
+turk
+turkish
+vietnamese
+welsh
+polish both
+swede both
+bohemian both
+gothic both

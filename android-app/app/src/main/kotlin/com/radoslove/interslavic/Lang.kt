@@ -83,7 +83,9 @@ object Lang {
     /** Languages whose wordlist holds capitalised words, read case-blind by the
      *  glide and the completions: German nouns (`Haus`) and Spanish proper
      *  names (`María`, `España`), so a name is offered, not typed by hand. */
-    val CASED = setOf(DE, ES, FR, NL, RO, DA, SV)
+    // EN since 261221: names of languages and nations keep their capital
+    // (`Norwegian`), the rest of the English list stays lowercase.
+    val CASED = setOf(DE, ES, FR, NL, RO, DA, SV, EN)
     const val CS = "cs"
     const val SK = "sk"
     const val SL = "sl"

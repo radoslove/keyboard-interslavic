@@ -34,6 +34,9 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "dictionary" / "sources_en"
 ASSET = ROOT / "android-app" / "app" / "src" / "main" / "assets" / "main_en.combined"
 STILL_REJECTED = ["eeyore", "tthe", "chffffff"]
+BOTH = {"polish", "swede", "gothic", "bohemian"}   # en_capitalise_owner_261221.txt
+PROPER = ["poland", "london", "monday", "january", "europe", "paris", "oslo", "warsaw",
+          "norway", "prague", "christmas", "michael"]
 
 
 def words_of(name):
@@ -52,14 +55,27 @@ def freqs(path):
     return f
 
 
+def cap(w):
+    return w[:1].upper() + w[1:]
+
+
 def check(f, restore, added):
+    """Every name is in the list WITH its capital (owner 261221) and not
+    without it; the rejected noise stays out; nothing added outranks Norwegian."""
     bad = []
-    bad += [f"restored form missing: {w}" for w in restore if w not in f]
-    bad += [f"added form missing: {w}" for w in added if w not in f]
+    bad += [f"restored form missing: {w}" for w in restore if cap(w) not in f]
+    bad += [f"added form missing: {w}" for w in added if cap(w) not in f]
+    bad += [f"name still lowercase: {w}" for w in restore + added if w in f and w not in BOTH]
     bad += [f"rejected form present: {w}" for w in STILL_REJECTED if w in f]
-    top = f.get("norwegian", 0)
-    bad += [f"added form above norwegian: {w} {f[w]} > {top}"
-            for w in added if w in f and f[w] > top and w not in restore]
+    top = f.get("Norwegian", 0)
+    bad += [f"added form above Norwegian: {w} {f[cap(w)]} > {top}"
+            for w in added if cap(w) in f and f[cap(w)] > top and w not in restore]
+    bad += [f"twin missing: {w}" for w in BOTH if w not in f or cap(w) not in f]
+    bad += [f"twin outranks its capital: {w}" for w in BOTH
+            if w in f and cap(w) in f and f[w] >= f[cap(w)]]
+    # Countries, cities, days, months, first names (en_proper_names_261221.txt).
+    bad += [f"proper name missing: {w}" for w in PROPER if cap(w) not in f]
+    bad += [f"proper name still lowercase: {w}" for w in PROPER if w in f]
     return bad
 
 
@@ -78,6 +94,10 @@ def rebuild(tmp, drop_restore, drop_added, reject_again):
     # put a restored name back on the reject list by deleting it from restore too
     p = d / "sources_en" / "en_restore_names.txt"
     lines = [l for l in p.read_text(encoding="utf-8").splitlines() if l.strip() != reject_again]
+    p.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    # and the proper-name file loses its line for `poland` and `oslo`
+    p = d / "sources_en" / "en_proper_names_261221.txt"
+    lines = [l for l in p.read_text(encoding="utf-8").splitlines() if l.split()[:1] not in (["poland"], ["oslo"])]
     p.write_text("\n".join(lines) + "\n", encoding="utf-8")
     import contextlib, io
     with contextlib.redirect_stdout(io.StringIO()):
@@ -98,12 +118,13 @@ def main():
         f = rebuild(tmp, "norwegian", "futhorc", "czech")
     neg = check(f, restore, added)
     want = {"restored form missing: norwegian", "added form missing: futhorc",
-            "restored form missing: czech"}
+            "restored form missing: czech", "proper name still lowercase: poland",
+            "proper name missing: oslo"}
     if not want <= set(neg):
         print("FAIL negative control: the gate did not see", sorted(want - set(neg)))
         bad.append("negative control")
     else:
-        print("ok   negative control: removed norwegian / futhorc / czech are reported")
+        print("ok   negative control: removed norwegian / futhorc / czech / poland / oslo are reported")
     sys.exit(1 if bad else 0)
 
 

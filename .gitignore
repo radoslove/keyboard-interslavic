@@ -30,6 +30,8 @@ keystore.properties
 /dictionary/sources_en/*
 !/dictionary/sources_en/en_restore_names.txt
 !/dictionary/sources_en/en_added_owner_261221.txt
+!/dictionary/sources_en/en_capitalise_owner_261221.txt
+!/dictionary/sources_en/en_proper_names_261221.txt
 !/dictionary/sources_en/README.md
 /dictionary/sources_nb/*
 !/dictionary/sources_nb/README.md
