@@ -32,3 +32,14 @@ stray single letters.
 
 The resulting wordlist is a derivative of FrequencyWords and is therefore
 distributed under **CC BY-SA 4.0**, not MIT.
+
+## Proper names (2026-12-22)
+
+`tools/proper_case.py ro` on Romanian Wikipedia, dump 2023-11-01 (`wikimedia/wikipedia`
+on Hugging Face, `20231101.ro`, `train-00001-of-00002.parquet`; CC BY-SA 4.0 and GFDL), turned into
+`dictionary/sources_ro/ron_wikipedia_hf_20231101/` (sentences + word counts, not
+committed). Recipe and the "restore from git first" rule: `dictionary/sources_nb/README.md`.
+The capitalised entries of the hunspell dictionary decide which spellings are names.
+819 names restored, 59 capital-first twins (Moldova, Timișoara, Sibiu).
+Ordinary words get no capital twin; days and months stay lowercase.
+

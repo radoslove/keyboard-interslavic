@@ -4,7 +4,7 @@
 Checks the SHIPPED lists (android-app assets, the artifact, not the source), one
 table row per language. English has its own gate (`test_en_names.py`); the other
 languages join this table as their lists get the capital step
-(`tools/proper_case.py <lang>`: pl, nb, it, cs, sk, sl, hr, sr, bs, mk, bg, ru, uk, be).
+(`tools/proper_case.py <lang>`: pl, nb, it, cs, sk, sl, hr, sr, bs, mk, bg, ru, uk, be, sv, da, ro, fr).
 
 Per language:
 * `cap`   - must be in the list with the capital (country, city, name);
@@ -31,7 +31,8 @@ ASSETS = ROOT / "android-app" / "app" / "src" / "main" / "assets"
 # the lists as committed before the capital step (3.14.159)
 BEFORE = {"pl": "5c64a1a", "nb": "5c64a1a", "it": "5c64a1a", "cs": "5c64a1a",
           "sk": "5c64a1a", "sl": "5c64a1a", "hr": "5c64a1a", "sr": "5c64a1a", "bs": "5c64a1a",
-          "mk": "5c64a1a", "bg": "5c64a1a", "ru": "5c64a1a", "uk": "5c64a1a", "be": "5c64a1a"}
+          "mk": "5c64a1a", "bg": "5c64a1a", "ru": "5c64a1a", "uk": "5c64a1a", "be": "5c64a1a",
+          "sv": "5c64a1a", "da": "5c64a1a", "ro": "5c64a1a", "fr": "5c64a1a"}
 
 TABLE = {
     "pl": {
@@ -129,6 +130,31 @@ TABLE = {
         "cap": ["Minsk", "Belarusi", "Minsku"],
         "lower": ["panqdzelak", "dom"],
         "no_cap": ["panqdzelak", "dom"],
+        "twins": [],
+    },
+    # Swedish, Danish, Romanian, French: days and months lowercase.
+    "sv": {
+        "cap": ["Sverige", "Stockholm", "Göteborgs", "Paris"],
+        "lower": ["måndag", "januari", "hus"],
+        "no_cap": ["måndag", "januari", "hus"],
+        "twins": [],
+    },
+    "da": {
+        "cap": ["Danmark", "Odense", "Aarhus", "London"],
+        "lower": ["mandag", "januar", "hus"],
+        "no_cap": ["mandag", "januar", "hus"],
+        "twins": [],
+    },
+    "ro": {
+        "cap": ["România", "Moldova", "Timișoara", "Sibiu"],
+        "lower": ["luni", "ianuarie", "casă"],
+        "no_cap": ["luni", "ianuarie", "casă"],
+        "twins": [],
+    },
+    "fr": {
+        "cap": ["Paris", "France", "Grenoble", "Lyon"],
+        "lower": ["lundi", "janvier", "maison"],
+        "no_cap": ["lundi", "janvier", "maison"],
         "twins": [],
     },
 }

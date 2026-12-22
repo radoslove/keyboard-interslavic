@@ -58,7 +58,8 @@ ISO3 = {"pl": "pol", "nb": "nob", "it": "ita", "cs": "ces", "sk": "slk", "sl": "
 HUNSPELL = {"nb": "sources_nb/nb_NO", "it": "sources_it/it_IT", "cs": "sources_cs/cs_CZ",
             "sk": "sources_sk/sk_SK", "sl": "sources_sl/sl_SI", "hr": "sources_hr/hr_HR",
             "sr": "sources_sr/sr-Latn", "bs": "sources_bs/bs_BA", "mk": "sources_mk/mk_MK",
-            "bg": "sources_bg/bg", "ru": "sources_ru/ru", "uk": "sources_uk/uk", "be": "sources_be/be"}
+            "bg": "sources_bg/bg", "ru": "sources_ru/ru", "uk": "sources_uk/uk", "be": "sources_be/be",
+            "sv": "sources_sv/sv_SE", "da": "sources_da/da_DK", "ro": "sources_ro/ro", "fr": "sources_fr/fr"}
 
 REPLACE_SHARE = 0.95
 REPLACE_MIN = 20
@@ -265,6 +266,8 @@ def decide(lines, mid, caps, tot, common=lambda w: False, scale=1.0):
             continue   # `New`, `South` from "New York", "South Wales": English words
         if len(low) < 3:
             continue   # `J`, `Kr` from "J. Kennedy", "pred Kr.": abbreviations
+        if re.match(r"[ivxlc]+-", low):
+            continue   # ro `V-lea` ("secolul al V-lea"): a Roman numeral, not a name
         n = tot.get(low, b)
         near = [f for t, f in by_count if 0.9 * n <= t <= 1.1 * n]
         if len(near) < 3:

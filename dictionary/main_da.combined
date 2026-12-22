@@ -439,7 +439,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=ringe,f=165
  word=hader,f=165
  word=fat,f=165
- word=jack,f=165
+ word=Jack,f=165
+ word=jack,f=164
  word=løb,f=165
  word=stå,f=165
  word=spise,f=165
@@ -645,7 +646,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=føles,f=157
  word=godmorgen,f=157
  word=nede,f=157
- word=frank,f=157
+ word=Frank,f=157
+ word=frank,f=156
  word=røven,f=157
  word=lykke,f=157
  word=millioner,f=157
@@ -699,7 +701,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=sendte,f=155
  word=drikke,f=155
  word=travlt,f=155
- word=charlie,f=155
+ word=Charlie,f=155
+ word=charlie,f=154
  word=vild,f=155
  word=afsted,f=155
  word=fest,f=155
@@ -751,7 +754,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=billede,f=154
  word=lede,f=154
  word=pistol,f=154
- word=david,f=154
+ word=David,f=154
+ word=david,f=153
  word=børnene,f=154
  word=mord,f=153
  word=menneske,f=153
@@ -911,7 +915,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=forkerte,f=150
  word=fin,f=150
  word=skidt,f=150
- word=tony,f=150
+ word=Tony,f=150
+ word=tony,f=149
  word=lukket,f=150
  word=pa,f=150
  word=pludselig,f=150
@@ -940,7 +945,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=røvhul,f=149
  word=vende,f=149
  word=guds,f=149
- word=henry,f=149
+ word=Henry,f=149
+ word=henry,f=148
  word=undskylde,f=149
  word=overalt,f=149
  word=oberst,f=149
@@ -957,7 +963,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=fører,f=149
  word=køber,f=149
  word=egentlig,f=149
- word=sarah,f=149
+ word=Sarah,f=149
+ word=sarah,f=148
  word=mister,f=149
  word=mål,f=149
  word=kræver,f=149
@@ -1168,12 +1175,14 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=fandeme,f=144
  word=mark,f=144
  word=navnet,f=144
- word=paris,f=144
+ word=Paris,f=144
+ word=paris,f=143
  word=bevise,f=144
  word=tilfælde,f=144
  word=lagt,f=144
  word=pistolen,f=144
- word=bob,f=144
+ word=Bob,f=144
+ word=bob,f=143
  word=hed,f=144
  word=tjene,f=144
  word=lyve,f=144
@@ -1246,7 +1255,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=km,f=143
  word=fyldt,f=143
  word=vælger,f=143
- word=billy,f=143
+ word=Billy,f=143
+ word=billy,f=142
  word=efterlod,f=143
  word=smerte,f=143
  word=satans,f=143
@@ -1326,7 +1336,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=jord,f=142
  word=boede,f=142
  word=amerikanske,f=142
- word=eddie,f=142
+ word=Eddie,f=142
+ word=eddie,f=141
  word=liget,f=142
  word=gemmer,f=142
  word=forbindelse,f=142
@@ -1486,7 +1497,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=vidt,f=140
  word=bøger,f=140
  word=målet,f=140
- word=barry,f=140
+ word=Barry,f=140
+ word=barry,f=139
  word=arm,f=140
  word=billedet,f=140
  word=høje,f=140
@@ -1659,7 +1671,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=dronning,f=137
  word=forladt,f=137
  word=position,f=137
- word=san,f=137
+ word=San,f=137
+ word=san,f=136
  word=dans,f=137
  word=kaste,f=137
  word=sej,f=137
@@ -1795,7 +1808,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=lækkert,f=136
  word=stik,f=136
  word=prisen,f=136
- word=england,f=136
+ word=England,f=136
+ word=england,f=135
  word=herren,f=136
  word=cirka,f=136
  word=majestæt,f=136
@@ -1841,7 +1855,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=kirke,f=135
  word=fremmede,f=135
  word=skændes,f=135
- word=ross,f=135
+ word=Ross,f=135
  word=tilfreds,f=135
  word=forsøgt,f=135
  word=leg,f=135
@@ -1942,7 +1956,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=mød,f=134
  word=kaldt,f=134
  word=ringen,f=134
- word=tim,f=134
+ word=Tim,f=134
+ word=tim,f=133
  word=lignende,f=134
  word=fis,f=134
  word=indrømme,f=134
@@ -2310,7 +2325,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=præcist,f=130
  word=maskine,f=130
  word=humør,f=130
- word=nathan,f=130
+ word=Nathan,f=130
+ word=nathan,f=129
  word=heldigvis,f=130
  word=derud,f=130
  word=frygteligt,f=130
@@ -2357,7 +2373,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=såre,f=130
  word=vendt,f=130
  word=gengæld,f=130
- word=europa,f=130
+ word=Europa,f=130
+ word=europa,f=129
  word=konen,f=130
  word=teknisk,f=130
  word=hemmelig,f=130
@@ -2592,7 +2609,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=nævnt,f=128
  word=jakkesæt,f=128
  word=råbe,f=128
- word=tyskland,f=128
+ word=Tyskland,f=128
+ word=tyskland,f=127
  word=kedeligt,f=128
  word=alarm,f=128
  word=veje,f=128
@@ -2710,7 +2728,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=beskeden,f=127
  word=gifter,f=127
  word=ukendt,f=127
- word=boston,f=127
+ word=Boston,f=127
+ word=boston,f=126
  word=sygeplejerske,f=127
  word=imponeret,f=127
  word=Danish,f=127
@@ -2754,7 +2773,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Kurt,f=127
  word=identitet,f=127
  word=trukket,f=127
- word=vincent,f=127
+ word=Vincent,f=127
+ word=vincent,f=126
  word=lejr,f=127
  word=bring,f=127
  word=breve,f=127
@@ -2785,14 +2805,16 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=røveri,f=126
  word=alvor,f=126
  word=værdsætter,f=126
- word=norman,f=126
+ word=Norman,f=126
+ word=norman,f=125
  word=hårdere,f=126
  word=trappen,f=126
  word=skrider,f=126
  word=simpelt,f=126
  word=modtager,f=126
  word=Erik,f=126
- word=rusland,f=126
+ word=Rusland,f=126
+ word=rusland,f=125
  word=dets,f=126
  word=døre,f=126
  word=ført,f=126
@@ -2944,12 +2966,14 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=knogler,f=125
  word=Monica,f=125
  word=regn,f=125
- word=hitler,f=125
+ word=Hitler,f=125
+ word=hitler,f=124
  word=Dylan,f=125
  word=advokater,f=125
  word=øvrigt,f=125
  word=kvinderne,f=125
- word=island,f=125
+ word=Island,f=125
+ word=island,f=124
  word=fulgt,f=125
  word=jomfru,f=125
  word=militæret,f=125
@@ -3068,7 +3092,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=bekræfte,f=124
  word=konto,f=124
  word=sne,f=124
- word=spencer,f=124
+ word=Spencer,f=124
+ word=spencer,f=123
  word=tvinger,f=124
  word=beslutninger,f=124
  word=oversættelse,f=124
@@ -3100,7 +3125,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=halve,f=124
  word=kraftedeme,f=124
  word=indeholder,f=124
- word=klaus,f=124
+ word=Klaus,f=124
+ word=klaus,f=123
  word=almindelige,f=124
  word=operationen,f=124
  word=kur,f=124
@@ -3134,7 +3160,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=svage,f=124
  word=ældste,f=124
  word=hvidt,f=124
- word=francis,f=124
+ word=Francis,f=124
+ word=francis,f=123
  word=følt,f=124
  word=væsen,f=124
  word=Ronnie,f=124
@@ -3217,7 +3244,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=emne,f=123
  word=forberede,f=123
  word=alles,f=123
- word=grant,f=123
+ word=Grant,f=123
+ word=grant,f=122
  word=ryk,f=123
  word=Tracy,f=123
  word=forbindelsen,f=123
@@ -3283,7 +3311,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=svinet,f=123
  word=sange,f=123
  word=kriger,f=123
- word=ellen,f=123
+ word=Ellen,f=123
+ word=ellen,f=122
  word=mødre,f=123
  word=race,f=123
  word=nytte,f=123
@@ -3385,7 +3414,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Benny,f=122
  word=håndjern,f=122
  word=forsvarer,f=122
- word=jersey,f=122
+ word=Jersey,f=122
+ word=jersey,f=121
  word=aktiv,f=122
  word=sluppet,f=122
  word=klovn,f=122
@@ -3452,7 +3482,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=mus,f=122
  word=nægtede,f=122
  word=Carson,f=122
- word=betty,f=122
+ word=Betty,f=122
+ word=betty,f=121
  word=skred,f=122
  word=uhyggeligt,f=122
  word=datters,f=122
@@ -3735,7 +3766,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=fejrer,f=120
  word=legede,f=120
  word=Leslie,f=120
- word=spanien,f=120
+ word=Spanien,f=120
+ word=spanien,f=119
  word=Ziva,f=120
  word=skreg,f=120
  word=toilet,f=120
@@ -3793,11 +3825,13 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=modtage,f=120
  word=misforståelse,f=120
  word=forstanden,f=120
- word=alfred,f=120
+ word=Alfred,f=120
+ word=alfred,f=119
  word=hurtige,f=120
  word=forræderi,f=120
  word=behøves,f=120
- word=jonas,f=120
+ word=Jonas,f=120
+ word=jonas,f=119
  word=vinger,f=120
  word=sekretær,f=120
  word=klager,f=120
@@ -3827,7 +3861,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=værst,f=120
  word=sikkerheden,f=120
  word=metal,f=120
- word=diego,f=120
+ word=Diego,f=120
+ word=diego,f=119
  word=udgivet,f=120
  word=lastbilen,f=120
  word=korte,f=120
@@ -4063,7 +4098,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=lur,f=118
  word=skrub,f=118
  word=Naomi,f=118
- word=benjamin,f=118
+ word=Benjamin,f=118
+ word=benjamin,f=117
  word=marken,f=118
  word=morfar,f=118
  word=bidt,f=118
@@ -4078,7 +4114,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=skæv,f=118
  word=kørende,f=118
  word=alarmen,f=118
- word=nelson,f=118
+ word=Nelson,f=118
+ word=nelson,f=117
  word=nøje,f=118
  word=fortsatte,f=118
  word=lykkeligt,f=118
@@ -4230,7 +4267,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=frygtelige,f=117
  word=Judy,f=117
  word=kvarteret,f=117
- word=homer,f=117
+ word=Homer,f=117
+ word=homer,f=116
  word=regnen,f=117
  word=larm,f=117
  word=flipper,f=117
@@ -4255,7 +4293,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=øjeblikke,f=117
  word=mm,f=117
  word=anfald,f=117
- word=moses,f=117
+ word=Moses,f=117
+ word=moses,f=116
  word=aflyst,f=117
  word=center,f=117
  word=flydende,f=117
@@ -4299,7 +4338,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Manhattan,f=117
  word=chip,f=117
  word=møgsvin,f=117
- word=felix,f=117
+ word=Felix,f=117
+ word=felix,f=116
  word=Franklin,f=117
  word=ih,f=117
  word=indlagt,f=117
@@ -4437,7 +4477,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=overfaldt,f=116
  word=undervise,f=116
  word=moderen,f=116
- word=victoria,f=116
+ word=Victoria,f=116
+ word=victoria,f=115
  word=årh,f=116
  word=anmoder,f=116
  word=flåde,f=116
@@ -4461,7 +4502,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=foretager,f=116
  word=Gwen,f=116
  word=lam,f=116
- word=jon,f=116
+ word=Jon,f=116
+ word=jon,f=115
  word=monstre,f=116
  word=Addison,f=116
  word=kontaktet,f=116
@@ -4512,7 +4554,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Bates,f=116
  word=psykolog,f=116
  word=spredt,f=116
- word=turner,f=116
+ word=Turner,f=116
+ word=turner,f=115
  word=hammer,f=116
  word=dragt,f=116
  word=foster,f=116
@@ -4533,7 +4576,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=varsel,f=116
  word=Sverige,f=116
  word=sandsynligt,f=116
- word=atlantis,f=116
+ word=Atlantis,f=116
+ word=atlantis,f=115
  word=tålmodig,f=116
  word=udslette,f=116
  word=tank,f=116
@@ -4575,7 +4619,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=foregik,f=116
  word=haster,f=116
  word=panden,f=116
- word=jules,f=116
+ word=Jules,f=116
+ word=jules,f=115
  word=dødsfald,f=116
  word=efterlad,f=116
  word=skiderikker,f=116
@@ -4633,7 +4678,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=voldsomt,f=116
  word=Bailey,f=116
  word=bedes,f=116
- word=morris,f=116
+ word=Morris,f=116
+ word=morris,f=115
  word=tungen,f=116
  word=overraskelser,f=116
  word=himlens,f=116
@@ -4720,7 +4766,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=overordnede,f=115
  word=typen,f=115
  word=niece,f=115
- word=søren,f=115
+ word=Søren,f=115
+ word=søren,f=114
  word=slette,f=115
  word=tortur,f=115
  word=football,f=115
@@ -4972,7 +5019,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=udelukket,f=114
  word=sy,f=114
  word=ironisk,f=114
- word=mads,f=114
+ word=Mads,f=114
+ word=mads,f=113
  word=sørgeligt,f=114
  word=hersker,f=114
  word=snige,f=114
@@ -5093,10 +5141,12 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Meg,f=113
  word=omgivet,f=113
  word=last,f=113
- word=philadelphia,f=113
+ word=Philadelphia,f=113
+ word=philadelphia,f=112
  word=world,f=113
  word=typer,f=113
- word=perry,f=113
+ word=Perry,f=113
+ word=perry,f=112
  word=ligemeget,f=113
  word=bevidst,f=113
  word=klemme,f=113
@@ -5374,6 +5424,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=babysitter,f=112
  word=Donnie,f=112
  word=tess,f=112
+ word=Tess,f=111
  word=scorer,f=112
  word=offentligheden,f=112
  word=Willy,f=112
@@ -5387,7 +5438,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=kampagne,f=112
  word=royal,f=112
  word=noter,f=112
- word=juan,f=112
+ word=Juan,f=112
+ word=juan,f=111
  word=sæd,f=112
  word=ulve,f=112
  word=Baltimore,f=112
@@ -5688,7 +5740,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=bytter,f=111
  word=division,f=111
  word=fineste,f=111
- word=jens,f=111
+ word=Jens,f=111
+ word=jens,f=110
  word=aflever,f=111
  word=bruden,f=111
  word=Colin,f=111
@@ -5848,7 +5901,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=hjemmet,f=110
  word=kraniet,f=110
  word=forvandlet,f=110
- word=københavn,f=110
+ word=København,f=110
+ word=københavn,f=109
  word=nervøse,f=110
  word=stramt,f=110
  word=flyde,f=110
@@ -5871,7 +5925,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=forestillet,f=110
  word=magtfulde,f=110
  word=blodtryk,f=110
- word=holmes,f=110
+ word=Holmes,f=110
+ word=holmes,f=109
  word=afviser,f=110
  word=stoffet,f=110
  word=ty,f=110
@@ -6604,7 +6659,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=stramme,f=108
  word=tekniske,f=108
  word=Darren,f=108
- word=hansen,f=108
+ word=Hansen,f=108
+ word=hansen,f=107
  word=livsstil,f=108
  word=besættelse,f=108
  word=missiler,f=108
@@ -6697,7 +6753,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=flippede,f=107
  word=aggressiv,f=107
  word=præster,f=107
- word=carolina,f=107
+ word=Carolina,f=107
+ word=carolina,f=106
  word=udgifter,f=107
  word=tigge,f=107
  word=oddsene,f=107
@@ -6883,6 +6940,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=magen,f=107
  word=mure,f=107
  word=this,f=107
+ word=This,f=106
  word=afleverede,f=107
  word=Mario,f=107
  word=kær,f=107
@@ -7471,7 +7529,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=fup,f=105
  word=Walsh,f=105
  word=udødelig,f=105
- word=costa,f=105
+ word=Costa,f=105
+ word=costa,f=104
  word=morede,f=105
  word=undersøgelsen,f=105
  word=kemiske,f=105
@@ -7606,7 +7665,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=uacceptabelt,f=104
  word=koder,f=104
  word=blondine,f=104
- word=apple,f=104
+ word=Apple,f=104
+ word=apple,f=103
  word=gentlemen,f=104
  word=varevognen,f=104
  word=stammen,f=104
@@ -7725,7 +7785,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Herman,f=104
  word=ubåden,f=104
  word=budget,f=104
- word=franks,f=104
+ word=Franks,f=104
  word=undertekster,f=104
  word=mislykkedes,f=104
  word=Suzanne,f=104
@@ -7891,7 +7951,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=krog,f=103
  word=artikler,f=103
  word=hastings,f=103
- word=polen,f=103
+ word=Polen,f=103
+ word=polen,f=102
  word=interpol,f=103
  word=karate,f=103
  word=møgkælling,f=103
@@ -7959,7 +8020,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=korruption,f=103
  word=bossen,f=103
  word=hugger,f=103
- word=thailand,f=103
+ word=Thailand,f=103
+ word=thailand,f=102
  word=høring,f=103
  word=vildeste,f=103
  word=spaghetti,f=103
@@ -8299,7 +8361,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=skroget,f=102
  word=udsender,f=102
  word=heksene,f=102
- word=asien,f=102
+ word=Asien,f=102
+ word=asien,f=101
  word=sanger,f=102
  word=gennemsøge,f=102
  word=Sayid,f=102
@@ -8413,14 +8476,16 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=elementer,f=102
  word=Korea,f=102
  word=Wright,f=102
- word=sanders,f=102
+ word=Sanders,f=102
  word=Wien,f=102
  word=klatrer,f=102
  word=sank,f=102
  word=sikreste,f=102
- word=niels,f=102
+ word=Niels,f=102
+ word=niels,f=101
  word=tilmed,f=102
- word=sydamerika,f=102
+ word=Sydamerika,f=102
+ word=sydamerika,f=101
  word=ligetil,f=102
  word=afholder,f=102
  word=anser,f=102
@@ -8483,7 +8548,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=ussel,f=102
  word=aids,f=102
  word=sending,f=102
- word=meyer,f=102
+ word=Meyer,f=102
+ word=meyer,f=101
  word=besværligt,f=102
  word=bestil,f=102
  word=villa,f=102
@@ -8493,7 +8559,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=idet,f=102
  word=amatører,f=102
  word=tilstede,f=102
- word=tobias,f=102
+ word=Tobias,f=102
+ word=tobias,f=101
  word=Vicki,f=102
  word=uheldigvis,f=102
  word=overdrevet,f=102
@@ -8547,7 +8614,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=producerer,f=102
  word=replik,f=102
  word=klo,f=102
- word=apollo,f=102
+ word=Apollo,f=102
+ word=apollo,f=101
  word=håndskrift,f=102
  word=svamp,f=102
  word=fortet,f=102
@@ -8592,7 +8660,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=dyrket,f=101
  word=værdien,f=101
  word=takkede,f=101
- word=edmund,f=101
+ word=Edmund,f=101
+ word=edmund,f=100
  word=muntre,f=101
  word=Maryland,f=101
  word=flygtning,f=101
@@ -8788,7 +8857,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=matty,f=101
  word=indrømmede,f=101
  word=syndebuk,f=101
- word=venus,f=101
+ word=Venus,f=101
+ word=venus,f=100
  word=såvel,f=101
  word=punktum,f=101
  word=Uther,f=101
@@ -8882,7 +8952,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=forekommer,f=101
  word=pesten,f=101
  word=deles,f=101
- word=magnus,f=101
+ word=Magnus,f=101
+ word=magnus,f=100
  word=blindgyde,f=101
  word=tekstning,f=101
  word=dates,f=101
@@ -8927,7 +8998,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=banditter,f=101
  word=forenet,f=101
  word=solomon,f=101
- word=roms,f=101
+ word=Roms,f=101
+ word=roms,f=100
  word=misforstår,f=101
  word=tilfredsstillende,f=101
  word=hære,f=100
@@ -9150,7 +9222,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=psykotisk,f=100
  word=evakuering,f=100
  word=overreagerer,f=100
- word=beatles,f=100
+ word=Beatles,f=100
+ word=beatles,f=99
  word=godkendte,f=100
  word=begraves,f=100
  word=skiderikken,f=100
@@ -9783,7 +9856,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=afsluttede,f=98
  word=statsminister,f=98
  word=portene,f=98
- word=sovjetunionen,f=98
+ word=Sovjetunionen,f=98
+ word=sovjetunionen,f=97
  word=høringen,f=98
  word=taskerne,f=98
  word=staklen,f=98
@@ -9808,7 +9882,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=lesbiske,f=98
  word=nedladende,f=98
  word=tude,f=98
- word=judas,f=98
+ word=Judas,f=98
+ word=judas,f=97
  word=forgifte,f=98
  word=bukke,f=98
  word=tygge,f=98
@@ -9847,7 +9922,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=strømmer,f=98
  word=klippede,f=98
  word=løven,f=98
- word=syrien,f=98
+ word=Syrien,f=98
+ word=syrien,f=97
  word=budbringer,f=98
  word=Bloom,f=98
  word=puslespil,f=98
@@ -10022,7 +10098,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=forelsker,f=98
  word=Dora,f=98
  word=madlavning,f=98
- word=stillehavet,f=98
+ word=Stillehavet,f=98
+ word=stillehavet,f=97
  word=madras,f=98
  word=afstemningen,f=98
  word=overgang,f=98
@@ -10171,7 +10248,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=zoologisk,f=97
  word=alternativer,f=97
  word=rullede,f=97
- word=moss,f=97
+ word=Moss,f=97
  word=høsten,f=97
  word=krøbling,f=97
  word=fortryllende,f=97
@@ -10249,7 +10326,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=uduelige,f=97
  word=vejleder,f=97
  word=Princeton,f=97
- word=monte,f=97
+ word=Monte,f=97
+ word=monte,f=96
  word=kansler,f=97
  word=knude,f=97
  word=Luna,f=97
@@ -10402,7 +10480,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Coco,f=97
  word=formelt,f=97
  word=udsletter,f=97
- word=englands,f=97
+ word=Englands,f=97
+ word=englands,f=96
  word=begrænse,f=97
  word=formular,f=97
  word=renter,f=97
@@ -10418,7 +10497,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=præstation,f=97
  word=gråt,f=97
  word=ydmygelse,f=97
- word=marc,f=97
+ word=Marc,f=97
+ word=marc,f=96
  word=slæng,f=97
  word=invasionen,f=97
  word=motorcyklen,f=97
@@ -10582,7 +10662,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=udspionere,f=96
  word=blues,f=96
  word=sundhed,f=96
- word=columbus,f=96
+ word=Columbus,f=96
+ word=columbus,f=95
  word=kasket,f=96
  word=rutinen,f=96
  word=Alexis,f=96
@@ -10642,7 +10723,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Mallory,f=96
  word=bagerst,f=96
  word=lågen,f=96
- word=østrig,f=96
+ word=Østrig,f=96
+ word=østrig,f=95
  word=Hazel,f=96
  word=beføjelser,f=96
  word=lånet,f=96
@@ -11337,7 +11419,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=skue,f=95
  word=linjerne,f=95
  word=kvajet,f=95
- word=hitlers,f=95
+ word=Hitlers,f=95
+ word=hitlers,f=94
  word=tåler,f=95
  word=trodser,f=95
  word=forældremyndigheden,f=95
@@ -12456,7 +12539,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=udgav,f=92
  word=forræderen,f=92
  word=overladt,f=92
- word=madsen,f=92
+ word=Madsen,f=92
+ word=madsen,f=91
  word=forkøbet,f=92
  word=damp,f=92
  word=faldende,f=92
@@ -13356,7 +13440,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=indført,f=90
  word=soveværelser,f=90
  word=indsamlet,f=90
- word=liverpool,f=90
+ word=Liverpool,f=90
+ word=liverpool,f=89
  word=halsbånd,f=90
  word=angre,f=90
  word=Zed,f=90
@@ -13397,7 +13482,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=stigning,f=90
  word=sammenhængen,f=90
  word=frøer,f=90
- word=finland,f=90
+ word=Finland,f=90
+ word=finland,f=89
  word=randen,f=90
  word=aflytte,f=90
  word=foregået,f=90
@@ -13634,7 +13720,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Dash,f=90
  word=Anya,f=90
  word=grækerne,f=90
- word=lotte,f=90
+ word=Lotte,f=90
+ word=lotte,f=89
  word=sænkede,f=90
  word=uset,f=90
  word=børster,f=90
@@ -13806,7 +13893,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=bagest,f=90
  word=gennemsøgte,f=90
  word=skovle,f=90
- word=arkansas,f=90
+ word=Arkansas,f=90
+ word=arkansas,f=89
  word=skolerne,f=90
  word=kritiske,f=90
  word=hæsligt,f=90
@@ -13864,7 +13952,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Edna,f=90
  word=morgendagens,f=90
  word=usundt,f=90
- word=lise,f=90
+ word=Lise,f=90
+ word=lise,f=89
  word=proppe,f=90
  word=Rica,f=90
  word=passiv,f=90
@@ -13990,7 +14079,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=jægerne,f=89
  word=forfalske,f=89
  word=parre,f=89
- word=sons,f=89
+ word=Sons,f=89
  word=baller,f=89
  word=igangværende,f=89
  word=kapret,f=89
@@ -14316,7 +14405,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=paraderne,f=89
  word=snot,f=89
  word=advarslen,f=89
- word=grønland,f=89
+ word=Grønland,f=89
+ word=grønland,f=88
  word=pressemøde,f=89
  word=århundredets,f=89
  word=muse,f=89
@@ -15259,6 +15349,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=hastigt,f=87
  word=udspionerede,f=87
  word=mass,f=87
+ word=Mass,f=86
  word=helligånden,f=87
  word=bekymr,f=87
  word=pyramiden,f=87
@@ -15346,7 +15437,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=skemaet,f=87
  word=krænker,f=87
  word=Beowulf,f=87
- word=europas,f=87
+ word=Europas,f=87
+ word=europas,f=86
  word=armbåndet,f=87
  word=overtrædelser,f=87
  word=spillets,f=87
@@ -17372,7 +17464,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=bonden,f=83
  word=benægtelse,f=83
  word=masters,f=83
- word=rolf,f=83
+ word=Rolf,f=83
+ word=rolf,f=82
  word=Birch,f=83
  word=indspillede,f=83
  word=øjesten,f=83
@@ -17449,7 +17542,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=kvæstet,f=83
  word=Karlsson,f=83
  word=montere,f=83
- word=morten,f=83
+ word=Morten,f=83
+ word=morten,f=82
  word=Jims,f=83
  word=villaen,f=83
  word=destroyer,f=83
@@ -18189,7 +18283,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Simba,f=82
  word=stokken,f=82
  word=laseren,f=82
- word=ruslands,f=82
+ word=Ruslands,f=82
+ word=ruslands,f=81
  word=loop,f=82
  word=klynke,f=82
  word=idræt,f=82
@@ -18238,7 +18333,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=forbund,f=82
  word=kend,f=82
  word=Taiwan,f=82
- word=nyborg,f=82
+ word=Nyborg,f=82
+ word=nyborg,f=81
  word=ingredienserne,f=82
  word=grassat,f=82
  word=Niklaus,f=82
@@ -18817,7 +18913,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=gyldigt,f=81
  word=glasskår,f=81
  word=oprettede,f=81
- word=tysklands,f=81
+ word=Tysklands,f=81
+ word=tysklands,f=80
  word=receptionist,f=81
  word=Towers,f=81
  word=Rashid,f=81
@@ -18881,7 +18978,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=antikrist,f=81
  word=lungen,f=81
  word=bidrog,f=81
- word=pia,f=81
+ word=Pia,f=81
+ word=pia,f=80
  word=uberegnelig,f=81
  word=gådefulde,f=81
  word=solbrillerne,f=81
@@ -18980,7 +19078,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=pornostjerne,f=81
  word=ajour,f=81
  word=Denis,f=81
- word=kiss,f=81
+ word=Kiss,f=81
  word=underholdt,f=81
  word=asteroiden,f=81
  word=tænkning,f=81
@@ -19101,7 +19199,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=autorisation,f=81
  word=fedter,f=81
  word=taro,f=81
- word=nicolas,f=81
+ word=Nicolas,f=81
+ word=nicolas,f=80
  word=Pepe,f=81
  word=Führer,f=81
  word=mobning,f=81
@@ -19737,7 +19836,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=værtinden,f=80
  word=fodboldspiller,f=80
  word=hoss,f=80
- word=børge,f=80
+ word=Børge,f=80
+ word=børge,f=79
  word=fusker,f=80
  word=bered,f=80
  word=jump,f=80
@@ -20032,7 +20132,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=vingård,f=80
  word=akademi,f=80
  word=Fuentes,f=80
- word=mathilde,f=80
+ word=Mathilde,f=80
+ word=mathilde,f=79
  word=markant,f=80
  word=lejemorderen,f=80
  word=eksempelvis,f=80
@@ -20418,7 +20519,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=overhale,f=79
  word=forsmag,f=79
  word=betalinger,f=79
- word=ludvig,f=79
+ word=Ludvig,f=79
+ word=ludvig,f=78
  word=Uno,f=79
  word=udelod,f=79
  word=tilsidesætte,f=79
@@ -20439,7 +20541,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=efterforskes,f=79
  word=hvervet,f=79
  word=Mexicos,f=79
- word=karsten,f=79
+ word=Karsten,f=79
+ word=karsten,f=78
  word=strækning,f=79
  word=Avalon,f=79
  word=hyggelige,f=79
@@ -21096,6 +21199,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Asbjørn,f=78
  word=alto,f=78
  word=leos,f=78
+ word=Leos,f=77
  word=bejler,f=78
  word=Bannister,f=78
  word=lumske,f=78
@@ -21253,7 +21357,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=lorten,f=78
  word=series,f=78
  word=Alices,f=78
- word=algeriet,f=78
+ word=Algeriet,f=78
+ word=algeriet,f=77
  word=hove,f=78
  word=formede,f=78
  word=overvægtig,f=78
@@ -21820,7 +21925,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=begrundelse,f=77
  word=blodlegemer,f=77
  word=usandt,f=77
- word=persien,f=77
+ word=Persien,f=77
+ word=persien,f=76
  word=kærtegn,f=77
  word=Milan,f=77
  word=rastløse,f=77
@@ -22067,7 +22173,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=narkobetjent,f=77
  word=realisere,f=77
  word=generalerne,f=77
- word=montenegro,f=77
+ word=Montenegro,f=77
+ word=montenegro,f=76
  word=tilpassede,f=77
  word=hovedpersonen,f=77
  word=hyperrummet,f=77
@@ -22491,7 +22598,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=site,f=76
  word=bogart,f=76
  word=mikroskopiske,f=76
- word=islands,f=76
+ word=Islands,f=76
+ word=islands,f=75
  word=dorne,f=76
  word=galakser,f=76
  word=pep,f=76
@@ -22555,7 +22663,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=tørretumbleren,f=76
  word=fejring,f=76
  word=disposition,f=76
- word=krag,f=76
+ word=Krag,f=76
+ word=krag,f=75
  word=Hildegard,f=76
  word=seertallene,f=76
  word=Djengis,f=76
@@ -22598,7 +22707,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=petit,f=76
  word=forhandlere,f=76
  word=politikken,f=76
- word=faxe,f=76
+ word=Faxe,f=76
+ word=faxe,f=75
  word=dirke,f=76
  word=krydsilden,f=76
  word=panseren,f=76
@@ -23400,6 +23510,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=murer,f=75
  word=must,f=75
  word=turners,f=75
+ word=Turners,f=74
  word=forflyttes,f=75
  word=shaman,f=75
  word=savl,f=75
@@ -24249,6 +24360,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=unaturlige,f=74
  word=hytterne,f=74
  word=lass,f=74
+ word=Lass,f=73
  word=helens,f=74
  word=underholdningsbranchen,f=74
  word=hvormed,f=74
@@ -24532,7 +24644,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=arbejdsværelse,f=74
  word=videobåndet,f=74
  word=lejeren,f=74
- word=grants,f=74
+ word=Grants,f=74
  word=ælling,f=74
  word=kvikkere,f=74
  word=forpligte,f=74
@@ -25928,7 +26040,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=diskrimination,f=72
  word=stiftet,f=72
  word=afsløringer,f=72
- word=albanien,f=72
+ word=Albanien,f=72
+ word=albanien,f=71
  word=kynisme,f=72
  word=brændemærker,f=72
  word=skidesjovt,f=72
@@ -27228,8 +27341,10 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=tilsætter,f=70
  word=applaus,f=70
  word=erkend,f=70
- word=kattegat,f=70
+ word=Kattegat,f=70
+ word=kattegat,f=69
  word=gross,f=70
+ word=Gross,f=69
  word=dyreliv,f=70
  word=udkom,f=70
  word=kværner,f=70
@@ -29877,7 +29992,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=laksen,f=68
  word=mutationer,f=68
  word=surly,f=68
- word=københavns,f=68
+ word=Københavns,f=68
+ word=københavns,f=67
  word=dødssynd,f=68
  word=Zak,f=68
  word=vom,f=68
@@ -30140,7 +30256,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=manne,f=68
  word=Christiansen,f=68
  word=skærf,f=68
- word=sovjetunionens,f=68
+ word=Sovjetunionens,f=68
+ word=sovjetunionens,f=67
  word=Poirot,f=68
  word=salmer,f=68
  word=fuldblods,f=68
@@ -30702,7 +30819,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=dørmåtte,f=67
  word=videregiver,f=67
  word=selektiv,f=67
- word=bangs,f=67
+ word=Bangs,f=67
  word=godartet,f=67
  word=Seinen,f=67
  word=selerne,f=67
@@ -31792,7 +31909,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=imam,f=66
  word=fondens,f=66
  word=pifter,f=66
- word=letland,f=66
+ word=Letland,f=66
+ word=letland,f=65
  word=Fink,f=66
  word=ringeste,f=66
  word=modem,f=66
@@ -31919,7 +32037,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=forstørrelse,f=66
  word=truppen,f=66
  word=Leslies,f=66
- word=hviderusland,f=66
+ word=Hviderusland,f=66
+ word=hviderusland,f=65
  word=rosenblade,f=66
  word=Mila,f=66
  word=Cardinal,f=66
@@ -32110,7 +32229,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=habitten,f=66
  word=Yasin,f=66
  word=sandkassen,f=66
- word=vesttyskland,f=66
+ word=Vesttyskland,f=66
+ word=vesttyskland,f=65
  word=translation,f=66
  word=dysten,f=66
  word=skælv,f=66
@@ -33105,7 +33225,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=gebet,f=65
  word=judo,f=65
  word=tese,f=65
- word=amager,f=65
+ word=Amager,f=65
+ word=amager,f=64
  word=uregelmæssighed,f=65
  word=astronauten,f=65
  word=afvænningsklinik,f=65
@@ -34064,7 +34185,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=belemre,f=64
  word=slagterens,f=64
  word=støttehjul,f=64
- word=victorias,f=64
+ word=Victorias,f=64
  word=klichéer,f=64
  word=ukulele,f=64
  word=Neils,f=64
@@ -35750,7 +35871,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=mottoet,f=63
  word=jobbene,f=63
  word=virkninger,f=63
- word=hansens,f=63
+ word=Hansens,f=63
+ word=hansens,f=62
  word=endestation,f=63
  word=undertrøje,f=63
  word=omskæring,f=63
@@ -36617,7 +36739,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=filippinske,f=62
  word=stivnet,f=62
  word=forevisning,f=62
- word=helms,f=62
+ word=Helms,f=62
  word=påminde,f=62
  word=markederne,f=62
  word=klanerne,f=62
@@ -37843,7 +37965,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=distrikterne,f=61
  word=cos,f=61
  word=beordres,f=61
- word=kristensen,f=61
+ word=Kristensen,f=61
+ word=kristensen,f=60
  word=landgang,f=61
  word=knirken,f=61
  word=computerfejl,f=61
@@ -39056,7 +39179,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=chatten,f=60
  word=spejderleder,f=60
  word=nærværelse,f=60
- word=dons,f=60
+ word=Dons,f=60
  word=motorsport,f=60
  word=kommandofører,f=60
  word=tilberedte,f=60
@@ -39965,6 +40088,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=månelandingen,f=59
  word=forfængelige,f=59
  word=hass,f=59
+ word=Hass,f=58
  word=ciffer,f=59
  word=Cyrano,f=59
  word=ræsonnement,f=59
@@ -40249,7 +40373,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Houdinis,f=59
  word=Ghazi,f=59
  word=genovervejet,f=59
- word=carolinas,f=59
+ word=Carolinas,f=59
  word=menighedsrådet,f=59
  word=sponsorerede,f=59
  word=ulejliget,f=59
@@ -40503,7 +40627,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=forbryderisk,f=59
  word=bekrige,f=59
  word=racerbane,f=59
- word=vesteuropa,f=59
+ word=Vesteuropa,f=59
+ word=vesteuropa,f=58
  word=Ina,f=59
  word=iagttag,f=59
  word=Muppet,f=59
@@ -40638,7 +40763,7 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=gråzoner,f=58
  word=tidspres,f=58
  word=skiftedes,f=58
- word=kitts,f=58
+ word=Kitts,f=58
  word=headhunter,f=58
  word=teknologiens,f=58
  word=velkomment,f=58
@@ -41673,7 +41798,8 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=Salas,f=58
  word=pipper,f=58
  word=Jotunheim,f=58
- word=østersøen,f=58
+ word=Østersøen,f=58
+ word=østersøen,f=57
  word=Draculas,f=58
  word=ildebefindende,f=58
  word=udsmykket,f=58
@@ -41794,3 +41920,1114 @@ dictionary=main:da,locale=da,description=Dansk (FrequencyWords CC BY-SA 4.0 + hu
  word=com,f=26
  word=face,f=26
  word=style,f=26
+ word=Michael,f=99
+ word=Odense,f=99
+ word=London,f=96
+ word=Aarhus,f=93
+ word=Carl,f=93
+ word=Thomas,f=93
+ word=Christian,f=92
+ word=John,f=92
+ word=Peter,f=92
+ word=York,f=92
+ word=Robert,f=91
+ word=James,f=87
+ word=Joseph,f=87
+ word=Færøerne,f=86
+ word=Martin,f=86
+ word=Song,f=85
+ word=Esbjerg,f=84
+ word=George,f=84
+ word=Jesus,f=84
+ word=Lee,f=84
+ word=Paul,f=84
+ word=Vejle,f=84
+ word=Viborg,f=84
+ word=William,f=84
+ word=Richard,f=83
+ word=Japan,f=82
+ word=Marie,f=82
+ word=Sjælland,f=82
+ word=Slesvig,f=82
+ word=Smith,f=82
+ word=Young,f=82
+ word=Charlotte,f=81
+ word=Haderslev,f=81
+ word=Kolding,f=81
+ word=Køge,f=81
+ word=Nykøbing,f=81
+ word=Preussen,f=81
+ word=Roger,f=81
+ word=Bornholms,f=79
+ word=Carlsberg,f=79
+ word=Chicago,f=79
+ word=Elizabeth,f=79
+ word=Gordon,f=79
+ word=Holsten,f=79
+ word=Horsens,f=79
+ word=Jean,f=79
+ word=Jones,f=79
+ word=Louis,f=79
+ word=Mexico,f=79
+ word=Syddanmark,f=79
+ word=Washington,f=79
+ word=Bell,f=78
+ word=Christmas,f=78
+ word=Church,f=78
+ word=Europe,f=78
+ word=François,f=78
+ word=Heiberg,f=78
+ word=Jyllands,f=78
+ word=Kjær,f=78
+ word=Laura,f=78
+ word=Midtjylland,f=78
+ word=Nick,f=78
+ word=Oliver,f=78
+ word=Robin,f=78
+ word=Skagen,f=78
+ word=Stavanger,f=78
+ word=Tower,f=78
+ word=Vendsyssel,f=78
+ word=Øresund,f=78
+ word=Adam,f=77
+ word=Albert,f=77
+ word=Bornholm,f=77
+ word=Grundtvigs,f=77
+ word=Holbæk,f=77
+ word=Polens,f=77
+ word=Randers,f=77
+ word=Slovenien,f=77
+ word=Amalie,f=76
+ word=Angel,f=76
+ word=Bill,f=76
+ word=Bond,f=76
+ word=Brahe,f=76
+ word=Christen,f=76
+ word=Dave,f=76
+ word=Fiat,f=76
+ word=Folketingets,f=76
+ word=Frederikshavn,f=76
+ word=Færøernes,f=76
+ word=Hannover,f=76
+ word=Holstein,f=76
+ word=Johnny,f=76
+ word=Jordan,f=76
+ word=Julie,f=76
+ word=Kate,f=76
+ word=Marcus,f=76
+ word=Nordeuropa,f=76
+ word=Nordsjælland,f=76
+ word=Phil,f=76
+ word=Stockholms,f=76
+ word=Susan,f=76
+ word=Tchad,f=76
+ word=Valby,f=76
+ word=Ørsted,f=76
+ word=Østergaard,f=76
+ word=Andersens,f=75
+ word=Bruce,f=75
+ word=Brøndby,f=75
+ word=Centralasien,f=75
+ word=Cold,f=75
+ word=Copenhagen,f=75
+ word=Flandern,f=75
+ word=Gottorp,f=75
+ word=Henningsen,f=75
+ word=Herlev,f=75
+ word=Hollywood,f=75
+ word=Hvidovre,f=75
+ word=Jakobsen,f=75
+ word=Jim,f=75
+ word=Joe,f=75
+ word=Johnson,f=75
+ word=Juel,f=75
+ word=Lynge,f=75
+ word=Mary,f=75
+ word=Patrick,f=75
+ word=Povl,f=75
+ word=Ray,f=75
+ word=Sachsen,f=75
+ word=Skovgaard,f=75
+ word=Slagelse,f=75
+ word=Sorø,f=75
+ word=Sun,f=75
+ word=São,f=75
+ word=Taylor,f=75
+ word=Valdemars,f=75
+ word=Walter,f=75
+ word=Wilson,f=75
+ word=Wood,f=75
+ word=Łódź,f=75
+ word=Aabenraa,f=74
+ word=Adolph,f=74
+ word=Andrew,f=74
+ word=Andy,f=74
+ word=Arthur,f=74
+ word=Assens,f=74
+ word=Bobby,f=74
+ word=Brandes,f=74
+ word=Brian,f=74
+ word=British,f=74
+ word=Brønderslev,f=74
+ word=California,f=74
+ word=Charlottenborg,f=74
+ word=Chris,f=74
+ word=Christianshavn,f=74
+ word=Dean,f=74
+ word=Dorothea,f=74
+ word=Edda,f=74
+ word=Edge,f=74
+ word=Else,f=74
+ word=Estrup,f=74
+ word=Faaborg,f=74
+ word=Falster,f=74
+ word=Farum,f=74
+ word=Flensborg,f=74
+ word=Fogh,f=74
+ word=Frandsen,f=74
+ word=Frederiksborg,f=74
+ word=Frederikssund,f=74
+ word=Fyns,f=74
+ word=Gorm,f=74
+ word=Hadsund,f=74
+ word=Hald,f=74
+ word=Helsingborg,f=74
+ word=Hjørring,f=74
+ word=Hong,f=74
+ word=Howard,f=74
+ word=Hunter,f=74
+ word=Italia,f=74
+ word=Jackson,f=74
+ word=Jay,f=74
+ word=Jeff,f=74
+ word=Julia,f=74
+ word=Kaas,f=74
+ word=Karen,f=74
+ word=Kelly,f=74
+ word=Lauritzen,f=74
+ word=Lemvig,f=74
+ word=Linda,f=74
+ word=Lindhardt,f=74
+ word=Linux,f=74
+ word=Lisa,f=74
+ word=Lolland,f=74
+ word=Luke,f=74
+ word=Lübeck,f=74
+ word=Marstrand,f=74
+ word=Matt,f=74
+ word=Mecklenburg,f=74
+ word=Middelfart,f=74
+ word=Moon,f=74
+ word=Mountains,f=74
+ word=Nakskov,f=74
+ word=Nederlandene,f=74
+ word=Neergaard,f=74
+ word=Nielsens,f=74
+ word=Nordjyllands,f=74
+ word=Næstved,f=74
+ word=Nørgaard,f=74
+ word=Palace,f=74
+ word=Paludan,f=74
+ word=Premier,f=74
+ word=Præstø,f=74
+ word=Rachel,f=74
+ word=Rantzau,f=74
+ word=Reventlow,f=74
+ word=Rick,f=74
+ word=Ringsted,f=74
+ word=Rosenborg,f=74
+ word=Rosenkrantz,f=74
+ word=Roy,f=74
+ word=Sara,f=74
+ word=Saxo,f=74
+ word=Schack,f=74
+ word=Simonsen,f=74
+ word=Steve,f=74
+ word=Struer,f=74
+ word=Svendborg,f=74
+ word=Sønderborg,f=74
+ word=Sønderjylland,f=74
+ word=Taastrup,f=74
+ word=Ted,f=74
+ word=Terry,f=74
+ word=Trier,f=74
+ word=Tórshavn,f=74
+ word=Vegas,f=74
+ word=Vesterbro,f=74
+ word=Vestjylland,f=74
+ word=Windows,f=74
+ word=Wolf,f=74
+ word=Württemberg,f=74
+ word=Ærø,f=74
+ word=Østjylland,f=74
+ word=Østrigs,f=74
+ word=Alan,f=73
+ word=Brown,f=73
+ word=Channel,f=73
+ word=Company,f=73
+ word=Gladsaxe,f=73
+ word=Group,f=73
+ word=Grønlands,f=73
+ word=Hellerup,f=73
+ word=Holstebro,f=73
+ word=Jason,f=73
+ word=Kevin,f=73
+ word=Kiel,f=73
+ word=Mike,f=73
+ word=Moltke,f=73
+ word=Politikens,f=73
+ word=Ringkøbing,f=73
+ word=Scott,f=73
+ word=Stone,f=73
+ word=Tommy,f=73
+ word=Vordingborg,f=73
+ word=Aleksandr,f=72
+ word=Barbara,f=72
+ word=Bülow,f=72
+ word=Daniel,f=72
+ word=Edward,f=72
+ word=Eric,f=72
+ word=France,f=72
+ word=Helsingør,f=72
+ word=Kerteminde,f=72
+ word=Morgan,f=72
+ word=Naruto,f=72
+ word=Ribe,f=72
+ word=Salling,f=72
+ word=Sjællands,f=72
+ word=Øster,f=72
+ word=Ahlefeldt,f=71
+ word=Alex,f=71
+ word=Alice,f=71
+ word=Altona,f=71
+ word=Amy,f=71
+ word=Baden,f=71
+ word=Ballerup,f=71
+ word=Bertel,f=71
+ word=Braunschweig,f=71
+ word=Catherine,f=71
+ word=Citroën,f=71
+ word=Commonwealth,f=71
+ word=Danny,f=71
+ word=Fox,f=71
+ word=Fredericia,f=71
+ word=Frederiks,f=71
+ word=Fyens,f=71
+ word=Gentofte,f=71
+ word=Grindsted,f=71
+ word=Grundtvig,f=71
+ word=Göttingen,f=71
+ word=Hessen,f=71
+ word=Hillerød,f=71
+ word=Ikast,f=71
+ word=Jelling,f=71
+ word=Jeppe,f=71
+ word=Jerry,f=71
+ word=Jimmy,f=71
+ word=Kalmar,f=71
+ word=Kalundborg,f=71
+ word=Kassel,f=71
+ word=Langeland,f=71
+ word=Lehmann,f=71
+ word=Lewis,f=71
+ word=Lilleasien,f=71
+ word=Limfjorden,f=71
+ word=Mariager,f=71
+ word=Melchior,f=71
+ word=Møn,f=71
+ word=Nansen,f=71
+ word=Nordjylland,f=71
+ word=Novgorod,f=71
+ word=Nysted,f=71
+ word=Nytorv,f=71
+ word=Oluf,f=71
+ word=Peugeot,f=71
+ word=Plinius,f=71
+ word=Politiken,f=71
+ word=Ryan,f=71
+ word=Rügen,f=71
+ word=Sam,f=71
+ word=Samsø,f=71
+ word=Sean,f=71
+ word=Silkeborg,f=71
+ word=Simon,f=71
+ word=Skanderborg,f=71
+ word=Stortinget,f=71
+ word=Svalbard,f=71
+ word=Sydslesvig,f=71
+ word=Thisted,f=71
+ word=Varde,f=71
+ word=Victor,f=71
+ word=Østerbro,f=71
+ word=Blom,f=70
+ word=Carter,f=70
+ word=Clark,f=70
+ word=Donau,f=70
+ word=Eckersberg,f=70
+ word=Emma,f=70
+ word=Fenger,f=70
+ word=Folkerepublikken,f=70
+ word=Gottlieb,f=70
+ word=Hegel,f=70
+ word=Holte,f=70
+ word=Husum,f=70
+ word=Iversen,f=70
+ word=Jane,f=70
+ word=Jessen,f=70
+ word=Kastrup,f=70
+ word=Kronborg,f=70
+ word=Mogensen,f=70
+ word=Nørrebro,f=70
+ word=Oberbayern,f=70
+ word=Olesen,f=70
+ word=Reitzels,f=70
+ word=Rob,f=70
+ word=Rødovre,f=70
+ word=Salmonsens,f=70
+ word=Santa,f=70
+ word=Søby,f=70
+ word=Thorvald,f=70
+ word=Thy,f=70
+ word=Tårnby,f=70
+ word=Uruguay,f=70
+ word=Vilnius,f=70
+ word=Østasien,f=70
+ word=Amalienborg,f=69
+ word=Annie,f=69
+ word=Augustin,f=69
+ word=Bech,f=69
+ word=Benzon,f=69
+ word=Bernstorff,f=69
+ word=Billund,f=69
+ word=Birkerød,f=69
+ word=Bjerre,f=69
+ word=Blekinge,f=69
+ word=Bratislava,f=69
+ word=Bretagne,f=69
+ word=Brønshøj,f=69
+ word=Bøhmen,f=69
+ word=Carlsbergfondet,f=69
+ word=Carlsen,f=69
+ word=Charlottenlund,f=69
+ word=Chuck,f=69
+ word=Cook,f=69
+ word=Dannebrogordenen,f=69
+ word=Dinesen,f=69
+ word=Djursland,f=69
+ word=Duke,f=69
+ word=Eduard,f=69
+ word=Engelstoft,f=69
+ word=Eugen,f=69
+ word=Fabricius,f=69
+ word=Fanø,f=69
+ word=Finlands,f=69
+ word=Frederiksværk,f=69
+ word=French,f=69
+ word=Føroya,f=69
+ word=Glostrup,f=69
+ word=Gottfried,f=69
+ word=Grace,f=69
+ word=Greg,f=69
+ word=Grenaa,f=69
+ word=Guldborgsund,f=69
+ word=Halland,f=69
+ word=Hasle,f=69
+ word=Hedensted,f=69
+ word=Herlufsholm,f=69
+ word=Himmerland,f=69
+ word=Hobro,f=69
+ word=Holck,f=69
+ word=Holst,f=69
+ word=Huitfeldt,f=69
+ word=Hørsholm,f=69
+ word=Ibsen,f=69
+ word=Jacobsens,f=69
+ word=Jamie,f=69
+ word=Jespersen,f=69
+ word=June,f=69
+ word=Justin,f=69
+ word=Juventus,f=69
+ word=Karup,f=69
+ word=Kaukasus,f=69
+ word=Kjellerup,f=69
+ word=Klampenborg,f=69
+ word=Knuds,f=69
+ word=Knuth,f=69
+ word=Korsør,f=69
+ word=Kraks,f=69
+ word=Kristiania,f=69
+ word=Krogh,f=69
+ word=Lane,f=69
+ word=Langå,f=69
+ word=Larry,f=69
+ word=Laurids,f=69
+ word=Letlands,f=69
+ word=Lie,f=69
+ word=Ltd,f=69
+ word=Lucy,f=69
+ word=Lyngby,f=69
+ word=Læsø,f=69
+ word=Malling,f=69
+ word=Margaret,f=69
+ word=Monrad,f=69
+ word=Møllers,f=69
+ word=Nebel,f=69
+ word=Nordic,f=69
+ word=Nyrop,f=69
+ word=Nørresundby,f=69
+ word=Odsherred,f=69
+ word=Opel,f=69
+ word=Pete,f=69
+ word=Plessen,f=69
+ word=Price,f=69
+ word=Riis,f=69
+ word=Rostock,f=69
+ word=Rødding,f=69
+ word=Schlesien,f=69
+ word=Sehested,f=69
+ word=Skeel,f=69
+ word=Snorre,f=69
+ word=Stevns,f=69
+ word=Sundby,f=69
+ word=Suðuroy,f=69
+ word=Svenstrup,f=69
+ word=Søndergaard,f=69
+ word=Sønderjyllands,f=69
+ word=Thorvaldsen,f=69
+ word=Tottenham,f=69
+ word=Tromsø,f=69
+ word=Tycho,f=69
+ word=Ulfeldt,f=69
+ word=Vanløse,f=69
+ word=Vasa,f=69
+ word=Viby,f=69
+ word=Wagners,f=69
+ word=Winding,f=69
+ word=Aagaard,f=68
+ word=Aars,f=68
+ word=Allerød,f=68
+ word=Amanda,f=68
+ word=Asia,f=68
+ word=Atlético,f=68
+ word=Atterdag,f=68
+ word=Augsburg,f=68
+ word=Augustenborg,f=68
+ word=Bertelsen,f=68
+ word=Blixen,f=68
+ word=Bloch,f=68
+ word=Bogense,f=68
+ word=Bonn,f=68
+ word=Brabrand,f=68
+ word=Building,f=68
+ word=Bull,f=68
+ word=Bøgh,f=68
+ word=Castle,f=68
+ word=Chiang,f=68
+ word=Christiania,f=68
+ word=Claire,f=68
+ word=Daily,f=68
+ word=Egede,f=68
+ word=Ejnar,f=68
+ word=Elben,f=68
+ word=Favrskov,f=68
+ word=Finnmark,f=68
+ word=Fredensborg,f=68
+ word=Gary,f=68
+ word=Gedser,f=68
+ word=German,f=68
+ word=Gilleleje,f=68
+ word=Goethe,f=68
+ word=Grieg,f=68
+ word=Gudenåen,f=68
+ word=Gyldenløve,f=68
+ word=Hedegaard,f=68
+ word=Herfølge,f=68
+ word=Herodot,f=68
+ word=Irlands,f=68
+ word=Joey,f=68
+ word=Kbh,f=68
+ word=Kingdom,f=68
+ word=Kirstine,f=68
+ word=Kristiansand,f=68
+ word=Lauridsen,f=68
+ word=Laursen,f=68
+ word=Liszt,f=68
+ word=Litauens,f=68
+ word=Lunds,f=68
+ word=Luthers,f=68
+ word=Magdeburg,f=68
+ word=Marlborough,f=68
+ word=Marstal,f=68
+ word=Martinus,f=68
+ word=Metropolitanskolen,f=68
+ word=Morsø,f=68
+ word=Norddjurs,f=68
+ word=Nordtyskland,f=68
+ word=Nuuk,f=68
+ word=Nørby,f=68
+ word=Nørrebrogade,f=68
+ word=Oldenburg,f=68
+ word=Ordrup,f=68
+ word=Reich,f=68
+ word=Rendsborg,f=68
+ word=Rømer,f=68
+ word=Scandinavia,f=68
+ word=Schrøder,f=68
+ word=Sivas,f=68
+ word=Skram,f=68
+ word=Skælskør,f=68
+ word=Snow,f=68
+ word=Sophus,f=68
+ word=Storebælt,f=68
+ word=Syditalien,f=68
+ word=Sydsjælland,f=68
+ word=Symphony,f=68
+ word=Sæby,f=68
+ word=Tacitus,f=68
+ word=Theodosius,f=68
+ word=Thorvaldsens,f=68
+ word=Trolle,f=68
+ word=Trøndelag,f=68
+ word=Tyrol,f=68
+ word=Utzon,f=68
+ word=Vesterhavet,f=68
+ word=Værløse,f=68
+ word=Wake,f=68
+ word=Wehrmacht,f=68
+ word=Woods,f=68
+ word=Østergade,f=68
+ word=Østerport,f=68
+ word=Andreasen,f=67
+ word=Auguste,f=67
+ word=Bayreuth,f=67
+ word=Bindesbøll,f=67
+ word=Birthe,f=67
+ word=Bramming,f=67
+ word=Brasiliens,f=67
+ word=Clapton,f=67
+ word=Dannevirke,f=67
+ word=Dawn,f=67
+ word=Ebeltoft,f=67
+ word=Gottlob,f=67
+ word=Helmuth,f=67
+ word=Helsinge,f=67
+ word=Hyundai,f=67
+ word=Koppel,f=67
+ word=Minh,f=67
+ word=Mylius,f=67
+ word=Mørch,f=67
+ word=Nepals,f=67
+ word=Nørregade,f=67
+ word=Petri,f=67
+ word=Publishers,f=67
+ word=Rømø,f=67
+ word=Scavenius,f=67
+ word=Stephensen,f=67
+ word=Sune,f=67
+ word=Sydeuropa,f=67
+ word=Tasmanien,f=67
+ word=Thorup,f=67
+ word=Thüringen,f=67
+ word=Tscherning,f=67
+ word=Tuxen,f=67
+ word=Ullrich,f=67
+ word=Vedbæk,f=67
+ word=Vilhelmine,f=67
+ word=Zagreb,f=67
+ word=Ørestad,f=67
+ word=Ørum,f=67
+ word=Aachen,f=66
+ word=Abildgaard,f=66
+ word=Adriaterhavet,f=66
+ word=Anna,f=66
+ word=Anne,f=66
+ word=Annæ,f=66
+ word=Aragonien,f=66
+ word=Aserbajdsjan,f=66
+ word=Asmussen,f=66
+ word=Avedøre,f=66
+ word=Barbarossa,f=66
+ word=Bayer,f=66
+ word=Bjerregaard,f=66
+ word=Boye,f=66
+ word=Bramsen,f=66
+ word=Brovst,f=66
+ word=Bundesligaen,f=66
+ word=Carol,f=66
+ word=Carstensen,f=66
+ word=D-dag,f=66
+ word=Dalgas,f=66
+ word=Damgaard,f=66
+ word=Debussy,f=66
+ word=Drachmann,f=66
+ word=Dybbøl,f=66
+ word=Egmont,f=66
+ word=Eleonora,f=66
+ word=España,f=66
+ word=Espergærde,f=66
+ word=Eugène,f=66
+ word=Exner,f=66
+ word=Flinders,f=66
+ word=Freiburg,f=66
+ word=Frijsenborg,f=66
+ word=Fuglsang,f=66
+ word=Fulham,f=66
+ word=Gama,f=66
+ word=Gent,f=66
+ word=Glückstadt,f=66
+ word=Gothersgade,f=66
+ word=Gregers,f=66
+ word=Gribskov,f=66
+ word=Guangzhou,f=66
+ word=Gudme,f=66
+ word=Guyana,f=66
+ word=Gøye,f=66
+ word=Hartvig,f=66
+ word=Hendrik,f=66
+ word=Hirtshals,f=66
+ word=Holbergs,f=66
+ word=Hollands,f=66
+ word=Holten,f=66
+ word=Hornum,f=66
+ word=Hvam,f=66
+ word=Hækkerup,f=66
+ word=Hørup,f=66
+ word=India,f=66
+ word=Ingemann,f=66
+ word=Joensen,f=66
+ word=Jorn,f=66
+ word=Josh,f=66
+ word=Joy,f=66
+ word=Jytte,f=66
+ word=Jørgensens,f=66
+ word=Kalø,f=66
+ word=Kampmann,f=66
+ word=Karelen,f=66
+ word=Kasparov,f=66
+ word=Klaksvík,f=66
+ word=Koldinghus,f=66
+ word=Kongensgade,f=66
+ word=Korinth,f=66
+ word=Königsberg,f=66
+ word=Laboratory,f=66
+ word=Lauenborg,f=66
+ word=Leonora,f=66
+ word=Lily,f=66
+ word=Lindemann,f=66
+ word=Lorentzen,f=66
+ word=Lou,f=66
+ word=Magleby,f=66
+ word=Marselisborg,f=66
+ word=Minogue,f=66
+ word=Mitsubishi,f=66
+ word=Mitte,f=66
+ word=Nauru,f=66
+ word=Nazityskland,f=66
+ word=Newfoundland,f=66
+ word=Nexø,f=66
+ word=Nikolaus,f=66
+ word=Nine,f=66
+ word=Norditalien,f=66
+ word=Nordslesvig,f=66
+ word=Nørrebros,f=66
+ word=Oceanien,f=66
+ word=Olufsen,f=66
+ word=Oman,f=66
+ word=Parma,f=66
+ word=Poitiers,f=66
+ word=Regensburg,f=66
+ word=Reykjavík,f=66
+ word=Rice,f=66
+ word=Rudersdal,f=66
+ word=Ryslinge,f=66
+ word=Salomonsen,f=66
+ word=Schimmelmann,f=66
+ word=Schlegel,f=66
+ word=Seebach,f=66
+ word=Senegal,f=66
+ word=Simenon,f=66
+ word=Smolensk,f=66
+ word=Somaliland,f=66
+ word=Storkøbenhavn,f=66
+ word=Sture,f=66
+ word=Sydjylland,f=66
+ word=Søgaard,f=66
+ word=Tommerup,f=66
+ word=Tvede,f=66
+ word=Vamdrup,f=66
+ word=Vasco,f=66
+ word=Viken,f=66
+ word=Vorupør,f=66
+ word=Vuelta,f=66
+ word=Wembley,f=66
+ word=Wenck,f=66
+ word=Whitehead,f=66
+ word=Årslev,f=66
+ word=Ørslev,f=66
+ word=Østafrika,f=66
+ word=Aakjær,f=65
+ word=Agder,f=65
+ word=Agency,f=65
+ word=Albertslund,f=65
+ word=Algier,f=65
+ word=Alsace,f=65
+ word=Alslev,f=65
+ word=Anatolien,f=65
+ word=Ancher,f=65
+ word=Anholt,f=65
+ word=Apollon,f=65
+ word=Apulien,f=65
+ word=Argentinas,f=65
+ word=Askov,f=65
+ word=Astrup,f=65
+ word=Auken,f=65
+ word=Baggesen,f=65
+ word=Bagsværd,f=65
+ word=Baltikum,f=65
+ word=Barfod,f=65
+ word=Barfoed,f=65
+ word=Baumann,f=65
+ word=Bentsen,f=65
+ word=Bernadotte,f=65
+ word=Bischoff,f=65
+ word=Bjerringbro,f=65
+ word=Bjørnson,f=65
+ word=Blake,f=65
+ word=Brahes,f=65
+ word=Bugge,f=65
+ word=Bundgaard,f=65
+ word=Burmeister,f=65
+ word=Catalonien,f=65
+ word=Cathedral,f=65
+ word=Centraleuropa,f=65
+ word=Christensens,f=65
+ word=Clemmensen,f=65
+ word=Commons,f=65
+ word=Constantin,f=65
+ word=Dahlerup,f=65
+ word=Dalum,f=65
+ word=Davidsen,f=65
+ word=Descartes,f=65
+ word=Disneys,f=65
+ word=Ditmarsken,f=65
+ word=Dragør,f=65
+ word=Drew,f=65
+ word=Ebbesen,f=65
+ word=Ebert,f=65
+ word=Egholm,f=65
+ word=Erasmus,f=65
+ word=Erichsen,f=65
+ word=Eritrea,f=65
+ word=Erslev,f=65
+ word=Espersen,f=65
+ word=Estlands,f=65
+ word=Eurasien,f=65
+ word=Everton,f=65
+ word=Ewald,f=65
+ word=Femern,f=65
+ word=Fjerritslev,f=65
+ word=Galicien,f=65
+ word=Gesta,f=65
+ word=Godfred,f=65
+ word=Goldschmidt,f=65
+ word=González,f=65
+ word=Grækenlands,f=65
+ word=Gutenberg,f=65
+ word=Haakon,f=65
+ word=Habermas,f=65
+ word=Habsburg,f=65
+ word=Hammerich,f=65
+ word=Haslev,f=65
+ word=Haslunds,f=65
+ word=Hassing,f=65
+ word=Haydn,f=65
+ word=Hedevig,f=65
+ word=Heide,f=65
+ word=Heidelberg,f=65
+ word=Heimskringla,f=65
+ word=Hein,f=65
+ word=Hells,f=65
+ word=Helmig,f=65
+ word=Herluf,f=65
+ word=Hindenburg,f=65
+ word=Homers,f=65
+ word=Humlebæk,f=65
+ word=Hvass,f=65
+ word=Immanuel,f=65
+ word=Innsbruck,f=65
+ word=Jackie,f=65
+ word=Jakobs,f=65
+ word=Jena,f=65
+ word=Jenny,f=65
+ word=Jeppesen,f=65
+ word=Jewish,f=65
+ word=Justinian,f=65
+ word=Jægersborg,f=65
+ word=Jørgens,f=65
+ word=Kappel,f=65
+ word=Karlsruhe,f=65
+ word=Karthago,f=65
+ word=Kepler,f=65
+ word=Kirkegaard,f=65
+ word=Kofod,f=65
+ word=Kraków,f=65
+ word=Landskrona,f=65
+ word=Lech,f=65
+ word=Leicester,f=65
+ word=Leiden,f=65
+ word=Lerche,f=65
+ word=León,f=65
+ word=Liechtenstein,f=65
+ word=Lillebælt,f=65
+ word=Linné,f=65
+ word=Linz,f=65
+ word=Livland,f=65
+ word=Liège,f=65
+ word=Lofoten,f=65
+ word=Louises,f=65
+ word=Løvenskiold,f=65
+ word=Madsens,f=65
+ word=Maggie,f=65
+ word=Mandø,f=65
+ word=Mannheim,f=65
+ word=Mesopotamien,f=65
+ word=Michelsen,f=65
+ word=Moldova,f=65
+ word=Molly,f=65
+ word=Montmartre,f=65
+ word=Moritz,f=65
+ word=Muhammeds,f=65
+ word=Murmansk,f=65
+ word=Måløv,f=65
+ word=Mærsk,f=65
+ word=Münster,f=65
+ word=Namibia,f=65
+ word=Nanjing,f=65
+ word=Nederland,f=65
+ word=Nederlande,f=65
+ word=Neumann,f=65
+ word=Nicolaus,f=65
+ word=Nivå,f=65
+ word=Nordfyns,f=65
+ word=Nordvestsjælland,f=65
+ word=Nyrup,f=65
+ word=Nærum,f=65
+ word=Nørrejylland,f=65
+ word=Nørreport,f=65
+ word=Odd,f=65
+ word=Orwell,f=65
+ word=Ottesen,f=65
+ word=Pauli,f=65
+ word=Pilgaard,f=65
+ word=Plesner,f=65
+ word=Pontoppidan,f=65
+ word=Portugals,f=65
+ word=Presleys,f=65
+ word=Pyrenæerne,f=65
+ word=Ragnhild,f=65
+ word=Ravenna,f=65
+ word=Reenberg,f=65
+ word=Reumert,f=65
+ word=Rhodos,f=65
+ word=Ricky,f=65
+ word=Rothe,f=65
+ word=Rovers,f=65
+ word=Rudkøbing,f=65
+ word=Rumæniens,f=65
+ word=Rungsted,f=65
+ word=Sakskøbing,f=65
+ word=Salmonsen,f=65
+ word=Schlüter,f=65
+ word=Schumann,f=65
+ word=Schuster,f=65
+ word=Schwerin,f=65
+ word=Seidelin,f=65
+ word=Shu-bi-dua,f=65
+ word=Sichuan,f=65
+ word=Skandinaviens,f=65
+ word=Skodsborg,f=65
+ word=Skørping,f=65
+ word=Slangerup,f=65
+ word=Slesvigs,f=65
+ word=Slien,f=65
+ word=Solrød,f=65
+ word=Spitfire,f=65
+ word=Spjald,f=65
+ word=Sprogøe,f=65
+ word=Stauning,f=65
+ word=Steensen,f=65
+ word=Steenstrup,f=65
+ word=Struensees,f=65
+ word=Stubbekøbing,f=65
+ word=Støvring,f=65
+ word=Sundeved,f=65
+ word=Sverre,f=65
+ word=Syddjurs,f=65
+ word=Søborg,f=65
+ word=Theben,f=65
+ word=Theresia,f=65
+ word=Thyborøn,f=65
+ word=Thøger,f=65
+ word=Tine,f=65
+ word=Tranekær,f=65
+ word=Transvaal,f=65
+ word=Troms,f=65
+ word=Tuborg,f=65
+ word=Tveskæg,f=65
+ word=Tvøroyri,f=65
+ word=Tyge,f=65
+ word=Tyrkiets,f=65
+ word=Tåsinge,f=65
+ word=Tübingen,f=65
+ word=Utrecht,f=65
+ word=Vallensbæk,f=65
+ word=Vallø,f=65
+ word=Verdi,f=65
+ word=Verner,f=65
+ word=Vestergaard,f=65
+ word=Vestergade,f=65
+ word=Vesthimmerlands,f=65
+ word=Vestsjælland,f=65
+ word=Vestsjællands,f=65
+ word=Vigerslev,f=65
+ word=Virum,f=65
+ word=Vojens,f=65
+ word=Voldgade,f=65
+ word=Wallenberg,f=65
+ word=Wessel,f=65
+ word=Westergaard,f=65
+ word=Wiens,f=65
+ word=Winter,f=65
+ word=Wittenberg,f=65
+ word=Wivel,f=65
+ word=Worms,f=65
+ word=Wozniacki,f=65
+ word=Würzburg,f=65
+ word=Yunnan,f=65
+ word=Zahle,f=65
+ word=Åbo,f=65
+ word=Ølstykke,f=65
+ word=Škoda,f=65
+ word=Agger,f=64
+ word=Akershus,f=64
+ word=Andorra,f=64
+ word=Angela,f=64
+ word=Axelsen,f=64
+ word=Bagger,f=64
+ word=Balling,f=64
+ word=Blicher,f=64
+ word=Bogø,f=64
+ word=Borup,f=64
+ word=Buch,f=64
+ word=Børglum,f=64
+ word=Canberra,f=64
+ word=Charles,f=64
+ word=Chess,f=64
+ word=Crown,f=64
+ word=Danzig,f=64
+ word=Deutschland,f=64
+ word=Dortmund,f=64
+ word=Dronninglund,f=64
+ word=Ejderen,f=64
+ word=Emily,f=64
+ word=Foss,f=64
+ word=Frederiksberg,f=64
+ word=Germania,f=64
+ word=Guangdong,f=64
+ word=Guns,f=64
+ word=Hadsten,f=64
+ word=Hakon,f=64
+ word=Hanstholm,f=64
+ word=Harry,f=64
+ word=Hedehusene,f=64
+ word=Heidegger,f=64
+ word=Honorius,f=64
+ word=Hornbæk,f=64
+ word=Händel,f=64
+ word=Händels,f=64
+ word=Højer,f=64
+ word=Innocens,f=64
+ word=Ishøj,f=64
+ word=Jake,f=64
+ word=Jammerbugt,f=64
+ word=Jesse,f=64
+ word=Jessica,f=64
+ word=Juliane,f=64
+ word=Karlskrona,f=64
+ word=Kijev,f=64
+ word=Krarup,f=64
+ word=Krøyer,f=64
+ word=Laurits,f=64
+ word=League,f=64
+ word=Lilholt,f=64
+ word=Løgumkloster,f=64
+ word=Mainz,f=64
+ word=Maria,f=64
+ word=Mariagerfjord,f=64
+ word=Mason,f=64
+ word=Mendelssohn,f=64
+ word=Niedersachsen,f=64
+ word=Nordborg,f=64
+ word=Nordeuropas,f=64
+ word=Nordnorge,f=64
+ word=Nyhavn,f=64
+ word=Oehlenschläger,f=64
+ word=Oldenborg,f=64
+ word=Petersens,f=64
+ word=Philipp,f=64
+ word=Platons,f=64
+ word=Press,f=64
+ word=Preussens,f=64
+ word=Rafn,f=64
+ word=Rahbek,f=64
+ word=Rasmussens,f=64
+ word=Resen,f=64
+ word=Ringhof,f=64
+ word=Rosenholm,f=64
+ word=Rødby,f=64
+ word=S-tog,f=64
+ word=Sally,f=64
+ word=Scheel,f=64
+ word=Sigismund,f=64
+ word=Silja,f=64
+ word=Skovshoved,f=64
+ word=Slotsholmen,f=64
+ word=Småland,f=64
+ word=Strasbourg,f=64
+ word=Søllerød,f=64
+ word=Søndersø,f=64
+ word=Tartu,f=64
+ word=Vejlby,f=64
+ word=Vilhelms,f=64
+ word=Visby,f=64
+ word=Vágur,f=64
+ word=Weekendavisen,f=64
+ word=Weimar,f=64
+ word=Zappa,f=64
+ word=Ærøskøbing,f=64
+ word=Østpreussen,f=64
+ word=Aagesen,f=63
+ word=Antiokia,f=63
+ word=Arriva,f=63
+ word=Drammen,f=63
+ word=Eminems,f=63
+ word=Haralds,f=63
+ word=Helgoland,f=63
+ word=Jægerspris,f=63
+ word=Kyiv,f=63
+ word=Lavard,f=63
+ word=Lombardiet,f=63
+ word=Luxemburg,f=63
+ word=Nantes,f=63
+ word=Nissum,f=63
+ word=Norrland,f=63
+ word=Nørlund,f=63
+ word=Orléans,f=63
+ word=Oxe,f=63
+ word=Reinhard,f=63
+ word=Tagensvej,f=63
+ word=Västergötland,f=63
+ word=Breslau,f=62
+ word=Jarrett,f=62
+ word=Saturns,f=62
+ word=Thygesen,f=62

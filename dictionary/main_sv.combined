@@ -755,7 +755,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=orolig,f=156
  word=mord,f=156
  word=söker,f=156
- word=frank,f=156
+ word=Frank,f=156
+ word=frank,f=155
  word=råd,f=156
  word=dålig,f=156
  word=sticker,f=156
@@ -772,7 +773,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=herrar,f=155
  word=usa,f=155
  word=spring,f=155
- word=george,f=155
+ word=George,f=155
+ word=george,f=154
  word=timme,f=155
  word=fortsätter,f=155
  word=samtal,f=155
@@ -819,7 +821,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=fängelse,f=154
  word=flickan,f=154
  word=förlorade,f=154
- word=michael,f=154
+ word=Michael,f=154
+ word=michael,f=153
  word=räddade,f=154
  word=köpte,f=154
  word=trevlig,f=154
@@ -847,7 +850,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kroppen,f=153
  word=kriget,f=153
  word=max,f=153
- word=peter,f=153
+ word=Peter,f=153
+ word=peter,f=152
  word=träffat,f=153
  word=kläder,f=153
  word=släppa,f=153
@@ -980,7 +984,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=året,f=150
  word=sticka,f=150
  word=svarta,f=150
- word=paul,f=150
+ word=Paul,f=150
+ word=paul,f=149
  word=fantastisk,f=150
  word=högt,f=150
  word=hjärtat,f=150
@@ -991,7 +996,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=stal,f=150
  word=ända,f=150
  word=alex,f=150
- word=jesus,f=150
+ word=Jesus,f=150
+ word=jesus,f=149
  word=grej,f=150
  word=meter,f=150
  word=dröm,f=150
@@ -1092,7 +1098,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=ljus,f=148
  word=hinner,f=148
  word=nyss,f=148
- word=paris,f=148
+ word=Paris,f=148
  word=luktar,f=148
  word=släpper,f=148
  word=närmare,f=148
@@ -1206,7 +1212,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=varken,f=146
  word=öppnar,f=146
  word=bredvid,f=146
- word=martin,f=146
+ word=Martin,f=146
+ word=martin,f=145
  word=jul,f=146
  word=bodde,f=146
  word=tecken,f=145
@@ -1313,7 +1320,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=ärlig,f=144
  word=laga,f=144
  word=kontoret,f=144
- word=daniel,f=144
+ word=Daniel,f=144
+ word=daniel,f=143
  word=ålder,f=144
  word=kungen,f=144
  word=skämtar,f=144
@@ -1489,7 +1497,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=ensamma,f=141
  word=rik,f=141
  word=form,f=141
- word=amerika,f=141
+ word=Amerika,f=141
+ word=amerika,f=140
  word=bestämt,f=141
  word=skyddar,f=141
  word=guld,f=141
@@ -1523,12 +1532,14 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=farlig,f=141
  word=färdig,f=141
  word=kött,f=141
- word=eric,f=141
+ word=Eric,f=141
+ word=eric,f=140
  word=armén,f=141
  word=ifred,f=140
  word=vanlig,f=140
  word=lov,f=140
- word=karl,f=140
+ word=Karl,f=140
+ word=karl,f=139
  word=varm,f=140
  word=levde,f=140
  word=tusan,f=140
@@ -1540,7 +1551,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=major,f=140
  word=km,f=140
  word=gifte,f=140
- word=england,f=140
+ word=England,f=140
+ word=england,f=139
  word=sparken,f=140
  word=vems,f=140
  word=mobil,f=140
@@ -1791,7 +1803,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=mörkt,f=137
  word=match,f=137
  word=lyckliga,f=137
- word=frankrike,f=137
+ word=Frankrike,f=137
+ word=frankrike,f=136
  word=märkligt,f=137
  word=företaget,f=137
  word=armé,f=137
@@ -1850,7 +1863,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=gifter,f=137
  word=sjunger,f=137
  word=vaknade,f=137
- word=carl,f=137
+ word=Carl,f=137
+ word=carl,f=136
  word=sökte,f=137
  word=handlade,f=137
  word=mördad,f=137
@@ -1913,7 +1927,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=givetvis,f=136
  word=vapnen,f=136
  word=lord,f=136
- word=louis,f=136
+ word=Louis,f=136
  word=rose,f=136
  word=bekant,f=136
  word=smakar,f=136
@@ -2042,7 +2056,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=brinner,f=135
  word=lögnare,f=135
  word=flaska,f=135
- word=kalifornien,f=135
+ word=Kalifornien,f=135
+ word=kalifornien,f=134
  word=syn,f=135
  word=paus,f=135
  word=rosa,f=135
@@ -2060,7 +2075,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=imponerande,f=134
  word=andre,f=26
  word=bomb,f=134
- word=europa,f=134
+ word=Europa,f=134
+ word=europa,f=133
  word=druckit,f=134
  word=växa,f=134
  word=familjer,f=134
@@ -2182,7 +2198,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=elak,f=133
  word=rättvist,f=133
  word=månen,f=133
- word=tyskland,f=133
+ word=Tyskland,f=133
+ word=tyskland,f=132
  word=komplicerat,f=133
  word=erbjuda,f=133
  word=fylla,f=133
@@ -2206,7 +2223,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=rygg,f=133
  word=fixade,f=133
  word=stängt,f=133
- word=ross,f=133
+ word=Ross,f=133
  word=finner,f=133
  word=mänskliga,f=133
  word=meddela,f=133
@@ -2294,7 +2311,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=avstånd,f=132
  word=gröna,f=132
  word=tvivlar,f=132
- word=kina,f=132
+ word=Kina,f=132
+ word=kina,f=131
  word=skjuts,f=132
  word=rapportera,f=132
  word=sommaren,f=132
@@ -2345,7 +2363,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=resultat,f=132
  word=gräs,f=132
  word=glass,f=132
- word=mexiko,f=132
+ word=Mexiko,f=132
+ word=mexiko,f=131
  word=sistone,f=132
  word=plikt,f=132
  word=smak,f=132
@@ -2388,7 +2407,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=ändrade,f=131
  word=pizza,f=131
  word=sann,f=131
- word=anne,f=131
+ word=Anne,f=131
+ word=anne,f=130
  word=likt,f=131
  word=mänsklig,f=131
  word=Eva,f=131
@@ -2570,7 +2590,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=riskerar,f=130
  word=fet,f=130
  word=Miller,f=130
- word=marie,f=130
+ word=Marie,f=130
+ word=marie,f=129
  word=systrar,f=130
  word=porten,f=130
  word=black,f=130
@@ -2583,7 +2604,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=fånge,f=130
  word=paket,f=130
  word=stulit,f=130
- word=lucas,f=130
+ word=Lucas,f=130
+ word=lucas,f=129
  word=gay,f=130
  word=ron,f=130
  word=kopia,f=130
@@ -2662,7 +2684,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=behövt,f=129
  word=fryser,f=129
  word=nate,f=129
- word=afrika,f=129
+ word=Afrika,f=129
+ word=afrika,f=128
  word=läge,f=129
  word=dyka,f=129
  word=nåväl,f=129
@@ -2673,7 +2696,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=typiskt,f=129
  word=rättigheter,f=129
  word=regel,f=129
- word=island,f=129
+ word=Island,f=129
+ word=island,f=128
  word=lurar,f=129
  word=norrut,f=129
  word=strålande,f=129
@@ -2737,7 +2761,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=hitåt,f=128
  word=följt,f=128
  word=antal,f=128
- word=charlotte,f=128
+ word=Charlotte,f=128
+ word=charlotte,f=127
  word=brutit,f=128
  word=vakterna,f=128
  word=däck,f=128
@@ -2822,7 +2847,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=närvaro,f=128
  word=björn,f=128
  word=lyckligt,f=128
- word=ryssland,f=128
+ word=Ryssland,f=128
+ word=ryssland,f=127
  word=kulan,f=128
  word=äventyr,f=128
  word=hurså,f=128
@@ -2969,7 +2995,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=rymma,f=127
  word=nämna,f=127
  word=pappan,f=127
- word=carlos,f=127
+ word=Carlos,f=127
+ word=carlos,f=126
  word=politik,f=127
  word=kund,f=127
  word=ökar,f=127
@@ -3024,7 +3051,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=åter,f=126
  word=kyrka,f=126
  word=videon,f=126
- word=japan,f=126
+ word=Japan,f=126
+ word=japan,f=125
  word=femton,f=126
  word=slösa,f=126
  word=kaptenen,f=126
@@ -3034,7 +3062,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=roman,f=126
  word=enklare,f=126
  word=Blair,f=126
- word=erik,f=126
+ word=Erik,f=126
+ word=erik,f=125
  word=white,f=126
  word=krossade,f=126
  word=Stephen,f=126
@@ -3145,7 +3174,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=besvär,f=126
  word=Brad,f=126
  word=vakten,f=126
- word=italien,f=126
+ word=Italien,f=126
+ word=italien,f=125
  word=service,f=126
  word=bråkar,f=126
  word=själar,f=126
@@ -3234,7 +3264,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kanon,f=125
  word=förbannat,f=125
  word=snett,f=125
- word=williams,f=125
+ word=Williams,f=125
+ word=williams,f=124
  word=Martha,f=125
  word=grannar,f=125
  word=modell,f=125
@@ -3313,13 +3344,15 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=utrymme,f=125
  word=överlämna,f=125
  word=sikta,f=125
- word=julian,f=125
+ word=Julian,f=125
+ word=julian,f=124
  word=upprepar,f=125
  word=beväpnad,f=125
  word=djuren,f=125
  word=övertala,f=125
  word=dörrar,f=125
- word=sverige,f=125
+ word=Sverige,f=125
+ word=sverige,f=124
  word=fartyg,f=125
  word=svaga,f=125
  word=förlust,f=125
@@ -3329,7 +3362,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=snubbe,f=125
  word=slottet,f=125
  word=inblandade,f=125
- word=gabriel,f=125
+ word=Gabriel,f=125
+ word=gabriel,f=124
  word=begrava,f=125
  word=skjorta,f=125
  word=hmm,f=125
@@ -3474,7 +3508,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=längesen,f=124
  word=förbannelse,f=124
  word=mött,f=124
- word=spanien,f=124
+ word=Spanien,f=124
+ word=spanien,f=123
  word=oerhört,f=124
  word=väcker,f=124
  word=satans,f=124
@@ -3506,7 +3541,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=ungdomar,f=123
  word=byggnad,f=123
  word=fascinerande,f=123
- word=indien,f=123
+ word=Indien,f=123
+ word=indien,f=122
  word=beundrar,f=123
  word=prat,f=123
  word=förmögenhet,f=123
@@ -3597,7 +3633,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=gosse,f=123
  word=korta,f=123
  word=Shaw,f=123
- word=margaret,f=123
+ word=Margaret,f=123
+ word=margaret,f=122
  word=station,f=123
  word=blicken,f=123
  word=rövhål,f=123
@@ -3628,11 +3665,13 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=cykel,f=123
  word=demoner,f=123
  word=enheter,f=123
- word=piper,f=123
+ word=Piper,f=123
+ word=piper,f=122
  word=hatten,f=123
  word=geväret,f=123
  word=mannar,f=123
- word=jersey,f=123
+ word=Jersey,f=123
+ word=jersey,f=122
  word=lekte,f=123
  word=pekar,f=123
  word=konstnär,f=123
@@ -3731,7 +3770,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=försäkra,f=122
  word=ordnade,f=122
  word=gångs,f=122
- word=louise,f=122
+ word=Louise,f=122
+ word=louise,f=121
  word=stulen,f=122
  word=kropparna,f=122
  word=lånade,f=122
@@ -3796,7 +3836,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=tårta,f=122
  word=kristen,f=122
  word=Allen,f=122
- word=irak,f=122
+ word=Irak,f=122
+ word=irak,f=121
  word=utsidan,f=122
  word=tidig,f=122
  word=hett,f=122
@@ -3939,7 +3980,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=bakgrund,f=121
  word=informera,f=121
  word=avslöjade,f=121
- word=jonas,f=121
+ word=Jonas,f=121
  word=trädgård,f=121
  word=Keith,f=121
  word=befälet,f=121
@@ -4285,7 +4326,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=maken,f=120
  word=Bonnie,f=120
  word=wells,f=120
- word=leon,f=120
+ word=Leon,f=120
+ word=leon,f=119
  word=sömnen,f=120
  word=Watson,f=120
  word=Jill,f=120
@@ -4718,7 +4760,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=vård,f=117
  word=bacon,f=117
  word=utrustningen,f=117
- word=henrik,f=117
+ word=Henrik,f=117
+ word=henrik,f=116
  word=färger,f=117
  word=saknad,f=117
  word=katherine,f=117
@@ -4944,7 +4987,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=slips,f=116
  word=dödsfall,f=116
  word=direktör,f=116
- word=jules,f=116
+ word=Jules,f=116
  word=paradiset,f=116
  word=inifrån,f=116
  word=romantisk,f=116
@@ -4959,7 +5002,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=udda,f=116
  word=nådde,f=116
  word=försenad,f=116
- word=clarke,f=116
+ word=Clarke,f=116
+ word=clarke,f=115
  word=direktören,f=116
  word=segla,f=116
  word=soporna,f=116
@@ -4967,7 +5011,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=teorin,f=116
  word=sexiga,f=116
  word=anklagelser,f=116
- word=israel,f=116
+ word=Israel,f=116
+ word=israel,f=115
  word=modet,f=116
  word=vinnaren,f=116
  word=perspektiv,f=116
@@ -5094,7 +5139,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=behandlas,f=116
  word=familjens,f=116
  word=global,f=116
- word=stevens,f=116
+ word=Stevens,f=116
  word=snön,f=116
  word=nätverk,f=116
  word=halsband,f=116
@@ -5355,7 +5400,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Lars,f=115
  word=akut,f=115
  word=insett,f=115
- word=daniels,f=115
+ word=Daniels,f=115
  word=anden,f=115
  word=tacksamma,f=115
  word=aktiv,f=115
@@ -5566,6 +5611,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=släpptes,f=114
  word=närmast,f=114
  word=amerikas,f=114
+ word=Amerikas,f=113
  word=släcka,f=114
  word=vandra,f=114
  word=Lionel,f=114
@@ -5766,7 +5812,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=biff,f=113
  word=horn,f=113
  word=riskerade,f=113
- word=schweiz,f=113
+ word=Schweiz,f=113
+ word=schweiz,f=112
  word=drunknade,f=113
  word=japanerna,f=113
  word=sket,f=113
@@ -5869,7 +5916,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=eviga,f=113
  word=täckning,f=113
  word=packat,f=113
- word=polen,f=113
+ word=Polen,f=113
+ word=polen,f=112
  word=förlovad,f=113
  word=korsa,f=113
  word=modigt,f=113
@@ -5903,7 +5951,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=öst,f=113
  word=spenderade,f=113
  word=anklagad,f=113
- word=egypten,f=113
+ word=Egypten,f=113
+ word=egypten,f=112
  word=grälade,f=113
  word=positiva,f=113
  word=hjul,f=113
@@ -6090,7 +6139,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=grundläggande,f=112
  word=Baltimore,f=112
  word=nacke,f=112
- word=danmark,f=112
+ word=Danmark,f=112
+ word=danmark,f=111
  word=herrarna,f=112
  word=anka,f=112
  word=Mona,f=112
@@ -6110,7 +6160,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=zoo,f=112
  word=gray,f=112
  word=övriga,f=112
- word=storbritannien,f=112
+ word=Storbritannien,f=112
+ word=storbritannien,f=111
  word=okänt,f=112
  word=stilen,f=112
  word=Stewart,f=112
@@ -6173,7 +6224,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Hood,f=112
  word=erkänt,f=112
  word=utfört,f=112
- word=norge,f=112
+ word=Norge,f=112
+ word=norge,f=111
  word=förolämpa,f=112
  word=si,f=112
  word=kineserna,f=112
@@ -6257,7 +6309,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=jaja,f=111
  word=fräck,f=111
  word=torkar,f=111
- word=kuba,f=111
+ word=Kuba,f=111
+ word=kuba,f=110
  word=försvarade,f=111
  word=Hamilton,f=111
  word=vika,f=111
@@ -6286,7 +6339,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=bränd,f=111
  word=kopplingen,f=111
  word=svagt,f=111
- word=elias,f=111
+ word=Elias,f=111
  word=skal,f=26
  word=baklänges,f=111
  word=släkting,f=111
@@ -6306,7 +6359,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kraftfull,f=111
  word=motbjudande,f=111
  word=ivrig,f=111
- word=adrian,f=111
+ word=Adrian,f=111
+ word=adrian,f=110
  word=blodiga,f=111
  word=avgjort,f=111
  word=Kelso,f=111
@@ -6914,7 +6968,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=förnamn,f=109
  word=varorna,f=109
  word=vrida,f=109
- word=grekland,f=109
+ word=Grekland,f=109
+ word=grekland,f=108
  word=grisen,f=109
  word=skrevs,f=109
  word=råkas,f=109
@@ -6980,7 +7035,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=akten,f=109
  word=godkväll,f=109
  word=Chen,f=109
- word=sven,f=109
+ word=Sven,f=109
+ word=sven,f=108
  word=kissar,f=109
  word=härskare,f=109
  word=distrahera,f=109
@@ -7013,6 +7069,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=placerar,f=109
  word=uttala,f=109
  word=michaels,f=109
+ word=Michaels,f=108
  word=förslaget,f=109
  word=fotspår,f=109
  word=plast,f=109
@@ -7035,7 +7092,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kliar,f=109
  word=tokigt,f=109
  word=rörelsen,f=109
- word=brasilien,f=109
+ word=Brasilien,f=109
+ word=brasilien,f=108
  word=olyckliga,f=109
  word=avbröt,f=109
  word=ekonomin,f=109
@@ -7284,7 +7342,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=klättrade,f=108
  word=vittnar,f=108
  word=Sawyer,f=108
- word=peters,f=108
+ word=Peters,f=108
  word=oskadda,f=108
  word=mängden,f=108
  word=vanor,f=108
@@ -7454,7 +7512,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=utbildad,f=107
  word=spisen,f=107
  word=Ingrid,f=107
- word=iran,f=107
+ word=Iran,f=107
+ word=iran,f=106
  word=café,f=107
  word=betedde,f=107
  word=ros,f=107
@@ -7529,7 +7588,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=sprängs,f=107
  word=grov,f=107
  word=mörkrets,f=107
- word=mikael,f=107
+ word=Mikael,f=107
+ word=mikael,f=106
  word=rester,f=107
  word=nödläge,f=107
  word=pekade,f=107
@@ -7597,6 +7657,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Wesley,f=107
  word=kramar,f=107
  word=franks,f=107
+ word=Franks,f=106
  word=lyckligaste,f=107
  word=gripande,f=107
  word=torn,f=107
@@ -7852,7 +7913,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=underverk,f=106
  word=övat,f=106
  word=Timothy,f=106
- word=karin,f=106
+ word=Karin,f=106
+ word=karin,f=105
  word=sympati,f=106
  word=omelett,f=106
  word=svett,f=106
@@ -7945,7 +8007,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=inträffar,f=106
  word=magiker,f=106
  word=modeller,f=106
- word=hansen,f=106
+ word=Hansen,f=106
+ word=hansen,f=105
  word=pervers,f=106
  word=parkering,f=106
  word=italiensk,f=106
@@ -7998,7 +8061,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=utgår,f=106
  word=kyrkans,f=106
  word=medicinskt,f=106
- word=gustav,f=106
+ word=Gustav,f=106
+ word=gustav,f=105
  word=förvirring,f=106
  word=Oskar,f=106
  word=utesluta,f=106
@@ -8091,7 +8155,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=återkomst,f=105
  word=Santiago,f=105
  word=skäller,f=105
- word=sydamerika,f=105
+ word=Sydamerika,f=105
+ word=sydamerika,f=104
  word=hetta,f=105
  word=Obama,f=105
  word=Lyon,f=105
@@ -8312,7 +8377,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kryllar,f=105
  word=mads,f=105
  word=vågat,f=105
- word=fredrik,f=105
+ word=Fredrik,f=105
+ word=fredrik,f=104
  word=Thailand,f=105
  word=avgå,f=105
  word=datumet,f=105
@@ -8354,14 +8420,14 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=syntes,f=105
  word=bokar,f=105
  word=stanken,f=105
- word=angels,f=105
+ word=Angels,f=105
  word=tripp,f=105
  word=densamma,f=105
  word=Otis,f=105
  word=innebar,f=105
  word=lesbiska,f=105
  word=tumör,f=105
- word=vargas,f=105
+ word=Vargas,f=105
  word=Patricia,f=105
  word=Truman,f=105
  word=Nadia,f=105
@@ -8449,6 +8515,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=koppar,f=104
  word=rökning,f=104
  word=säkerligen,f=104
+ word=Kalle,f=26
  word=kalle,f=26
  word=kontrollerade,f=104
  word=ketchup,f=104
@@ -8467,7 +8534,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=illusion,f=104
  word=fingeravtrycken,f=104
  word=vrider,f=104
- word=johannes,f=104
+ word=Johannes,f=104
+ word=johannes,f=103
  word=häråt,f=104
  word=elektrisk,f=104
  word=kläm,f=104
@@ -8493,7 +8561,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=förrådet,f=104
  word=bedrog,f=104
  word=skicklighet,f=104
- word=torres,f=104
+ word=Torres,f=104
  word=hjälmen,f=104
  word=gates,f=104
  word=sedlar,f=104
@@ -8553,7 +8621,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=rören,f=104
  word=laptop,f=104
  word=Manuel,f=104
- word=colombia,f=104
+ word=Colombia,f=104
+ word=colombia,f=103
  word=ryssar,f=104
  word=klubbar,f=104
  word=Arne,f=104
@@ -8648,7 +8717,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=försäljare,f=104
  word=oljan,f=104
  word=mentalsjukhus,f=104
- word=englands,f=104
+ word=Englands,f=104
  word=tunnlar,f=104
  word=engagerad,f=104
  word=intensivt,f=104
@@ -8774,7 +8843,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=trekant,f=104
  word=humöret,f=104
  word=bensinen,f=104
- word=asien,f=104
+ word=Asien,f=104
+ word=asien,f=103
  word=kartor,f=104
  word=stulet,f=104
  word=föremålet,f=104
@@ -8973,7 +9043,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=vårda,f=103
  word=portfölj,f=103
  word=rullade,f=103
- word=venedig,f=103
+ word=Venedig,f=103
+ word=venedig,f=102
  word=läxan,f=103
  word=kommunicerar,f=103
  word=flingor,f=103
@@ -9210,7 +9281,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=säkrast,f=102
  word=riktade,f=102
  word=publicera,f=102
- word=georges,f=102
+ word=Georges,f=102
  word=misshandlade,f=102
  word=collier,f=102
  word=snokar,f=102
@@ -9483,7 +9554,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=lillian,f=102
  word=brasan,f=102
  word=borg,f=102
- word=sydafrika,f=102
+ word=Sydafrika,f=102
+ word=sydafrika,f=101
  word=mördats,f=102
  word=romantik,f=102
  word=research,f=102
@@ -9507,7 +9579,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=plockat,f=102
  word=teven,f=102
  word=typerna,f=102
- word=finland,f=102
+ word=Finland,f=102
+ word=finland,f=101
  word=föreställde,f=102
  word=fuska,f=102
  word=Sanders,f=102
@@ -9547,7 +9620,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=hängas,f=102
  word=harmoni,f=102
  word=sch,f=102
- word=mats,f=102
+ word=Mats,f=102
+ word=mats,f=101
  word=ansågs,f=102
  word=betalas,f=102
  word=hyfsat,f=102
@@ -9938,7 +10012,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=tryckt,f=101
  word=böjer,f=101
  word=betalningen,f=101
- word=manchester,f=101
+ word=Manchester,f=101
+ word=manchester,f=100
  word=vännerna,f=101
  word=kolonin,f=101
  word=atombomb,f=101
@@ -10150,11 +10225,13 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=regnade,f=100
  word=behovet,f=100
  word=hells,f=100
+ word=Hells,f=99
  word=gissat,f=100
  word=Antonius,f=100
  word=seglade,f=100
  word=stigit,f=100
- word=österrike,f=100
+ word=Österrike,f=100
+ word=österrike,f=99
  word=allie,f=100
  word=enade,f=100
  word=rasade,f=100
@@ -10258,7 +10335,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=professionellt,f=100
  word=anpassar,f=100
  word=polska,f=100
- word=sovjetunionen,f=100
+ word=Sovjetunionen,f=100
+ word=sovjetunionen,f=99
  word=betvivlar,f=100
  word=bmw,f=100
  word=volt,f=100
@@ -10791,7 +10869,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Larsson,f=99
  word=prövat,f=99
  word=gigantisk,f=99
- word=peru,f=99
+ word=Peru,f=99
+ word=peru,f=98
  word=driv,f=99
  word=bränslet,f=99
  word=utomjordisk,f=99
@@ -11087,7 +11166,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=ammunitionen,f=98
  word=besöksförbud,f=98
  word=övergivet,f=98
- word=kristina,f=98
+ word=Kristina,f=98
+ word=kristina,f=97
  word=klantar,f=98
  word=hammaren,f=98
  word=Mozart,f=98
@@ -11240,12 +11320,14 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kurragömma,f=98
  word=Salvatore,f=98
  word=motgiftet,f=98
- word=league,f=98
+ word=League,f=98
+ word=league,f=97
  word=tröttna,f=98
  word=Crowley,f=98
  word=rensade,f=98
  word=meningslös,f=98
- word=turkiet,f=98
+ word=Turkiet,f=98
+ word=turkiet,f=97
  word=look,f=98
  word=uttryckte,f=98
  word=tomte,f=98
@@ -11380,7 +11462,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Marta,f=97
  word=skuggar,f=97
  word=smugglade,f=97
- word=frankrikes,f=97
+ word=Frankrikes,f=97
  word=legender,f=97
  word=högstadiet,f=97
  word=Pia,f=97
@@ -11411,7 +11493,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=håriga,f=97
  word=ryss,f=97
  word=Natasha,f=97
- word=marocko,f=97
+ word=Marocko,f=97
+ word=marocko,f=96
  word=ryssen,f=97
  word=sovande,f=97
  word=återhämtar,f=97
@@ -11469,7 +11552,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Hamburg,f=97
  word=Oakland,f=97
  word=internationellt,f=97
- word=antarktis,f=97
+ word=Antarktis,f=97
+ word=antarktis,f=96
  word=förbrytare,f=97
  word=jobben,f=26
  word=Royce,f=97
@@ -11869,7 +11953,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=vagnarna,f=96
  word=rimmar,f=96
  word=pedofil,f=96
- word=göteborg,f=96
+ word=Göteborg,f=96
+ word=göteborg,f=95
  word=panelen,f=96
  word=intervjuade,f=96
  word=superkrafter,f=96
@@ -12308,7 +12393,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=sysslade,f=96
  word=Gaston,f=96
  word=migrän,f=96
- word=kinas,f=95
+ word=Kinas,f=95
  word=militärer,f=95
  word=arrangerade,f=95
  word=scotland,f=95
@@ -12334,7 +12419,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Hillary,f=95
  word=involverar,f=95
  word=arrangerat,f=95
- word=tysklands,f=95
+ word=Tysklands,f=95
  word=kalendern,f=95
  word=omklädningsrummet,f=95
  word=påtänd,f=95
@@ -12394,9 +12479,10 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Hendrix,f=95
  word=femman,f=95
  word=trängde,f=95
- word=ukraina,f=95
+ word=Ukraina,f=95
+ word=ukraina,f=94
  word=kaplan,f=95
- word=europas,f=95
+ word=Europas,f=95
  word=inled,f=95
  word=örfil,f=95
  word=freak,f=95
@@ -12431,6 +12517,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=korrupta,f=95
  word=kidnappare,f=95
  word=pauls,f=95
+ word=Pauls,f=94
  word=helene,f=95
  word=trög,f=95
  word=slocknar,f=95
@@ -12631,6 +12718,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=munken,f=95
  word=idiotisk,f=95
  word=toms,f=95
+ word=Toms,f=94
  word=hostar,f=95
  word=gälla,f=95
  word=gandhi,f=95
@@ -12835,7 +12923,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=spillo,f=94
  word=rytmen,f=94
  word=meningsfullt,f=94
- word=helsingfors,f=94
+ word=Helsingfors,f=94
+ word=helsingfors,f=93
  word=forman,f=94
  word=avleda,f=94
  word=avfyras,f=94
@@ -12892,7 +12981,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=fladdermus,f=94
  word=vers,f=94
  word=anknytning,f=94
- word=filip,f=94
+ word=Filip,f=94
+ word=filip,f=93
  word=stoppad,f=94
  word=sades,f=94
  word=kväver,f=94
@@ -13308,7 +13398,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=varsamt,f=93
  word=härstammar,f=93
  word=asyl,f=93
- word=sveriges,f=93
+ word=Sveriges,f=93
  word=anrop,f=93
  word=gråa,f=93
  word=Springfield,f=93
@@ -13451,7 +13541,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Artur,f=93
  word=förspel,f=93
  word=Viagra,f=93
- word=olle,f=93
+ word=Olle,f=93
+ word=olle,f=92
  word=fimpa,f=93
  word=Hailey,f=93
  word=pajas,f=93
@@ -13623,7 +13714,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=sladden,f=93
  word=Prescott,f=93
  word=dramatiska,f=93
- word=martins,f=93
+ word=Martins,f=93
  word=majonnäs,f=93
  word=graal,f=93
  word=staven,f=93
@@ -13947,7 +14038,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=tisdagar,f=92
  word=tjurar,f=92
  word=utforskar,f=92
- word=filippinerna,f=92
+ word=Filippinerna,f=92
+ word=filippinerna,f=91
  word=förnekelse,f=92
  word=armhävningar,f=92
  word=beviljas,f=92
@@ -14779,7 +14871,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Nelly,f=91
  word=glödande,f=91
  word=kvinnornas,f=91
- word=marcos,f=91
+ word=Marcos,f=91
+ word=marcos,f=90
  word=behövande,f=91
  word=pumpen,f=91
  word=förekom,f=91
@@ -15596,6 +15689,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=krypskyttar,f=90
  word=stoppades,f=90
  word=kaliforniens,f=90
+ word=Kaliforniens,f=89
  word=svullnaden,f=90
  word=allvarligare,f=90
  word=begagnade,f=90
@@ -15748,7 +15842,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kraftfält,f=89
  word=bataljon,f=89
  word=hysteriskt,f=89
- word=rumänien,f=89
+ word=Rumänien,f=89
+ word=rumänien,f=88
  word=snurrade,f=89
  word=kult,f=26
  word=route,f=89
@@ -15986,7 +16081,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=passiv,f=89
  word=berättigad,f=89
  word=ingetdera,f=89
- word=kerstin,f=89
+ word=Kerstin,f=89
+ word=kerstin,f=88
  word=splittras,f=89
  word=nedskärningar,f=89
  word=duschat,f=89
@@ -16142,7 +16238,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=äcklad,f=89
  word=steril,f=89
  word=näsor,f=89
- word=afrikas,f=89
+ word=Afrikas,f=89
  word=experimenterade,f=89
  word=överbeskyddande,f=89
  word=avsevärt,f=89
@@ -16848,7 +16944,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=flygbolaget,f=88
  word=reflex,f=88
  word=lärarinna,f=88
- word=bosnien,f=88
+ word=Bosnien,f=88
+ word=bosnien,f=87
  word=forskaren,f=88
  word=badbyxor,f=88
  word=likgiltig,f=88
@@ -16936,7 +17033,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=belönad,f=87
  word=tillfrisknande,f=87
  word=dunka,f=87
- word=warszawa,f=87
+ word=Warszawa,f=87
+ word=warszawa,f=86
  word=dricksen,f=87
  word=måsta,f=87
  word=balansera,f=87
@@ -17091,7 +17189,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=reservplan,f=87
  word=gal,f=87
  word=skiss,f=87
- word=grönland,f=87
+ word=Grönland,f=87
+ word=grönland,f=86
  word=anmäld,f=87
  word=pöl,f=87
  word=således,f=87
@@ -17354,7 +17453,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=anteckningarna,f=87
  word=obligationer,f=87
  word=gratulationer,f=87
- word=indonesien,f=87
+ word=Indonesien,f=87
+ word=indonesien,f=86
  word=märktes,f=87
  word=odugliga,f=87
  word=Bach,f=87
@@ -17811,7 +17911,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=släde,f=86
  word=fordonen,f=86
  word=cabriolet,f=86
- word=nielsen,f=86
+ word=Nielsen,f=86
+ word=nielsen,f=85
  word=röntga,f=86
  word=minskade,f=86
  word=publiceras,f=86
@@ -18000,7 +18101,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kuriren,f=86
  word=Smiths,f=86
  word=slutgiltigt,f=86
- word=taiwan,f=86
+ word=Taiwan,f=86
+ word=taiwan,f=85
  word=flygresan,f=86
  word=Lees,f=86
  word=infödingarna,f=86
@@ -18171,7 +18273,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=granskade,f=86
  word=nånvart,f=86
  word=spänningar,f=85
- word=rysslands,f=85
+ word=Rysslands,f=85
  word=Mercury,f=85
  word=browning,f=85
  word=pilla,f=85
@@ -18820,7 +18922,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=tjänstefel,f=85
  word=hanteras,f=85
  word=smaker,f=85
- word=ungern,f=85
+ word=Ungern,f=85
+ word=ungern,f=84
  word=ordagrant,f=85
  word=tutte,f=85
  word=nötskal,f=85
@@ -19416,7 +19519,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=återfödas,f=84
  word=ventil,f=84
  word=soluppgång,f=84
- word=etiopien,f=84
+ word=Etiopien,f=84
+ word=etiopien,f=83
  word=avslutades,f=84
  word=hängda,f=84
  word=hyste,f=84
@@ -19447,7 +19551,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=nerifrån,f=84
  word=sluga,f=84
  word=ansträngande,f=84
- word=lund,f=84
+ word=Lund,f=84
+ word=lund,f=83
  word=borr,f=84
  word=absorbera,f=84
  word=pånyttfödd,f=84
@@ -19537,6 +19642,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=fåne,f=84
  word=tillåtas,f=84
  word=bells,f=84
+ word=Bells,f=83
  word=väpnade,f=84
  word=betongen,f=84
  word=gamlingarna,f=84
@@ -19625,7 +19731,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=hjärntvättad,f=84
  word=lyckost,f=84
  word=hängs,f=84
- word=nederländerna,f=84
+ word=Nederländerna,f=84
+ word=nederländerna,f=83
  word=introducerade,f=84
  word=häpna,f=84
  word=urban,f=84
@@ -20477,7 +20584,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=upphetsning,f=82
  word=mucka,f=82
  word=manipulation,f=82
- word=danmarks,f=82
+ word=Danmarks,f=82
  word=jätteont,f=82
  word=familjeföretaget,f=82
  word=behörig,f=82
@@ -20536,7 +20643,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=separerar,f=82
  word=greken,f=82
  word=pumparna,f=82
- word=mexikos,f=82
+ word=Mexikos,f=82
  word=grenarna,f=82
  word=suddiga,f=82
  word=angelägna,f=82
@@ -20624,8 +20731,9 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=utgrävningen,f=82
  word=rolls,f=82
  word=slipa,f=82
- word=albanien,f=82
- word=islands,f=82
+ word=Albanien,f=82
+ word=albanien,f=81
+ word=Islands,f=82
  word=klamrar,f=82
  word=Collin,f=82
  word=krympt,f=82
@@ -21497,7 +21605,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Jennie,f=81
  word=ten,f=81
  word=släpades,f=81
- word=bulgarien,f=81
+ word=Bulgarien,f=81
+ word=bulgarien,f=80
  word=refrängen,f=81
  word=drogat,f=81
  word=dansarna,f=81
@@ -21738,9 +21847,10 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=objekten,f=81
  word=reflektion,f=81
  word=handdukarna,f=81
- word=serbien,f=81
+ word=Serbien,f=81
+ word=serbien,f=80
  word=hönsen,f=81
- word=måns,f=81
+ word=Måns,f=81
  word=upphetsade,f=81
  word=mörkläggningen,f=81
  word=trenton,f=81
@@ -21953,6 +22063,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=stöka,f=80
  word=mixer,f=80
  word=lisas,f=80
+ word=Lisas,f=79
  word=utsläpp,f=80
  word=godnattsaga,f=80
  word=Honolulu,f=80
@@ -22360,7 +22471,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=stinka,f=80
  word=slagskepp,f=80
  word=Huntington,f=80
- word=spaniens,f=80
+ word=Spaniens,f=80
  word=takvåning,f=80
  word=ödesdigra,f=80
  word=knäppskallar,f=80
@@ -23055,7 +23166,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=djävlarna,f=79
  word=scanna,f=79
  word=våldsroteln,f=79
- word=egyptens,f=79
+ word=Egyptens,f=79
  word=guldlock,f=79
  word=förflyttningen,f=79
  word=feminin,f=79
@@ -23552,7 +23663,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=döingar,f=79
  word=startades,f=79
  word=skoningslösa,f=79
- word=estland,f=79
+ word=Estland,f=79
+ word=estland,f=78
  word=ostoppbar,f=79
  word=liven,f=79
  word=drömtjej,f=79
@@ -23591,7 +23703,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=loftet,f=79
  word=loppan,f=79
  word=avskytt,f=79
- word=italiens,f=79
+ word=Italiens,f=79
  word=uppnådde,f=79
  word=kommunens,f=79
  word=trimma,f=79
@@ -23624,7 +23736,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kittlig,f=78
  word=styvson,f=78
  word=inspektörer,f=78
- word=storbritanniens,f=78
+ word=Storbritanniens,f=78
  word=uppföljning,f=78
  word=plastikkirurgi,f=78
  word=slutspel,f=78
@@ -23693,7 +23805,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Khalid,f=78
  word=subtilt,f=78
  word=havre,f=78
- word=indiens,f=78
+ word=Indiens,f=78
  word=tillverkningen,f=78
  word=tvättmedel,f=78
  word=stökar,f=78
@@ -24201,7 +24313,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=Lucys,f=78
  word=Nairobi,f=78
  word=återge,f=78
- word=kroatien,f=78
+ word=Kroatien,f=78
+ word=kroatien,f=77
  word=Müller,f=78
  word=glömsk,f=78
  word=trumvirvel,f=78
@@ -24625,7 +24738,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=telefonautomat,f=77
  word=mogens,f=77
  word=ägdes,f=77
- word=cypern,f=77
+ word=Cypern,f=77
+ word=cypern,f=76
  word=svartingar,f=77
  word=thailändska,f=77
  word=kapitulerat,f=77
@@ -24959,7 +25073,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=återvinning,f=77
  word=pingvinerna,f=77
  word=provokation,f=77
- word=hermann,f=77
+ word=Hermann,f=77
+ word=hermann,f=76
  word=sprängts,f=77
  word=sminkar,f=77
  word=mobile,f=77
@@ -25010,7 +25125,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=faser,f=77
  word=morbrors,f=77
  word=beordrats,f=77
- word=frans,f=77
+ word=Frans,f=77
+ word=frans,f=76
  word=målmedveten,f=77
  word=pröjsar,f=77
  word=tidsplanen,f=77
@@ -25166,6 +25282,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=zoidberg,f=77
  word=tändstickorna,f=77
  word=carls,f=77
+ word=Carls,f=76
  word=sodavatten,f=77
  word=sjukvården,f=77
  word=bubblar,f=77
@@ -25875,7 +25992,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=memorerat,f=76
  word=Gulfkriget,f=76
  word=gnuggar,f=76
- word=zimbabwe,f=76
+ word=Zimbabwe,f=76
+ word=zimbabwe,f=75
  word=själs,f=76
  word=ögonfransar,f=76
  word=kapitalismen,f=76
@@ -26161,7 +26279,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=lyxiga,f=76
  word=nasser,f=76
  word=bemärkelse,f=76
- word=sydkorea,f=76
+ word=Sydkorea,f=76
+ word=sydkorea,f=75
  word=pariserhjulet,f=76
  word=herrelös,f=76
  word=rakhyvel,f=76
@@ -26448,7 +26567,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=nöjesfältet,f=75
  word=fule,f=75
  word=vaden,f=75
- word=elis,f=75
+ word=Elis,f=75
  word=försynen,f=75
  word=litterär,f=75
  word=separatisterna,f=75
@@ -26495,7 +26614,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=nedslående,f=75
  word=Vidar,f=75
  word=benägenhet,f=75
- word=georgien,f=75
+ word=Georgien,f=75
+ word=georgien,f=74
  word=intervention,f=75
  word=Friis,f=75
  word=lantisar,f=75
@@ -27428,7 +27548,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=nazistiska,f=74
  word=Pompejus,f=74
  word=Southampton,f=74
- word=norges,f=74
+ word=Norges,f=74
  word=avlöser,f=74
  word=uppskuren,f=74
  word=närvarar,f=74
@@ -27662,7 +27782,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=paraplyet,f=74
  word=uttagen,f=74
  word=smitning,f=74
- word=finlands,f=74
+ word=Finlands,f=74
  word=sydstatare,f=74
  word=regnskog,f=74
  word=Darin,f=74
@@ -28090,7 +28210,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=drogberoende,f=74
  word=medvind,f=74
  word=spillas,f=74
- word=irans,f=74
+ word=Irans,f=74
  word=soldaternas,f=74
  word=påtagligt,f=74
  word=kollisionen,f=74
@@ -28474,6 +28594,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=köttbulle,f=73
  word=slaktades,f=73
  word=henriks,f=73
+ word=Henriks,f=72
  word=kapaciteten,f=73
  word=årtusenden,f=73
  word=millioner,f=26
@@ -29146,7 +29267,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=dödskalle,f=73
  word=benägna,f=73
  word=varierande,f=73
- word=tanzania,f=73
+ word=Tanzania,f=73
+ word=tanzania,f=72
  word=ofullständigt,f=73
  word=huvudvärkstabletter,f=73
  word=förstaval,f=73
@@ -29196,7 +29318,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=tyger,f=73
  word=administrativa,f=73
  word=fotograferna,f=73
- word=skåne,f=73
+ word=Skåne,f=73
+ word=skåne,f=72
  word=knoppen,f=73
  word=insiderjobb,f=73
  word=rigg,f=73
@@ -29452,7 +29575,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=strippklubbar,f=72
  word=skopa,f=72
  word=uppdateringen,f=72
- word=eriks,f=72
+ word=Eriks,f=72
  word=uppladdning,f=72
  word=tropikerna,f=72
  word=kollapsen,f=72
@@ -30652,7 +30775,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=ryckningar,f=71
  word=norrskenet,f=71
  word=uppvaktade,f=71
- word=luxemburg,f=71
+ word=Luxemburg,f=71
+ word=luxemburg,f=70
  word=förkorta,f=71
  word=välling,f=71
  word=jättesjuk,f=71
@@ -32262,7 +32386,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=arbetsgruppen,f=69
  word=landningsstället,f=69
  word=spelplanen,f=69
- word=gotland,f=69
+ word=Gotland,f=69
+ word=gotland,f=68
  word=sjuor,f=69
  word=vareviga,f=69
  word=utåtriktad,f=69
@@ -32358,7 +32483,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=förlikningen,f=69
  word=parkeringsplatser,f=69
  word=motstår,f=69
- word=makedonien,f=69
+ word=Makedonien,f=69
+ word=makedonien,f=68
  word=vattenverket,f=69
  word=spelberoende,f=69
  word=samlarobjekt,f=69
@@ -32549,7 +32675,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=skyl,f=69
  word=hopar,f=69
  word=dödslistan,f=69
- word=brasiliens,f=69
+ word=Brasiliens,f=69
  word=mejeriprodukter,f=69
  word=båtolycka,f=69
  word=Homeros,f=69
@@ -33102,6 +33228,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=chaufförerna,f=69
  word=landsteg,f=69
  word=colombias,f=69
+ word=Colombias,f=68
  word=bruket,f=69
  word=noterad,f=69
  word=storfot,f=69
@@ -33295,7 +33422,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=ökänt,f=69
  word=bojkotta,f=69
  word=björnbär,f=69
- word=nacka,f=69
+ word=Nacka,f=69
+ word=nacka,f=68
  word=nedgången,f=69
  word=fördjupa,f=69
  word=lyhörd,f=69
@@ -33798,7 +33926,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=kakel,f=68
  word=silo,f=68
  word=skälvan,f=68
- word=kanarieöarna,f=68
+ word=Kanarieöarna,f=68
+ word=kanarieöarna,f=67
  word=nationernas,f=68
  word=Tata,f=68
  word=flottig,f=68
@@ -34208,6 +34337,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=intryckt,f=68
  word=opposition,f=68
  word=andersens,f=68
+ word=Andersens,f=67
  word=dialekter,f=68
  word=utsedda,f=68
  word=koordination,f=68
@@ -34407,7 +34537,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=övervakningsfilmer,f=68
  word=motivationen,f=68
  word=Figaro,f=68
- word=lappland,f=68
+ word=Lappland,f=68
+ word=lappland,f=67
  word=mausoleum,f=68
  word=bestämmelserna,f=68
  word=krök,f=68
@@ -34651,7 +34782,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=ödslade,f=68
  word=nylon,f=68
  word=ohygieniskt,f=68
- word=dalarna,f=68
+ word=Dalarna,f=68
+ word=dalarna,f=67
  word=handelsvara,f=68
  word=bondens,f=68
  word=rödtopp,f=68
@@ -35101,7 +35233,8 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=välgörenhetsorganisation,f=67
  word=skollärare,f=67
  word=övergående,f=67
- word=lettland,f=67
+ word=Lettland,f=67
+ word=lettland,f=66
  word=distrikten,f=67
  word=läkas,f=67
  word=skissa,f=67
@@ -35419,7 +35552,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=härjat,f=67
  word=strids,f=67
  word=menstruation,f=67
- word=nobels,f=67
+ word=Nobels,f=67
  word=vares,f=67
  word=krigsministeriet,f=67
  word=dagdrömmer,f=67
@@ -35866,6 +35999,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=embryo,f=67
  word=hardcore,f=67
  word=halls,f=67
+ word=Halls,f=66
  word=regelbok,f=67
  word=stegvis,f=67
  word=reproduktion,f=67
@@ -36041,6 +36175,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=formera,f=66
  word=sannolik,f=66
  word=iraks,f=66
+ word=Iraks,f=65
  word=flink,f=26
  word=tjocke,f=66
  word=detonationen,f=66
@@ -36875,6 +37010,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=utvecklare,f=66
  word=himlar,f=66
  word=jensens,f=66
+ word=Jensens,f=65
  word=födelsemärken,f=66
  word=släkts,f=66
  word=utbytbara,f=66
@@ -36931,6 +37067,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=stönade,f=66
  word=Arvidsson,f=66
  word=hansens,f=66
+ word=Hansens,f=65
  word=välorganiserad,f=66
  word=nyfikenheten,f=66
  word=sammanställt,f=66
@@ -40109,7 +40246,7 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=jordytan,f=63
  word=uppläxad,f=63
  word=elakartad,f=63
- word=greklands,f=63
+ word=Greklands,f=63
  word=tryckeri,f=63
  word=norskt,f=63
  word=luftvägar,f=63
@@ -41058,3 +41195,564 @@ dictionary=main:sv,locale=sv,description=Svenska (FrequencyWords CC BY-SA 4.0 + 
  word=span,f=26
  word=Com,f=26
  word=font,f=26
+ word=Charles,f=99
+ word=Maria,f=99
+ word=Robert,f=99
+ word=Savolax,f=99
+ word=Smith,f=99
+ word=Brasília,f=96
+ word=Richard,f=96
+ word=Jämtland,f=95
+ word=Joseph,f=93
+ word=Kastilien,f=90
+ word=Thomas,f=89
+ word=Jean,f=87
+ word=Karelen,f=87
+ word=Linné,f=87
+ word=Brown,f=85
+ word=François,f=85
+ word=Hampson,f=85
+ word=Hälsingland,f=85
+ word=Arthur,f=84
+ word=Göteborgs,f=84
+ word=Hercegovina,f=84
+ word=Ångermanland,f=84
+ word=Örebro,f=84
+ word=British,f=83
+ word=Eugen,f=83
+ word=Harry,f=83
+ word=Jordan,f=83
+ word=Jönköpings,f=83
+ word=Lunds,f=83
+ word=Norrbotten,f=83
+ word=Norrköping,f=83
+ word=Québec,f=83
+ word=Sichuan,f=83
+ word=Simon,f=83
+ word=Strömsunds,f=83
+ word=São,f=83
+ word=Theodor,f=83
+ word=Västerbotten,f=83
+ word=Västergötland,f=83
+ word=Östergötland,f=83
+ word=Andalusien,f=82
+ word=Chicago,f=82
+ word=Gävle,f=82
+ word=Karlskrona,f=82
+ word=Katalonien,f=82
+ word=Lewis,f=82
+ word=Mary,f=82
+ word=Nyland,f=82
+ word=Queensland,f=82
+ word=Taylor,f=82
+ word=Victor,f=82
+ word=Värmland,f=82
+ word=Västerås,f=82
+ word=Örnsköldsviks,f=82
+ word=Albert,f=81
+ word=Andrew,f=81
+ word=Europamästerskapet,f=81
+ word=Gordon,f=81
+ word=Gottfried,f=81
+ word=Jackson,f=81
+ word=Växjö,f=81
+ word=Österbotten,f=81
+ word=Alan,f=80
+ word=Aragonien,f=80
+ word=Arvidsjaurs,f=80
+ word=Azerbajdzjan,f=80
+ word=Borås,f=80
+ word=Dalsland,f=80
+ word=Linköpings,f=80
+ word=Luleå,f=80
+ word=Mariehamn,f=80
+ word=Scott,f=80
+ word=Värmlands,f=80
+ word=Västmanland,f=80
+ word=Ångermanälvens,f=80
+ word=Adam,f=79
+ word=Airport,f=79
+ word=Brandenburg,f=79
+ word=Breuning,f=79
+ word=Burundi,f=79
+ word=Böhmen,f=79
+ word=Eskilstuna,f=79
+ word=France,f=79
+ word=Henry,f=79
+ word=Härjedalens,f=79
+ word=Jokkmokks,f=79
+ word=Jones,f=79
+ word=Karlstad,f=79
+ word=Lee,f=79
+ word=Libris,f=79
+ word=Lycksele,f=79
+ word=Nordstjärneorden,f=79
+ word=Norrköpings,f=79
+ word=Nyslott,f=79
+ word=Patrick,f=79
+ word=Piteå,f=79
+ word=Svea,f=79
+ word=Svärdsorden,f=79
+ word=Södermanland,f=79
+ word=Uppland,f=79
+ word=Zaragoza,f=79
+ word=Östergötlands,f=79
+ word=Arvika,f=78
+ word=Balthasar,f=78
+ word=Belarus,f=78
+ word=Blekinge,f=78
+ word=Bogotá,f=78
+ word=Botswana,f=78
+ word=Brian,f=78
+ word=Bruce,f=78
+ word=Bruins,f=78
+ word=Bunge,f=78
+ word=Catherine,f=78
+ word=Chengdu,f=78
+ word=Christian,f=78
+ word=Clark,f=78
+ word=Edward,f=78
+ word=Elizabeth,f=78
+ word=Gabon,f=78
+ word=Geer,f=78
+ word=Götalands,f=78
+ word=Hagfors,f=78
+ word=Hessen,f=78
+ word=Hitler,f=78
+ word=Härjedalen,f=78
+ word=James,f=78
+ word=Korsholm,f=78
+ word=Leo,f=78
+ word=León,f=78
+ word=Lindqvist,f=78
+ word=Linköping,f=78
+ word=Ljusdals,f=78
+ word=Malå,f=78
+ word=Marcus,f=78
+ word=María,f=78
+ word=Medelpad,f=78
+ word=Motala,f=78
+ word=Moçambique,f=78
+ word=Norrbottens,f=78
+ word=Norrlands,f=78
+ word=Olofsson,f=78
+ word=Oskarshamns,f=78
+ word=Pommern,f=78
+ word=Rodríguez,f=78
+ word=Roger,f=78
+ word=Rättviks,f=78
+ word=Sigfrid,f=78
+ word=Sigismund,f=78
+ word=Skellefteå,f=78
+ word=Sollefteå,f=78
+ word=Sollentuna,f=78
+ word=Sorsele,f=78
+ word=Tavastland,f=78
+ word=Thessalien,f=78
+ word=Täby,f=78
+ word=Varbergs,f=78
+ word=Windows,f=78
+ word=Wood,f=78
+ word=York,f=78
+ word=Zagreb,f=78
+ word=Älvdalens,f=78
+ word=Alice,f=77
+ word=Arjeplogs,f=77
+ word=Bill,f=77
+ word=Billy,f=77
+ word=Björkman,f=77
+ word=Björneborg,f=77
+ word=Bohuslän,f=77
+ word=Borgå,f=77
+ word=Bromma,f=77
+ word=Catharina,f=77
+ word=Ekman,f=77
+ word=Emma,f=77
+ word=Fox,f=77
+ word=Fredrikshamn,f=77
+ word=Gotlands,f=77
+ word=Halland,f=77
+ word=Helen,f=77
+ word=Helsingborg,f=77
+ word=Härnösand,f=77
+ word=Jason,f=77
+ word=Johnson,f=77
+ word=Jämtlands,f=77
+ word=Jönköping,f=77
+ word=Kiruna,f=77
+ word=Sara,f=77
+ word=Staffan,f=77
+ word=Sundsvall,f=77
+ word=Södertälje,f=77
+ word=Times,f=77
+ word=Västerbottens,f=77
+ word=Västerviks,f=77
+ word=Xinjiang,f=77
+ word=Yunnan,f=77
+ word=Borlänge,f=76
+ word=Bräcke,f=76
+ word=Carvalho,f=76
+ word=Dhaka,f=76
+ word=Dorotea,f=76
+ word=Eugène,f=76
+ word=Eurovision,f=76
+ word=Falkenbergs,f=76
+ word=Guangdong,f=76
+ word=Hangö,f=76
+ word=Helsingborgs,f=76
+ word=Joe,f=76
+ word=Karlskoga,f=76
+ word=Kim,f=76
+ word=Krokoms,f=76
+ word=Kurdistan,f=76
+ word=Leonhard,f=76
+ word=López,f=76
+ word=May,f=76
+ word=Navarra,f=76
+ word=Ovanåkers,f=76
+ word=Petersson,f=76
+ word=Piemonte,f=76
+ word=Raumo,f=76
+ word=Skånes,f=76
+ word=Slovakien,f=76
+ word=Smålands,f=76
+ word=Solna,f=76
+ word=Sundsvalls,f=76
+ word=Sánchez,f=76
+ word=Umeå,f=76
+ word=Vansbro,f=76
+ word=Washington,f=76
+ word=Wiens,f=76
+ word=Wilson,f=76
+ word=Överkalix,f=76
+ word=Adolfs,f=75
+ word=Aftonbladet,f=75
+ word=Aleksandr,f=75
+ word=Alingsås,f=75
+ word=Bengtsfors,f=75
+ word=Bodens,f=75
+ word=Bonniers,f=75
+ word=Bottenviken,f=75
+ word=Brita,f=75
+ word=Bujumbura,f=75
+ word=Bull,f=75
+ word=Charlie,f=75
+ word=Charlotta,f=75
+ word=Concepción,f=75
+ word=Cornelis,f=75
+ word=Dalarnas,f=75
+ word=Degerfors,f=75
+ word=Djurgården,f=75
+ word=Djurgårdens,f=75
+ word=Engström,f=75
+ word=Estlands,f=75
+ word=Flandern,f=75
+ word=Fredrika,f=75
+ word=Gahan,f=75
+ word=Gais,f=75
+ word=Gary,f=75
+ word=Gällivare,f=75
+ word=Gómez,f=75
+ word=Götaland,f=75
+ word=Halmstads,f=75
+ word=Holmberg,f=75
+ word=Howard,f=75
+ word=Hultsfreds,f=75
+ word=Hällefors,f=75
+ word=Härnösands,f=75
+ word=Jenny,f=75
+ word=Jerry,f=75
+ word=João,f=75
+ word=Jyväskylä,f=75
+ word=Järfälla,f=75
+ word=Kamerun,f=75
+ word=Karlstads,f=75
+ word=Karolinska,f=75
+ word=Kelly,f=75
+ word=Kevin,f=75
+ word=Kopparbergs,f=75
+ word=Köpenhamns,f=75
+ word=Lahtis,f=75
+ word=Lapplands,f=75
+ word=Laura,f=75
+ word=Lidingö,f=75
+ word=Liljevalchs,f=75
+ word=Lily,f=75
+ word=Ljungby,f=75
+ word=Lundell,f=75
+ word=Manitoba,f=75
+ word=Mason,f=75
+ word=Mohammad,f=75
+ word=Morgan,f=75
+ word=Myanmar,f=75
+ word=Mähren,f=75
+ word=Möller,f=75
+ word=Newfoundland,f=75
+ word=Nordström,f=75
+ word=Norrland,f=75
+ word=Nyköping,f=75
+ word=Nyköpings,f=75
+ word=Nylander,f=75
+ word=Nyslotts,f=75
+ word=Nyström,f=75
+ word=Ossian,f=75
+ word=Pajala,f=75
+ word=Pehr,f=75
+ word=Petri,f=75
+ word=Preussen,f=75
+ word=Rydberg,f=75
+ word=Sachsen,f=75
+ word=Sjögren,f=75
+ word=Skopje,f=75
+ word=Slovenien,f=75
+ word=Smedjebackens,f=75
+ word=Sulawesi,f=75
+ word=Sunne,f=75
+ word=Svealand,f=75
+ word=Söderberg,f=75
+ word=Söderhamns,f=75
+ word=Södermalm,f=75
+ word=Södermanlands,f=75
+ word=Ted,f=75
+ word=Tegucigalpa,f=75
+ word=Timberlake,f=75
+ word=Tony,f=75
+ word=Trolle,f=75
+ word=Uefa,f=75
+ word=Ukrainas,f=75
+ word=Vegas,f=75
+ word=Viborg,f=75
+ word=Vilhelmina,f=75
+ word=Visby,f=75
+ word=Walter,f=75
+ word=Wolf,f=75
+ word=Zhu,f=75
+ word=Ånge,f=75
+ word=Övertorneå,f=75
+ word=Allende,f=74
+ word=Andy,f=74
+ word=Baskien,f=74
+ word=Bohus,f=74
+ word=Burkina,f=74
+ word=Channel,f=74
+ word=Eda,f=74
+ word=Edmonton,f=74
+ word=Eksjö,f=74
+ word=Elfenbenskusten,f=74
+ word=Europaparlamentet,f=74
+ word=Faso,f=74
+ word=Filipstads,f=74
+ word=González,f=74
+ word=Göta,f=74
+ word=Halmstad,f=74
+ word=Hedemora,f=74
+ word=Jimmy,f=74
+ word=Kaledonien,f=74
+ word=Kinda,f=74
+ word=Kramfors,f=74
+ word=Kristiania,f=74
+ word=Kristianstad,f=74
+ word=Leksands,f=74
+ word=Linder,f=74
+ word=Lindgren,f=74
+ word=Namibia,f=74
+ word=Nordmakedonien,f=74
+ word=Nybro,f=74
+ word=Nässjö,f=74
+ word=Ravenna,f=74
+ word=Ronneby,f=74
+ word=Sala,f=74
+ word=Stone,f=74
+ word=Tirana,f=74
+ word=Tommy,f=74
+ word=Tyrolen,f=74
+ word=Upplands,f=74
+ word=Vetlanda,f=74
+ word=Värnamo,f=74
+ word=Wallin,f=74
+ word=Åre,f=74
+ word=Askersunds,f=73
+ word=Bonnier,f=73
+ word=Dahlgren,f=73
+ word=Danielsson,f=73
+ word=Ewald,f=73
+ word=Expressen,f=73
+ word=Falun,f=73
+ word=Finspångs,f=73
+ word=García,f=73
+ word=Gislaveds,f=73
+ word=Guangzhou,f=73
+ word=Gustavs,f=73
+ word=Hjo,f=73
+ word=Hudiksvalls,f=73
+ word=Jerevan,f=73
+ word=John,f=73
+ word=Köhler,f=73
+ word=London,f=73
+ word=Martínez,f=73
+ word=Mauritius,f=73
+ word=Nathan,f=73
+ word=Ragunda,f=73
+ word=Roy,f=73
+ word=San,f=73
+ word=Sarah,f=73
+ word=Senegal,f=73
+ word=Seychellerna,f=73
+ word=Skogskyrkogården,f=73
+ word=Småland,f=73
+ word=Säffle,f=73
+ word=Söderhamn,f=73
+ word=Thulin,f=73
+ word=Vilnius,f=73
+ word=Västervik,f=73
+ word=Västmanlands,f=73
+ word=Wall,f=73
+ word=William,f=73
+ word=Ålands,f=73
+ word=Åtvidabergs,f=73
+ word=Östermalm,f=73
+ word=Östgöta,f=73
+ word=Abeba,f=72
+ word=Alegre,f=72
+ word=Anna,f=72
+ word=Avesta,f=72
+ word=Balearerna,f=72
+ word=Brunner,f=72
+ word=Catarina,f=72
+ word=Chris,f=72
+ word=David,f=72
+ word=Díaz,f=72
+ word=Graubünden,f=72
+ word=Gästrikland,f=72
+ word=Haninge,f=72
+ word=Huddinge,f=72
+ word=Johnny,f=72
+ word=Karlshamns,f=72
+ word=Kungsbacka,f=72
+ word=Leiden,f=72
+ word=Lindesbergs,f=72
+ word=Lombardiet,f=72
+ word=Maurits,f=72
+ word=Mjölby,f=72
+ word=Mälaren,f=72
+ word=Norsjö,f=72
+ word=Olofströms,f=72
+ word=Sharp,f=72
+ word=Skinnskattebergs,f=72
+ word=Susan,f=72
+ word=Uppvidinge,f=72
+ word=Vadstena,f=72
+ word=Vimmerby,f=72
+ word=Åbo,f=72
+ word=Århus,f=72
+ word=Adolph,f=71
+ word=Bollnäs,f=71
+ word=Bolívar,f=71
+ word=Cambridgeshire,f=71
+ word=Carter,f=71
+ word=Galicien,f=71
+ word=Gävleborgs,f=71
+ word=Hallands,f=71
+ word=Hammarby,f=71
+ word=Hollywood,f=71
+ word=Hudiksvall,f=71
+ word=Innsbruck,f=71
+ word=Karel,f=71
+ word=Kristianstads,f=71
+ word=Landskrona,f=71
+ word=Ludvika,f=71
+ word=Lundberg,f=71
+ word=Lübeck,f=71
+ word=Malmöhus,f=71
+ word=Mike,f=71
+ word=Månsson,f=71
+ word=News,f=71
+ word=Närke,f=71
+ word=Oskarshamn,f=71
+ word=Oxfordshire,f=71
+ word=Pradesh,f=71
+ word=Pérez,f=71
+ word=Ray,f=71
+ word=Rehn,f=71
+ word=Reuter,f=71
+ word=Sandvikens,f=71
+ word=Sigtuna,f=71
+ word=Själland,f=71
+ word=Skaraborgs,f=71
+ word=Skellefteälvens,f=71
+ word=Skänninge,f=71
+ word=Skövde,f=71
+ word=Storumans,f=71
+ word=Svenljunga,f=71
+ word=Sydgeorgien,f=71
+ word=Sydsandwichöarna,f=71
+ word=Thunberg,f=71
+ word=Tord,f=71
+ word=Torsby,f=71
+ word=Uddevalla,f=71
+ word=Vasaorden,f=71
+ word=Vincent,f=71
+ word=Zetterstedt,f=71
+ word=Älvsborgs,f=71
+ word=Älvsbyns,f=71
+ word=Årjängs,f=71
+ word=Åsele,f=71
+ word=Öland,f=71
+ word=Addis,f=70
+ word=Arboga,f=70
+ word=Björneborgs,f=70
+ word=Botkyrka,f=70
+ word=China,f=70
+ word=Danderyds,f=70
+ word=Eberhard,f=70
+ word=Eritrea,f=70
+ word=Falu,f=70
+ word=Frédéric,f=70
+ word=Färöarna,f=70
+ word=Gambia,f=70
+ word=Hylte,f=70
+ word=Karelens,f=70
+ word=Katrineholms,f=70
+ word=Kronobergs,f=70
+ word=Lundqvist,f=70
+ word=Lundström,f=70
+ word=Malawi,f=70
+ word=Mattsson,f=70
+ word=Murcia,f=70
+ word=Norrtälje,f=70
+ word=Orsa,f=70
+ word=Ouagadougou,f=70
+ word=Reinhold,f=70
+ word=Rioja,f=70
+ word=Robin,f=70
+ word=Rovaniemi,f=70
+ word=Salo,f=70
+ word=Schlesien,f=70
+ word=Sjöstedt,f=70
+ word=Solvalla,f=70
+ word=Steve,f=70
+ word=Sumatra,f=70
+ word=Teodor,f=70
+ word=Thorell,f=70
+ word=Thüringen,f=70
+ word=Tingsryds,f=70
+ word=Tranås,f=70
+ word=Trollhättan,f=70
+ word=Turkmenistan,f=70
+ word=Vänersborg,f=70
+ word=Värmdö,f=70
+ word=Västernorrlands,f=70
+ word=Ystads,f=70
+ word=Émile,f=70
+ word=Östersund,f=70
+ word=Östersunds,f=70
+ word=Frölunda,f=69
+ word=Guy,f=69
+ word=Hieronymus,f=69
+ word=Jacobsson,f=69
+ word=Jim,f=69
+ word=Kalix,f=69
+ word=Plzeň,f=69
+ word=Strängnäs,f=69
+ word=Wirth,f=69
+ word=Örgryte,f=69

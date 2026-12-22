@@ -28,3 +28,14 @@ capitalised is kept as a proper name with its capital.
 
 The resulting wordlist is a derivative of FrequencyWords and is therefore
 distributed under **CC BY-SA 4.0**.
+
+## Proper names (2026-12-22)
+
+`tools/proper_case.py da` on Danish Wikipedia, dump 2023-11-01 (`wikimedia/wikipedia`
+on Hugging Face, `20231101.da`, `train-00000-of-00002.parquet`; CC BY-SA 4.0 and GFDL), turned into
+`dictionary/sources_da/dan_wikipedia_hf_20231101/` (sentences + word counts, not
+committed). Recipe and the "restore from git first" rule: `dictionary/sources_nb/README.md`.
+The capitalised entries of the hunspell dictionary decide which spellings are names.
+1111 names restored, 118 capital-first twins, 13 lowercase forms capitalised (Odense, Aarhus, Færøerne).
+Ordinary words get no capital twin; days and months stay lowercase.
+
