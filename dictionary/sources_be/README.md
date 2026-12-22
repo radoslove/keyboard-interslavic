@@ -46,3 +46,13 @@ single letters.
 The resulting wordlist is a derivative of the Leipzig corpora and is
 therefore CC BY 4.0 (attribution: Leipzig Corpora Collection, Universität
 Leipzig).
+
+## Proper names (2026-12-22)
+
+`tools/proper_case.py be` on the same two Leipzig corpora (sentences of
+`bel_wikipedia_2021_300K` + `bel_news_2020_100K`, 400 000 sentences) written into the
+list's internal Latin, the capital kept, in `dictionary/sources_be/bel_leipzig_int/`
+(not committed); hunspell be_BY is asked in Cyrillic. 330 names restored (Мінск,
+Беларусі, Еўропы), 12 capital-first twins. Ordinary words get no capital twin; days and
+months stay lowercase.
+

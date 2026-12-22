@@ -58,3 +58,15 @@ structural reason: three letters share the `z` key (`з ж ѕ`) and two each sha
 
 The resulting wordlist is a derivative of FrequencyWords and is therefore
 distributed under **CC BY-SA 4.0**, not MIT.
+
+## Proper names (2026-12-22)
+
+`tools/proper_case.py mk` on Macedonian Wikipedia, dump 2023-11-01 (`wikimedia/wikipedia`
+on Hugging Face, `20231101.mk`, `train-00001-of-00002.parquet`; CC BY-SA 4.0 and GFDL). The
+sentences were written into this list's internal Latin letter by letter, the capital
+kept (`cross_leak.TO_CYR`), into `dictionary/sources_mk/mkd_wikipedia_hf_20231101/`
+(not committed); hunspell is asked in Cyrillic. Recipe and the "restore from git
+first" rule: `dictionary/sources_nb/README.md`. 83 names restored, 96
+capital-first twins (Skopje, Ohrid, Bitola; `makedonija` → `Makedonija` first). Ordinary words get no capital twin; days and months stay
+lowercase. The keyboard carries the capital of the internal Latin over to Cyrillic.
+

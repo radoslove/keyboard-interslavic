@@ -4,7 +4,7 @@
 Checks the SHIPPED lists (android-app assets, the artifact, not the source), one
 table row per language. English has its own gate (`test_en_names.py`); the other
 languages join this table as their lists get the capital step
-(`tools/proper_case.py <lang>`: pl, nb, it, cs, sk, sl, hr, sr, bs).
+(`tools/proper_case.py <lang>`: pl, nb, it, cs, sk, sl, hr, sr, bs, mk, bg, ru, uk, be).
 
 Per language:
 * `cap`   - must be in the list with the capital (country, city, name);
@@ -30,7 +30,8 @@ ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "android-app" / "app" / "src" / "main" / "assets"
 # the lists as committed before the capital step (3.14.159)
 BEFORE = {"pl": "5c64a1a", "nb": "5c64a1a", "it": "5c64a1a", "cs": "5c64a1a",
-          "sk": "5c64a1a", "sl": "5c64a1a", "hr": "5c64a1a", "sr": "5c64a1a", "bs": "5c64a1a"}
+          "sk": "5c64a1a", "sl": "5c64a1a", "hr": "5c64a1a", "sr": "5c64a1a", "bs": "5c64a1a",
+          "mk": "5c64a1a", "bg": "5c64a1a", "ru": "5c64a1a", "uk": "5c64a1a", "be": "5c64a1a"}
 
 TABLE = {
     "pl": {
@@ -96,6 +97,38 @@ TABLE = {
         "cap": ["Sarajevo", "Sarajevu", "Bosna", "Bosne", "Španiju"],
         "lower": ["ponedjeljak", "januar", "kuća"],
         "no_cap": ["ponedjeljak", "januar", "kuća"],
+        "twins": [],
+    },
+    # Cyrillic lists are kept in the internal Latin of each language (Москва = `Moskva`,
+    # София = `Sofiq`); the keyboard carries the capital over to Cyrillic. Days, months lowercase.
+    "mk": {
+        "cap": ["Makedonija", "Skopje", "Ohrid", "Evropa"],
+        "lower": ["ponedelnik", "januari", "kuḱa"],
+        "no_cap": ["ponedelnik", "januari", "kuḱa"],
+        "twins": [],
+    },
+    "bg": {
+        "cap": ["Sofiq", "Bylgariq", "Ewropa"],
+        "lower": ["ponedelnik", "qnuari", "kyŝa"],
+        "no_cap": ["ponedelnik", "qnuari", "kyŝa"],
+        "twins": [],
+    },
+    "ru": {
+        "cap": ["Moskva", "Rossiq", "Rossii"],
+        "lower": ["ponedelḃnik", "qnvarḃ", "dom"],
+        "no_cap": ["ponedelḃnik", "qnvarḃ", "dom"],
+        "twins": [],
+    },
+    "uk": {
+        "cap": ["Kyïv", "Ukraïna", "Ukraïny"],
+        "lower": ["ponedilok", "dim"],
+        "no_cap": ["ponedilok", "dim"],
+        "twins": [],
+    },
+    "be": {
+        "cap": ["Minsk", "Belarusi", "Minsku"],
+        "lower": ["panqdzelak", "dom"],
+        "no_cap": ["panqdzelak", "dom"],
         "twins": [],
     },
 }

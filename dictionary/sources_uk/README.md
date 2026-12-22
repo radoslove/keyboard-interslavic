@@ -34,3 +34,15 @@ the Ukrainian subtitles), 5 765 more were not pure Cyrillic or stray letters.
 
 The resulting wordlist is a derivative of FrequencyWords and is therefore
 CC BY-SA 4.0.
+
+## Proper names (2026-12-22)
+
+`tools/proper_case.py uk` on Ukrainian Wikipedia, dump 2023-11-01 (`wikimedia/wikipedia`
+on Hugging Face, `20231101.uk`, `train-00006-of-00010.parquet`; CC BY-SA 4.0 and GFDL). The
+sentences were written into this list's internal Latin letter by letter, the capital
+kept (`cross_leak.TO_CYR`), into `dictionary/sources_uk/ukr_wikipedia_hf_20231101/`
+(not committed); hunspell is asked in Cyrillic. Recipe and the "restore from git
+first" rule: `dictionary/sources_nb/README.md`. 1465 names restored, 21
+capital-first twins (Київ, Україна, Європі). Ordinary words get no capital twin; days and months stay
+lowercase. The keyboard carries the capital of the internal Latin over to Cyrillic.
+

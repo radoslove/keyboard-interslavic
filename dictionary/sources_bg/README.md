@@ -27,3 +27,15 @@ Built 2026-11-11: **40 453 forms**; hunspell rejected 7 933 of the 50 000,
 
 The resulting wordlist is a derivative of FrequencyWords and is therefore
 CC BY-SA 4.0.
+
+## Proper names (2026-12-22)
+
+`tools/proper_case.py bg` on Bulgarian Wikipedia, dump 2023-11-01 (`wikimedia/wikipedia`
+on Hugging Face, `20231101.bg`, `train-00002-of-00003.parquet`; CC BY-SA 4.0 and GFDL). The
+sentences were written into this list's internal Latin letter by letter, the capital
+kept (`cross_leak.TO_CYR`), into `dictionary/sources_bg/bul_wikipedia_hf_20231101/`
+(not committed); hunspell is asked in Cyrillic. Recipe and the "restore from git
+first" rule: `dictionary/sources_nb/README.md`. 1074 names restored, 15
+capital-first twins (София, България, Европа). Ordinary words get no capital twin; days and months stay
+lowercase. The keyboard carries the capital of the internal Latin over to Cyrillic.
+

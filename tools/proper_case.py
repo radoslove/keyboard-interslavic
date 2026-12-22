@@ -54,10 +54,11 @@ ROOT = Path(__file__).resolve().parent.parent
 DICT = ROOT / "dictionary"
 ISO3 = {"pl": "pol", "nb": "nob", "it": "ita", "cs": "ces", "sk": "slk", "sl": "slv",
         "hr": "hrv", "sr": "srp", "bs": "bos", "sv": "swe", "da": "dan", "ro": "ron",
-        "fr": "fra"}
+        "fr": "fra", "mk": "mkd", "bg": "bul", "ru": "rus", "uk": "ukr", "be": "bel"}
 HUNSPELL = {"nb": "sources_nb/nb_NO", "it": "sources_it/it_IT", "cs": "sources_cs/cs_CZ",
             "sk": "sources_sk/sk_SK", "sl": "sources_sl/sl_SI", "hr": "sources_hr/hr_HR",
-            "sr": "sources_sr/sr-Latn", "bs": "sources_bs/bs_BA"}
+            "sr": "sources_sr/sr-Latn", "bs": "sources_bs/bs_BA", "mk": "sources_mk/mk_MK",
+            "bg": "sources_bg/bg", "ru": "sources_ru/ru", "uk": "sources_uk/uk", "be": "sources_be/be"}
 
 REPLACE_SHARE = 0.95
 REPLACE_MIN = 20
@@ -136,8 +137,9 @@ def morf_capitals():
 
 class HunspellNames:
     """`w in names`: hunspell built from the capitalised .dic entries only."""
-    def __init__(self, base, genitive=False):
+    def __init__(self, base, genitive=False, script=lambda w: w):
         self.genitive = genitive
+        self.script = script
         from spylls.hunspell import Dictionary
         self.tmp = tempfile.mkdtemp()
         enc = "utf-8"       # sl_SI is ISO-8859-2: the encoding is the .aff's SET line
@@ -155,15 +157,28 @@ class HunspellNames:
     def __contains__(self, w):
         if w not in self.memo:
             try:
-                ok = bool(self.d.lookup(w)) and w[:1].isupper()
+                ok = bool(self.d.lookup(self.script(w))) and w[:1].isupper()
                 # Scandinavian genitive -s on a name (`Bergens`, `Norges`): the
                 # nb_NO affix rules lack it, as build_nb_wordlist.py notes.
                 if not ok and self.genitive and w.endswith("s") and len(w) > 3:
-                    ok = bool(self.d.lookup(w[:-1]))
+                    ok = bool(self.d.lookup(self.script(w[:-1])))
             except Exception:
                 ok = False
             self.memo[w] = ok
         return self.memo[w]
+
+
+def to_script(lang):
+    """Cyrillic lists are kept in an internal Latin (bg `w` = в, ru `hto` = что);
+    hunspell speaks Cyrillic, so a form is turned back before it is looked up.
+    The corpus folder of these languages is already in the internal Latin."""
+    sys.path.insert(0, str(ROOT / "tools"))
+    from cross_leak import TO_CYR
+    if lang not in TO_CYR:
+        return lambda w: w
+    t = TO_CYR[lang]
+    return lambda w: "".join((t.get(ch.lower(), ch).upper() if ch != ch.lower()
+                              else t.get(ch, ch)) for ch in w)
 
 
 def common_word(lang):
@@ -174,11 +189,12 @@ def common_word(lang):
     from spylls.hunspell import Dictionary
     d = Dictionary.from_files(str(DICT / HUNSPELL[lang]))
     memo = {}
+    script = to_script(lang)
 
     def look(w):
         if w not in memo:
             try:
-                memo[w] = bool(d.lookup(w))
+                memo[w] = bool(d.lookup(script(w)))
             except Exception:
                 memo[w] = False
         return memo[w]
@@ -186,7 +202,8 @@ def common_word(lang):
 
 
 def oracle(lang):
-    return morf_capitals() if lang == "pl" else HunspellNames(HUNSPELL[lang], lang in ("nb", "da", "sv"))
+    return morf_capitals() if lang == "pl" else HunspellNames(HUNSPELL[lang], lang in ("nb", "da", "sv"),
+                                                          to_script(lang))
 
 
 def corpus_totals(words):
