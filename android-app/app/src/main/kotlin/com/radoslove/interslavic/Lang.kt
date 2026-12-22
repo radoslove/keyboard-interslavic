@@ -80,12 +80,6 @@ object Lang {
      *  Danish `æ ø` are held on their analogous key (`æ` on ä, `ø` on ö). */
     const val SV = "sv"
 
-    /** Languages whose wordlist holds capitalised words, read case-blind by the
-     *  glide and the completions: German nouns (`Haus`) and Spanish proper
-     *  names (`María`, `España`), so a name is offered, not typed by hand. */
-    // EN since 261221: names of languages and nations keep their capital
-    // (`Norwegian`), the rest of the English list stays lowercase.
-    val CASED = setOf(DE, ES, FR, NL, RO, DA, SV, EN)
     const val CS = "cs"
     const val SK = "sk"
     const val SL = "sl"
@@ -134,6 +128,17 @@ object Lang {
     /** Thai, a trial (iOS 261202-261203): Kedmanee, no capitals, no space
      *  between words. Not a Slavic language and not in the public count. */
     const val TH = "th"
+
+    /** Languages whose wordlist holds capitalised words, read case-blind by the
+     *  glide and the completions: German nouns (`Haus`) and Spanish proper
+     *  names (`María`, `España`), so a name is offered, not typed by hand. */
+    // EN since 261221: names of languages and nations keep their capital
+    // (`Norwegian`), the rest of the English list stays lowercase.
+    // 261222: proper names with their capital in 14 more lists (Wikipedia /
+    // Leipzig, tools/proper_case.py); Cyrillic lists keep the capital in the
+    // internal Latin (`Moskva`), Script carries it over to the Cyrillic word.
+    val CASED = setOf(DE, ES, FR, NL, RO, DA, SV, EN,
+        PL, NB, IT, CS, SK, SL, HR, SR, BS, MK, BG, RU, UK, BE)
 
     /** Languages whose every key writes ONE letter, so the Interslavic digraph
      *  keys and routes (`lj` `nj` over `q` `w`) stay off (iOS `singleLetterKeys`). */
