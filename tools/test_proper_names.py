@@ -4,7 +4,7 @@
 Checks the SHIPPED lists (android-app assets, the artifact, not the source), one
 table row per language. English has its own gate (`test_en_names.py`); the other
 languages join this table as their lists get the capital step
-(`tools/proper_case.py <lang>`: pl, nb, it, cs).
+(`tools/proper_case.py <lang>`: pl, nb, it, cs, sk, sl, hr, sr, bs).
 
 Per language:
 * `cap`   - must be in the list with the capital (country, city, name);
@@ -29,7 +29,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "android-app" / "app" / "src" / "main" / "assets"
 # the lists as committed before the capital step (3.14.159)
-BEFORE = {"pl": "5c64a1a", "nb": "5c64a1a", "it": "5c64a1a", "cs": "5c64a1a"}
+BEFORE = {"pl": "5c64a1a", "nb": "5c64a1a", "it": "5c64a1a", "cs": "5c64a1a",
+          "sk": "5c64a1a", "sl": "5c64a1a", "hr": "5c64a1a", "sr": "5c64a1a", "bs": "5c64a1a"}
 
 TABLE = {
     "pl": {
@@ -64,6 +65,37 @@ TABLE = {
                 "Německo", "Německu", "Prahy", "Josef", "Jan", "Petr"],
         "lower": ["škoda", "no", "dej", "hele", "pondělí", "leden", "dům", "opatrný", "peru"],
         "no_cap": ["škoda", "no", "dej", "hele", "pondělí", "leden", "dům", "opatrný"],
+        "twins": [],
+    },
+    # Slovak, Slovene, Croatian, Serbian (Latin), Bosnian: days and months lowercase.
+    "sk": {
+        "cap": ["Bratislava", "Bratislave", "Slovensko", "Slovensku", "Praha", "Košice"],
+        "lower": ["pondelok", "január", "dom", "škoda"],
+        "no_cap": ["pondelok", "január", "dom", "škoda"],
+        "twins": [],
+    },
+    "sl": {
+        "cap": ["Ljubljana", "Ljubljani", "Slovenija", "Sloveniji", "Maribor"],
+        "lower": ["ponedeljek", "januar", "hiša"],
+        "no_cap": ["ponedeljek", "januar", "hiša"],
+        "twins": [],
+    },
+    "hr": {
+        "cap": ["Zagreb", "Zagrebu", "Split", "Europe", "Sarajevo"],
+        "lower": ["ponedjeljak", "siječanj", "kuća"],
+        "no_cap": ["ponedjeljak", "siječanj", "kuća"],
+        "twins": [],
+    },
+    "sr": {
+        "cap": ["Beograd", "Beogradu", "Srbije", "Srbiji"],
+        "lower": ["ponedeljak", "januar", "kuća"],
+        "no_cap": ["ponedeljak", "januar", "kuća"],
+        "twins": [],
+    },
+    "bs": {
+        "cap": ["Sarajevo", "Sarajevu", "Bosna", "Bosne", "Španiju"],
+        "lower": ["ponedjeljak", "januar", "kuća"],
+        "no_cap": ["ponedjeljak", "januar", "kuća"],
         "twins": [],
     },
 }

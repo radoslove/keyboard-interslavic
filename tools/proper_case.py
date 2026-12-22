@@ -55,7 +55,9 @@ DICT = ROOT / "dictionary"
 ISO3 = {"pl": "pol", "nb": "nob", "it": "ita", "cs": "ces", "sk": "slk", "sl": "slv",
         "hr": "hrv", "sr": "srp", "bs": "bos", "sv": "swe", "da": "dan", "ro": "ron",
         "fr": "fra"}
-HUNSPELL = {"nb": "sources_nb/nb_NO", "it": "sources_it/it_IT", "cs": "sources_cs/cs_CZ"}
+HUNSPELL = {"nb": "sources_nb/nb_NO", "it": "sources_it/it_IT", "cs": "sources_cs/cs_CZ",
+            "sk": "sources_sk/sk_SK", "sl": "sources_sl/sl_SI", "hr": "sources_hr/hr_HR",
+            "sr": "sources_sr/sr-Latn", "bs": "sources_bs/bs_BA"}
 
 REPLACE_SHARE = 0.95
 REPLACE_MIN = 20
@@ -138,9 +140,14 @@ class HunspellNames:
         self.genitive = genitive
         from spylls.hunspell import Dictionary
         self.tmp = tempfile.mkdtemp()
-        dic = [l for l in (DICT / f"{base}.dic").read_text(encoding="utf-8").splitlines()[1:]
+        enc = "utf-8"       # sl_SI is ISO-8859-2: the encoding is the .aff's SET line
+        for l in (DICT / f"{base}.aff").read_text(encoding="latin-1").splitlines():
+            if l.startswith("SET "):
+                enc = l.split()[1]
+                break
+        dic = [l for l in (DICT / f"{base}.dic").read_text(encoding=enc).splitlines()[1:]
                if l[:1].isupper()]
-        (Path(self.tmp) / "x.dic").write_text(f"{len(dic)}\n" + "\n".join(dic) + "\n", encoding="utf-8")
+        (Path(self.tmp) / "x.dic").write_text(f"{len(dic)}\n" + "\n".join(dic) + "\n", encoding=enc)
         shutil.copyfile(DICT / f"{base}.aff", Path(self.tmp) / "x.aff")
         self.d = Dictionary.from_files(str(Path(self.tmp) / "x"))
         self.memo = {}
@@ -239,6 +246,8 @@ def decide(lines, mid, caps, tot, common=lambda w: False, scale=1.0):
             continue
         if low in english:
             continue   # `New`, `South` from "New York", "South Wales": English words
+        if len(low) < 3:
+            continue   # `J`, `Kr` from "J. Kennedy", "pred Kr.": abbreviations
         n = tot.get(low, b)
         near = [f for t, f in by_count if 0.9 * n <= t <= 1.1 * n]
         if len(near) < 3:

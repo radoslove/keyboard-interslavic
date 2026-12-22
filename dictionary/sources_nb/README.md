@@ -24,7 +24,7 @@ The Leipzig corpora were unreachable that evening, so the case-preserving text
 is Wikipedia instead (to be redone on Leipzig `nob_…` when it is back: restore
 `main_nb.combined` from git first, then run the step on the Leipzig folder - the
 step only adds capitals, it never takes one back). The parquet shard cannot be
-read on `hp` (Smart App Control blocks pyarrow's DLL), so it was turned into a
+read on the Windows build machine (Smart App Control blocks pyarrow's DLL), so it was turned into a
 Leipzig-style folder on a Linux box:
 
     curl -sSLfo p.parquet https://huggingface.co/datasets/wikimedia/wikipedia/resolve/main/20231101.no/train-00000-of-00003.parquet
