@@ -1300,7 +1300,7 @@ final class KeyboardViewController: UIInputViewController {
             insert(" ")
             return
         }
-        switchLanguage(to: on[(i + (dx < 0 ? 1 : on.count - 1)) % on.count])
+        switchLanguage(to: on[(i + (dx < 0 ? 1 : on.count - 1)) % on.count], carryScript: true)
     }
 
     /// Hold space: the ticked languages in a list, slide onto one and lift;
@@ -1320,7 +1320,7 @@ final class KeyboardViewController: UIInputViewController {
             let pick = on.indices.contains(selected) ? on[selected] : Layout.language
             dismissPopup()
             if pick == Self.settingsRow { openSettings() }
-            else if pick != Layout.language { switchLanguage(to: pick) }
+            else if pick != Layout.language { switchLanguage(to: pick, carryScript: true) }
         case .cancelled, .failed:
             dismissPopup()
         default:
@@ -1335,7 +1335,7 @@ final class KeyboardViewController: UIInputViewController {
         let on = Layout.enabled.sorted()
         if let i = on.firstIndex(of: Layout.language), i + 1 < on.count {
             logEvent("globe", "next")
-            switchLanguage(to: on[i + 1])
+            switchLanguage(to: on[i + 1], carryScript: true)
         } else {
             logEvent("globe", "picker")
             if on.count > 1 { switchLanguage(to: on[0], rebuild: false) }
@@ -1346,8 +1346,17 @@ final class KeyboardViewController: UIInputViewController {
     /// Everything that hangs on the language: its list, its own words, its
     /// letters and script; the glide state of the word before belongs to the
     /// old language and is closed.
-    private func switchLanguage(to lang: String, rebuild: Bool = true, haptic: Bool = true) {
+    ///
+    /// `carryScript`: a switch made on the keyboard itself (space slide, the
+    /// list under space, 🌐) keeps the alphabet in use when the next language
+    /// has it too (Glagolitic -> Glagolitic, Morse -> Morse, the same rune
+    /// row); a language without it opens in the alphabet it remembers. The
+    /// website's keyboard does the same (owner 261222).
+    private func switchLanguage(to lang: String, rebuild: Bool = true, haptic: Bool = true,
+                                carryScript: Bool = false) {
+        let carried = carryScript && lang != Layout.language ? Script.choice : nil
         Layout.language = lang
+        if let carried, Script.choices.contains(carried) { Script.setChoice(carried) }
         lastSwipedWord = nil
         lastCandidates = []
         swipeSuffix = ""
@@ -1790,22 +1799,12 @@ final class KeyboardViewController: UIInputViewController {
         backToWord = false
         ownEditAt = Date()
         if decoding > 0 { queuedKeys.append { [weak self] in self?.insert(latin, shown: shown, literal: literal) }; return }
-        // A letter right after a glide EXTENDS the glided word only if the two
-        // together can still grow into a word. The window is now just a
-        // ceiling: time alone glued the start of the next word onto the last
-        // one whenever the user typed quickly (`wyjsc` + `s` -> `wyjscs`), and
-        // that is the common case (Android 3.5.39). Price: extending into a
-        // word the list does not know gets a space; `＋` once fixes it for good.
-        // Past the window, one more case still extends, up to 8 s: the letter
-        // completes a word MORE frequent than the glided one (`her` + `e` =
-        // `here`; Android 3.9.13). `hers`, `they` are rarer and keep the space.
-        let sinceGlide = Date().timeIntervalSince(swipeCommittedAt)
-        let extendsSwipe = ch.isLetter && lastSwipedWord.map { word -> Bool in
-            let glided = Script.toLatin(word)
-            if sinceGlide <= Self.wipeWindow && swipeInput.canExtend(glided + latin) { return true }
-            return sinceGlide <= Self.lateExtendWindow
-                && swipeInput.completesCommonerWord(glided: glided, joined: glided + latin)
-        } == true
+        // A letter tapped after a glide never joins the glided word: it starts
+        // the next word and gets the owed space. Joining while the two could
+        // still grow into a word (1.0 (8) and before, Android 3.5.39) glued
+        // one-letter words on: `się` + `w` became `sięw`, because `siew` is in
+        // the list. To add an ending, the word is taken back with one ⌫.
+        let extendsSwipe = false
         // Anything but a letter extending a swiped word means the word was
         // kept: that gesture now tells us where this thumb lands.
         if let kept = lastSwipedWord, !extendsSwipe {

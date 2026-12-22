@@ -96,8 +96,13 @@ final class SwipeGestureRecognizer: UIGestureRecognizer {
         super.touchesEnded(touches, with: event)
         guard let touch = finger, touches.contains(touch) else { return }
         let gliding = state == .began || state == .changed
-        // A touch that moved, typed as one letter.
+        // A touch that moved, typed as one letter. From two samples after the
+        // touch-down it leaves a line (`tap_moved`, Android 3.13.149): a failed
+        // short glide that typed only its first letter could otherwise be
+        // neither confirmed nor ruled out. The letter is the key under the
+        // first point of the path.
         if !gliding && points.count >= 9 { onDrop?("tap_short", points, times) }
+        else if !gliding && points.count >= 3 { onDrop?("tap_moved", points, times) }
         state = gliding ? .ended : .failed
     }
 
