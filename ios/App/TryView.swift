@@ -151,7 +151,8 @@ struct TryView: View {
     /// "pl,text=komputer,th,es,cs,script=ipa"` plays those steps, so a UI test
     /// needs no chip that is scrolled out of sight (a test could not reach the
     /// language chips: a horizontal row shows a few of twenty-four). A step is
-    /// a language code, `text=...` or `script=<chip id>`.
+    /// a language code, `text=...`, `script=<chip id>`, `kbd=<language>` or
+    /// `kbdscript=<alphabet>` (the last two: a change made on the keyboard).
     @State private var uiTestDone = false
     private func runUiTest() {
         guard !uiTestDone, let chain = UserDefaults.standard.string(forKey: "uitest_chain") else { return }
@@ -166,6 +167,9 @@ struct TryView: View {
             } else if s.hasPrefix("kbd=") {
                 // The keyboard switching language by itself (space bar).
                 Shared.store.set(String(s.dropFirst(4)), forKey: "language")
+            } else if s.hasPrefix("kbdscript=") {
+                // The keyboard's own script key (next to 🌐).
+                Shared.store.set(String(s.dropFirst(10)), forKey: Self.key(lang))
             } else if s == "undo" {
                 undo()
             } else if s.hasPrefix("script=") {
@@ -294,7 +298,7 @@ struct TryView: View {
             ?? on.first { has.contains($0) }
             ?? (has.contains("isv") ? "isv" : has.sorted()[0])
         Self.setChosen(to, m)
-        go(to)
+        go(to, carry: false)
     }
 
     // MARK: languages and translation
@@ -353,10 +357,21 @@ struct TryView: View {
     }
 
     /// Switch the box and the keyboard to [l], translating the text.
-    private func go(_ l: String) {
+    ///
+    /// [carry]: the alphabet in use stays when [l] has it too (Glagolitic ->
+    /// Glagolitic, Morse -> Morse, the same rune row), as on the keyboard's
+    /// own language switch and on the website (owner 261222); a language
+    /// without it opens in the alphabet it remembers. Not when the alphabet
+    /// chip itself chose the language (`otherScript`).
+    private func go(_ l: String, carry: Bool = true) {
         let from = lang
         guard l != from, !busy else { return }
         leaveIpa()
+        // Before the language is stored: the keyboard reads both at once.
+        if carry {
+            let c = Self.chosen(from)
+            if Scripts.choices(l).contains(c), Self.chosen(l) != c { Self.setChosen(l, c) }
+        }
         let typed = text
         // What was tapped, never what was typed: enough to follow a report of
         // "it got garbled" (owner 261203: the log had launches and tabs only).
@@ -746,6 +761,10 @@ struct TryView: View {
     private var scriptRow: some View {
         // Every chip looks equally within reach, also a script the language
         // is not written in (owner 261129: futhorc beside Polish looked locked).
+        // `shown` is read so that the row is drawn again when the keyboard's
+        // own script key changed the alphabet with the box empty (the choice
+        // lives in the store, which SwiftUI does not watch; owner 261222).
+        let _ = shown
         let on = pron ?? Self.face(Self.chosen(lang), lang)
         return ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 6) {

@@ -127,6 +127,11 @@ only one does yet, `PLATFORM_PARITY.md` says so. Newest first.
 - **Danish and Swedish are app languages for writing and learning** wherever
   Norwegian is: translation targets, the wheels, alphabets, held letters,
   system voices. The screen language list does not have them.
+- **A language chip keeps the alphabet in use when the next language has it
+  too** (Glagolitic to Glagolitic, Morse to Morse, the same rune row), as the
+  keyboard's own language switch and the website do. A language without it
+  opens in the alphabet it remembers. A language chosen by an alphabet chip
+  takes that alphabet, and the IPA view is never carried.
 - **The three apostrophes (`'`, `’`, `ʼ`) are one sign when a word is looked
   up or a card is found**, and what was typed is shown as typed. In Ukrainian
   and Belarusian a word with an apostrophe is one word. Elsewhere it is one
